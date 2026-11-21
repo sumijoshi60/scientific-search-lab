@@ -1,0 +1,14 @@
+{
+  "authorization": "User explicitly requested a few additional improvement experiments after the fixed TREC-COVID comparison.",
+  "status": "Declared before viewing the fixed comparison scores",
+  "variants": [
+    {"name": "log_only", "change": "Logarithmic TF with original unstemmed word features; isolates whether stemming transfers well.", "sublinear_tf": true, "stemming": false},
+    {"name": "bm25", "change": "BM25Okapi with original baseline tokens and title+abstract; streamed token iterable avoids retaining duplicate token lists.", "k1": 1.5, "b": 0.75, "epsilon": 0.25},
+    {"name": "stem_stopwords", "change": "Remove stems of scikit-learn English stopwords from the saved improved vectors and query vectors; retain stems of no/not/nor/never/without; renormalize both. Kept-feature IDF is unchanged, mathematically equivalent to applying this fixed feature filter before TF-IDF normalization."}
+  ],
+  "limits": "Exactly these three configurations, all 171332 papers and the same 50 packaged query texts. No parameter sweep, query reformulation, per-query rescue rules, paid service, neural model or changes to the original indexes. One model at a time; sampled 3 GiB worker memory guard.",
+  "reporting": "Run only after saving the frozen original-versus-improved comparison. Treat scores, confidence intervals and winner selection as exploratory because these 50 queries are now reused for experimentation; they are not a new independent final test. Report every attempted variant, including regressions and resource blockers. Do not replace original final results.",
+  "validation": "Existing metrics and -1 handling, all IDs, saved top-100 ranks, save/reload reproducibility, source/model hashes, direct/library arithmetic, paired differences and uncertainty; no new relevance threshold.",
+  "primary_metric": "nDCG@10",
+  "confidence_intervals": "Paired query bootstrap, 5000 draws, seed 20261116. Exploratory, no model-selection or multiple-comparison correction. Report connected shared-paper cluster count; do not report a spurious interval if fewer than two clusters."
+}

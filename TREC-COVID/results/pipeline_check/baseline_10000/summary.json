@@ -1,0 +1,38 @@
+{
+  "name": "baseline",
+  "sample_documents": 10000,
+  "sample_sha256": "82ad0f36c1880855b8f4fcabf17debb688ebd49f4c93793ca06256126094f9e5",
+  "build_seconds": 1.0113474579993635,
+  "save_seconds": 0.32104625017382205,
+  "load_seconds": 0.1692270420026034,
+  "worker_seconds": 1.6901737081352621,
+  "matrix_shape": [
+    10000,
+    50287
+  ],
+  "matrix_nnz": 942075,
+  "sparse_array_bytes": 11344904,
+  "serialized_model_bytes": 24101654,
+  "peak_RSS_after_imports_bytes": 185139200,
+  "peak_RSS_after_build_bytes": 290439168,
+  "peak_RSS_entire_check_bytes": 323518464,
+  "smoke_query_latency_ms": [
+    4.574707942083478,
+    7.555082906037569,
+    1.8065841868519783,
+    1.6283751465380192
+  ],
+  "timing_caveat": "Four technical probes, no statistical latency benchmark; blank/unknown probes included",
+  "zero_vector_document_ids": [
+    "ivoyalxq"
+  ],
+  "title_only_paper_self_match": {
+    "document_id": "kw2ii44r",
+    "score": 0.9999999999999997
+  },
+  "checks": "PASS: nonempty row norms, empty row, missing fields, IDs, score order, blank/unknown input, bounded transform agreement, save/reload IDs and exact scores",
+  "model_sha256": "8ec265f9fa9a1a7e015fec7a576a344e72fe14108f7d0f26dd33cea7bde05a21",
+  "no_relevance_judgments_read": true,
+  "no_final_queries_read": true,
+  "no_retrieval_quality_metrics_computed": true
+}

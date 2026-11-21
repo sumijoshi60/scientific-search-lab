@@ -1,0 +1,17 @@
+{
+  "model_id": "cross-encoder/ms-marco-TinyBERT-L2-v2",
+  "revision": "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+  "device": "cpu",
+  "batch_size": 16,
+  "precision": "float32",
+  "max_pair_tokens": 512,
+  "truncation": "only_second",
+  "candidate_depth": 100,
+  "decision": "CPU is a practical starting default: comparable observed runtime, low model-load overhead and no GPU cache reservation. Small timing differences do not establish a universal hardware winner.",
+  "mean_seconds_per100": 0.3095340743505706,
+  "stress_seconds_per100": 0.4416438890621066,
+  "peak_process_RSS_MiB": 651.484375,
+  "quality_evaluated": false,
+  "projected_50_query_inference_seconds": 15.476703717528531,
+  "projection_note": "Simple sample-based estimate, excludes retrieval, imports, model loading, saving and evaluation; not a measured full-run duration."
+}

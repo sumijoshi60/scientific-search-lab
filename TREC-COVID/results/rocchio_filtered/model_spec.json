@@ -1,0 +1,23 @@
+{
+  "kind": "filtered_positive_only_rocchio_prf",
+  "parameters": {
+    "feedback_documents": 5,
+    "expansion_terms": 20,
+    "alpha": 1.0,
+    "beta": 0.2
+  },
+  "base_model": "data/index/baseline/model.joblib",
+  "base_model_sha256": "d685b907e625b8e88cffaf3aa8f030ae978dd1db99ef994e0bca6bc281caad8a",
+  "corpus_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+  "original_spec_sha256": "46309982ac1506ff8b32a8d665dc4cee340d2a2a919826e51aee558a5731d85e",
+  "stop_words_file": "stop_words.json",
+  "stop_words_sha256": "d0a3463ad5c7e66bcb1cf9bb689293f7819d3c8d972673d8cd356c2b853f48ba",
+  "source_sha256": {
+    "TREC-COVID/rocchio_filtered.py": "c9b468b26cf3feafdb164860a430fa6fb0b61a53784029edf324a56f464ccd84",
+    "TREC-COVID/run_rocchio_filtered.py": "730e9087fc50819b39ed14f60cb8e6e50800151cb8b09f1d6fc3ac3b75f84aec",
+    "TREC-COVID/test_rocchio_filtered.py": "cc05b3b3a1b3780a94c6113220780de4093f739a5fdfae38a7f842f364240a12",
+    "TREC-COVID/evaluation_support.py": "15feccf43c9f7f33e64e704d19beea6fd8c5b008c15255a4c75687039742b291",
+    "TREC-COVID/rocchio.py": "4e7ca9e03718a683b8ebef559733d837d0e0af611af76c9a3721770dbc754895",
+    "TREC-COVID/tfidf_pipeline.py": "afc8998c72547b4b8f58c99107dedda58bea8a126cc33fcc8b1bcef3a5a1b6f2"
+  }
+}

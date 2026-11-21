@@ -1,0 +1,9 @@
+{
+  "reason": "A Boolean sparse feature mask retained explicit zero entries, making an all-stopword row look structurally nonempty. Eliminate stored zeros before normalization and validation, including query vectors.",
+  "changed_experiment_definition": false,
+  "failed_attempt_preserved": true,
+  "old_source_sha256": "3850f4470b76b068456ecfb59c0e471e328e6a53438295b855c9ad4721b115f2",
+  "new_source_sha256": "4e2bf36669926e5b4740335c6a7839e751d1c5ed05b493778d99e9472e6bfa64",
+  "regression_test": "all-stopword document/query become empty; negation remains searchable",
+  "output": "Same stem_stopwords variant only; original failure/comparison records remain historical. Completed aggregate will be saved separately."
+}

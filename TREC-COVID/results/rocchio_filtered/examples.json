@@ -1,0 +1,1469 @@
+[
+  {
+    "query_id": "33",
+    "query": "What vaccine candidates are being tested for Covid-19?",
+    "added_terms": [
+      {
+        "term": "role",
+        "mean_feedback_weight": 0.1125266322267581,
+        "unnormalized_added_weight": 0.022505326445351623,
+        "normalized_query_weight": 0.022008537274831156
+      },
+      {
+        "term": "important",
+        "mean_feedback_weight": 0.110636826597619,
+        "unnormalized_added_weight": 0.022127365319523803,
+        "normalized_query_weight": 0.021638919373645954
+      },
+      {
+        "term": "treatments",
+        "mean_feedback_weight": 0.10144268506173215,
+        "unnormalized_added_weight": 0.020288537012346432,
+        "normalized_query_weight": 0.019840681901339183
+      },
+      {
+        "term": "pandemic",
+        "mean_feedback_weight": 0.09203059906337524,
+        "unnormalized_added_weight": 0.018406119812675047,
+        "normalized_query_weight": 0.017999817730523834
+      },
+      {
+        "term": "investigated",
+        "mean_feedback_weight": 0.09055843655199454,
+        "unnormalized_added_weight": 0.01811168731039891,
+        "normalized_query_weight": 0.01771188461757827
+      }
+    ],
+    "filtered_feedback_terms": [
+      "s",
+      "our",
+      "in",
+      "the",
+      "being",
+      "are",
+      "what",
+      "is"
+    ],
+    "models": {
+      "baseline": {
+        "query_id": "33",
+        "query": "What vaccine candidates are being tested for Covid-19?",
+        "Recall@100": 0.046263345195729534,
+        "nDCG@10": 0.2726701556894781,
+        "RR@10": 0.14285714285714285,
+        "latency_ms": 99.286540877074,
+        "first_relevant_rank": 7,
+        "relevant_found_top10": 4,
+        "unjudged_top10": 6,
+        "first_relevant_id": "aoxsl823",
+        "first_relevant_title": "Developing a vaccine for covid-19.",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "gdfxiosc",
+            "title": "What is COVID‐19?",
+            "score": 0.47819635386736775,
+            "supplied_grade": null
+          },
+          {
+            "rank": 2,
+            "document_id": "rzpbpxw2",
+            "title": "What is COVID-19?",
+            "score": 0.47819635386736775,
+            "supplied_grade": null
+          },
+          {
+            "rank": 3,
+            "document_id": "ycgz54i3",
+            "title": "Covid-19: what treatments are being investigated?",
+            "score": 0.4709089635809456,
+            "supplied_grade": null
+          },
+          {
+            "rank": 4,
+            "document_id": "fo4dtg3y",
+            "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+            "score": 0.38519258702590403,
+            "supplied_grade": null
+          },
+          {
+            "rank": 5,
+            "document_id": "hywvmdjb",
+            "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+            "score": 0.38519258702590403,
+            "supplied_grade": null
+          },
+          {
+            "rank": 6,
+            "document_id": "ycb91hco",
+            "title": "The Vaccine",
+            "score": 0.37208024236166143,
+            "supplied_grade": null
+          },
+          {
+            "rank": 7,
+            "document_id": "aoxsl823",
+            "title": "Developing a vaccine for covid-19.",
+            "score": 0.36077080734484673,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "gf44xeb6",
+            "title": "Developing a vaccine for covid-19",
+            "score": 0.36077080734484673,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_id": "ievuxa6k",
+            "title": "Vaccines for COVID-19: the current state of play",
+            "score": 0.35930398200186636,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "o8bkorjn",
+            "title": "Vaccines for COVID-19: The current state of play",
+            "score": 0.35930398200186636,
+            "supplied_grade": 2
+          }
+        ]
+      },
+      "rocchio": {
+        "query_id": "33",
+        "query": "What vaccine candidates are being tested for Covid-19?",
+        "Recall@100": 0.010676156583629894,
+        "nDCG@10": 0.0,
+        "RR@10": 0.0,
+        "latency_ms": 207.64695899561048,
+        "first_relevant_rank": 31,
+        "relevant_found_top10": 0,
+        "unjudged_top10": 10,
+        "first_relevant_id": "j6lbxlm3",
+        "first_relevant_title": "Covid-19: What do we know so far about a vaccine?",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "gdfxiosc",
+            "title": "What is COVID‐19?",
+            "score": 0.6955040927786952,
+            "supplied_grade": null
+          },
+          {
+            "rank": 2,
+            "document_id": "rzpbpxw2",
+            "title": "What is COVID-19?",
+            "score": 0.6955040927786952,
+            "supplied_grade": null
+          },
+          {
+            "rank": 3,
+            "document_id": "fo4dtg3y",
+            "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+            "score": 0.6143688237164997,
+            "supplied_grade": null
+          },
+          {
+            "rank": 4,
+            "document_id": "hywvmdjb",
+            "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+            "score": 0.6143688237164997,
+            "supplied_grade": null
+          },
+          {
+            "rank": 5,
+            "document_id": "ycgz54i3",
+            "title": "Covid-19: what treatments are being investigated?",
+            "score": 0.6013948514696436,
+            "supplied_grade": null
+          },
+          {
+            "rank": 6,
+            "document_id": "r4w291wr",
+            "title": "What is a pandemic?",
+            "score": 0.5261294744912901,
+            "supplied_grade": null
+          },
+          {
+            "rank": 7,
+            "document_id": "u8t4qmgg",
+            "title": "COVID-19: What's next?()",
+            "score": 0.4885644658384155,
+            "supplied_grade": null
+          },
+          {
+            "rank": 8,
+            "document_id": "8xby6bfp",
+            "title": "Pediatric COVID-19: what disease is this?",
+            "score": 0.47989934573649423,
+            "supplied_grade": null
+          },
+          {
+            "rank": 9,
+            "document_id": "w1jf3cdm",
+            "title": "Covid-19: What is the R number?",
+            "score": 0.47288800995354136,
+            "supplied_grade": null
+          },
+          {
+            "rank": 10,
+            "document_id": "gh07kf93",
+            "title": "What are the economic implications of COVID-19",
+            "score": 0.46880432066512306,
+            "supplied_grade": null
+          }
+        ]
+      },
+      "filtered": {
+        "query_id": "33",
+        "query": "What vaccine candidates are being tested for Covid-19?",
+        "Recall@100": 0.046263345195729534,
+        "nDCG@10": 0.2874476364692017,
+        "RR@10": 0.16666666666666666,
+        "latency_ms": 195.42737491428852,
+        "first_relevant_rank": 6,
+        "relevant_found_top10": 4,
+        "unjudged_top10": 6,
+        "first_relevant_id": "aoxsl823",
+        "first_relevant_title": "Developing a vaccine for covid-19.",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "gdfxiosc",
+            "title": "What is COVID‐19?",
+            "score": 0.5036018367329492,
+            "supplied_grade": null
+          },
+          {
+            "rank": 2,
+            "document_id": "rzpbpxw2",
+            "title": "What is COVID-19?",
+            "score": 0.5036018367329492,
+            "supplied_grade": null
+          },
+          {
+            "rank": 3,
+            "document_id": "ycgz54i3",
+            "title": "Covid-19: what treatments are being investigated?",
+            "score": 0.5000264246395111,
+            "supplied_grade": null
+          },
+          {
+            "rank": 4,
+            "document_id": "fo4dtg3y",
+            "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+            "score": 0.40988670976799346,
+            "supplied_grade": null
+          },
+          {
+            "rank": 5,
+            "document_id": "hywvmdjb",
+            "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+            "score": 0.40988670976799346,
+            "supplied_grade": null
+          },
+          {
+            "rank": 6,
+            "document_id": "aoxsl823",
+            "title": "Developing a vaccine for covid-19.",
+            "score": 0.3812674027882733,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "gf44xeb6",
+            "title": "Developing a vaccine for covid-19",
+            "score": 0.3812674027882733,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "ievuxa6k",
+            "title": "Vaccines for COVID-19: the current state of play",
+            "score": 0.3692309856268394,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_id": "o8bkorjn",
+            "title": "Vaccines for COVID-19: The current state of play",
+            "score": 0.3692309856268394,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "ycb91hco",
+            "title": "The Vaccine",
+            "score": 0.3638668340639079,
+            "supplied_grade": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "43",
+    "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+    "added_terms": [
+      {
+        "term": "family",
+        "mean_feedback_weight": 0.16593671536304072,
+        "unnormalized_added_weight": 0.03318734307260814,
+        "normalized_query_weight": 0.031132305412581794
+      },
+      {
+        "term": "increased",
+        "mean_feedback_weight": 0.1281656550678722,
+        "unnormalized_added_weight": 0.02563313101357444,
+        "normalized_query_weight": 0.024045867777043674
+      },
+      {
+        "term": "risk",
+        "mean_feedback_weight": 0.11052772389005949,
+        "unnormalized_added_weight": 0.0221055447780119,
+        "normalized_query_weight": 0.020736717905826763
+      },
+      {
+        "term": "restrictions",
+        "mean_feedback_weight": 0.09595684445463237,
+        "unnormalized_added_weight": 0.019191368890926475,
+        "normalized_query_weight": 0.018002994584130468
+      },
+      {
+        "term": "women",
+        "mean_feedback_weight": 0.0802084571518849,
+        "unnormalized_added_weight": 0.01604169143037698,
+        "normalized_query_weight": 0.01504835249547574
+      },
+      {
+        "term": "work",
+        "mean_feedback_weight": 0.07062389016080216,
+        "unnormalized_added_weight": 0.014124778032160432,
+        "normalized_query_weight": 0.013250138844199628
+      },
+      {
+        "term": "events",
+        "mean_feedback_weight": 0.0583669966800895,
+        "unnormalized_added_weight": 0.011673399336017902,
+        "normalized_query_weight": 0.010950555232361908
+      },
+      {
+        "term": "evd",
+        "mean_feedback_weight": 0.05107001201365507,
+        "unnormalized_added_weight": 0.010214002402731015,
+        "normalized_query_weight": 0.009581527559798
+      },
+      {
+        "term": "zones",
+        "mean_feedback_weight": 0.04625668739210757,
+        "unnormalized_added_weight": 0.009251337478421514,
+        "normalized_query_weight": 0.008678473092074743
+      },
+      {
+        "term": "outbreak",
+        "mean_feedback_weight": 0.03733080323144645,
+        "unnormalized_added_weight": 0.00746616064628929,
+        "normalized_query_weight": 0.007003838571564512
+      },
+      {
+        "term": "zone",
+        "mean_feedback_weight": 0.03519054059056834,
+        "unnormalized_added_weight": 0.007038108118113668,
+        "normalized_query_weight": 0.006602292053946766
+      },
+      {
+        "term": "transmission",
+        "mean_feedback_weight": 0.034332578561700404,
+        "unnormalized_added_weight": 0.006866515712340081,
+        "normalized_query_weight": 0.006441325050009891
+      },
+      {
+        "term": "drc",
+        "mean_feedback_weight": 0.02544831382679041,
+        "unnormalized_added_weight": 0.0050896627653580825,
+        "normalized_query_weight": 0.004774498980274074
+      },
+      {
+        "term": "recent",
+        "mean_feedback_weight": 0.0249124709257387,
+        "unnormalized_added_weight": 0.0049824941851477405,
+        "normalized_query_weight": 0.004673966528416098
+      },
+      {
+        "term": "estimated",
+        "mean_feedback_weight": 0.024795182850350154,
+        "unnormalized_added_weight": 0.004959036570070031,
+        "normalized_query_weight": 0.00465196146355591
+      },
+      {
+        "term": "democratic",
+        "mean_feedback_weight": 0.021118055766770807,
+        "unnormalized_added_weight": 0.004223611153354161,
+        "normalized_query_weight": 0.003962075303302517
+      },
+      {
+        "term": "congo",
+        "mean_feedback_weight": 0.02009735972229011,
+        "unnormalized_added_weight": 0.0040194719444580215,
+        "normalized_query_weight": 0.0037705768701759746
+      },
+      {
+        "term": "health",
+        "mean_feedback_weight": 0.018099464918616397,
+        "unnormalized_added_weight": 0.0036198929837232795,
+        "normalized_query_weight": 0.003395740770316463
+      },
+      {
+        "term": "republic",
+        "mean_feedback_weight": 0.017358788892649246,
+        "unnormalized_added_weight": 0.0034717577785298493,
+        "normalized_query_weight": 0.0032567784424088766
+      },
+      {
+        "term": "2019",
+        "mean_feedback_weight": 0.017204246174055315,
+        "unnormalized_added_weight": 0.003440849234811063,
+        "normalized_query_weight": 0.003227783827781061
+      }
+    ],
+    "filtered_feedback_terms": [
+      "against",
+      "your",
+      "how",
+      "r",
+      "those",
+      "each",
+      "without",
+      "per",
+      "become",
+      "found",
+      "however",
+      "last",
+      "as",
+      "after",
+      "an",
+      "between",
+      "not",
+      "we",
+      "here",
+      "will",
+      "has",
+      "1",
+      "by",
+      "within",
+      "on",
+      "have",
+      "is",
+      "are",
+      "a",
+      "that",
+      "except",
+      "who",
+      "0",
+      "p",
+      "to",
+      "than",
+      "it",
+      "in",
+      "was",
+      "all",
+      "from",
+      "with",
+      "and",
+      "this",
+      "of",
+      "during",
+      "for",
+      "the"
+    ],
+    "models": {
+      "baseline": {
+        "query_id": "43",
+        "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+        "Recall@100": 0.2885375494071146,
+        "nDCG@10": 0.8501886940559292,
+        "RR@10": 1.0,
+        "latency_ms": 103.3774169627577,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 9,
+        "unjudged_top10": 0,
+        "first_relevant_id": "k6j789p9",
+        "first_relevant_title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "k6j789p9",
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+            "score": 0.3492637030431998,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "xn795tcm",
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic.",
+            "score": 0.3492637030431998,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "tydil7d7",
+            "title": "Estimating the impact of violent events on transmission in Ebola virus disease outbreak, Democratic Republic of the Congo, 2018–2019",
+            "score": 0.3305087320549987,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 4,
+            "document_id": "mbr6j3vt",
+            "title": "How Has COVID‐19 Impacted Your Work?",
+            "score": 0.3145430696159111,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 5,
+            "document_id": "fh1rg0kc",
+            "title": "Violence against women during covid-19 pandemic restrictions",
+            "score": 0.31371478832236466,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_id": "uan6rlvo",
+            "title": "Trauma Does not Quarantine: Violence During the COVID-19 Pandemic",
+            "score": 0.29639695701753405,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "c2c6y0qr",
+            "title": "COVID-19 and Domestic Violence against Women",
+            "score": 0.29408215527895504,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "qhy84y1s",
+            "title": "COVID-19 and domestic violence against women",
+            "score": 0.29408215527895504,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_id": "fj5mkmgv",
+            "title": "The Urgent Need to Address Violence Against Health Workers During the COVID-19 Pandemic",
+            "score": 0.2854047545296887,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "er50rvxw",
+            "title": "Domestic violence amid COVID-19.",
+            "score": 0.28344232107944445,
+            "supplied_grade": 2
+          }
+        ]
+      },
+      "rocchio": {
+        "query_id": "43",
+        "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+        "Recall@100": 0.2845849802371542,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0,
+        "latency_ms": 213.41124991886318,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 10,
+        "unjudged_top10": 0,
+        "first_relevant_id": "k6j789p9",
+        "first_relevant_title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "k6j789p9",
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+            "score": 0.5208373221060948,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "xn795tcm",
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic.",
+            "score": 0.5208373221060948,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "fh1rg0kc",
+            "title": "Violence against women during covid-19 pandemic restrictions",
+            "score": 0.4521423712010082,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_id": "c2c6y0qr",
+            "title": "COVID-19 and Domestic Violence against Women",
+            "score": 0.3978096738244846,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_id": "qhy84y1s",
+            "title": "COVID-19 and domestic violence against women",
+            "score": 0.3978096738244846,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_id": "uan6rlvo",
+            "title": "Trauma Does not Quarantine: Violence During the COVID-19 Pandemic",
+            "score": 0.3899259224946022,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "fj5mkmgv",
+            "title": "The Urgent Need to Address Violence Against Health Workers During the COVID-19 Pandemic",
+            "score": 0.38163502976833835,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "er50rvxw",
+            "title": "Domestic violence amid COVID-19.",
+            "score": 0.36687487430872756,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_id": "j29mia9l",
+            "title": "COVID-19 as a risk factor for obstetric violence",
+            "score": 0.36407437041234,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "s73z3cfi",
+            "title": "COVID-19 as a risk factor for obstetric violence.",
+            "score": 0.36407437041234,
+            "supplied_grade": 2
+          }
+        ]
+      },
+      "filtered": {
+        "query_id": "43",
+        "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+        "Recall@100": 0.2964426877470356,
+        "nDCG@10": 0.9526058178152246,
+        "RR@10": 1.0,
+        "latency_ms": 213.63454195670784,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 10,
+        "unjudged_top10": 0,
+        "first_relevant_id": "k6j789p9",
+        "first_relevant_title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "k6j789p9",
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+            "score": 0.4213634487819465,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "xn795tcm",
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic.",
+            "score": 0.4213634487819465,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "fh1rg0kc",
+            "title": "Violence against women during covid-19 pandemic restrictions",
+            "score": 0.37091664254080253,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_id": "tydil7d7",
+            "title": "Estimating the impact of violent events on transmission in Ebola virus disease outbreak, Democratic Republic of the Congo, 2018–2019",
+            "score": 0.34385518014911964,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 5,
+            "document_id": "c2c6y0qr",
+            "title": "COVID-19 and Domestic Violence against Women",
+            "score": 0.34080943384273354,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_id": "qhy84y1s",
+            "title": "COVID-19 and domestic violence against women",
+            "score": 0.34080943384273354,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "uan6rlvo",
+            "title": "Trauma Does not Quarantine: Violence During the COVID-19 Pandemic",
+            "score": 0.3354513162058934,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "fj5mkmgv",
+            "title": "The Urgent Need to Address Violence Against Health Workers During the COVID-19 Pandemic",
+            "score": 0.3226444964432383,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_id": "er50rvxw",
+            "title": "Domestic violence amid COVID-19.",
+            "score": 0.3220239530697076,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "hbvqezb0",
+            "title": "Domestic violence amid COVID-19",
+            "score": 0.32173750660815104,
+            "supplied_grade": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "8",
+    "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+    "added_terms": [
+      {
+        "term": "rheumatic",
+        "mean_feedback_weight": 0.11337493224811401,
+        "unnormalized_added_weight": 0.022674986449622805,
+        "normalized_query_weight": 0.021223694484365653
+      },
+      {
+        "term": "tuberculosis",
+        "mean_feedback_weight": 0.09853165796794656,
+        "unnormalized_added_weight": 0.019706331593589314,
+        "normalized_query_weight": 0.018445045692933565
+      },
+      {
+        "term": "japan",
+        "mean_feedback_weight": 0.09588825560826456,
+        "unnormalized_added_weight": 0.019177651121652914,
+        "normalized_query_weight": 0.017950202935644286
+      },
+      {
+        "term": "diseases",
+        "mean_feedback_weight": 0.05424239132437714,
+        "unnormalized_added_weight": 0.010848478264875429,
+        "normalized_query_weight": 0.010154131241733437
+      },
+      {
+        "term": "pandemic",
+        "mean_feedback_weight": 0.04471121688036985,
+        "unnormalized_added_weight": 0.008942243376073971,
+        "normalized_query_weight": 0.008369903190032271
+      },
+      {
+        "term": "patients",
+        "mean_feedback_weight": 0.03587777583616616,
+        "unnormalized_added_weight": 0.007175555167233232,
+        "normalized_query_weight": 0.006716290259463539
+      }
+    ],
+    "filtered_feedback_terms": [
+      "what",
+      "is",
+      "with",
+      "in",
+      "and",
+      "the",
+      "of"
+    ],
+    "models": {
+      "baseline": {
+        "query_id": "8",
+        "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+        "Recall@100": 0.05063291139240506,
+        "nDCG@10": 0.3118692901788157,
+        "RR@10": 0.16666666666666666,
+        "latency_ms": 101.81716713123024,
+        "first_relevant_rank": 6,
+        "relevant_found_top10": 5,
+        "unjudged_top10": 3,
+        "first_relevant_id": "bzz9foxx",
+        "first_relevant_title": "Testing for COVID-19",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "efog9bri",
+            "title": "The COVID-19 pandemic and the true incidence of tuberculosis in Japan",
+            "score": 0.33060748973949194,
+            "supplied_grade": null
+          },
+          {
+            "rank": 2,
+            "document_id": "jiac7iaj",
+            "title": "What is the true incidence of COVID-19 in patients with rheumatic diseases?",
+            "score": 0.32062247871281113,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 3,
+            "document_id": "4yuhtvim",
+            "title": "COVID-19 testing.",
+            "score": 0.30429541211799727,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 4,
+            "document_id": "6mewd1gl",
+            "title": "COVID-19 testing",
+            "score": 0.30429541211799727,
+            "supplied_grade": null
+          },
+          {
+            "rank": 5,
+            "document_id": "91e70966",
+            "title": "Covid-19: Testing testing",
+            "score": 0.2929388583521814,
+            "supplied_grade": null
+          },
+          {
+            "rank": 6,
+            "document_id": "bzz9foxx",
+            "title": "Testing for COVID-19",
+            "score": 0.29250019495785634,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 7,
+            "document_id": "ll2pnl81",
+            "title": "Accounting for underreporting in mathematical modelling of transmission and control of COVID-19 in Iran",
+            "score": 0.27434847528930806,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "kusqyumn",
+            "title": "Underreporting of death by COVID-19 in Brazil's second most populous state",
+            "score": 0.271550123613908,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_id": "vq7k0gma",
+            "title": "Estimating the true (population) infection rate for COVID-19: A Backcasting Approach with Monte Carlo Methods",
+            "score": 0.26636873937607086,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "d5v8xstx",
+            "title": "Level of underreporting including underdiagnosis before the first peak of COVID-19 in various countries: Preliminary retrospective results based on wavelets and deterministic modeling",
+            "score": 0.25728592887532703,
+            "supplied_grade": 2
+          }
+        ]
+      },
+      "rocchio": {
+        "query_id": "8",
+        "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+        "Recall@100": 0.0490506329113924,
+        "nDCG@10": 0.05502294157452004,
+        "RR@10": 0.3333333333333333,
+        "latency_ms": 220.125500112772,
+        "first_relevant_rank": 3,
+        "relevant_found_top10": 1,
+        "unjudged_top10": 7,
+        "first_relevant_id": "bzz9foxx",
+        "first_relevant_title": "Testing for COVID-19",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "4yuhtvim",
+            "title": "COVID-19 testing.",
+            "score": 0.52212486103479,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 2,
+            "document_id": "6mewd1gl",
+            "title": "COVID-19 testing",
+            "score": 0.52212486103479,
+            "supplied_grade": null
+          },
+          {
+            "rank": 3,
+            "document_id": "bzz9foxx",
+            "title": "Testing for COVID-19",
+            "score": 0.5018860540223936,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 4,
+            "document_id": "91e70966",
+            "title": "Covid-19: Testing testing",
+            "score": 0.500278868209558,
+            "supplied_grade": null
+          },
+          {
+            "rank": 5,
+            "document_id": "efog9bri",
+            "title": "The COVID-19 pandemic and the true incidence of tuberculosis in Japan",
+            "score": 0.4236517337402253,
+            "supplied_grade": null
+          },
+          {
+            "rank": 6,
+            "document_id": "jiac7iaj",
+            "title": "What is the true incidence of COVID-19 in patients with rheumatic diseases?",
+            "score": 0.41447028605851,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 7,
+            "document_id": "1lgosiru",
+            "title": "Covid-19: testing times",
+            "score": 0.386997883161087,
+            "supplied_grade": null
+          },
+          {
+            "rank": 8,
+            "document_id": "waxtfm82",
+            "title": "Covid-19: testing times.",
+            "score": 0.386997883161087,
+            "supplied_grade": null
+          },
+          {
+            "rank": 9,
+            "document_id": "42e2ze7l",
+            "title": "Antibody Testing for COVID-19",
+            "score": 0.3831302206581829,
+            "supplied_grade": null
+          },
+          {
+            "rank": 10,
+            "document_id": "0a8m4byt",
+            "title": "Testing for COVID-19 in patients with cancer",
+            "score": 0.36372106712279884,
+            "supplied_grade": null
+          }
+        ]
+      },
+      "filtered": {
+        "query_id": "8",
+        "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+        "Recall@100": 0.0490506329113924,
+        "nDCG@10": 0.11864372977347175,
+        "RR@10": 0.3333333333333333,
+        "latency_ms": 207.0391671732068,
+        "first_relevant_rank": 3,
+        "relevant_found_top10": 2,
+        "unjudged_top10": 6,
+        "first_relevant_id": "bzz9foxx",
+        "first_relevant_title": "Testing for COVID-19",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "4yuhtvim",
+            "title": "COVID-19 testing.",
+            "score": 0.4055787351350977,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 2,
+            "document_id": "6mewd1gl",
+            "title": "COVID-19 testing",
+            "score": 0.4055787351350977,
+            "supplied_grade": null
+          },
+          {
+            "rank": 3,
+            "document_id": "bzz9foxx",
+            "title": "Testing for COVID-19",
+            "score": 0.3898575344007313,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 4,
+            "document_id": "91e70966",
+            "title": "Covid-19: Testing testing",
+            "score": 0.3893814811212443,
+            "supplied_grade": null
+          },
+          {
+            "rank": 5,
+            "document_id": "efog9bri",
+            "title": "The COVID-19 pandemic and the true incidence of tuberculosis in Japan",
+            "score": 0.37237864955187094,
+            "supplied_grade": null
+          },
+          {
+            "rank": 6,
+            "document_id": "jiac7iaj",
+            "title": "What is the true incidence of COVID-19 in patients with rheumatic diseases?",
+            "score": 0.35814855569288834,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 7,
+            "document_id": "1lgosiru",
+            "title": "Covid-19: testing times",
+            "score": 0.3006141321088628,
+            "supplied_grade": null
+          },
+          {
+            "rank": 8,
+            "document_id": "waxtfm82",
+            "title": "Covid-19: testing times.",
+            "score": 0.3006141321088628,
+            "supplied_grade": null
+          },
+          {
+            "rank": 9,
+            "document_id": "42e2ze7l",
+            "title": "Antibody Testing for COVID-19",
+            "score": 0.2976097900770575,
+            "supplied_grade": null
+          },
+          {
+            "rank": 10,
+            "document_id": "vq7k0gma",
+            "title": "Estimating the true (population) infection rate for COVID-19: A Backcasting Approach with Monte Carlo Methods",
+            "score": 0.2924837788946845,
+            "supplied_grade": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "50",
+    "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+    "added_terms": [
+      {
+        "term": "1273",
+        "mean_feedback_weight": 0.14341182075246178,
+        "unnormalized_added_weight": 0.028682364150492357,
+        "normalized_query_weight": 0.026755369145174516
+      },
+      {
+        "term": "inactivated",
+        "mean_feedback_weight": 0.13885697439944475,
+        "unnormalized_added_weight": 0.02777139487988895,
+        "normalized_query_weight": 0.025905602403945616
+      },
+      {
+        "term": "preclinical",
+        "mean_feedback_weight": 0.11587571734810975,
+        "unnormalized_added_weight": 0.02317514346962195,
+        "normalized_query_weight": 0.02161814539654926
+      },
+      {
+        "term": "lipids",
+        "mean_feedback_weight": 0.08404067992998904,
+        "unnormalized_added_weight": 0.01680813598599781,
+        "normalized_query_weight": 0.015678898733316012
+      },
+      {
+        "term": "coagulation",
+        "mean_feedback_weight": 0.0712961800811035,
+        "unnormalized_added_weight": 0.0142592360162207,
+        "normalized_query_weight": 0.013301243974883553
+      },
+      {
+        "term": "know",
+        "mean_feedback_weight": 0.07037859401890995,
+        "unnormalized_added_weight": 0.01407571880378199,
+        "normalized_query_weight": 0.013130056176781256
+      },
+      {
+        "term": "vaccines",
+        "mean_feedback_weight": 0.059585861201185246,
+        "unnormalized_added_weight": 0.01191717224023705,
+        "normalized_query_weight": 0.011116529334235348
+      },
+      {
+        "term": "focus",
+        "mean_feedback_weight": 0.05323341884091773,
+        "unnormalized_added_weight": 0.010646683768183547,
+        "normalized_query_weight": 0.009931397317706763
+      },
+      {
+        "term": "data",
+        "mean_feedback_weight": 0.04974797905713913,
+        "unnormalized_added_weight": 0.009949595811427826,
+        "normalized_query_weight": 0.009281142495203417
+      },
+      {
+        "term": "prefusion",
+        "mean_feedback_weight": 0.049162982493430575,
+        "unnormalized_added_weight": 0.009832596498686116,
+        "normalized_query_weight": 0.009172003660422865
+      },
+      {
+        "term": "development",
+        "mean_feedback_weight": 0.046359292682194006,
+        "unnormalized_added_weight": 0.009271858536438802,
+        "normalized_query_weight": 0.00864893829890237
+      },
+      {
+        "term": "spike",
+        "mean_feedback_weight": 0.04098924533564669,
+        "unnormalized_added_weight": 0.008197849067129339,
+        "normalized_query_weight": 0.007647085046289844
+      },
+      {
+        "term": "phase",
+        "mean_feedback_weight": 0.03927012948144812,
+        "unnormalized_added_weight": 0.007854025896289625,
+        "normalized_query_weight": 0.007326361279998667
+      },
+      {
+        "term": "began",
+        "mean_feedback_weight": 0.03269744426992513,
+        "unnormalized_added_weight": 0.006539488853985026,
+        "normalized_query_weight": 0.006100140050907212
+      },
+      {
+        "term": "based",
+        "mean_feedback_weight": 0.029985518798384066,
+        "unnormalized_added_weight": 0.005997103759676814,
+        "normalized_query_weight": 0.005594194538852641
+      },
+      {
+        "term": "noses",
+        "mean_feedback_weight": 0.02859370501498546,
+        "unnormalized_added_weight": 0.005718741002997092,
+        "normalized_query_weight": 0.00533453329641958
+      },
+      {
+        "term": "lnp",
+        "mean_feedback_weight": 0.02729401763145975,
+        "unnormalized_added_weight": 0.00545880352629195,
+        "normalized_query_weight": 0.005092059450560123
+      },
+      {
+        "term": "trial",
+        "mean_feedback_weight": 0.025402024664500058,
+        "unnormalized_added_weight": 0.005080404932900012,
+        "normalized_query_weight": 0.0047390831757629735
+      },
+      {
+        "term": "production",
+        "mean_feedback_weight": 0.023704372199658198,
+        "unnormalized_added_weight": 0.00474087443993164,
+        "normalized_query_weight": 0.004422363688214876
+      },
+      {
+        "term": "immunogen",
+        "mean_feedback_weight": 0.023315226550104474,
+        "unnormalized_added_weight": 0.004663045310020895,
+        "normalized_query_weight": 0.0043497634279962985
+      }
+    ],
+    "filtered_feedback_terms": [
+      "towards",
+      "t",
+      "without",
+      "against",
+      "we",
+      "here",
+      "both",
+      "show",
+      "that",
+      "3",
+      "with",
+      "describe",
+      "i",
+      "first",
+      "however",
+      "s",
+      "as",
+      "an",
+      "while",
+      "us",
+      "which",
+      "by",
+      "be",
+      "a",
+      "for",
+      "in",
+      "was",
+      "the",
+      "this",
+      "of",
+      "what",
+      "there",
+      "on",
+      "is",
+      "to",
+      "and",
+      "2",
+      "from"
+    ],
+    "models": {
+      "baseline": {
+        "query_id": "50",
+        "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+        "Recall@100": 0.08029197080291971,
+        "nDCG@10": 0.424926013816671,
+        "RR@10": 1.0,
+        "latency_ms": 103.48924994468689,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 3,
+        "unjudged_top10": 5,
+        "first_relevant_id": "bchcy4hn",
+        "first_relevant_title": "Preclinical data from SARS-CoV-2 mRNA vaccine",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "bchcy4hn",
+            "title": "Preclinical data from SARS-CoV-2 mRNA vaccine",
+            "score": 0.5419944823469313,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "gpntxvi4",
+            "title": "SARS-CoV-2: What is known and what there is to know-Focus on coagulation and lipids",
+            "score": 0.4185863574690719,
+            "supplied_grade": null
+          },
+          {
+            "rank": 3,
+            "document_id": "xbze5s3c",
+            "title": "An Evidence Based Perspective on mRNA-SARS-CoV-2 Vaccine Development",
+            "score": 0.4155947232891958,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_id": "1v0f2dtx",
+            "title": "SARS-CoV-2 mRNA Vaccine Development Enabled by Prototype Pathogen Preparedness",
+            "score": 0.4088708174360223,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_id": "4g9a1wg3",
+            "title": "Inactivated vaccine for SARS-CoV-2",
+            "score": 0.4001432781137634,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_id": "inxp2qb4",
+            "title": "Coronaviruses: important emerging human pathogens.",
+            "score": 0.3935691432213957,
+            "supplied_grade": null
+          },
+          {
+            "rank": 7,
+            "document_id": "ymoigqdw",
+            "title": "SARS-CoV-2: A New Song Recalls an Old Melody",
+            "score": 0.37600945899810667,
+            "supplied_grade": null
+          },
+          {
+            "rank": 8,
+            "document_id": "znx5p3yp",
+            "title": "SARS-CoV-2: A New Song Recalls an Old Melody",
+            "score": 0.37600945899810667,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_id": "ycb91hco",
+            "title": "The Vaccine",
+            "score": 0.3730705748629613,
+            "supplied_grade": null
+          },
+          {
+            "rank": 10,
+            "document_id": "k1o8fzu7",
+            "title": "The Wuhan SARS-CoV-2-What's next for China",
+            "score": 0.37085188654039575,
+            "supplied_grade": null
+          }
+        ]
+      },
+      "rocchio": {
+        "query_id": "50",
+        "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+        "Recall@100": 0.08029197080291971,
+        "nDCG@10": 0.49118023727106,
+        "RR@10": 1.0,
+        "latency_ms": 226.48529103025794,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 4,
+        "unjudged_top10": 4,
+        "first_relevant_id": "bchcy4hn",
+        "first_relevant_title": "Preclinical data from SARS-CoV-2 mRNA vaccine",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "bchcy4hn",
+            "title": "Preclinical data from SARS-CoV-2 mRNA vaccine",
+            "score": 0.6252725909410739,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "4g9a1wg3",
+            "title": "Inactivated vaccine for SARS-CoV-2",
+            "score": 0.48739363379814876,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 3,
+            "document_id": "xbze5s3c",
+            "title": "An Evidence Based Perspective on mRNA-SARS-CoV-2 Vaccine Development",
+            "score": 0.48573189239017084,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_id": "1v0f2dtx",
+            "title": "SARS-CoV-2 mRNA Vaccine Development Enabled by Prototype Pathogen Preparedness",
+            "score": 0.4846877251390105,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_id": "gpntxvi4",
+            "title": "SARS-CoV-2: What is known and what there is to know-Focus on coagulation and lipids",
+            "score": 0.45624250700034585,
+            "supplied_grade": null
+          },
+          {
+            "rank": 6,
+            "document_id": "m2cu5iof",
+            "title": "Molecular Mechanism of Evolution and Human Infection with SARS-CoV-2",
+            "score": 0.4253798582294831,
+            "supplied_grade": null
+          },
+          {
+            "rank": 7,
+            "document_id": "ymoigqdw",
+            "title": "SARS-CoV-2: A New Song Recalls an Old Melody",
+            "score": 0.4253680121877308,
+            "supplied_grade": null
+          },
+          {
+            "rank": 8,
+            "document_id": "znx5p3yp",
+            "title": "SARS-CoV-2: A New Song Recalls an Old Melody",
+            "score": 0.4253680121877308,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_id": "6emy92i5",
+            "title": "mRNA Vaccines: Possible Tools to Combat SARS-CoV-2",
+            "score": 0.41158833651579396,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "cyopezdr",
+            "title": "SARS‐CoV‐2: what is known and what there is to know. Focus on coagulation and lipids",
+            "score": 0.4052465385190464,
+            "supplied_grade": null
+          }
+        ]
+      },
+      "filtered": {
+        "query_id": "50",
+        "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+        "Recall@100": 0.08029197080291971,
+        "nDCG@10": 0.565747993246821,
+        "RR@10": 1.0,
+        "latency_ms": 214.00474989786744,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 5,
+        "unjudged_top10": 3,
+        "first_relevant_id": "bchcy4hn",
+        "first_relevant_title": "Preclinical data from SARS-CoV-2 mRNA vaccine",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "bchcy4hn",
+            "title": "Preclinical data from SARS-CoV-2 mRNA vaccine",
+            "score": 0.5843752317229978,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "xbze5s3c",
+            "title": "An Evidence Based Perspective on mRNA-SARS-CoV-2 Vaccine Development",
+            "score": 0.44605763190370934,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "1v0f2dtx",
+            "title": "SARS-CoV-2 mRNA Vaccine Development Enabled by Prototype Pathogen Preparedness",
+            "score": 0.4447730114981673,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_id": "4g9a1wg3",
+            "title": "Inactivated vaccine for SARS-CoV-2",
+            "score": 0.4398037371310437,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 5,
+            "document_id": "gpntxvi4",
+            "title": "SARS-CoV-2: What is known and what there is to know-Focus on coagulation and lipids",
+            "score": 0.42538263531787873,
+            "supplied_grade": null
+          },
+          {
+            "rank": 6,
+            "document_id": "ymoigqdw",
+            "title": "SARS-CoV-2: A New Song Recalls an Old Melody",
+            "score": 0.39682345703070654,
+            "supplied_grade": null
+          },
+          {
+            "rank": 7,
+            "document_id": "znx5p3yp",
+            "title": "SARS-CoV-2: A New Song Recalls an Old Melody",
+            "score": 0.39682345703070654,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_id": "ycb91hco",
+            "title": "The Vaccine",
+            "score": 0.39077200593501277,
+            "supplied_grade": null
+          },
+          {
+            "rank": 9,
+            "document_id": "30dhqh0g",
+            "title": "Will the coronavirus help mRNA and DNA vaccines prove their worth?",
+            "score": 0.38908670231271386,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 10,
+            "document_id": "6emy92i5",
+            "title": "mRNA Vaccines: Possible Tools to Combat SARS-CoV-2",
+            "score": 0.38814951778320195,
+            "supplied_grade": 2
+          }
+        ]
+      }
+    }
+  }
+]

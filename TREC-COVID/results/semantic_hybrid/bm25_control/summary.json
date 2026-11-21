@@ -1,0 +1,18 @@
+{
+  "metrics": {
+    "nDCG@10": 0.5755442346549012,
+    "Recall@100": 0.09371444233134371,
+    "MRR@10": 0.758
+  },
+  "queries": 50,
+  "documents": 171332,
+  "ranking_rows": 5000,
+  "latency_ms": {
+    "mean": 628.3567692432553,
+    "median": 607.4849789729342,
+    "p95": 959.5938003272747
+  },
+  "no_relevant_top10": 1,
+  "relevant_first": 31,
+  "mean_unjudged_top10": 1.12
+}

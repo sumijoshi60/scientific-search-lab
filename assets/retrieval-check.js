@@ -1,0 +1,1 @@
+document.querySelectorAll('fieldset[data-answer]').forEach(group=>{group.addEventListener('change',()=>{const chosen=group.querySelector('input:checked');const output=group.querySelector('output');if(!chosen)return;output.textContent=chosen.value===group.dataset.answer?group.dataset.correct:group.dataset.retry;});});

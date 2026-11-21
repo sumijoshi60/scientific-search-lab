@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-20T14:53:52.483005+00:00",
+  "interface_tests_passed": 4,
+  "url": "http://127.0.0.1:8503",
+  "checks": [
+    "Three columns match saved query 33 top10 and query 43 top20 IDs and scores to 12 decimals",
+    "Both term lists and shared feedback IDs match saved traces",
+    "Excluded feedback terms match saved trace",
+    "Unknown and blank inputs clear stale results",
+    "Return to baseline clears comparison state",
+    "Existing six options pass regression checks"
+  ],
+  "verification": "Streamlit AppTest; no browser visual inspection",
+  "rocchio_artifacts_unchanged": 18,
+  "filtered_artifacts_unchanged": 22,
+  "protected_files_unchanged": 210,
+  "authorized_UI_and_documentation_changes_with_verified_backups": 5,
+  "code_and_docs_sha256": {
+    "app.py": "4c1df5d279e94394c36a6ec43f06347ed049d8a6177f6c908847a9cf8724e429",
+    "streamlit_engine.py": "da0207f04e56f0d1f138b04933ad709e8653aee56e9a91ea80f9b9a28d0b4112",
+    "test_streamlit_app.py": "c31e3d59cff213cd5a9affb52577f74110bca5ec79cdf22691d539f6a3a66818",
+    "README.md": "968d820f00086c6cf8db53ff86f12ef71b1b1312ea6b9fd8a35971de29693025",
+    "REPRODUCING.md": "b75a318947def46fd1e276db18a9d9cf6018dd4949e33ae32a8f19c5548ccb0f"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/trec-covid.zip",
+  "expected_md5": "ce62140cb23feb9becf6270d0d1fe6d1",
+  "actual_md5": "ce62140cb23feb9becf6270d0d1fe6d1",
+  "archive_sha256": "120f42a7864d2214234537733c0d2c6684e42fdfafff2c5eacf98afca6656aa0",
+  "archive_bytes": 73876720,
+  "archive_members": [
+    {
+      "archive_member": "trec-covid/corpus.jsonl",
+      "local_path": "data/raw/corpus.jsonl",
+      "bytes": 221370065,
+      "sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7"
+    },
+    {
+      "archive_member": "trec-covid/queries.jsonl",
+      "local_path": "data/raw/queries.jsonl",
+      "bytes": 16552,
+      "sha256": "78f4b76bfef251a0baf37a6cea5c4ba8376cb4536c34635709aaa4a2783b208c"
+    },
+    {
+      "archive_member": "trec-covid/qrels/test.tsv",
+      "local_path": "data/raw/qrels/test.tsv",
+      "bytes": 980831,
+      "sha256": "10669ab7d526cb04f52079139fd88c3d467a0776441b046567f540582798982b"
+    }
+  ],
+  "inspection_code_sha256": "92307d396c944194c39b438b58c0f715732984bfcc8582d57c447cf426b001ab"
+}

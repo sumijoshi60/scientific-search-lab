@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "models": {
+    "baseline": {
+      "ranking_rows": 5000,
+      "queries": 50,
+      "weather_ndcg": 0.6417056148710959
+    },
+    "improved": {
+      "ranking_rows": 5000,
+      "queries": 50,
+      "weather_ndcg": 0.0
+    },
+    "log_only": {
+      "ranking_rows": 5000,
+      "queries": 50,
+      "weather_ndcg": 0.0
+    },
+    "bm25": {
+      "ranking_rows": 5000,
+      "queries": 50,
+      "weather_ndcg": 0.4658996209235437
+    },
+    "stem_stopwords": {
+      "ranking_rows": 5000,
+      "queries": 50,
+      "weather_ndcg": 0.0
+    }
+  },
+  "all_original_artifacts_preserved": true,
+  "fixed_comparison_preserved": true,
+  "eight_tests_passed": true,
+  "cli_matches_saved_weather_rankings": true,
+  "code_repair_provenance_verified": true,
+  "all_rankings_reproduced_after_reload": true,
+  "all_library_metrics_crosschecked": true,
+  "final_independent_models": [
+    "baseline",
+    "improved"
+  ],
+  "exploratory_models": [
+    "log_only",
+    "bm25",
+    "stem_stopwords"
+  ]
+}

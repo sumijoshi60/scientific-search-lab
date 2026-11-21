@@ -1,0 +1,42 @@
+{
+  "configuration": "tfidf_log_stemming",
+  "score_kind": "L2-normalized TF-IDF cosine; not probability",
+  "query": "diffusion imaging newborn brain",
+  "results": [
+    {
+      "rank": 1,
+      "document_id": "4983",
+      "score": 0.21480266630413142,
+      "title": "Microstructural development of human newborn cerebral white matter assessed in vivo by diffusion tensor magnetic resonance imaging.",
+      "text": "Alterations of the architecture of cerebral white matter in the developing human brain can affect cortical development and result in functional disabilities. A line scan diffusion-weighted magnetic resonance imaging (MRI) sequence with diffusion tensor analysis was applied to measure the apparent diffusion coefficient, to calculate relative anisotropy, and to delineate three-dimensional fiber architecture in cerebral white matter in preterm (n = 17) and full-term infants (n = 7). To assess effects of prematurity on cerebral white matter development, early gestation preterm infants (n = 10) were studied a second time at term. In the central white matter the mean apparent diffusion coefficient at 28 wk was high, 1.8 microm2/ms, and decreased toward term to 1.2 microm2/ms. In the posterior limb of the internal capsule, the mean apparent diffusion coefficients at both times were similar (1.2 versus 1.1 microm2/ms). Relative anisotropy was higher the closer birth was to term with greater absolute values in the internal capsule than in the central white matter. Preterm infants at term showed higher mean diffusion coefficients in the central white matter (1.4 +/- 0.24 versus 1.15 +/- 0.09 microm2/ms, p = 0.016) and lower relative anisotropy in both areas compared with full-term infants (white matter, 10.9 +/- 0.6 versus 22.9 +/- 3.0%, p = 0.001; internal capsule, 24.0 +/- 4.44 versus 33.1 +/- 0.6% p = 0.006). Nonmyelinated fibers in the corpus callosum were visible by diffusion tensor MRI as early as 28 wk; full-term and preterm infants at term showed marked differences in white matter fiber organization. The data indicate that quantitative assessment of water diffusion by diffusion tensor MRI provides insight into microstructural development in cerebral white matter in living infants."
+    },
+    {
+      "rank": 2,
+      "document_id": "19685306",
+      "score": 0.17968908226205088,
+      "title": "Orientationally invariant indices of axon diameter and density from diffusion MRI.",
+      "text": "This paper proposes and tests a technique for imaging orientationally invariant indices of axon diameter and density in white matter using diffusion magnetic resonance imaging. Such indices potentially provide more specific markers of white matter microstructure than standard indices from diffusion tensor imaging. Orientational invariance allows for combination with tractography and presents new opportunities for mapping brain connectivity and quantifying disease processes. The technique uses a four-compartment tissue model combined with an optimized multishell high-angular-resolution pulsed-gradient-spin-echo acquisition. We test the method in simulation, on fixed monkey brains using a preclinical scanner and on live human brains using a clinical 3T scanner. The human data take about one hour to acquire. The simulation experiments show that both monkey and human protocols distinguish distributions of axon diameters that occur naturally in white matter. We compare the axon diameter index with the mean axon diameter weighted by axon volume. The index differs from this mean and is protocol dependent, but correlation is good for the monkey protocol and weaker, but discernible, for the human protocol where greater diffusivity and lower gradient strength limit sensitivity to only the largest axons. Maps of axon diameter and density indices from the monkey and human data in the corpus callosum and corticospinal tract reflect known trends from histology. The results show orientationally invariant sensitivity to natural axon diameter distributions for the first time with both specialist and clinical hardware. This demonstration motivates further refinement, validation, and evaluation of the precise nature of the indices and the influence of potential confounds."
+    },
+    {
+      "rank": 3,
+      "document_id": "39390206",
+      "score": 0.1735487822887203,
+      "title": "A diffusion tensor magnetic resonance imaging study of brain tissue from patients with migraine.",
+      "text": "OBJECTIVE To measure in vivo, using diffusion tensor magnetic resonance imaging (DT-MRI) the extent of pathological damage of normal appearing brain tissue (NABT) from patients with migraine. METHODS Dual echo and DT-MRI scans of the brain were acquired from 34 patients with migraine and 17 sex and age matched healthy volunteers. Mean diffusivity (MD) and fractional anisotropy (FA) histograms of the NABT were obtained from all subjects and the histograms' peak heights and average NABT MD and FA measured. When present, average MD and FA values of T2 visible lesions were also measured. RESULTS In comparison with healthy volunteers, patients with migraine had lower MD histogram peak height (p=0.02) of the NABT. No differences were found in FA histogram derived metrics between migraine patients and healthy subjects. No difference was found for any MD and FA histogram derived metrics between migraine patients with and without brain MRI lesions, and between patients with and without aura. CONCLUSIONS This study shows that, although brain damage may extend beyond T2 weighted abnormalities in patients with migraine, the severity of these \"occult\" changes is mild compared with that found in other diseases associated with white matter abnormality."
+    },
+    {
+      "rank": 4,
+      "document_id": "10518721",
+      "score": 0.15303090837287603,
+      "title": "Parallel processing in the mammalian retina",
+      "text": "Our eyes send different 'images' of the outside world to the brain — an image of contours (line drawing), a colour image (watercolour painting) or an image of moving objects (movie). This is commonly referred to as parallel processing, and starts as early as the first synapse of the retina, the cone pedicle. Here, the molecular composition of the transmitter receptors of the postsynaptic neurons defines which images are transferred to the inner retina. Within the second synaptic layer — the inner plexiform layer — circuits that involve complex inhibitory and excitatory interactions represent filters that select 'what the eye tells the brain'."
+    },
+    {
+      "rank": 5,
+      "document_id": "26993601",
+      "score": 0.13892957935054878,
+      "title": "Molecular layers underlying cytoskeletal remodelling during cortical development",
+      "text": "During neural development, the cytoskeleton of newborn neurons undergoes extensive and dynamic remodelling to facilitate the sequential steps of neurogenesis, cell migration and terminal differentiation. It is clear from studying the mechanisms that precipitate these functions that different configurations of the cytoskeleton prefigure the correct execution of each step and define cohorts of proteins the functions of which are indispensable for the control of neuronal migration but not terminal differentiation. These combinatorial protein functions are also predetermined by regulated gene expression and the precise subcellular localisation of their protein products. Here, we expand on this view in the context of recent data on how the cytoskeleton is regulated during the maturation of cortical neurons within the developing brain."
+    }
+  ]
+}

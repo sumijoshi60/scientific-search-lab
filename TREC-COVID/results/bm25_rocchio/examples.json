@@ -1,0 +1,1142 @@
+[
+  {
+    "query_id": "33",
+    "query": "What vaccine candidates are being tested for Covid-19?",
+    "feedback_ids": [
+      "khfiy0m2",
+      "y883anmp",
+      "050fdtm8",
+      "u3xxshqw",
+      "z17knvts"
+    ],
+    "added_terms": [
+      {
+        "term": "warp",
+        "weight": 0.1437528565364669,
+        "mean_feedback_tfidf": 0.18185711740483324
+      },
+      {
+        "term": "cov",
+        "weight": 0.13277099043746649,
+        "mean_feedback_tfidf": 0.1679643116505111
+      },
+      {
+        "term": "sars",
+        "weight": 0.1168944137583353,
+        "mean_feedback_tfidf": 0.14787936489753187
+      },
+      {
+        "term": "antiviral",
+        "weight": 0.10257043024147978,
+        "mean_feedback_tfidf": 0.12975855384103033
+      },
+      {
+        "term": "speed",
+        "weight": 0.08534792459687435,
+        "mean_feedback_tfidf": 0.10797091562305941
+      },
+      {
+        "term": "vaccines",
+        "weight": 0.07994786930595937,
+        "mean_feedback_tfidf": 0.10113947927672572
+      },
+      {
+        "term": "drugs",
+        "weight": 0.07872632252590106,
+        "mean_feedback_tfidf": 0.09959413971583701
+      },
+      {
+        "term": "treatments",
+        "weight": 0.06643846549880335,
+        "mean_feedback_tfidf": 0.08404916682367164
+      },
+      {
+        "term": "expeditiously",
+        "weight": 0.0648852954301621,
+        "mean_feedback_tfidf": 0.0820843013014974
+      },
+      {
+        "term": "alleviate",
+        "weight": 0.06179956120860526,
+        "mean_feedback_tfidf": 0.07818063813868978
+      },
+      {
+        "term": "review",
+        "weight": 0.0567393794976409,
+        "mean_feedback_tfidf": 0.07177916493201862
+      },
+      {
+        "term": "noteworthy",
+        "weight": 0.056520917197399524,
+        "mean_feedback_tfidf": 0.07150279529915886
+      },
+      {
+        "term": "therapy",
+        "weight": 0.05349928695956975,
+        "mean_feedback_tfidf": 0.06768022802533494
+      },
+      {
+        "term": "repurposed",
+        "weight": 0.0508519911381507,
+        "mean_feedback_tfidf": 0.06433121918752446
+      },
+      {
+        "term": "covers",
+        "weight": 0.0491817298074251,
+        "mean_feedback_tfidf": 0.06221822527396377
+      },
+      {
+        "term": "exploited",
+        "weight": 0.04916250615610978,
+        "mean_feedback_tfidf": 0.06219390605069106
+      },
+      {
+        "term": "mini",
+        "weight": 0.048504090370502545,
+        "mean_feedback_tfidf": 0.06136096540721943
+      },
+      {
+        "term": "selected",
+        "weight": 0.04816880015260422,
+        "mean_feedback_tfidf": 0.06093680053154227
+      },
+      {
+        "term": "response",
+        "weight": 0.04742061386490142,
+        "mean_feedback_tfidf": 0.05999029411183201
+      },
+      {
+        "term": "searching",
+        "weight": 0.04732177404132227,
+        "mean_feedback_tfidf": 0.059865255028547094
+      }
+    ],
+    "models": {
+      "bm25_control": {
+        "query_id": "33",
+        "query": "What vaccine candidates are being tested for Covid-19?",
+        "Recall@100": 0.09608540925266904,
+        "nDCG@10": 0.540288663654379,
+        "RR@10": 1.0,
+        "latency_ms": 505.00941602513194,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 5,
+        "unjudged_top10": 2,
+        "first_relevant_id": "khfiy0m2",
+        "first_relevant_title": "SARS-CoV-2 vaccines: 'Warp Speed' needs mind melds not warped minds",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "khfiy0m2",
+            "title": "SARS-CoV-2 vaccines: 'Warp Speed' needs mind melds not warped minds",
+            "score": 26.643421533513568,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "y883anmp",
+            "title": "SARS-CoV-2 vaccines: 'Warp Speed' needs mind melds not warped minds.",
+            "score": 26.643421533513568,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "050fdtm8",
+            "title": "Current Therapies Under Investigation for COVID-19",
+            "score": 23.02060666945278,
+            "supplied_grade": null
+          },
+          {
+            "rank": 4,
+            "document_id": "u3xxshqw",
+            "title": "Current Therapies Under Investigation for COVID-19.",
+            "score": 23.02060666945278,
+            "supplied_grade": null
+          },
+          {
+            "rank": 5,
+            "document_id": "z17knvts",
+            "title": "Drug Repurposing to find Inhibitors of SARS-CoV-2 Main Protease",
+            "score": 22.467029856880238,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_id": "79yna07e",
+            "title": "Mapping the Immunodominance Landscape of SARS-CoV-2 Spike Protein for the Design of Vaccines against COVID-19",
+            "score": 22.306898212893586,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "eeh2a0t8",
+            "title": "Consensus Summary Report for CEPI/BC March 12-13, 2020 Meeting: Assessment of Risk of Disease Enhancement with COVID-19 Vaccines",
+            "score": 22.1687724832672,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 8,
+            "document_id": "g4ak4t31",
+            "title": "Consensus summary report for CEPI/BC March 12-13, 2020 meeting: Assessment of risk of disease enhancement with COVID-19 vaccines",
+            "score": 22.1687724832672,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_id": "p36zubnf",
+            "title": "Vaccines and Drug Therapeutics to Lock Down Novel Coronavirus Disease 2019 (COVID-19): A Systematic Review of Clinical Trials",
+            "score": 21.90728932389978,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "yi25yh8f",
+            "title": "SARS CTL Vaccine Candidates — HLA Supertype, Genome‐Wide Scanning and Biochemical Validation",
+            "score": 21.757057584744267,
+            "supplied_grade": 0
+          }
+        ]
+      },
+      "expanded": {
+        "query_id": "33",
+        "query": "What vaccine candidates are being tested for Covid-19?",
+        "Recall@100": 0.1103202846975089,
+        "nDCG@10": 0.5071615519271845,
+        "RR@10": 1.0,
+        "latency_ms": 2403.7543742451817,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 5,
+        "unjudged_top10": 2,
+        "first_relevant_id": "khfiy0m2",
+        "first_relevant_title": "SARS-CoV-2 vaccines: 'Warp Speed' needs mind melds not warped minds",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "khfiy0m2",
+            "title": "SARS-CoV-2 vaccines: 'Warp Speed' needs mind melds not warped minds",
+            "score": 32.81446888826725,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "y883anmp",
+            "title": "SARS-CoV-2 vaccines: 'Warp Speed' needs mind melds not warped minds.",
+            "score": 32.81446888826725,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "050fdtm8",
+            "title": "Current Therapies Under Investigation for COVID-19",
+            "score": 30.03802589634346,
+            "supplied_grade": null
+          },
+          {
+            "rank": 4,
+            "document_id": "u3xxshqw",
+            "title": "Current Therapies Under Investigation for COVID-19.",
+            "score": 30.03802589634346,
+            "supplied_grade": null
+          },
+          {
+            "rank": 5,
+            "document_id": "z17knvts",
+            "title": "Drug Repurposing to find Inhibitors of SARS-CoV-2 Main Protease",
+            "score": 25.612030309830786,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_id": "79yna07e",
+            "title": "Mapping the Immunodominance Landscape of SARS-CoV-2 Spike Protein for the Design of Vaccines against COVID-19",
+            "score": 25.26394150244588,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "eeh2a0t8",
+            "title": "Consensus Summary Report for CEPI/BC March 12-13, 2020 Meeting: Assessment of Risk of Disease Enhancement with COVID-19 Vaccines",
+            "score": 24.725960387019526,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 8,
+            "document_id": "g4ak4t31",
+            "title": "Consensus summary report for CEPI/BC March 12-13, 2020 meeting: Assessment of risk of disease enhancement with COVID-19 vaccines",
+            "score": 24.725960387019526,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_id": "29jafdti",
+            "title": "Unveiling ‘Warp Speed,’ the White House’s America-first push for a coronavirus vaccine",
+            "score": 24.424470563459497,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 10,
+            "document_id": "natp8lbj",
+            "title": "Covid-19 treatment: The race against time",
+            "score": 24.118235451514096,
+            "supplied_grade": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "43",
+    "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+    "feedback_ids": [
+      "gd0v5vfg",
+      "daxggfj5",
+      "nidfrd6o",
+      "tydil7d7",
+      "po2c65nb"
+    ],
+    "added_terms": [
+      {
+        "term": "crime",
+        "weight": 0.373669543278918,
+        "mean_feedback_tfidf": 0.2583842403662258
+      },
+      {
+        "term": "homeopathy",
+        "weight": 0.17444635814976225,
+        "mean_feedback_tfidf": 0.12062580573107125
+      },
+      {
+        "term": "proposition",
+        "weight": 0.10607183261520163,
+        "mean_feedback_tfidf": 0.0733463307018167
+      },
+      {
+        "term": "offenders",
+        "weight": 0.10350215158499423,
+        "mean_feedback_tfidf": 0.07156945299552199
+      },
+      {
+        "term": "social",
+        "weight": 0.09703354940813011,
+        "mean_feedback_tfidf": 0.06709655738558254
+      },
+      {
+        "term": "reclassified",
+        "weight": 0.09626685814110872,
+        "mean_feedback_tfidf": 0.06656640729926182
+      },
+      {
+        "term": "distancing",
+        "weight": 0.09074705275001577,
+        "mean_feedback_tfidf": 0.06274958372185195
+      },
+      {
+        "term": "events",
+        "weight": 0.08440905281645038,
+        "mean_feedback_tfidf": 0.0583669966800895
+      },
+      {
+        "term": "evd",
+        "weight": 0.07385631583932231,
+        "mean_feedback_tfidf": 0.05107001201365507
+      },
+      {
+        "term": "impact",
+        "weight": 0.0671647695256817,
+        "mean_feedback_tfidf": 0.04644295545465991
+      },
+      {
+        "term": "monica",
+        "weight": 0.06691484475524608,
+        "mean_feedback_tfidf": 0.04627013799303042
+      },
+      {
+        "term": "zones",
+        "weight": 0.06689539279526376,
+        "mean_feedback_tfidf": 0.04625668739210757
+      },
+      {
+        "term": "indianapolis",
+        "weight": 0.061502115453399994,
+        "mean_feedback_tfidf": 0.04252735516761405
+      },
+      {
+        "term": "47",
+        "weight": 0.060577781277523196,
+        "mean_feedback_tfidf": 0.04188819848981065
+      },
+      {
+        "term": "intimate",
+        "weight": 0.05779838888972586,
+        "mean_feedback_tfidf": 0.03996631000915212
+      },
+      {
+        "term": "2018",
+        "weight": 0.055151858182043725,
+        "mean_feedback_tfidf": 0.03813629244735176
+      },
+      {
+        "term": "outbreak",
+        "weight": 0.053986977587945476,
+        "mean_feedback_tfidf": 0.03733080323144645
+      },
+      {
+        "term": "homicides",
+        "weight": 0.05244745921789327,
+        "mean_feedback_tfidf": 0.036266260263653996
+      },
+      {
+        "term": "angeles",
+        "weight": 0.05243342016599869,
+        "mean_feedback_tfidf": 0.036256552569183066
+      },
+      {
+        "term": "santa",
+        "weight": 0.05174825932534213,
+        "mean_feedback_tfidf": 0.03578277897289726
+      }
+    ],
+    "models": {
+      "bm25_control": {
+        "query_id": "43",
+        "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+        "Recall@100": 0.18972332015810275,
+        "nDCG@10": 0.541257750889066,
+        "RR@10": 0.5,
+        "latency_ms": 674.1514590103179,
+        "first_relevant_rank": 2,
+        "relevant_found_top10": 7,
+        "unjudged_top10": 0,
+        "first_relevant_id": "daxggfj5",
+        "first_relevant_title": "Has COVID-19 Changed Crime? Crime Rates in the United States during the Pandemic",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "gd0v5vfg",
+            "title": "Impacts of California Proposition 47 on Crime in Santa Monica, CA",
+            "score": 44.969385538983914,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 2,
+            "document_id": "daxggfj5",
+            "title": "Has COVID-19 Changed Crime? Crime Rates in the United States during the Pandemic",
+            "score": 39.13190198578951,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "nidfrd6o",
+            "title": "Can Homeopathy, a Particularly Mild Therapeutic Approach, Survive and Grow in a World of Violence?",
+            "score": 36.73251152814154,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_id": "tydil7d7",
+            "title": "Estimating the impact of violent events on transmission in Ebola virus disease outbreak, Democratic Republic of the Congo, 2018–2019",
+            "score": 35.455557469423695,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 5,
+            "document_id": "po2c65nb",
+            "title": "Impact of social distancing during COVID-19 pandemic on crime in Los Angeles and Indianapolis",
+            "score": 34.98675718314365,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_id": "4jjuwc9r",
+            "title": "Family violence and COVID‐19: Increased vulnerability and reduced options for support",
+            "score": 34.246184341790816,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "uiezqa4p",
+            "title": "The Anxiety of Being Asian American: Hate Crimes and Negative Biases During the COVID-19 Pandemic",
+            "score": 34.06829332398371,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 8,
+            "document_id": "lcmkribq",
+            "title": "Crime Rates in a Pandemic: the Largest Criminological Experiment in History",
+            "score": 32.5206612199042,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_id": "1h5a4bit",
+            "title": "Twin public health emergencies: Covid-19 and domestic violence.",
+            "score": 32.32310559955679,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "clt4l6wz",
+            "title": "Twin public health emergencies: Covid-19 and domestic violence",
+            "score": 32.32310559955679,
+            "supplied_grade": 2
+          }
+        ]
+      },
+      "expanded": {
+        "query_id": "43",
+        "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+        "Recall@100": 0.233201581027668,
+        "nDCG@10": 0.526049175695816,
+        "RR@10": 0.5,
+        "latency_ms": 2962.1704171877354,
+        "first_relevant_rank": 2,
+        "relevant_found_top10": 7,
+        "unjudged_top10": 0,
+        "first_relevant_id": "daxggfj5",
+        "first_relevant_title": "Has COVID-19 Changed Crime? Crime Rates in the United States during the Pandemic",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "gd0v5vfg",
+            "title": "Impacts of California Proposition 47 on Crime in Santa Monica, CA",
+            "score": 60.212407799519816,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 2,
+            "document_id": "daxggfj5",
+            "title": "Has COVID-19 Changed Crime? Crime Rates in the United States during the Pandemic",
+            "score": 50.556231409416355,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "po2c65nb",
+            "title": "Impact of social distancing during COVID-19 pandemic on crime in Los Angeles and Indianapolis",
+            "score": 47.43517886219809,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 4,
+            "document_id": "nidfrd6o",
+            "title": "Can Homeopathy, a Particularly Mild Therapeutic Approach, Survive and Grow in a World of Violence?",
+            "score": 43.98939982074614,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_id": "tydil7d7",
+            "title": "Estimating the impact of violent events on transmission in Ebola virus disease outbreak, Democratic Republic of the Congo, 2018–2019",
+            "score": 42.88645226550785,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 6,
+            "document_id": "ssv1arr1",
+            "title": "Show me a man or a woman alone and I'll show you a saint: Changes in the frequency of criminal incidents during the COVID-19 pandemic",
+            "score": 41.539403689598984,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "8ywevius",
+            "title": "The Impact of Green Space on Violent Crime in Urban Environments: An Evidence Synthesis.",
+            "score": 40.15268469168866,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "lcmkribq",
+            "title": "Crime Rates in a Pandemic: the Largest Criminological Experiment in History",
+            "score": 39.28673633320392,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_id": "4jjuwc9r",
+            "title": "Family violence and COVID‐19: Increased vulnerability and reduced options for support",
+            "score": 38.58797855822457,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "gjdza9bh",
+            "title": "Cybercrime in America amid COVID-19: the Initial Results from a Natural Experiment",
+            "score": 37.988164589451706,
+            "supplied_grade": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "42",
+    "query": "Does Vitamin D impact COVID-19 prevention and treatment?",
+    "feedback_ids": [
+      "m22h669g",
+      "4v71xohx",
+      "waujy98e",
+      "67gsn4sy",
+      "x4ietehr"
+    ],
+    "added_terms": [
+      {
+        "term": "deficiency",
+        "weight": 0.14382706150876134,
+        "mean_feedback_tfidf": 0.15063252364281082
+      },
+      {
+        "term": "role",
+        "weight": 0.06851402026112176,
+        "mean_feedback_tfidf": 0.07175589675951742
+      },
+      {
+        "term": "ascorbic",
+        "weight": 0.06530232904262792,
+        "mean_feedback_tfidf": 0.06839223801318539
+      },
+      {
+        "term": "acetylcysteine",
+        "weight": 0.06278568767483567,
+        "mean_feedback_tfidf": 0.06575651677715534
+      },
+      {
+        "term": "authors",
+        "weight": 0.05264036239298149,
+        "mean_feedback_tfidf": 0.0551311453459952
+      },
+      {
+        "term": "zinc",
+        "weight": 0.05038444794367503,
+        "mean_feedback_tfidf": 0.052768487838731774
+      },
+      {
+        "term": "supplementation",
+        "weight": 0.05020513404101543,
+        "mean_feedback_tfidf": 0.05258068934379964
+      },
+      {
+        "term": "hypovitaminosis",
+        "weight": 0.04985192669648451,
+        "mean_feedback_tfidf": 0.05221076929455614
+      },
+      {
+        "term": "deficient",
+        "weight": 0.04788445232139849,
+        "mean_feedback_tfidf": 0.05015019997461828
+      },
+      {
+        "term": "correlation",
+        "weight": 0.04432130311880793,
+        "mean_feedback_tfidf": 0.04641845331392891
+      },
+      {
+        "term": "data",
+        "weight": 0.038428249296473316,
+        "mean_feedback_tfidf": 0.04024655798415398
+      },
+      {
+        "term": "levels",
+        "weight": 0.037795101312469756,
+        "mean_feedback_tfidf": 0.039583451349913215
+      },
+      {
+        "term": "severity",
+        "weight": 0.03658012770669149,
+        "mean_feedback_tfidf": 0.03831098886282669
+      },
+      {
+        "term": "status",
+        "weight": 0.035724628738422345,
+        "mean_feedback_tfidf": 0.03741501026733579
+      },
+      {
+        "term": "testing",
+        "weight": 0.034075728480441644,
+        "mean_feedback_tfidf": 0.03568808902950056
+      },
+      {
+        "term": "inflammation",
+        "weight": 0.0334187297904511,
+        "mean_feedback_tfidf": 0.035000003145904394
+      },
+      {
+        "term": "plausibility",
+        "weight": 0.03158434401138105,
+        "mean_feedback_tfidf": 0.03307881977236399
+      },
+      {
+        "term": "preventing",
+        "weight": 0.031297116032253505,
+        "mean_feedback_tfidf": 0.03277800103281009
+      },
+      {
+        "term": "prevalence",
+        "weight": 0.031220055001132785,
+        "mean_feedback_tfidf": 0.032697293706452565
+      },
+      {
+        "term": "associated",
+        "weight": 0.030781487743750734,
+        "mean_feedback_tfidf": 0.03223797477110367
+      }
+    ],
+    "models": {
+      "bm25_control": {
+        "query_id": "42",
+        "query": "Does Vitamin D impact COVID-19 prevention and treatment?",
+        "Recall@100": 0.2880658436213992,
+        "nDCG@10": 0.8813562702265283,
+        "RR@10": 1.0,
+        "latency_ms": 516.1677089054137,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 9,
+        "unjudged_top10": 0,
+        "first_relevant_id": "m22h669g",
+        "first_relevant_title": "Does vitamin D deficiency increase the severity of COVID-19?",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "m22h669g",
+            "title": "Does vitamin D deficiency increase the severity of COVID-19?",
+            "score": 33.30787110891075,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "4v71xohx",
+            "title": "Association of Vitamin D Deficiency and Treatment with COVID-19 Incidence",
+            "score": 31.970697242255937,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "waujy98e",
+            "title": "What is the role of supplementation with ascorbic acid, zinc, vitamin D, or N-acetylcysteine for prevention or treatment of COVID-19?",
+            "score": 31.742956518548546,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 4,
+            "document_id": "67gsn4sy",
+            "title": "Strong Correlation Between Prevalence of Severe Vitamin D Deficiency and Population Mortality Rate from COVID-19 in Europe",
+            "score": 30.642758307360364,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_id": "x4ietehr",
+            "title": "Does Vitamin D play a role in the management of Covid-19 in Brazil?",
+            "score": 30.138340540221925,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_id": "8hvve871",
+            "title": "The Role of Vitamin D in The Age of COVID-19: A Systematic Review and Meta-Analysis Along with an Ecological Approach",
+            "score": 30.045863925227586,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "bpfwcssk",
+            "title": "Vitamin D Levels and COVID-19 Susceptibility: Is there any Correlation?",
+            "score": 29.91660051965473,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "478wbtfb",
+            "title": "Nutrients in prevention, treatment, and management of viral infections; special focus on Coronavirus.",
+            "score": 29.78123550898233,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_id": "jk0ysuy4",
+            "title": "Nutrients in prevention, treatment, and management of viral infections; special focus on Coronavirus",
+            "score": 29.78123550898233,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "fm5h7vg0",
+            "title": "Beneficial role of vitamin D3 in the prevention of certain respiratory diseases.",
+            "score": 29.56415184968145,
+            "supplied_grade": 0
+          }
+        ]
+      },
+      "expanded": {
+        "query_id": "42",
+        "query": "Does Vitamin D impact COVID-19 prevention and treatment?",
+        "Recall@100": 0.2757201646090535,
+        "nDCG@10": 0.6758704024811183,
+        "RR@10": 1.0,
+        "latency_ms": 2514.08866699785,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 7,
+        "unjudged_top10": 0,
+        "first_relevant_id": "waujy98e",
+        "first_relevant_title": "What is the role of supplementation with ascorbic acid, zinc, vitamin D, or N-acetylcysteine for prevention or treatment of COVID-19?",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "waujy98e",
+            "title": "What is the role of supplementation with ascorbic acid, zinc, vitamin D, or N-acetylcysteine for prevention or treatment of COVID-19?",
+            "score": 41.308947748058266,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 2,
+            "document_id": "m22h669g",
+            "title": "Does vitamin D deficiency increase the severity of COVID-19?",
+            "score": 41.1996888004331,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "4v71xohx",
+            "title": "Association of Vitamin D Deficiency and Treatment with COVID-19 Incidence",
+            "score": 40.79002724263872,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_id": "67gsn4sy",
+            "title": "Strong Correlation Between Prevalence of Severe Vitamin D Deficiency and Population Mortality Rate from COVID-19 in Europe",
+            "score": 39.619232453670016,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_id": "x4ietehr",
+            "title": "Does Vitamin D play a role in the management of Covid-19 in Brazil?",
+            "score": 37.83281865208551,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_id": "pm7ihh9t",
+            "title": "Vitamin D deficiency 2.0: an update on the current status worldwide",
+            "score": 37.44014037156763,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 7,
+            "document_id": "8hvve871",
+            "title": "The Role of Vitamin D in The Age of COVID-19: A Systematic Review and Meta-Analysis Along with an Ecological Approach",
+            "score": 37.240392841038016,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "ke1l83wc",
+            "title": "Vitamin D Deficiency and Acute Lower Respiratory Infections in Children Younger Than 5 Years: Identification and Treatment",
+            "score": 36.82700816092304,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_id": "fm5h7vg0",
+            "title": "Beneficial role of vitamin D3 in the prevention of certain respiratory diseases.",
+            "score": 36.668954105928165,
+            "supplied_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_id": "478wbtfb",
+            "title": "Nutrients in prevention, treatment, and management of viral infections; special focus on Coronavirus.",
+            "score": 36.567269626556914,
+            "supplied_grade": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "23",
+    "query": "what kinds of complications related to COVID-19 are associated with hypertension?",
+    "feedback_ids": [
+      "gwefujal",
+      "n4dgqo73",
+      "qk0cyee2",
+      "b5efo2fm",
+      "ha7csiy0"
+    ],
+    "added_terms": [
+      {
+        "term": "ras",
+        "weight": 0.20295382039694257,
+        "mean_feedback_tfidf": 0.15550153773251904
+      },
+      {
+        "term": "risks",
+        "weight": 0.17955600926580076,
+        "mean_feedback_tfidf": 0.13757432846219575
+      },
+      {
+        "term": "inhibitors",
+        "weight": 0.11566821120267544,
+        "mean_feedback_tfidf": 0.08862402626177308
+      },
+      {
+        "term": "risk",
+        "weight": 0.09000532348012968,
+        "mean_feedback_tfidf": 0.06896133405076721
+      },
+      {
+        "term": "column",
+        "weight": 0.07809696429482796,
+        "mean_feedback_tfidf": 0.05983724778540966
+      },
+      {
+        "term": "prognosis",
+        "weight": 0.07606097962478048,
+        "mean_feedback_tfidf": 0.05827729317912038
+      },
+      {
+        "term": "ace2",
+        "weight": 0.07593876632557088,
+        "mean_feedback_tfidf": 0.05818365436058872
+      },
+      {
+        "term": "disparities",
+        "weight": 0.07503206917329759,
+        "mean_feedback_tfidf": 0.057488950505492846
+      },
+      {
+        "term": "vulnerability",
+        "weight": 0.07156072572345498,
+        "mean_feedback_tfidf": 0.05482923587980864
+      },
+      {
+        "term": "unfavorable",
+        "weight": 0.07072019436921717,
+        "mean_feedback_tfidf": 0.05418522771164141
+      },
+      {
+        "term": "perspective",
+        "weight": 0.069654978625462,
+        "mean_feedback_tfidf": 0.053369068223503416
+      },
+      {
+        "term": "outcomes",
+        "weight": 0.06483536970028546,
+        "mean_feedback_tfidf": 0.049676323747599886
+      },
+      {
+        "term": "disease",
+        "weight": 0.058809510226540795,
+        "mean_feedback_tfidf": 0.045059360083182565
+      },
+      {
+        "term": "severe",
+        "weight": 0.0570836152843242,
+        "mean_feedback_tfidf": 0.04373699366034532
+      },
+      {
+        "term": "worse",
+        "weight": 0.05685440476270162,
+        "mean_feedback_tfidf": 0.04356137445540958
+      },
+      {
+        "term": "questions",
+        "weight": 0.05591756168991675,
+        "mean_feedback_tfidf": 0.04284357304547711
+      },
+      {
+        "term": "status",
+        "weight": 0.05477113952885064,
+        "mean_feedback_tfidf": 0.041965193872383684
+      },
+      {
+        "term": "use",
+        "weight": 0.05461637893492259,
+        "mean_feedback_tfidf": 0.04184661758596966
+      },
+      {
+        "term": "patients",
+        "weight": 0.053998503254435164,
+        "mean_feedback_tfidf": 0.04137320635254028
+      },
+      {
+        "term": "dealing",
+        "weight": 0.05281051645682896,
+        "mean_feedback_tfidf": 0.04046298069887981
+      }
+    ],
+    "models": {
+      "bm25_control": {
+        "query_id": "23",
+        "query": "what kinds of complications related to COVID-19 are associated with hypertension?",
+        "Recall@100": 0.09973045822102426,
+        "nDCG@10": 0.7188269019525751,
+        "RR@10": 1.0,
+        "latency_ms": 667.396750068292,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 7,
+        "unjudged_top10": 3,
+        "first_relevant_id": "gwefujal",
+        "first_relevant_title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "gwefujal",
+            "title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+            "score": 33.356165913501044,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "n4dgqo73",
+            "title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+            "score": 33.32795761088118,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "qk0cyee2",
+            "title": "Disparities in Vulnerability to Severe Complications from COVID-19 in the United States",
+            "score": 31.649621424618076,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_id": "b5efo2fm",
+            "title": "Mental Health Care Providers Dealing With Coronavirus Disease 2019 (COVID-19): What Is the Definition of a Case, How Is That Changing, and What Kinds of Tests Are Available?",
+            "score": 31.55351058224435,
+            "supplied_grade": null
+          },
+          {
+            "rank": 5,
+            "document_id": "ha7csiy0",
+            "title": "Risks",
+            "score": 30.99269323837699,
+            "supplied_grade": null
+          },
+          {
+            "rank": 6,
+            "document_id": "95wclabe",
+            "title": "Clinical Features of COVID-19 in Patients With Essential Hypertension and the Impacts of Renin-angiotensin-aldosterone System Inhibitors on the Prognosis of COVID-19 Patients.",
+            "score": 30.799663130380083,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "komx6t5h",
+            "title": "Hypertension and its severity or mortality in Coronavirus Disease 2019 (COVID-19): a pooled analysis.",
+            "score": 30.542232772243274,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "5smothfb",
+            "title": "Catheter-based renal denervation for treatment of resistant hypertension.",
+            "score": 30.49322225534833,
+            "supplied_grade": null
+          },
+          {
+            "rank": 9,
+            "document_id": "ta9g9ceh",
+            "title": "COVID-19: What are the risks in hypertensive patients?",
+            "score": 30.4420734719137,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_id": "o6a30irm",
+            "title": "Cardiovascular comorbidities and complications associated with coronavirus disease 2019",
+            "score": 29.994462869666375,
+            "supplied_grade": 1
+          }
+        ]
+      },
+      "expanded": {
+        "query_id": "23",
+        "query": "what kinds of complications related to COVID-19 are associated with hypertension?",
+        "Recall@100": 0.14016172506738545,
+        "nDCG@10": 0.9668728882728055,
+        "RR@10": 1.0,
+        "latency_ms": 2836.3055831287056,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 10,
+        "unjudged_top10": 0,
+        "first_relevant_id": "gwefujal",
+        "first_relevant_title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "gwefujal",
+            "title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+            "score": 43.45241211120249,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_id": "n4dgqo73",
+            "title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+            "score": 43.413767477308866,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "y4h95kb4",
+            "title": "Hypertension, the renin–angiotensin system, and the risk of lower respiratory tract infections and lung injury: implications for COVID-19: European Society of Hypertension COVID-19 Task Force Review of Evidence",
+            "score": 36.5826408638181,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_id": "qk0cyee2",
+            "title": "Disparities in Vulnerability to Severe Complications from COVID-19 in the United States",
+            "score": 36.46511933907514,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_id": "69qefbbo",
+            "title": "Hypertension, the renin-angiotensin system, and the risk of lower respiratory tract infections and lung injury: implications for COVID-19",
+            "score": 36.4393511241231,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_id": "95wclabe",
+            "title": "Clinical Features of COVID-19 in Patients With Essential Hypertension and the Impacts of Renin-angiotensin-aldosterone System Inhibitors on the Prognosis of COVID-19 Patients.",
+            "score": 35.641422100465924,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_id": "254z62e4",
+            "title": "COVID‐19 and hypertension—evidence and practical management: Guidance from the HOPE Asia Network",
+            "score": 34.93958927689602,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_id": "jhkc8of3",
+            "title": "COVID-19 and hypertension-evidence and practical management: Guidance from the HOPE Asia Network",
+            "score": 34.93958927689602,
+            "supplied_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_id": "cn2j9ih4",
+            "title": "Contemporary and Future Concepts on Hypertension in African Americans: COVID-19 and Beyond",
+            "score": 34.69016590172342,
+            "supplied_grade": 1
+          },
+          {
+            "rank": 10,
+            "document_id": "ta9g9ceh",
+            "title": "COVID-19: What are the risks in hypertensive patients?",
+            "score": 34.52332851082589,
+            "supplied_grade": 2
+          }
+        ]
+      }
+    }
+  }
+]

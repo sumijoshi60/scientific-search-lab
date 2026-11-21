@@ -1,0 +1,94 @@
+{
+  "stage": "Proposed TREC-COVID transfer evaluation; discuss before downloading or building",
+  "prepared_on": "2026-11-16",
+  "purpose": "Test whether the fixed original and improved TF-IDF configurations transfer from SciFact to a different corpus without selecting or tuning configurations on TREC-COVID relevance judgments.",
+  "dataset": {
+    "variant": "BEIR trec-covid, using one matched corpus/query/qrels package; not the historical multi-round competition replay",
+    "expected_documents": 171332,
+    "expected_queries": 50,
+    "official_package": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/trec-covid.zip",
+    "published_md5": "ce62140cb23feb9becf6270d0d1fe6d1",
+    "members": ["trec-covid/corpus.jsonl", "trec-covid/queries.jsonl", "trec-covid/qrels/test.tsv"],
+    "sources": [
+      "https://github.com/beir-cellar/beir",
+      "https://huggingface.co/datasets/BeIR/trec-covid",
+      "https://huggingface.co/datasets/BeIR/trec-covid-qrels",
+      "https://ir.nist.gov/covidSubmit/data.html"
+    ],
+    "provenance_policy": "Verify archive checksum, record downloaded bytes and SHA256, archive members and extraction paths; keep raw files unchanged. Do not mix corpus snapshots or qrels from different rounds/mirrors.",
+    "query_policy": "Use the packaged BEIR query text field as supplied; do not concatenate original topic narrative fields or choose query formulations after scores. Use all 50 queries for evaluation; do not create an artificial train/dev split for selecting settings."
+  },
+  "hardware_observed": {
+    "chip": "Apple M1",
+    "architecture": "arm64",
+    "cpu_cores": 8,
+    "physical_memory_GB": 8,
+    "free_storage_GiB_approx": 35,
+    "measurement": "system_profiler selected hardware fields; df -h workspace volume"
+  },
+  "resource_plan": {
+    "execution": "Local CPU, one model at a time; sparse matrices and one query at a time. Reuse the pinned SciFact Python environment initially. No GPU/cloud/paid service.",
+    "disk_budget_GB": [1, 3],
+    "estimated_process_peak_RAM_GB": [2, 4],
+    "estimated_initial_local_processing_minutes": [15, 45],
+    "estimate_caveat": "Planning estimates, not measured TREC-COVID requirements. Download time is network-dependent and excluded. Text lengths, vocabulary, Python overhead and other running apps can alter feasibility substantially.",
+    "measurement_before_full_build": "After validation, use a deterministic bounded corpus sample only for pipeline/timing/memory checks. Record sample size and measure process peak memory plus sparse nonzeros. Extrapolation is approximate. Recheck capacity before fitting full corpus.",
+    "full_run_policy": "The intended reported evaluation always searches all 171332 papers. A sample run is technical validation, not a benchmark result. If capacity is inadequate, report measured blocker and discuss a changed resource/run plan; do not silently reduce the corpus or change model settings.",
+    "cost": "No added service/API spend planned; uses existing computer and internet connection."
+  },
+  "fixed_models": {
+    "shared": {
+      "document_fields": "title + newline + supplied text",
+      "analyzer": "word unigrams",
+      "tokenization": "Lowercase Unicode letter/number runs; punctuation separates tokens",
+      "stop_words": null,
+      "min_df": 1,
+      "max_df": 1.0,
+      "max_features": null,
+      "smooth_idf": true,
+      "norm": "l2",
+      "dtype": "float64",
+      "scoring": "Sparse dot product of normalized paper and query vectors"
+    },
+    "original_baseline": {"sublinear_tf": false, "stemming": false},
+    "improved": {"sublinear_tf": true, "stemming": "English Snowball as used in SciFact"},
+    "fit_policy": "Reuse configurations, not SciFact-fitted weights. Fit each vectorizer's vocabulary and IDF from the full TREC-COVID corpus, without queries or relevance judgments, then transform evaluation queries. Freeze all fit artifacts before evaluating relevance scores.",
+    "not_in_scope": "No additional BM25/neural comparisons, query expansion or parameter search in this transfer run."
+  },
+  "validation": [
+    "Unique nonempty string paper/query IDs; preserve alphanumeric paper IDs and normalize query-ID representation consistently",
+    "Exact corpus/query counts and valid qrel references; detect conflicting or duplicate qrel pairs",
+    "Inspect real linked query, qrel and corpus records together before scoring",
+    "Inventory relevance grades before using the evaluator. Expected semantic labels: 0 not relevant, 1 partially relevant, 2 fully relevant. The Hugging Face viewer advertises a range down to -1: do not assume all mirrors contain only nonnegative grades. If any unexpected/sentinel grade exists in the chosen package, resolve its documented meaning before evaluation; never silently clip it or award negative gain.",
+    "Count missing titles/abstracts and empty combined texts. SciFact's all-text-nonempty checks cannot be copied blindly. Preserve full corpus membership; explicitly handle zero-vector documents and validate unit norms only for nonzero rows.",
+    "Check matrix row/original-ID alignment, sparse shape, finite weights and saved-artifact reload equivalence",
+    "Check metric cutoffs, graded ideal DCG, unknown-term queries, exact score ties and missing positive judgments before full evaluation"
+  ],
+  "evaluation": {
+    "metrics": ["nDCG@10", "Recall@100", "MRR@10", "retrieval latency"],
+    "primary_metric": "nDCG@10",
+    "ndcg_gain": "Keep our recorded linear supplied-grade convention: grade 2 earns twice grade 1 before log2(rank+1) discount. Use all supplied judgments to construct ideal DCG, cut at 10.",
+    "recall_mrr_relevance": "Grades >= 1 count as relevant; supplied grade 0 is judged nonrelevant.",
+    "recall_denominator": "All supplied relevant papers for each query, not min(100, relevant_count). This is uncapped recall; distinguish from capped-recall variants in published comparisons.",
+    "recall_interpretation": "Some queries can have over 100 relevant papers, so Recall@100 may have a ceiling below 1. For example, 200 relevant papers implies a maximum of 100/200 = 0.5. Do not compare raw recall across datasets as if difficulty and ceilings were identical.",
+    "unjudged": "Keep rank position and give zero relevance credit; missing judgment is not proof of nonrelevance.",
+    "ranking": "Positive scores descending, exact ties by original paper ID string ascending; save up to 100, without zero padding.",
+    "aggregation": "Equal-weight mean over all 50 queries, including zero scores. Fail for explicit review if any query has no positive supplied judgment.",
+    "providers": "Reuse ir-measures with explicit pytrec_eval nDCG/Recall and msmarco cutoff RR, with independent arithmetic checks and rank-preserving order scores.",
+    "latency": "Same query-processing/scoring/selection/result-assembly path for both models. Separate model fit/load and serialization from retrieval timing. Use identical fixed non-evaluation warmup and record timing boundaries.",
+    "uncertainty": "Paired improved-minus-baseline percentile bootstrap over the same 50 queries, 5000 draws, seed 20261116; shared-relevant-paper cluster sensitivity with cluster count and dependence limitations. Primary metric prespecified; secondary intervals descriptive.",
+    "other_resources": "Record end-to-end build/evaluation runtime, peak process memory, sparse matrix array bytes, serialized artifact bytes and machine information.",
+    "interpretation": "No assumed pass score and no guaranteed improvement. Report gains, ties, regressions and uncertainty. Do not tune from these final results. This is an explicitly documented BEIR transfer experiment, not a claim to reproduce historical TREC-COVID competition scores."
+  },
+  "execution_order": [
+    "Discuss this plan and TREC-COVID's graded relevance with the user",
+    "Download the single matched package into this separate project folder; verify provenance",
+    "Inspect example records and complete ID/text/grade/resource validation; explain findings before building",
+    "Perform a bounded technical check with fixed settings and measured resource estimates",
+    "Fit the original configuration on the full new corpus and save it; then fit/save the improved configuration, keeping one active at a time",
+    "Freeze input/model/config hashes and evaluate all 50 queries against all papers with no relevance-based tuning",
+    "Save rankings, per-query/aggregate metrics, paired intervals, timing/memory data, failure examples and limitations; review with user"
+  ],
+  "protection": "Keep Country Search and SciFact raw data/models/results/apps unchanged. No Linear writes or messages to others. No data downloaded, search implementation built or TREC-COVID scores computed during planning.",
+  "linear_context": {"ENG-25": "Currently Done in Linear; do not overwrite status", "ENG-26": "Currently Todo; planned work maps to 15.1, but nothing implemented yet"}
+}

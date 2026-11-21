@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-20T08:28:31.098881+00:00",
+  "url": "http://127.0.0.1:8503",
+  "live_health_response": "ok",
+  "interface_tests_passed": 3,
+  "checks": [
+    "Rocchio and original query 43 top-five IDs and scores match frozen rankings to 12 decimal places",
+    "Added terms and feedback paper IDs match saved trace",
+    "Both comparison lists support ten results",
+    "Unknown/blank input and stale-result clearing",
+    "Switching back to original TF-IDF",
+    "Existing five model interfaces pass saved-ranking checks"
+  ],
+  "benchmark_verification": {
+    "existing_artifacts": 27,
+    "rocchio_artifacts_unchanged": 18,
+    "frozen_sources_unchanged": 4,
+    "previous_ui_backups_verified": 3
+  },
+  "ui_code_and_docs_sha256": {
+    "app.py": "a6aebe38fee3a4a833378b2e984d9e3915ab017028d36c4ad2e9b04a895b833d",
+    "streamlit_engine.py": "567ae80dcdf188111bd80c3e944c719614239ecf361bc727bc3d5fc66a426f48",
+    "test_streamlit_app.py": "f31ca3b7616c4010ea203f06363710130f053ead3483b77a5aea8c78a6b43fa3",
+    "README.md": "649794f5359d9e5bcb3a30bf4d9a0ec55efe478bfc925395cd084cf3210a80b6",
+    "REPRODUCING.md": "06ea1c5d110a96b0bb74ac17a68fb40268bbd7d79b4ddb8a68baad9a1cd52da4"
+  },
+  "note": "Interface addition only; frozen models, Rocchio parameters and evaluation outputs preserved. Verification uses Streamlit AppTest and HTTP health; no browser visual inspection."
+}

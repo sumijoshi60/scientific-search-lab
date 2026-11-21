@@ -1,0 +1,217 @@
+[
+  {
+    "id": "dev_001",
+    "country": "Nepal",
+    "category": "capital",
+    "question": "What is the capital of Nepal?",
+    "expected_answer": "Kathmandu",
+    "supporting_passage_ids": [
+      1786,
+      1850
+    ]
+  },
+  {
+    "id": "dev_002",
+    "country": "Nepal",
+    "category": "language",
+    "question": "What is the official language of Nepal?",
+    "expected_answer": "Nepali",
+    "supporting_passage_ids": [
+      1786,
+      1852
+    ]
+  },
+  {
+    "id": "dev_003",
+    "country": "Nepal",
+    "category": "government",
+    "question": "How many provinces does Nepal have?",
+    "expected_answer": "Seven provinces",
+    "supporting_passage_ids": [
+      1787,
+      1810
+    ]
+  },
+  {
+    "id": "dev_004",
+    "country": "Nepal",
+    "category": "geography",
+    "question": "How high is Mount Everest?",
+    "expected_answer": "8,848.86 metres (29,032 feet)",
+    "supporting_passage_ids": [
+      1814
+    ]
+  },
+  {
+    "id": "dev_005",
+    "country": "Japan",
+    "category": "capital",
+    "question": "Which city is Japan's capital?",
+    "expected_answer": "Tokyo",
+    "supporting_passage_ids": [
+      2100,
+      2163
+    ]
+  },
+  {
+    "id": "dev_006",
+    "country": "Japan",
+    "category": "geography",
+    "question": "How many major islands make up the Japanese archipelago?",
+    "expected_answer": "Four major islands",
+    "supporting_passage_ids": [
+      2100
+    ]
+  },
+  {
+    "id": "dev_007",
+    "country": "Japan",
+    "category": "government",
+    "question": "How many administrative prefectures does Japan have?",
+    "expected_answer": "47 administrative prefectures",
+    "supporting_passage_ids": [
+      2100,
+      2134
+    ]
+  },
+  {
+    "id": "dev_008",
+    "country": "Japan",
+    "category": "history",
+    "question": "In what year did the Meiji Restoration restore imperial power in Japan?",
+    "expected_answer": "1868",
+    "supporting_passage_ids": [
+      2101
+    ]
+  },
+  {
+    "id": "dev_009",
+    "country": "France",
+    "category": "capital",
+    "question": "What is the capital city of France?",
+    "expected_answer": "Paris",
+    "supporting_passage_ids": [
+      3690
+    ]
+  },
+  {
+    "id": "dev_010",
+    "country": "France",
+    "category": "language",
+    "question": "Which language is official in France?",
+    "expected_answer": "French",
+    "supporting_passage_ids": [
+      3789,
+      3709
+    ]
+  },
+  {
+    "id": "dev_011",
+    "country": "France",
+    "category": "history",
+    "question": "In what year did the French Revolution begin?",
+    "expected_answer": "1789",
+    "supporting_passage_ids": [
+      3692,
+      3714
+    ]
+  },
+  {
+    "id": "dev_012",
+    "country": "France",
+    "category": "government",
+    "question": "When was the French Fifth Republic established?",
+    "expected_answer": "1958",
+    "supporting_passage_ids": [
+      3692,
+      3737,
+      3726
+    ]
+  },
+  {
+    "id": "dev_013",
+    "country": "Brazil",
+    "category": "capital",
+    "question": "What is Brazil's capital?",
+    "expected_answer": "Brasília",
+    "supporting_passage_ids": [
+      7416,
+      7541
+    ]
+  },
+  {
+    "id": "dev_014",
+    "country": "Brazil",
+    "category": "language",
+    "question": "What is the official language of Brazil?",
+    "expected_answer": "Portuguese",
+    "supporting_passage_ids": [
+      7416,
+      7519
+    ]
+  },
+  {
+    "id": "dev_015",
+    "country": "Brazil",
+    "category": "geography",
+    "question": "Which ocean borders Brazil to the east?",
+    "expected_answer": "The Atlantic Ocean",
+    "supporting_passage_ids": [
+      7417
+    ]
+  },
+  {
+    "id": "dev_016",
+    "country": "Brazil",
+    "category": "history",
+    "question": "In which year did Brazil declare independence from Portugal?",
+    "expected_answer": "1822",
+    "supporting_passage_ids": [
+      7418,
+      7432
+    ]
+  },
+  {
+    "id": "dev_017",
+    "country": "Australia",
+    "category": "capital",
+    "question": "Which city serves as Australia's capital?",
+    "expected_answer": "Canberra",
+    "supporting_passage_ids": [
+      8270,
+      8290
+    ]
+  },
+  {
+    "id": "dev_018",
+    "country": "Australia",
+    "category": "currency",
+    "question": "What currency does Australia use?",
+    "expected_answer": "The Australian dollar",
+    "supporting_passage_ids": [
+      8338
+    ]
+  },
+  {
+    "id": "dev_019",
+    "country": "Australia",
+    "category": "history",
+    "question": "In which year did the colonies federate to form the Commonwealth of Australia?",
+    "expected_answer": "1901",
+    "supporting_passage_ids": [
+      8269,
+      8288
+    ]
+  },
+  {
+    "id": "dev_020",
+    "country": "Australia",
+    "category": "government",
+    "question": "How many states does Australia have?",
+    "expected_answer": "Six states",
+    "supporting_passage_ids": [
+      8270,
+      8325
+    ]
+  }
+]

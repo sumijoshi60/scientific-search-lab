@@ -1,0 +1,105 @@
+{
+  "explanation": "Cosine is the angle-based alignment of L2-normalized vocabulary vectors, not probability or percent accuracy. Short queries activate few dimensions; full abstracts contain many other weighted dimensions, so useful matches need not approach 1.",
+  "checks": {
+    "document_self_cosine": 1.0,
+    "baseline_artifacts_validated": true
+  },
+  "baseline_top1_distribution": {
+    "queries": 619,
+    "mean": 0.3588559326682057,
+    "median": 0.34318961364321915,
+    "minimum": 0.10323214037742802,
+    "maximum": 0.8059368668079306,
+    "at_least_0_5": 88,
+    "below_0_5": 531
+  },
+  "counterexamples": {
+    "listed_relevant_top1_below_0_5": 213,
+    "unjudged_top1_at_least_0_5": 23,
+    "low_score_listed_relevant": [
+      {
+        "query_id": "116",
+        "document_id": "33872649",
+        "cosine": 0.18417581829752655,
+        "listed_relevant": true,
+        "query": "Anthrax spores remain deadly until affected areas are decontaminated.",
+        "title": "Secondary aerosolization of viable Bacillus anthracis spores in a contaminated US Senate Office."
+      },
+      {
+        "query_id": "925",
+        "document_id": "17077004",
+        "cosine": 0.18720859392116632,
+        "listed_relevant": true,
+        "query": "Patients in stable partnerships progress from HIV to death at the same rate as patients not in partnerships.",
+        "title": "Stable partnership and progression to AIDS or death in HIV infected patients receiving highly active antiretroviral therapy: Swiss HIV cohort study."
+      },
+      {
+        "query_id": "999",
+        "document_id": "16472469",
+        "cosine": 0.19676937778595427,
+        "listed_relevant": true,
+        "query": "Pyridostatin reduces proliferation of homologous recombination - defective cells.",
+        "title": "Targeting BRCA1 and BRCA2 Deficiencies with G-Quadruplex-Interacting Compounds"
+      }
+    ],
+    "high_score_unjudged": [
+      {
+        "query_id": "225",
+        "document_id": "952111",
+        "cosine": 0.7716615051464494,
+        "listed_relevant": false,
+        "query": "Cancer-associated fibroblasts (CAFs) have no known interaction with cancer cells in the formation and activation of CAFs.",
+        "title": "Cancer associated fibroblasts (CAFs) in tumor microenvironment."
+      },
+      {
+        "query_id": "226",
+        "document_id": "952111",
+        "cosine": 0.7456010032795706,
+        "listed_relevant": false,
+        "query": "Cancer-associated fibroblasts (CAFs) interact with cancer cells to mediate formation and activation of CAFs.",
+        "title": "Cancer associated fibroblasts (CAFs) in tumor microenvironment."
+      },
+      {
+        "query_id": "1400",
+        "document_id": "368506",
+        "cosine": 0.8059368668079306,
+        "listed_relevant": false,
+        "query": "p75 NTR - associated cell death executor (NADE) interacts with the p75 NTR death domain",
+        "title": "Generation of mice with a conditional allele for the p75(NTR) neurotrophin receptor gene."
+      }
+    ],
+    "caveat": "Unjudged does not mean confirmed irrelevant. These examples refute a universal relevance-percent interpretation, not label the papers useless."
+  },
+  "geometric_example": {
+    "query": "diffusion imaging newborn brain",
+    "document_id": "4983",
+    "title": "Microstructural development of human newborn cerebral white matter assessed in vivo by diffusion tensor magnetic resonance imaging.",
+    "cosine": 0.2647411137169313,
+    "query_nonzero_features": 4,
+    "document_nonzero_features": 135,
+    "shared_features": 4,
+    "fraction_of_document_squared_weight_in_query_dimensions": 0.14845390032273006,
+    "maximum_possible_cosine_for_this_fixed_document_and_query_support": 0.38529715846698126,
+    "word_contributions": [
+      {
+        "term": "brain",
+        "contribution": 0.009049521886340988
+      },
+      {
+        "term": "diffusion",
+        "contribution": 0.20114400238809216
+      },
+      {
+        "term": "imaging",
+        "contribution": 0.026115945935767458
+      },
+      {
+        "term": "newborn",
+        "contribution": 0.028431643506730744
+      }
+    ]
+  },
+  "other_causes": "Raw TF overweights repetition; exact tokenization misses aliases and word forms; common words still participate; title/body weighting and vocabulary representation change geometry. These are hypotheses tested separately in the experiment plan.",
+  "decision": "Optimize held-out relevance ranking, not a chosen cosine threshold. No score inflation, rescaling, final evaluation, or app change performed.",
+  "protected_files_verified": 161
+}

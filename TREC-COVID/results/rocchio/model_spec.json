@@ -1,0 +1,18 @@
+{
+  "kind": "positive_only_rocchio_prf",
+  "parameters": {
+    "feedback_documents": 5,
+    "expansion_terms": 20,
+    "alpha": 1.0,
+    "beta": 0.5
+  },
+  "base_model": "data/index/baseline/model.joblib",
+  "base_model_sha256": "d685b907e625b8e88cffaf3aa8f030ae978dd1db99ef994e0bca6bc281caad8a",
+  "corpus_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+  "source_sha256": {
+    "TREC-COVID/rocchio.py": "4e7ca9e03718a683b8ebef559733d837d0e0af611af76c9a3721770dbc754895",
+    "TREC-COVID/tfidf_pipeline.py": "afc8998c72547b4b8f58c99107dedda58bea8a126cc33fcc8b1bcef3a5a1b6f2",
+    "SciFact/build_tfidf.py": "594c212113ce58fe9547f509b7fe1c1fdba577efa64237d1894c9f95fc616a52",
+    "SciFact/experiment_models.py": "a4e312d39eb70f0e9f0d7a689cbad947a1b33f644eba52e033d7d50e9ea19b11"
+  }
+}

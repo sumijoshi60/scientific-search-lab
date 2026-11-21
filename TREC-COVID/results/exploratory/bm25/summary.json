@@ -1,0 +1,70 @@
+{
+  "name": "bm25",
+  "phase": "exploratory",
+  "metrics": {
+    "nDCG@10": 0.5755442346549012,
+    "Recall@100": 0.09371444233134371,
+    "MRR@10": 0.758
+  },
+  "queries": 50,
+  "corpus_documents": 171332,
+  "ranking_rows": 5000,
+  "latency_ms": {
+    "mean": 489.1310982359573,
+    "median": 469.9415209470317,
+    "p95": 766.9121581129727
+  },
+  "queries_relevant_at_rank1": 31,
+  "queries_without_relevant_top10": 1,
+  "queries_without_relevant_top100": 0,
+  "queries_returning_under_100": 0,
+  "build_or_derive_seconds": 10.313276250148192,
+  "load_or_build_and_save_seconds": 49.64619137509726,
+  "evaluation_seconds": 0.16746462509036064,
+  "total_worker_seconds": 117.2721525831148,
+  "peak_RSS_bytes": 2690023424,
+  "sparse_array_bytes": null,
+  "serialized_model_bytes": 384994745,
+  "matrix_shape": null,
+  "matrix_nnz": null,
+  "bm25_settings": {
+    "k1": 1.5,
+    "b": 0.75,
+    "epsilon": 0.25,
+    "average_document_length": 169.42885742301496
+  },
+  "removed_stems": null,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "rank-bm25": "0.2.2",
+    "snowballstemmer": "3.1.1",
+    "ir-measures": "0.4.3",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "model_sha256": "12f97b5b88ed7650af855fb365c66fdfbd71db865c179a552c79ce58deb3ed34",
+  "ignored_unjudged_sentinel_rows": [
+    {
+      "query-id": "38",
+      "corpus-id": "9hbib8b3",
+      "score": "-1"
+    },
+    {
+      "query-id": "50",
+      "corpus-id": "svo94kuo",
+      "score": "-1"
+    }
+  ],
+  "all_50_rankings_reproduced_after_reload": true,
+  "library_direct_arithmetic_agreement": true,
+  "score_kind": "BM25 ranking score",
+  "timing": "One identical nonfinal warmup; one measured retrieval per query, including transform/scoring/top-100/record assembly; excludes load/build/save, evaluation and reproducibility replay. Sequential one-model-at-a-time runs; machine/order effects possible.",
+  "exploratory": true,
+  "completed_at_utc": "2026-11-16T09:32:14.508097+00:00",
+  "output_sha256": {
+    "model.joblib": "12f97b5b88ed7650af855fb365c66fdfbd71db865c179a552c79ce58deb3ed34",
+    "per_query.tsv": "ab6ad6a5e191562aad0833907273a5673d67299d6e9482b84a7f92f38dd343a2",
+    "rankings.tsv": "b93c7a0a514065c0c8a676f7e8f4ac465a489361dc25383cd2e2e397581e24b8"
+  }
+}

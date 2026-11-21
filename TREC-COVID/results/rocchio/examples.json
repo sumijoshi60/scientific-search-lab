@@ -1,0 +1,1695 @@
+[
+  {
+    "query_id": "2",
+    "query": "how does the coronavirus respond to changes in the weather",
+    "feedback_documents": [
+      {
+        "document_id": "526elsrf",
+        "rank": 1,
+        "score": 0.4240937591151983,
+        "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+        "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations.",
+        "supplied_grade": 2,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "akb96git",
+        "rank": 2,
+        "score": 0.4205561933375776,
+        "title": "The Weather Impacts the Outbreak of COVID-19 in Mainland China",
+        "text": "Recent literature has suggested that climate conditions have considerably significant influences on the transmission of coronavirus COVID-19. However, there is a lack of comprehensive study that investigates the relationships between multiple weather factors and the development of COVID-19 pandemic while excluding the impact of social factors. In this paper, we study the relationships between six main weather factors and the infection statistics of COVID-19 on 250 cities in Mainland China. Our correlation analysis using weather and infection statistics indicates that all the studied weather factors are correlated with the spread of COVID-19, where precipitation shows the strongest correlation. We also build a weather-aware predictive model that forecasts the number of infected cases should there be a second wave of the outbreak in Mainland China. Our predicted results show that cities located in different geographical areas are likely to be challenged with the second wave of COVID-19 at very different time periods and the severity of the outbreak varies to a large degree, in correspondence with the varying weather conditions.",
+        "supplied_grade": 2,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "7n2q40ms",
+        "rank": 3,
+        "score": 0.39752749546212396,
+        "title": "Uncertainty and COVID-19: how are we to respond?",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "q2mn9y70",
+        "rank": 4,
+        "score": 0.38398565385331446,
+        "title": "Effect of weather on COVID-19 spread in the US: A prediction model for India in 2020",
+        "text": "The effect of weather on COVID-19 spread is poorly understood. Recently, few studies have claimed that warm weather can possibly slowdown the global pandemic, which has already affected over 1.6 million people worldwide. Clarification of such relationships in the worst affected country, the US, can be immensely beneficial to understand the role of weather in transmission of the disease in the highly populated countries, such as India. We collected the daily data of new cases in 50 US states between Jan 1-Apr 9, 2020 and also the corresponding weather information (i.e., temperature (T) and absolute humidity (AH)). Distribution modeling of new cases across AH and T, helped identify the narrow and vulnerable AH range. We validated the results for 10-day intervals against monthly observations, and also worldwide trends. The results were used to predict Indian regions which would be vulnerable to weather based spread in upcoming months of 2020. COVID-19 spread in the US is significant for states with 4 < AH < 6 g/m3 and number of new cases > 10,000, irrespective of the chosen time intervals for study parameters. These trends are consistent with worldwide observations, but do not correlate well with India so far possibly due the total cases reported per interval < 10,000. The results clarify the relationship between weather parameters and COVID-19 spread. The vulnerable weather parameters will help classify the risky geographic areas in different countries. Specifically, with further reporting of new cases in India, prediction of states with high risk of weather based spread will be apparent.",
+        "supplied_grade": 2,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "1llox90t",
+        "rank": 5,
+        "score": 0.3838016089446786,
+        "title": "Effect of weather on COVID-19 spread in the US: A prediction model for India in 2020",
+        "text": "Abstract The effect of weather on COVID-19 spread is poorly understood. Recently, few studies have claimed that warm weather can possibly slowdown the global pandemic, which has already affected over 1.6 million people worldwide. Clarification of such relationships in the worst affected country, the US, can be immensely beneficial to understand the role of weather in transmission of the disease in the highly populated countries, such as India. We collected the daily data of new cases in 50 US states between Jan 1–Apr 9, 2020 and also the corresponding weather information (i.e., temperature (T) and absolute humidity (AH)). Distribution modeling of new cases across AH and T, helped identify the narrow and vulnerable AH range. We validated the results for 10-day intervals against monthly observations, and also worldwide trends. The results were used to predict Indian regions which would be vulnerable to weather based spread in upcoming months of 2020. COVID-19 spread in the US is significant for states with 4 < AH < 6 g/m3 and number of new cases > 10,000, irrespective of the chosen time intervals for study parameters. These trends are consistent with worldwide observations, but do not correlate well with India so far possibly due the total cases reported per interval < 10,000. The results clarify the relationship between weather parameters and COVID-19 spread. The vulnerable weather parameters will help classify the risky geographic areas in different countries. Specifically, with further reporting of new cases in India, prediction of states with high risk of weather based spread will be apparent.",
+        "supplied_grade": 2,
+        "judgment_status": "judged"
+      }
+    ],
+    "added_terms": [
+      {
+        "term": "ah",
+        "mean_feedback_weight": 0.127807975346788,
+        "unnormalized_added_weight": 0.063903987673394,
+        "normalized_query_weight": 0.05211203771130812
+      },
+      {
+        "term": "covid",
+        "mean_feedback_weight": 0.11900280807113402,
+        "unnormalized_added_weight": 0.05950140403556701,
+        "normalized_query_weight": 0.04852184541009827
+      },
+      {
+        "term": "19",
+        "mean_feedback_weight": 0.11556967513541781,
+        "unnormalized_added_weight": 0.057784837567708906,
+        "normalized_query_weight": 0.04712203015969205
+      },
+      {
+        "term": "uncertainty",
+        "mean_feedback_weight": 0.11554711022652316,
+        "unnormalized_added_weight": 0.05777355511326158,
+        "normalized_query_weight": 0.047112829611916526
+      },
+      {
+        "term": "of",
+        "mean_feedback_weight": 0.10752648262506462,
+        "unnormalized_added_weight": 0.05376324131253231,
+        "normalized_query_weight": 0.043842523147069844
+      },
+      {
+        "term": "spread",
+        "mean_feedback_weight": 0.09382439285933819,
+        "unnormalized_added_weight": 0.046912196429669095,
+        "normalized_query_weight": 0.038255674465226534
+      },
+      {
+        "term": "and",
+        "mean_feedback_weight": 0.08942496011522438,
+        "unnormalized_added_weight": 0.04471248005761219,
+        "normalized_query_weight": 0.036461863050504174
+      },
+      {
+        "term": "we",
+        "mean_feedback_weight": 0.08403974410266832,
+        "unnormalized_added_weight": 0.04201987205133416,
+        "normalized_query_weight": 0.03426611134433403
+      },
+      {
+        "term": "india",
+        "mean_feedback_weight": 0.07843649473155379,
+        "unnormalized_added_weight": 0.03921824736577689,
+        "normalized_query_weight": 0.0319814593753071
+      },
+      {
+        "term": "are",
+        "mean_feedback_weight": 0.06893937732529111,
+        "unnormalized_added_weight": 0.034469688662645555,
+        "normalized_query_weight": 0.028109133418487853
+      },
+      {
+        "term": "us",
+        "mean_feedback_weight": 0.06189276060894849,
+        "unnormalized_added_weight": 0.030946380304474243,
+        "normalized_query_weight": 0.02523596720908033
+      },
+      {
+        "term": "cases",
+        "mean_feedback_weight": 0.05960929406063722,
+        "unnormalized_added_weight": 0.02980464703031861,
+        "normalized_query_weight": 0.02430491345789439
+      },
+      {
+        "term": "transmission",
+        "mean_feedback_weight": 0.058246045128460884,
+        "unnormalized_added_weight": 0.029123022564230442,
+        "normalized_query_weight": 0.023749066457183263
+      },
+      {
+        "term": "vulnerable",
+        "mean_feedback_weight": 0.05568863410365551,
+        "unnormalized_added_weight": 0.027844317051827754,
+        "normalized_query_weight": 0.022706315412842255
+      },
+      {
+        "term": "relationships",
+        "mean_feedback_weight": 0.05340067702298413,
+        "unnormalized_added_weight": 0.026700338511492065,
+        "normalized_query_weight": 0.02177343070555941
+      },
+      {
+        "term": "mainland",
+        "mean_feedback_weight": 0.048641571441403214,
+        "unnormalized_added_weight": 0.024320785720701607,
+        "normalized_query_weight": 0.019832967374796895
+      },
+      {
+        "term": "parameters",
+        "mean_feedback_weight": 0.04769382026888309,
+        "unnormalized_added_weight": 0.023846910134441544,
+        "normalized_query_weight": 0.019446534175230946
+      },
+      {
+        "term": "with",
+        "mean_feedback_weight": 0.045977074936034326,
+        "unnormalized_added_weight": 0.022988537468017163,
+        "normalized_query_weight": 0.018746553620156963
+      },
+      {
+        "term": "states",
+        "mean_feedback_weight": 0.045701339119235795,
+        "unnormalized_added_weight": 0.022850669559617898,
+        "normalized_query_weight": 0.018634125931318492
+      },
+      {
+        "term": "trends",
+        "mean_feedback_weight": 0.045474397958977425,
+        "unnormalized_added_weight": 0.022737198979488712,
+        "normalized_query_weight": 0.018541593628310458
+      }
+    ],
+    "models": {
+      "original": {
+        "metrics": {
+          "nDCG@10": 0.6417056148710959,
+          "Recall@100": 0.11464968152866242,
+          "RR@10": 1.0
+        },
+        "top5": [
+          {
+            "document_id": "526elsrf",
+            "rank": 1,
+            "score": 0.4240937591151983,
+            "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+            "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "akb96git",
+            "rank": 2,
+            "score": 0.4205561933375776,
+            "title": "The Weather Impacts the Outbreak of COVID-19 in Mainland China",
+            "text": "Recent literature has suggested that climate conditions have considerably significant influences on the transmission of coronavirus COVID-19. However, there is a lack of comprehensive study that investigates the relationships between multiple weather factors and the development of COVID-19 pandemic while excluding the impact of social factors. In this paper, we study the relationships between six main weather factors and the infection statistics of COVID-19 on 250 cities in Mainland China. Our correlation analysis using weather and infection statistics indicates that all the studied weather factors are correlated with the spread of COVID-19, where precipitation shows the strongest correlation. We also build a weather-aware predictive model that forecasts the number of infected cases should there be a second wave of the outbreak in Mainland China. Our predicted results show that cities located in different geographical areas are likely to be challenged with the second wave of COVID-19 at very different time periods and the severity of the outbreak varies to a large degree, in correspondence with the varying weather conditions.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "7n2q40ms",
+            "rank": 3,
+            "score": 0.39752749546212396,
+            "title": "Uncertainty and COVID-19: how are we to respond?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "q2mn9y70",
+            "rank": 4,
+            "score": 0.38398565385331446,
+            "title": "Effect of weather on COVID-19 spread in the US: A prediction model for India in 2020",
+            "text": "The effect of weather on COVID-19 spread is poorly understood. Recently, few studies have claimed that warm weather can possibly slowdown the global pandemic, which has already affected over 1.6 million people worldwide. Clarification of such relationships in the worst affected country, the US, can be immensely beneficial to understand the role of weather in transmission of the disease in the highly populated countries, such as India. We collected the daily data of new cases in 50 US states between Jan 1-Apr 9, 2020 and also the corresponding weather information (i.e., temperature (T) and absolute humidity (AH)). Distribution modeling of new cases across AH and T, helped identify the narrow and vulnerable AH range. We validated the results for 10-day intervals against monthly observations, and also worldwide trends. The results were used to predict Indian regions which would be vulnerable to weather based spread in upcoming months of 2020. COVID-19 spread in the US is significant for states with 4 < AH < 6 g/m3 and number of new cases > 10,000, irrespective of the chosen time intervals for study parameters. These trends are consistent with worldwide observations, but do not correlate well with India so far possibly due the total cases reported per interval < 10,000. The results clarify the relationship between weather parameters and COVID-19 spread. The vulnerable weather parameters will help classify the risky geographic areas in different countries. Specifically, with further reporting of new cases in India, prediction of states with high risk of weather based spread will be apparent.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "1llox90t",
+            "rank": 5,
+            "score": 0.3838016089446786,
+            "title": "Effect of weather on COVID-19 spread in the US: A prediction model for India in 2020",
+            "text": "Abstract The effect of weather on COVID-19 spread is poorly understood. Recently, few studies have claimed that warm weather can possibly slowdown the global pandemic, which has already affected over 1.6 million people worldwide. Clarification of such relationships in the worst affected country, the US, can be immensely beneficial to understand the role of weather in transmission of the disease in the highly populated countries, such as India. We collected the daily data of new cases in 50 US states between Jan 1–Apr 9, 2020 and also the corresponding weather information (i.e., temperature (T) and absolute humidity (AH)). Distribution modeling of new cases across AH and T, helped identify the narrow and vulnerable AH range. We validated the results for 10-day intervals against monthly observations, and also worldwide trends. The results were used to predict Indian regions which would be vulnerable to weather based spread in upcoming months of 2020. COVID-19 spread in the US is significant for states with 4 < AH < 6 g/m3 and number of new cases > 10,000, irrespective of the chosen time intervals for study parameters. These trends are consistent with worldwide observations, but do not correlate well with India so far possibly due the total cases reported per interval < 10,000. The results clarify the relationship between weather parameters and COVID-19 spread. The vulnerable weather parameters will help classify the risky geographic areas in different countries. Specifically, with further reporting of new cases in India, prediction of states with high risk of weather based spread will be apparent.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "526elsrf",
+          "rank": 1,
+          "score": 0.4240937591151983,
+          "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+          "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations.",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      },
+      "rocchio": {
+        "metrics": {
+          "nDCG@10": 0.805666250101154,
+          "Recall@100": 0.1464968152866242,
+          "RR@10": 1.0
+        },
+        "top5": [
+          {
+            "document_id": "akb96git",
+            "rank": 1,
+            "score": 0.5156579908616221,
+            "title": "The Weather Impacts the Outbreak of COVID-19 in Mainland China",
+            "text": "Recent literature has suggested that climate conditions have considerably significant influences on the transmission of coronavirus COVID-19. However, there is a lack of comprehensive study that investigates the relationships between multiple weather factors and the development of COVID-19 pandemic while excluding the impact of social factors. In this paper, we study the relationships between six main weather factors and the infection statistics of COVID-19 on 250 cities in Mainland China. Our correlation analysis using weather and infection statistics indicates that all the studied weather factors are correlated with the spread of COVID-19, where precipitation shows the strongest correlation. We also build a weather-aware predictive model that forecasts the number of infected cases should there be a second wave of the outbreak in Mainland China. Our predicted results show that cities located in different geographical areas are likely to be challenged with the second wave of COVID-19 at very different time periods and the severity of the outbreak varies to a large degree, in correspondence with the varying weather conditions.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "526elsrf",
+            "rank": 2,
+            "score": 0.514145420546081,
+            "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+            "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "q2mn9y70",
+            "rank": 3,
+            "score": 0.5041383246007543,
+            "title": "Effect of weather on COVID-19 spread in the US: A prediction model for India in 2020",
+            "text": "The effect of weather on COVID-19 spread is poorly understood. Recently, few studies have claimed that warm weather can possibly slowdown the global pandemic, which has already affected over 1.6 million people worldwide. Clarification of such relationships in the worst affected country, the US, can be immensely beneficial to understand the role of weather in transmission of the disease in the highly populated countries, such as India. We collected the daily data of new cases in 50 US states between Jan 1-Apr 9, 2020 and also the corresponding weather information (i.e., temperature (T) and absolute humidity (AH)). Distribution modeling of new cases across AH and T, helped identify the narrow and vulnerable AH range. We validated the results for 10-day intervals against monthly observations, and also worldwide trends. The results were used to predict Indian regions which would be vulnerable to weather based spread in upcoming months of 2020. COVID-19 spread in the US is significant for states with 4 < AH < 6 g/m3 and number of new cases > 10,000, irrespective of the chosen time intervals for study parameters. These trends are consistent with worldwide observations, but do not correlate well with India so far possibly due the total cases reported per interval < 10,000. The results clarify the relationship between weather parameters and COVID-19 spread. The vulnerable weather parameters will help classify the risky geographic areas in different countries. Specifically, with further reporting of new cases in India, prediction of states with high risk of weather based spread will be apparent.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "1llox90t",
+            "rank": 4,
+            "score": 0.5038966903340573,
+            "title": "Effect of weather on COVID-19 spread in the US: A prediction model for India in 2020",
+            "text": "Abstract The effect of weather on COVID-19 spread is poorly understood. Recently, few studies have claimed that warm weather can possibly slowdown the global pandemic, which has already affected over 1.6 million people worldwide. Clarification of such relationships in the worst affected country, the US, can be immensely beneficial to understand the role of weather in transmission of the disease in the highly populated countries, such as India. We collected the daily data of new cases in 50 US states between Jan 1–Apr 9, 2020 and also the corresponding weather information (i.e., temperature (T) and absolute humidity (AH)). Distribution modeling of new cases across AH and T, helped identify the narrow and vulnerable AH range. We validated the results for 10-day intervals against monthly observations, and also worldwide trends. The results were used to predict Indian regions which would be vulnerable to weather based spread in upcoming months of 2020. COVID-19 spread in the US is significant for states with 4 < AH < 6 g/m3 and number of new cases > 10,000, irrespective of the chosen time intervals for study parameters. These trends are consistent with worldwide observations, but do not correlate well with India so far possibly due the total cases reported per interval < 10,000. The results clarify the relationship between weather parameters and COVID-19 spread. The vulnerable weather parameters will help classify the risky geographic areas in different countries. Specifically, with further reporting of new cases in India, prediction of states with high risk of weather based spread will be apparent.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "5g0almil",
+            "rank": 5,
+            "score": 0.4473136556334872,
+            "title": "Weather: driving force behind the transmission of severe acute respiratory syndrome in China?",
+            "text": "Background: The association between weather and severe acute respiratory syndrome (SARS) transmission in Beijing and Hong Kong in the 2003 epidemic was studied to examine the effect of weather on SARS transmission. Methods: Pearson’s correlation analyses and negative binomial regression analyses were used to quantify the correlations between the daily newly reported number of SARS cases and weather variables, using daily disease notification data and meteorological data from the two locations. Results: The results indicate that there were inverse association between the number of daily cases and maximum and/or minimum temperatures whereas air pressure was found to be positively associated with SARS transmission. Conclusion: The study suggests that weather might be a contributory factor in the 2003 SARS epidemic, in particular in the transmission among the community members.",
+            "supplied_grade": 1,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "akb96git",
+          "rank": 1,
+          "score": 0.5156579908616221,
+          "title": "The Weather Impacts the Outbreak of COVID-19 in Mainland China",
+          "text": "Recent literature has suggested that climate conditions have considerably significant influences on the transmission of coronavirus COVID-19. However, there is a lack of comprehensive study that investigates the relationships between multiple weather factors and the development of COVID-19 pandemic while excluding the impact of social factors. In this paper, we study the relationships between six main weather factors and the infection statistics of COVID-19 on 250 cities in Mainland China. Our correlation analysis using weather and infection statistics indicates that all the studied weather factors are correlated with the spread of COVID-19, where precipitation shows the strongest correlation. We also build a weather-aware predictive model that forecasts the number of infected cases should there be a second wave of the outbreak in Mainland China. Our predicted results show that cities located in different geographical areas are likely to be challenged with the second wave of COVID-19 at very different time periods and the severity of the outbreak varies to a large degree, in correspondence with the varying weather conditions.",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      },
+      "bm25": {
+        "metrics": {
+          "nDCG@10": 0.4658996209235437,
+          "Recall@100": 0.10509554140127389,
+          "RR@10": 0.3333333333333333
+        },
+        "top5": [
+          {
+            "document_id": "4cjlolp6",
+            "rank": 1,
+            "score": 38.3222799314656,
+            "title": "Defence in Depth Against Human Extinction: Prevention, Response, Resilience, and Why They All Matter",
+            "text": "We look at classifying extinction risks in three different ways, which affect how we can intervene to reduce risk. First, how does it start causing damage? Second, how does it reach the scale of a global catastrophe? Third, how does it reach everyone? In all of these three phases there is a defence layer that blocks most risks: First, we can prevent catastrophes from occurring. Second, we can respond to catastrophes before they reach a global scale. Third, humanity is resilient against extinction even in the face of global catastrophes. The largest probability of extinction is posed when all of these defences are weak, that is, by risks we are unlikely to prevent, unlikely to successfully respond to, and unlikely to be resilient against. We find that it’s usually best to invest significantly into strengthening all three defence layers. We also suggest ways to do so tailored to the classes of risk we identify. Lastly, we discuss the importance of underlying risk factors – events or structural conditions that may weaken the defence layers even without posing a risk of immediate extinction themselves.",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "ma27v97d",
+            "rank": 2,
+            "score": 37.83639004209256,
+            "title": "Mental health and capacity laws in Northern Ireland and the COVID-19 pandemic: Examining powers, procedures and protections under emergency legislation",
+            "text": "This article examines the changes made to mental health and capacity laws in Northern Ireland through temporary emergency legislation, known as the Coronavirus Act 2020. The purpose of the legislation was to respond to the emergency situation created by the COVID-19 pandemic, in particular the increase pressure placed on health services in the United Kingdom. An overview is provided of the government's rationale for the changes to Northern Ireland mental health and capacity laws, as well as exploring how they are likely to be operationalised in practice. Consideration is also given as to how such changes may impact upon existing human rights protections for persons assessed as lacking mental capacity. It is argued that it is important that regular parliamentary oversight is maintained in relation to the potential impact and consequences of such changes during the period they are in force. This should be done in order to assess whether they remain a necessary, proportionate and least restrictive response to the challenges faced in managing mental health and capacity issues in Northern Ireland during this public health emergency.",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "526elsrf",
+            "rank": 3,
+            "score": 37.434092855696065,
+            "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+            "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "w5kjmw88",
+            "rank": 4,
+            "score": 37.25189052569671,
+            "title": "Weathering the pandemic: How the Caribbean Basin can use viral and environmental patterns to predict, prepare, and respond to COVID-19",
+            "text": "The 2020 coronavirus pandemic is developing at different paces throughout the world. Some areas, like the Caribbean Basin, have yet to see the virus strike at full force. When it does, there is reasonable evidence to suggest the consequent COVID-19 outbreaks will overwhelm healthcare systems and economies. This is particularly concerning in the Caribbean as pandemics can have disproportionately higher mortality impacts on lower and middle-income countries. Preliminary observations from our team and others suggest that temperature and climatological factors could influence the spread of this novel coronavirus, making spatiotemporal predictions of its infectiousness possible. This review studies geographic and time-based distribution of known respiratory viruses in the Caribbean Basin in an attempt to foresee how the pandemic will develop in this region. This review is meant to aid in planning short- and long-term interventions to manage outbreaks at the international, national, and subnational levels in the region.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "qp77vl6h",
+            "rank": 5,
+            "score": 37.084636440530765,
+            "title": "Analysis on Novel Coronavirus (COVID-19) Using Machine Learning Methods",
+            "text": "In this paper, we are working on a pandemic of novel coronavirus (COVID-19). COVID-19 is an infectious disease, it creates severe damage in the lungs. COVID-19 causes illness in humans and has killed many people in the entire world. However, this virus is reported as a pandemic by the World Health Organization (WHO) and all countries are trying to control and lockdown all places. The main objective of this work is to solve the five different tasks such as I) Predicting the spread of coronavirus across regions. II) Analyzing the growth rates and the types of mitigation across countries. III) Predicting how the epidemic will end. IV) Analyzing the transmission rate of the virus. V) Correlating the coronavirus and weather conditions. The advantage of doing these tasks to minimize the virus spread by various mitigation, how well the mitigations are working, how many cases have been prevented by this mitigations, an idea about the number of patients that will recover from the infection with old medication, understand how much time will it take to for this pandemic to end, we will be able to understand and analyze how fast or slow the virus is spreading among regions and the infected patient to reduce the spread based clear understanding of the correlation between the spread and weather conditions. In this paper, we propose a novel Support Vector Regression method to analysis five different tasks related to novel coronavirus. In this work, instead of simple regression line we use the supported vectors also to get better classification accuracy. Our approach is evaluated and compared with other well-known regression models on standard available datasets. The promising results demonstrate its superiority in both efficiency and accuracy.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "526elsrf",
+          "rank": 3,
+          "score": 37.434092855696065,
+          "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+          "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations.",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      }
+    },
+    "selection": "Post-hoc illustrative best two gains/worst two losses plus known school query; not a representative sample"
+  },
+  {
+    "query_id": "43",
+    "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+    "feedback_documents": [
+      {
+        "document_id": "k6j789p9",
+        "rank": 1,
+        "score": 0.3492637030431998,
+        "title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+        "text": "",
+        "supplied_grade": 2,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "xn795tcm",
+        "rank": 2,
+        "score": 0.3492637030431998,
+        "title": "Increased Risk for Family Violence During the COVID-19 Pandemic.",
+        "text": "",
+        "supplied_grade": 2,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "tydil7d7",
+        "rank": 3,
+        "score": 0.3305087320549987,
+        "title": "Estimating the impact of violent events on transmission in Ebola virus disease outbreak, Democratic Republic of the Congo, 2018–2019",
+        "text": "INTRODUCTION: As of April 2019, the current Ebola virus disease (EVD) outbreak in the Democratic Republic of the Congo (DRC) is occurring in a longstanding conflict zone and has become the second largest EVD outbreak in history. It is suspected that after violent events occur, EVD transmission will increase; however, empirical studies to understand the impact of violence on transmission are lacking. Here, we use spatial and temporal trends of EVD case counts to compare transmission rates between health zones that have versus have not experienced recent violent events during the outbreak. METHODS: We collected daily EVD case counts from DRC Ministry of Health. A time-varying indicator of recent violence in each health zone was derived from events documented in the WHO situation reports. We used the Wallinga-Teunis technique to estimate the reproduction number R for each case by day per zone in the 2018–2019 outbreak. We fit an exponentially decaying curve to estimates of R overall and by health zone, for comparison to past outbreaks. RESULTS: As of 16 April 2019, the mean overall R for the entire outbreak was 1.11. We found evidence of an increase in the estimated transmission rates in health zones with recently reported violent events versus those without (p = 0.008). The average R was estimated as between 0.61 and 0.86 in regions not affected by recent violent events, and between 1.01 and 1.07 in zones affected by violent events within the last 21 days, leading to an increase in R between 0.17 and 0.53. Within zones with recent violent events, the mean estimated quenching rate was lower than for all past outbreaks except the 2013–2016 West African outbreak. CONCLUSION: The difference in the estimated transmission rates between zones affected by recent violent events suggests that violent events are contributing to increased transmission and the ongoing nature of this outbreak.",
+        "supplied_grade": 1,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "mbr6j3vt",
+        "rank": 4,
+        "score": 0.3145430696159111,
+        "title": "How Has COVID‐19 Impacted Your Work?",
+        "text": "",
+        "supplied_grade": 0,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "fh1rg0kc",
+        "rank": 5,
+        "score": 0.31371478832236466,
+        "title": "Violence against women during covid-19 pandemic restrictions",
+        "text": "",
+        "supplied_grade": 2,
+        "judgment_status": "judged"
+      }
+    ],
+    "added_terms": [
+      {
+        "term": "family",
+        "mean_feedback_weight": 0.16593671536304072,
+        "unnormalized_added_weight": 0.08296835768152036,
+        "normalized_query_weight": 0.06936541237795514
+      },
+      {
+        "term": "during",
+        "mean_feedback_weight": 0.13820028179100682,
+        "unnormalized_added_weight": 0.06910014089550341,
+        "normalized_query_weight": 0.05777093704795585
+      },
+      {
+        "term": "increased",
+        "mean_feedback_weight": 0.1281656550678722,
+        "unnormalized_added_weight": 0.0640828275339361,
+        "normalized_query_weight": 0.05357622932949684
+      },
+      {
+        "term": "your",
+        "mean_feedback_weight": 0.12305385939190083,
+        "unnormalized_added_weight": 0.061526929695950416,
+        "normalized_query_weight": 0.05143937966196041
+      },
+      {
+        "term": "risk",
+        "mean_feedback_weight": 0.11052772389005949,
+        "unnormalized_added_weight": 0.055263861945029746,
+        "normalized_query_weight": 0.046203163236400766
+      },
+      {
+        "term": "restrictions",
+        "mean_feedback_weight": 0.09595684445463237,
+        "unnormalized_added_weight": 0.047978422227316186,
+        "normalized_query_weight": 0.04011219621601231
+      },
+      {
+        "term": "women",
+        "mean_feedback_weight": 0.0802084571518849,
+        "unnormalized_added_weight": 0.04010422857594245,
+        "normalized_query_weight": 0.033529003478028646
+      },
+      {
+        "term": "work",
+        "mean_feedback_weight": 0.07062389016080216,
+        "unnormalized_added_weight": 0.03531194508040108,
+        "normalized_query_weight": 0.02952243121133021
+      },
+      {
+        "term": "for",
+        "mean_feedback_weight": 0.0597279871135685,
+        "unnormalized_added_weight": 0.02986399355678425,
+        "normalized_query_weight": 0.024967689926690313
+      },
+      {
+        "term": "events",
+        "mean_feedback_weight": 0.0583669966800895,
+        "unnormalized_added_weight": 0.02918349834004475,
+        "normalized_query_weight": 0.024398764222368766
+      },
+      {
+        "term": "against",
+        "mean_feedback_weight": 0.05743662282314691,
+        "unnormalized_added_weight": 0.028718311411573456,
+        "normalized_query_weight": 0.02400984627789036
+      },
+      {
+        "term": "evd",
+        "mean_feedback_weight": 0.05107001201365507,
+        "unnormalized_added_weight": 0.025535006006827534,
+        "normalized_query_weight": 0.021348454654679338
+      },
+      {
+        "term": "zones",
+        "mean_feedback_weight": 0.04625668739210757,
+        "unnormalized_added_weight": 0.023128343696053787,
+        "normalized_query_weight": 0.01933637284052423
+      },
+      {
+        "term": "outbreak",
+        "mean_feedback_weight": 0.03733080323144645,
+        "unnormalized_added_weight": 0.018665401615723224,
+        "normalized_query_weight": 0.015605145340404504
+      },
+      {
+        "term": "zone",
+        "mean_feedback_weight": 0.03519054059056834,
+        "unnormalized_added_weight": 0.01759527029528417,
+        "normalized_query_weight": 0.01471046570089955
+      },
+      {
+        "term": "transmission",
+        "mean_feedback_weight": 0.034332578561700404,
+        "unnormalized_added_weight": 0.017166289280850202,
+        "normalized_query_weight": 0.01435181758732898
+      },
+      {
+        "term": "r",
+        "mean_feedback_weight": 0.033101885879031505,
+        "unnormalized_added_weight": 0.016550942939515752,
+        "normalized_query_weight": 0.013837359378022553
+      },
+      {
+        "term": "drc",
+        "mean_feedback_weight": 0.02544831382679041,
+        "unnormalized_added_weight": 0.012724156913395205,
+        "normalized_query_weight": 0.01063798797666274
+      },
+      {
+        "term": "recent",
+        "mean_feedback_weight": 0.0249124709257387,
+        "unnormalized_added_weight": 0.01245623546286935,
+        "normalized_query_weight": 0.010413993162013477
+      },
+      {
+        "term": "estimated",
+        "mean_feedback_weight": 0.024795182850350154,
+        "unnormalized_added_weight": 0.012397591425175077,
+        "normalized_query_weight": 0.010364964014374008
+      }
+    ],
+    "models": {
+      "original": {
+        "metrics": {
+          "nDCG@10": 0.8501886940559292,
+          "Recall@100": 0.2885375494071146,
+          "RR@10": 1.0
+        },
+        "top5": [
+          {
+            "document_id": "k6j789p9",
+            "rank": 1,
+            "score": 0.3492637030431998,
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+            "text": "",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "xn795tcm",
+            "rank": 2,
+            "score": 0.3492637030431998,
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic.",
+            "text": "",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "tydil7d7",
+            "rank": 3,
+            "score": 0.3305087320549987,
+            "title": "Estimating the impact of violent events on transmission in Ebola virus disease outbreak, Democratic Republic of the Congo, 2018–2019",
+            "text": "INTRODUCTION: As of April 2019, the current Ebola virus disease (EVD) outbreak in the Democratic Republic of the Congo (DRC) is occurring in a longstanding conflict zone and has become the second largest EVD outbreak in history. It is suspected that after violent events occur, EVD transmission will increase; however, empirical studies to understand the impact of violence on transmission are lacking. Here, we use spatial and temporal trends of EVD case counts to compare transmission rates between health zones that have versus have not experienced recent violent events during the outbreak. METHODS: We collected daily EVD case counts from DRC Ministry of Health. A time-varying indicator of recent violence in each health zone was derived from events documented in the WHO situation reports. We used the Wallinga-Teunis technique to estimate the reproduction number R for each case by day per zone in the 2018–2019 outbreak. We fit an exponentially decaying curve to estimates of R overall and by health zone, for comparison to past outbreaks. RESULTS: As of 16 April 2019, the mean overall R for the entire outbreak was 1.11. We found evidence of an increase in the estimated transmission rates in health zones with recently reported violent events versus those without (p = 0.008). The average R was estimated as between 0.61 and 0.86 in regions not affected by recent violent events, and between 1.01 and 1.07 in zones affected by violent events within the last 21 days, leading to an increase in R between 0.17 and 0.53. Within zones with recent violent events, the mean estimated quenching rate was lower than for all past outbreaks except the 2013–2016 West African outbreak. CONCLUSION: The difference in the estimated transmission rates between zones affected by recent violent events suggests that violent events are contributing to increased transmission and the ongoing nature of this outbreak.",
+            "supplied_grade": 1,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "mbr6j3vt",
+            "rank": 4,
+            "score": 0.3145430696159111,
+            "title": "How Has COVID‐19 Impacted Your Work?",
+            "text": "",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "fh1rg0kc",
+            "rank": 5,
+            "score": 0.31371478832236466,
+            "title": "Violence against women during covid-19 pandemic restrictions",
+            "text": "",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "k6j789p9",
+          "rank": 1,
+          "score": 0.3492637030431998,
+          "title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+          "text": "",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      },
+      "rocchio": {
+        "metrics": {
+          "nDCG@10": 1.0,
+          "Recall@100": 0.2845849802371542,
+          "RR@10": 1.0
+        },
+        "top5": [
+          {
+            "document_id": "k6j789p9",
+            "rank": 1,
+            "score": 0.5208373221060948,
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+            "text": "",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "xn795tcm",
+            "rank": 2,
+            "score": 0.5208373221060948,
+            "title": "Increased Risk for Family Violence During the COVID-19 Pandemic.",
+            "text": "",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "fh1rg0kc",
+            "rank": 3,
+            "score": 0.4521423712010082,
+            "title": "Violence against women during covid-19 pandemic restrictions",
+            "text": "",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "c2c6y0qr",
+            "rank": 4,
+            "score": 0.3978096738244846,
+            "title": "COVID-19 and Domestic Violence against Women",
+            "text": "",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "qhy84y1s",
+            "rank": 5,
+            "score": 0.3978096738244846,
+            "title": "COVID-19 and domestic violence against women",
+            "text": "",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "k6j789p9",
+          "rank": 1,
+          "score": 0.5208373221060948,
+          "title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+          "text": "",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      },
+      "bm25": {
+        "metrics": {
+          "nDCG@10": 0.541257750889066,
+          "Recall@100": 0.18972332015810275,
+          "RR@10": 0.5
+        },
+        "top5": [
+          {
+            "document_id": "gd0v5vfg",
+            "rank": 1,
+            "score": 44.969385538983914,
+            "title": "Impacts of California Proposition 47 on Crime in Santa Monica, CA",
+            "text": "We examine crime patterns in Santa Monica, California before and after passage of Proposition 47, a 2014 initiative that reclassified some non-violent felonies to misdemeanors. We also study how the 2016 opening of four new light rail stations, and how more community-based policing starting in late 2018, impacted crime. A series of statistical analyses are performed on reclassified (larceny, fraud, possession of narcotics, forgery, receiving/possessing stolen property) and non-reclassified crimes by probing publicly available databases from 2006 to 2019. We compare data before and after passage of Proposition 47, city-wide and within eight neighborhoods. Similar analyses are conducted within a 450 meter radius of the new transit stations. Reports of monthly reclassified crimes increased city-wide by approximately 15% after enactment of Proposition 47, with a significant drop observed in late 2018. Downtown exhibited the largest overall surge. The reported incidence of larceny intensified throughout the city. Two new train stations, including Downtown, reported significant crime increases in their vicinity after service began. While the number of reported reclassified crimes increased after passage of Proposition 47, those not affected by the new law decreased or stayed constant, suggesting that Proposition 47 strongly impacted crime in Santa Monica. Reported crimes decreased in late 2018 concurrent with the adoption of new policing measures that enhanced outreach and patrolling. These findings may be relevant to law enforcement and policy-makers. Follow-up studies needed to confirm long-term trends may be affected by the COVID-19 pandemic that drastically changed societal conditions.",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "daxggfj5",
+            "rank": 2,
+            "score": 39.13190198578951,
+            "title": "Has COVID-19 Changed Crime? Crime Rates in the United States during the Pandemic",
+            "text": "In response to the COVID-19 pandemic, state-level governments across the United States issued mandatory stay-at-home orders around the end of March 2020. Though intended to stop the spread of the COVID-19 virus, the lockdowns have had sweeping impacts on life in ways which were not originally planned. This study’s purpose is to investigate the extent to which governmental responses to COVID-19 have impacted crime rates in the U.S. Compared to the pre-pandemic year of 2019, crime – as measured by calls for service to law enforcement – has decreased markedly. However, there are multiple indications that the crime drop is being driven by decreases in minor offenses which are typically committed in peer groups. At the same time, serious crimes which are generally not committed with co-offenders (namely homicide and intimate partner violence) have either remained constant or increased. As such, the crime drop appears to be hiding a very disturbing trend where homicides remain unchanged and intimate partner batteries are increasing. Since many offenders would presumably be committing less serious crimes in a non-pandemic world, we raise attention to the possibility that mandatory lockdown orders may have taken minor offenders and placed them into situations where there is rampant opportunity for intimate partner violence, serious batteries, and homicides. While crime in the U.S. appears to be down overall, this good news should not blind us to a troubling co-occurring reality – a reality that paints a dim picture of unintended consequences to public health and criminal justice finances as a result of COVID-19 lockdowns.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "nidfrd6o",
+            "rank": 3,
+            "score": 36.73251152814154,
+            "title": "Can Homeopathy, a Particularly Mild Therapeutic Approach, Survive and Grow in a World of Violence?",
+            "text": "This short treatise addresses a philosophical question concerning the place of homeopathy in our modern world. The question raised is whether a therapeutic system as peaceful, mild, and non-violent as homeopathy can survive and grow within a society that often displays the opposite characteristics.Much of contemporary society is more interested in fast and impressive cures, even if these may also bring side effects; whereas homeopathy can offer solutions with a personalized approach that requires long hours of case study by the homeopath to find the correct personal remedy that aims to bring about positive results, which the therapy can produce in deep chronic diseases.The conclusion drawn is that homeopathy does not readily fit within a modern and violent society that prefers quick and invasive solutions to its clinical problems.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "tydil7d7",
+            "rank": 4,
+            "score": 35.455557469423695,
+            "title": "Estimating the impact of violent events on transmission in Ebola virus disease outbreak, Democratic Republic of the Congo, 2018–2019",
+            "text": "INTRODUCTION: As of April 2019, the current Ebola virus disease (EVD) outbreak in the Democratic Republic of the Congo (DRC) is occurring in a longstanding conflict zone and has become the second largest EVD outbreak in history. It is suspected that after violent events occur, EVD transmission will increase; however, empirical studies to understand the impact of violence on transmission are lacking. Here, we use spatial and temporal trends of EVD case counts to compare transmission rates between health zones that have versus have not experienced recent violent events during the outbreak. METHODS: We collected daily EVD case counts from DRC Ministry of Health. A time-varying indicator of recent violence in each health zone was derived from events documented in the WHO situation reports. We used the Wallinga-Teunis technique to estimate the reproduction number R for each case by day per zone in the 2018–2019 outbreak. We fit an exponentially decaying curve to estimates of R overall and by health zone, for comparison to past outbreaks. RESULTS: As of 16 April 2019, the mean overall R for the entire outbreak was 1.11. We found evidence of an increase in the estimated transmission rates in health zones with recently reported violent events versus those without (p = 0.008). The average R was estimated as between 0.61 and 0.86 in regions not affected by recent violent events, and between 1.01 and 1.07 in zones affected by violent events within the last 21 days, leading to an increase in R between 0.17 and 0.53. Within zones with recent violent events, the mean estimated quenching rate was lower than for all past outbreaks except the 2013–2016 West African outbreak. CONCLUSION: The difference in the estimated transmission rates between zones affected by recent violent events suggests that violent events are contributing to increased transmission and the ongoing nature of this outbreak.",
+            "supplied_grade": 1,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "po2c65nb",
+            "rank": 5,
+            "score": 34.98675718314365,
+            "title": "Impact of social distancing during COVID-19 pandemic on crime in Los Angeles and Indianapolis",
+            "text": "Governments have implemented social distancing measures to address the ongoing COVID-19 pandemic. The measures include instructions that individuals maintain social distance when in public, school closures, limitations on gatherings and business operations, and instructions to remain at home. Social distancing may have an impact on the volume and distribution of crime. Crimes such as residential burglary may decrease as a byproduct of increased guardianship over personal space and property. Crimes such as domestic violence may increase because of extended periods of contact between potential offenders and victims. Understanding the impact of social distancing on crime is critical for ensuring the safety of police and government capacity to deal with the evolving crisis. Understanding how social distancing policies impact crime may also provide insights into whether people are complying with public health measures. Examination of the most recently available data from both Los Angeles, CA, and Indianapolis, IN, shows that social distancing has had a statistically significant impact on a few specific crime types. However, the overall effect is notably less than might be expected given the scale of the disruption to social and economic life.",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "daxggfj5",
+          "rank": 2,
+          "score": 39.13190198578951,
+          "title": "Has COVID-19 Changed Crime? Crime Rates in the United States during the Pandemic",
+          "text": "In response to the COVID-19 pandemic, state-level governments across the United States issued mandatory stay-at-home orders around the end of March 2020. Though intended to stop the spread of the COVID-19 virus, the lockdowns have had sweeping impacts on life in ways which were not originally planned. This study’s purpose is to investigate the extent to which governmental responses to COVID-19 have impacted crime rates in the U.S. Compared to the pre-pandemic year of 2019, crime – as measured by calls for service to law enforcement – has decreased markedly. However, there are multiple indications that the crime drop is being driven by decreases in minor offenses which are typically committed in peer groups. At the same time, serious crimes which are generally not committed with co-offenders (namely homicide and intimate partner violence) have either remained constant or increased. As such, the crime drop appears to be hiding a very disturbing trend where homicides remain unchanged and intimate partner batteries are increasing. Since many offenders would presumably be committing less serious crimes in a non-pandemic world, we raise attention to the possibility that mandatory lockdown orders may have taken minor offenders and placed them into situations where there is rampant opportunity for intimate partner violence, serious batteries, and homicides. While crime in the U.S. appears to be down overall, this good news should not blind us to a troubling co-occurring reality – a reality that paints a dim picture of unintended consequences to public health and criminal justice finances as a result of COVID-19 lockdowns.",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      }
+    },
+    "selection": "Post-hoc illustrative best two gains/worst two losses plus known school query; not a representative sample"
+  },
+  {
+    "query_id": "8",
+    "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+    "feedback_documents": [
+      {
+        "document_id": "efog9bri",
+        "rank": 1,
+        "score": 0.33060748973949194,
+        "title": "The COVID-19 pandemic and the true incidence of tuberculosis in Japan",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "jiac7iaj",
+        "rank": 2,
+        "score": 0.32062247871281113,
+        "title": "What is the true incidence of COVID-19 in patients with rheumatic diseases?",
+        "text": "",
+        "supplied_grade": 0,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "4yuhtvim",
+        "rank": 3,
+        "score": 0.30429541211799727,
+        "title": "COVID-19 testing.",
+        "text": "",
+        "supplied_grade": 0,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "6mewd1gl",
+        "rank": 4,
+        "score": 0.30429541211799727,
+        "title": "COVID-19 testing",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "91e70966",
+        "rank": 5,
+        "score": 0.2929388583521814,
+        "title": "Covid-19: Testing testing",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      }
+    ],
+    "added_terms": [
+      {
+        "term": "rheumatic",
+        "mean_feedback_weight": 0.11337493224811401,
+        "unnormalized_added_weight": 0.05668746612405701,
+        "normalized_query_weight": 0.04721782660860496
+      },
+      {
+        "term": "tuberculosis",
+        "mean_feedback_weight": 0.09853165796794656,
+        "unnormalized_added_weight": 0.04926582898397328,
+        "normalized_query_weight": 0.04103597373012996
+      },
+      {
+        "term": "japan",
+        "mean_feedback_weight": 0.09588825560826456,
+        "unnormalized_added_weight": 0.04794412780413228,
+        "normalized_query_weight": 0.039935062692731574
+      },
+      {
+        "term": "what",
+        "mean_feedback_weight": 0.07165882864192351,
+        "unnormalized_added_weight": 0.035829414320961754,
+        "normalized_query_weight": 0.029844111733494463
+      },
+      {
+        "term": "the",
+        "mean_feedback_weight": 0.056276420298978724,
+        "unnormalized_added_weight": 0.028138210149489362,
+        "normalized_query_weight": 0.023437722988137503
+      },
+      {
+        "term": "diseases",
+        "mean_feedback_weight": 0.05424239132437714,
+        "unnormalized_added_weight": 0.02712119566218857,
+        "normalized_query_weight": 0.022590600740430813
+      },
+      {
+        "term": "pandemic",
+        "mean_feedback_weight": 0.04471121688036985,
+        "unnormalized_added_weight": 0.022355608440184926,
+        "normalized_query_weight": 0.01862110472089966
+      },
+      {
+        "term": "in",
+        "mean_feedback_weight": 0.03839310573142488,
+        "unnormalized_added_weight": 0.01919655286571244,
+        "normalized_query_weight": 0.01598976928537405
+      },
+      {
+        "term": "patients",
+        "mean_feedback_weight": 0.03587777583616616,
+        "unnormalized_added_weight": 0.01793888791808308,
+        "normalized_query_weight": 0.014942197229517385
+      },
+      {
+        "term": "is",
+        "mean_feedback_weight": 0.025587708968413767,
+        "unnormalized_added_weight": 0.012793854484206883,
+        "normalized_query_weight": 0.010656641476423952
+      },
+      {
+        "term": "with",
+        "mean_feedback_weight": 0.023092901783002273,
+        "unnormalized_added_weight": 0.011546450891501137,
+        "normalized_query_weight": 0.009617616616458744
+      },
+      {
+        "term": "and",
+        "mean_feedback_weight": 0.019424135083149732,
+        "unnormalized_added_weight": 0.009712067541574866,
+        "normalized_query_weight": 0.008089666950107849
+      }
+    ],
+    "models": {
+      "original": {
+        "metrics": {
+          "nDCG@10": 0.3118692901788157,
+          "Recall@100": 0.05063291139240506,
+          "RR@10": 0.16666666666666666
+        },
+        "top5": [
+          {
+            "document_id": "efog9bri",
+            "rank": 1,
+            "score": 0.33060748973949194,
+            "title": "The COVID-19 pandemic and the true incidence of tuberculosis in Japan",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "jiac7iaj",
+            "rank": 2,
+            "score": 0.32062247871281113,
+            "title": "What is the true incidence of COVID-19 in patients with rheumatic diseases?",
+            "text": "",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "4yuhtvim",
+            "rank": 3,
+            "score": 0.30429541211799727,
+            "title": "COVID-19 testing.",
+            "text": "",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "6mewd1gl",
+            "rank": 4,
+            "score": 0.30429541211799727,
+            "title": "COVID-19 testing",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "91e70966",
+            "rank": 5,
+            "score": 0.2929388583521814,
+            "title": "Covid-19: Testing testing",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "bzz9foxx",
+          "rank": 6,
+          "score": 0.29250019495785634,
+          "title": "Testing for COVID-19",
+          "text": "",
+          "supplied_grade": 1,
+          "judgment_status": "judged"
+        }
+      },
+      "rocchio": {
+        "metrics": {
+          "nDCG@10": 0.05502294157452004,
+          "Recall@100": 0.0490506329113924,
+          "RR@10": 0.3333333333333333
+        },
+        "top5": [
+          {
+            "document_id": "4yuhtvim",
+            "rank": 1,
+            "score": 0.52212486103479,
+            "title": "COVID-19 testing.",
+            "text": "",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "6mewd1gl",
+            "rank": 2,
+            "score": 0.52212486103479,
+            "title": "COVID-19 testing",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "bzz9foxx",
+            "rank": 3,
+            "score": 0.5018860540223936,
+            "title": "Testing for COVID-19",
+            "text": "",
+            "supplied_grade": 1,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "91e70966",
+            "rank": 4,
+            "score": 0.500278868209558,
+            "title": "Covid-19: Testing testing",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "efog9bri",
+            "rank": 5,
+            "score": 0.4236517337402253,
+            "title": "The COVID-19 pandemic and the true incidence of tuberculosis in Japan",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "bzz9foxx",
+          "rank": 3,
+          "score": 0.5018860540223936,
+          "title": "Testing for COVID-19",
+          "text": "",
+          "supplied_grade": 1,
+          "judgment_status": "judged"
+        }
+      },
+      "bm25": {
+        "metrics": {
+          "nDCG@10": 0.5587148206871071,
+          "Recall@100": 0.06962025316455696,
+          "RR@10": 0.5
+        },
+        "top5": [
+          {
+            "document_id": "upwsdgso",
+            "rank": 1,
+            "score": 44.001577266242286,
+            "title": "Identifying a Kidney Transplant Recipient COVID Phenotype to Aid Test Utilization in the Setting of Limited Testing Availability - Does One Exist?",
+            "text": "Abstract: The high morbidity and mortality of COVID-19 in immunocompetent patients raises significant concern for immunosuppressed kidney transplant recipients (KTRs). This level of concern, both on the part of the KTRs and transplant professionals, is heightened by a lack of prior knowledge on how SARS-CoV-2 may manifest differently in immunosuppressed patients. Characterizing how KTRs may present differently than the general population would allow for more targeted and timely evaluation and treatment of KTRs with COVID-19 infection. Methods Without prior knowledge of how this virus would affect our transplant center’s delivery of care to KTRs who are SARS-CoV-2 positive or Patients Under Investigation (PUIs), and in the setting of limited testing availability, we initiated a Quality Assurance and Improvement Project (QAPI) to track KTRs followed at our transplant center through the SARS-CoV-2 testing process. Results Of the 53 symptomatic patients, 20 (38%) tested positive for SARS-CoV-2 either on presentation to the emergency department, or referral to a designated outpatient testing center. In addition, 16 (80%) of the 20 patients who tested positive required inpatient treatment. Intriguingly, patients with a history of polyoma BK viremia (BKV) had a higher incidence of testing positive for SARS-CoV-2 compared to patients without history of BKV (80% and 28%, respectively; p= 0.002). The Positive Predictive Value and Likelihood ratio was 80% and 6.6 for this association, respectively. Among our KTRs tested, those receiving belatacept had a lower likelihood of testing positive for SARS-CoV-2. This finding approached, but did not achieve, statistical significance (p=0.06).",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "dz1lfwzp",
+            "rank": 2,
+            "score": 43.39953567316298,
+            "title": "Changes in testing rates could mask the novel coronavirus disease (COVID-19) growth rate",
+            "text": "Abstract Since the novel coronavirus disease (COVID-19) emerged in December 2019 in China, it has rapidly propagated to around the world, leading to one of the most significant pandemic events of recent history. Deriving reliable estimates of the COVID-19 epidemic growth rate is quite important to guide the timing and intensity of intervention strategies. Indeed, many studies have quantified the epidemic growth rate using time-series of reported cases during the early phase of the outbreak to estimate the basic reproduction number, R 0. Using daily time series of COVID-19 incidence, we illustrate how epidemic curves of reported cases may not always reflect the true epidemic growth rate due to changes in testing rates, which could be influenced by limited diagnostic testing capacity during the early epidemic phase.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "79gozr1p",
+            "rank": 3,
+            "score": 43.336060530192725,
+            "title": "Changes in testing rates could mask the novel coronavirus disease (COVID-19) growth rate",
+            "text": "Since the novel coronavirus disease (COVID-19) emerged in December 2019 in China, it has rapidly spread around the world, leading to one of the most significant pandemic events of recent history. Deriving reliable estimates of the COVID-19 epidemic growth rate is quite important to guide the timing and intensity of intervention strategies. Indeed, many studies have quantified the epidemic growth rate using time-series of reported cases during the early phase of the outbreak to estimate the basic reproduction number, R0. Using daily time series of COVID-19 incidence, we illustrate how epidemic curves of reported cases may not always reflect the true epidemic growth rate due to changes in testing rates, which could be influenced by limited diagnostic testing capacity during the early epidemic phase.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "ll2pnl81",
+            "rank": 4,
+            "score": 41.3348524655802,
+            "title": "Accounting for underreporting in mathematical modelling of transmission and control of COVID-19 in Iran",
+            "text": "BACKGROUND: Iran has been the hardest hit country by the outbreak of SARS-CoV-2 in the Middle East with 74,877 confirmed cases and 4,683 deaths as of 15 April 2020. With a relatively high case fatality ratio and limited testing capacity, the number of confirmed cases reported is suspected to suffer from significant under-reporting. Therefore, understanding the transmission dynamics of COVID-19 and assessing the effectiveness of the interventions that have taken place in Iran while accounting for the uncertain level of underreporting is of critical importance. We use a mathematical epidemic model utilizing official confirmed data and estimates of underreporting to understand how transmission in Iran has been changing between February and April 2020. METHODS: We developed a compartmental transmission model to estimate the effective reproduction number and its fluctuations since the beginning of the outbreak in Iran. We associate the variations in the effective reproduction number with a timeline of interventions and national events. The estimation method also accounts for the underreporting due to low case ascertainment by estimating the percentage of symptomatic cases using delay adjusted case fatality ratio based on the distribution of the delay from hospitalization to death. FINDINGS: Our estimates of the effective reproduction number ranged from 0.66 to 1.73 between February and April 2020, with a median of 1.16. We estimate a reduction in the effective reproduction number during this period, from 1.73 (95% CI 1.60-1.87) on 1 March 2020 to 0.69 (95% CI 0.68-0.70) on 15 April 2020, due to various non-pharmaceutical interventions including school closures, a ban on public gatherings including sports and religious events, and full or partial closure of non-essential businesses. Based on these estimates and given that a near complete containment is no longer feasible, it is likely that the outbreak may continue until the end of the 2020 if the current level of physical distancing and interventions continue and no effective vaccination or therapeutic are developed and made widely available. INTERPRETATION: The series of non-pharmaceutical interventions and the public compliance that took place in Iran are found to be effective in slowing down the speed of the spread of COVID-19 within the studied time period. However, we argue that if the impact of underreporting is overlooked, the estimated transmission and control dynamics could mislead the public health decisions, policy makers, and general public especially in the earlier stages of the outbreak. FUNDING: Nil.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "kusqyumn",
+            "rank": 5,
+            "score": 41.08354900434759,
+            "title": "Underreporting of death by COVID-19 in Brazil's second most populous state",
+            "text": "The COVID-19 pandemic brings to light the reality of the Brazilian health system. The underreporting of COVID-19 deaths in the state of Minas Gerais (MG), where is concentrated the second largest population of the country, reveals government unpreparedness, as there is a low capacity of testing in the population, which prevents the real understanding of the general panorama of Sars-Cov-2 dissemination. The goals of this research are to analyze the causes of deaths in the different Brazilian government databases (ARPEN and SINAN) and to assess whether there are sub-records shown by the unexpected increase in the frequency of deaths from causes clinically similar to COVID-19. A descriptive and quantitative analysis of the number of COVID-19 deaths and similar causes was made in different databases. Ours results demonstrate that the different official sources had a discrepancy of 209.23% between these data referring to the same period. There was also a 648.61% increase in SARS deaths in 2020, when compared to the average of previous years. Finally, it was shown that there was an increase in the rate of pneumonia and respiratory insufficiency (RI) by 5.36% and 5.72%, respectively. In conclusion, there is an underreporting of COVID-19 deaths in MG due to the unexplained excess of SARS deaths, Respiratory insufficiency and pneumonia compared to previous years.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "dz1lfwzp",
+          "rank": 2,
+          "score": 43.39953567316298,
+          "title": "Changes in testing rates could mask the novel coronavirus disease (COVID-19) growth rate",
+          "text": "Abstract Since the novel coronavirus disease (COVID-19) emerged in December 2019 in China, it has rapidly propagated to around the world, leading to one of the most significant pandemic events of recent history. Deriving reliable estimates of the COVID-19 epidemic growth rate is quite important to guide the timing and intensity of intervention strategies. Indeed, many studies have quantified the epidemic growth rate using time-series of reported cases during the early phase of the outbreak to estimate the basic reproduction number, R 0. Using daily time series of COVID-19 incidence, we illustrate how epidemic curves of reported cases may not always reflect the true epidemic growth rate due to changes in testing rates, which could be influenced by limited diagnostic testing capacity during the early epidemic phase.",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      }
+    },
+    "selection": "Post-hoc illustrative best two gains/worst two losses plus known school query; not a representative sample"
+  },
+  {
+    "query_id": "33",
+    "query": "What vaccine candidates are being tested for Covid-19?",
+    "feedback_documents": [
+      {
+        "document_id": "gdfxiosc",
+        "rank": 1,
+        "score": 0.47819635386736775,
+        "title": "What is COVID‐19?",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "rzpbpxw2",
+        "rank": 2,
+        "score": 0.47819635386736775,
+        "title": "What is COVID-19?",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "ycgz54i3",
+        "rank": 3,
+        "score": 0.4709089635809456,
+        "title": "Covid-19: what treatments are being investigated?",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "fo4dtg3y",
+        "rank": 4,
+        "score": 0.38519258702590403,
+        "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "hywvmdjb",
+        "rank": 5,
+        "score": 0.38519258702590403,
+        "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      }
+    ],
+    "added_terms": [
+      {
+        "term": "is",
+        "mean_feedback_weight": 0.17001316421953516,
+        "unnormalized_added_weight": 0.08500658210976758,
+        "normalized_query_weight": 0.06655855138982376
+      },
+      {
+        "term": "role",
+        "mean_feedback_weight": 0.1125266322267581,
+        "unnormalized_added_weight": 0.05626331611337905,
+        "normalized_query_weight": 0.04405311593470062
+      },
+      {
+        "term": "important",
+        "mean_feedback_weight": 0.110636826597619,
+        "unnormalized_added_weight": 0.0553184132988095,
+        "normalized_query_weight": 0.043313274842622526
+      },
+      {
+        "term": "treatments",
+        "mean_feedback_weight": 0.10144268506173215,
+        "unnormalized_added_weight": 0.050721342530866076,
+        "normalized_query_weight": 0.039713855087623796
+      },
+      {
+        "term": "s",
+        "mean_feedback_weight": 0.10043121106401592,
+        "unnormalized_added_weight": 0.05021560553200796,
+        "normalized_query_weight": 0.039317872550827214
+      },
+      {
+        "term": "our",
+        "mean_feedback_weight": 0.09362679500403998,
+        "unnormalized_added_weight": 0.04681339750201999,
+        "normalized_query_weight": 0.036654007796090696
+      },
+      {
+        "term": "pandemic",
+        "mean_feedback_weight": 0.09203059906337524,
+        "unnormalized_added_weight": 0.04601529953168762,
+        "normalized_query_weight": 0.036029112129730555
+      },
+      {
+        "term": "investigated",
+        "mean_feedback_weight": 0.09055843655199454,
+        "unnormalized_added_weight": 0.04527921827599727,
+        "normalized_query_weight": 0.03545277438189958
+      },
+      {
+        "term": "in",
+        "mean_feedback_weight": 0.04011874271830959,
+        "unnormalized_added_weight": 0.020059371359154796,
+        "normalized_query_weight": 0.015706109648448655
+      },
+      {
+        "term": "the",
+        "mean_feedback_weight": 0.03900455385695421,
+        "unnormalized_added_weight": 0.019502276928477107,
+        "normalized_query_weight": 0.01526991521064188
+      }
+    ],
+    "models": {
+      "original": {
+        "metrics": {
+          "nDCG@10": 0.2726701556894781,
+          "Recall@100": 0.046263345195729534,
+          "RR@10": 0.14285714285714285
+        },
+        "top5": [
+          {
+            "document_id": "gdfxiosc",
+            "rank": 1,
+            "score": 0.47819635386736775,
+            "title": "What is COVID‐19?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "rzpbpxw2",
+            "rank": 2,
+            "score": 0.47819635386736775,
+            "title": "What is COVID-19?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "ycgz54i3",
+            "rank": 3,
+            "score": 0.4709089635809456,
+            "title": "Covid-19: what treatments are being investigated?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "fo4dtg3y",
+            "rank": 4,
+            "score": 0.38519258702590403,
+            "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "hywvmdjb",
+            "rank": 5,
+            "score": 0.38519258702590403,
+            "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "aoxsl823",
+          "rank": 7,
+          "score": 0.36077080734484673,
+          "title": "Developing a vaccine for covid-19.",
+          "text": "",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      },
+      "rocchio": {
+        "metrics": {
+          "nDCG@10": 0.0,
+          "Recall@100": 0.010676156583629894,
+          "RR@10": 0.0
+        },
+        "top5": [
+          {
+            "document_id": "gdfxiosc",
+            "rank": 1,
+            "score": 0.6955040927786952,
+            "title": "What is COVID‐19?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "rzpbpxw2",
+            "rank": 2,
+            "score": 0.6955040927786952,
+            "title": "What is COVID-19?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "fo4dtg3y",
+            "rank": 3,
+            "score": 0.6143688237164997,
+            "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "hywvmdjb",
+            "rank": 4,
+            "score": 0.6143688237164997,
+            "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "ycgz54i3",
+            "rank": 5,
+            "score": 0.6013948514696436,
+            "title": "Covid-19: what treatments are being investigated?",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "j6lbxlm3",
+          "rank": 31,
+          "score": 0.39050521801392424,
+          "title": "Covid-19: What do we know so far about a vaccine?",
+          "text": "",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      },
+      "bm25": {
+        "metrics": {
+          "nDCG@10": 0.540288663654379,
+          "Recall@100": 0.09608540925266904,
+          "RR@10": 1.0
+        },
+        "top5": [
+          {
+            "document_id": "khfiy0m2",
+            "rank": 1,
+            "score": 26.643421533513568,
+            "title": "SARS-CoV-2 vaccines: 'Warp Speed' needs mind melds not warped minds",
+            "text": "In this review, we address issues that relate to the rapid \"Warp Speed\" development of vaccines to counter the COVID-19 pandemic. We review the antibody response that is triggered by SARS-CoV-2 infection of humans, and how it may inform vaccine research. The isolation and properties of neutralizing monoclonal antibodies from COVID-19 patients provide additional information on what vaccines should try to elicit. The nature and longevity of the antibody response to coronaviruses are relevant to the potency and duration of vaccine-induced immunity. We summarize the immunogenicity of leading vaccine candidates tested to date in animals and humans, and discuss the outcome and interpretation of virus-challenge experiments in animals. By far the most immunogenic vaccine candidates for antibody responses are recombinant proteins, which are not included in the initial wave of \"Warp Speed\" immunogens. A substantial concern for SARS-CoV-2 vaccines is adverse events, which we review by considering what was seen in studies of SARS-CoV-1 and MERS-CoV vaccines. We conclude by outlining the possible outcomes of the \"Warp Speed\" vaccine program, which range from the hoped-for rapid success to a catastrophic adverse influence on vaccine uptake generally.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "y883anmp",
+            "rank": 2,
+            "score": 26.643421533513568,
+            "title": "SARS-CoV-2 vaccines: 'Warp Speed' needs mind melds not warped minds.",
+            "text": "In this review, we address issues that relate to the rapid \"Warp Speed\" development of vaccines to counter the COVID-19 pandemic. We review the antibody response that is triggered by SARS-CoV-2 infection of humans, and how it may inform vaccine research. The isolation and properties of neutralizing monoclonal antibodies from COVID-19 patients provide additional information on what vaccines should try to elicit. The nature and longevity of the antibody response to coronaviruses are relevant to the potency and duration of vaccine-induced immunity. We summarize the immunogenicity of leading vaccine candidates tested to date in animals and humans, and discuss the outcome and interpretation of virus-challenge experiments in animals. By far the most immunogenic vaccine candidates for antibody responses are recombinant proteins, which are not included in the initial wave of \"Warp Speed\" immunogens. A substantial concern for SARS-CoV-2 vaccines is adverse events, which we review by considering what was seen in studies of SARS-CoV-1 and MERS-CoV vaccines. We conclude by outlining the possible outcomes of the \"Warp Speed\" vaccine program, which range from the hoped-for rapid success to a catastrophic adverse influence on vaccine uptake generally.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "050fdtm8",
+            "rank": 3,
+            "score": 23.02060666945278,
+            "title": "Current Therapies Under Investigation for COVID-19",
+            "text": "In response to the outbreak of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), researchers are expeditiously searching for antiviral treatments able to alleviate the symptoms of infection, which can be life-threatening. Here, we provide a general overview of what is currently known about the structure and characteristic features of SARS-CoV-2, some of which could potentially be exploited for the purposes of antiviral therapy and vaccine development. This mini-review also covers selected and noteworthy antiviral agents/supportive therapy out of hundreds of drugs that are being repurposed or tested as potential treatments for COVID-19, the disease caused by SARS-CoV.",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "u3xxshqw",
+            "rank": 4,
+            "score": 23.02060666945278,
+            "title": "Current Therapies Under Investigation for COVID-19.",
+            "text": "In response to the outbreak of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), researchers are expeditiously searching for antiviral treatments able to alleviate the symptoms of infection, which can be life-threatening. Here, we provide a general overview of what is currently known about the structure and characteristic features of SARS-CoV-2, some of which could potentially be exploited for the purposes of antiviral therapy and vaccine development. This mini-review also covers selected and noteworthy antiviral agents/supportive therapy out of hundreds of drugs that are being repurposed or tested as potential treatments for COVID-19, the disease caused by SARS-CoV.",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "z17knvts",
+            "rank": 5,
+            "score": 22.467029856880238,
+            "title": "Drug Repurposing to find Inhibitors of SARS-CoV-2 Main Protease",
+            "text": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) is the strain of coronavirus that causes coronavirus disease 2019 (COVID-19), the respiratory illness responsible for the COVID-19 pandemic. Currently there is no known vaccine or specific antiviral treatment for COVID-19 and so, there is an urgent need for expedite discovery of new therapeutics to combat the disease until a vaccine will be available worldwide. Drug repurposing is a strategy for identifying new uses for approved drugs that has the advantage (over conventional approaches that attempt to develop a drug from scratch) that time frame of the overall process can be significantly reduced because of the few number of clinical trial required. In this work, a virtual screening of FDA-approved drugs was performed for repositioning as potential inhibitors of the main protease Mpro of SARS-CoV-2. As a result of this study, 12 drugs are proposed as candidates for inhibitors of the Mpro enzyme. Some of the selected compounds are antiviral drugs that are already being tested in COVID-19 clinical trials (i.e. ribavirin) or are used to alleviate symptoms of the disease (i.e. codeine). Surprisingly, the most promising candidate is the naturally occurring broad spectrum antibiotic oxytetracycline. This compound has largely outperformed the remaining selected candidates along all filtering steps of our virtual screening protocol. If the activity of any of these drugs is experimentally corroborated, they could be used directly in clinical trials without the need for pre-clinical testing or safety evaluation since they are already used as drugs for other diseases.",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "khfiy0m2",
+          "rank": 1,
+          "score": 26.643421533513568,
+          "title": "SARS-CoV-2 vaccines: 'Warp Speed' needs mind melds not warped minds",
+          "text": "In this review, we address issues that relate to the rapid \"Warp Speed\" development of vaccines to counter the COVID-19 pandemic. We review the antibody response that is triggered by SARS-CoV-2 infection of humans, and how it may inform vaccine research. The isolation and properties of neutralizing monoclonal antibodies from COVID-19 patients provide additional information on what vaccines should try to elicit. The nature and longevity of the antibody response to coronaviruses are relevant to the potency and duration of vaccine-induced immunity. We summarize the immunogenicity of leading vaccine candidates tested to date in animals and humans, and discuss the outcome and interpretation of virus-challenge experiments in animals. By far the most immunogenic vaccine candidates for antibody responses are recombinant proteins, which are not included in the initial wave of \"Warp Speed\" immunogens. A substantial concern for SARS-CoV-2 vaccines is adverse events, which we review by considering what was seen in studies of SARS-CoV-1 and MERS-CoV vaccines. We conclude by outlining the possible outcomes of the \"Warp Speed\" vaccine program, which range from the hoped-for rapid success to a catastrophic adverse influence on vaccine uptake generally.",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      }
+    },
+    "selection": "Post-hoc illustrative best two gains/worst two losses plus known school query; not a representative sample"
+  },
+  {
+    "query_id": "48",
+    "query": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+    "feedback_documents": [
+      {
+        "document_id": "a6j1qz2u",
+        "rank": 1,
+        "score": 0.4290867962040848,
+        "title": "Randomized Re-Opening of Training Facilities during the COVID-19 pandemic",
+        "text": "",
+        "supplied_grade": 0,
+        "judgment_status": "judged"
+      },
+      {
+        "document_id": "znbvydos",
+        "rank": 2,
+        "score": 0.4023612580404196,
+        "title": "Emotional Health in the Midst of the Coronavirus Disease 2019 (COVID-19) Pandemic",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "2knc9fz6",
+        "rank": 3,
+        "score": 0.39558197761958125,
+        "title": "Moral Distress in the Midst of the COVID-19 Pandemic",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "fns4wfli",
+        "rank": 4,
+        "score": 0.39558197761958125,
+        "title": "Moral Distress in the Midst of the COVID-19 Pandemic.",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      },
+      {
+        "document_id": "pkcabhku",
+        "rank": 5,
+        "score": 0.3906985636893342,
+        "title": "Research in the Time of Coronavirus: Continuing Ongoing Studies in the Midst of the COVID-19 Pandemic",
+        "text": "",
+        "supplied_grade": null,
+        "judgment_status": "unjudged"
+      }
+    ],
+    "added_terms": [
+      {
+        "term": "moral",
+        "mean_feedback_weight": 0.2352095526197359,
+        "unnormalized_added_weight": 0.11760477630986794,
+        "normalized_query_weight": 0.0949930630304617
+      },
+      {
+        "term": "distress",
+        "mean_feedback_weight": 0.15632762303258543,
+        "unnormalized_added_weight": 0.07816381151629272,
+        "normalized_query_weight": 0.06313535986416656
+      },
+      {
+        "term": "emotional",
+        "mean_feedback_weight": 0.10593446362277402,
+        "unnormalized_added_weight": 0.05296723181138701,
+        "normalized_query_weight": 0.042783292888980896
+      },
+      {
+        "term": "continuing",
+        "mean_feedback_weight": 0.09089823000811881,
+        "unnormalized_added_weight": 0.045449115004059404,
+        "normalized_query_weight": 0.03671067435972036
+      },
+      {
+        "term": "facilities",
+        "mean_feedback_weight": 0.08363972725658962,
+        "unnormalized_added_weight": 0.04181986362829481,
+        "normalized_query_weight": 0.033779214299092974
+      },
+      {
+        "term": "coronavirus",
+        "mean_feedback_weight": 0.07840360512548128,
+        "unnormalized_added_weight": 0.03920180256274064,
+        "normalized_query_weight": 0.03166452433818092
+      },
+      {
+        "term": "training",
+        "mean_feedback_weight": 0.07465990734379303,
+        "unnormalized_added_weight": 0.03732995367189652,
+        "normalized_query_weight": 0.030152573333717035
+      },
+      {
+        "term": "randomized",
+        "mean_feedback_weight": 0.07175339346564273,
+        "unnormalized_added_weight": 0.035876696732821366,
+        "normalized_query_weight": 0.028978732165486878
+      },
+      {
+        "term": "ongoing",
+        "mean_feedback_weight": 0.06914342640315173,
+        "unnormalized_added_weight": 0.034571713201575864,
+        "normalized_query_weight": 0.02792465607498275
+      },
+      {
+        "term": "2019",
+        "mean_feedback_weight": 0.05313480312083161,
+        "unnormalized_added_weight": 0.026567401560415805,
+        "normalized_query_weight": 0.021459322743275402
+      },
+      {
+        "term": "research",
+        "mean_feedback_weight": 0.050983626692936816,
+        "unnormalized_added_weight": 0.025491813346468408,
+        "normalized_query_weight": 0.020590536438770915
+      },
+      {
+        "term": "studies",
+        "mean_feedback_weight": 0.04500124351749308,
+        "unnormalized_added_weight": 0.02250062175874654,
+        "normalized_query_weight": 0.01817445726287091
+      },
+      {
+        "term": "health",
+        "mean_feedback_weight": 0.044719727691103606,
+        "unnormalized_added_weight": 0.022359863845551803,
+        "normalized_query_weight": 0.01806076268566332
+      },
+      {
+        "term": "time",
+        "mean_feedback_weight": 0.040930662949462134,
+        "unnormalized_added_weight": 0.020465331474731067,
+        "normalized_query_weight": 0.016530489523624035
+      },
+      {
+        "term": "during",
+        "mean_feedback_weight": 0.03872518198768011,
+        "unnormalized_added_weight": 0.019362590993840054,
+        "normalized_query_weight": 0.01563977148227921
+      },
+      {
+        "term": "disease",
+        "mean_feedback_weight": 0.03829145815941529,
+        "unnormalized_added_weight": 0.019145729079707643,
+        "normalized_query_weight": 0.015464605318757006
+      }
+    ],
+    "models": {
+      "original": {
+        "metrics": {
+          "nDCG@10": 0.0,
+          "Recall@100": 0.036036036036036036,
+          "RR@10": 0.0
+        },
+        "top5": [
+          {
+            "document_id": "a6j1qz2u",
+            "rank": 1,
+            "score": 0.4290867962040848,
+            "title": "Randomized Re-Opening of Training Facilities during the COVID-19 pandemic",
+            "text": "",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "znbvydos",
+            "rank": 2,
+            "score": 0.4023612580404196,
+            "title": "Emotional Health in the Midst of the Coronavirus Disease 2019 (COVID-19) Pandemic",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "2knc9fz6",
+            "rank": 3,
+            "score": 0.39558197761958125,
+            "title": "Moral Distress in the Midst of the COVID-19 Pandemic",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "fns4wfli",
+            "rank": 4,
+            "score": 0.39558197761958125,
+            "title": "Moral Distress in the Midst of the COVID-19 Pandemic.",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "pkcabhku",
+            "rank": 5,
+            "score": 0.3906985636893342,
+            "title": "Research in the Time of Coronavirus: Continuing Ongoing Studies in the Midst of the COVID-19 Pandemic",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "101aqyd5",
+          "rank": 11,
+          "score": 0.3416824032467349,
+          "title": "Re-Opening Schools Safely: The Case for Collaboration, Constructive Disruption of Pre-COVID Expectations, and Creative Solutions",
+          "text": "",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      },
+      "rocchio": {
+        "metrics": {
+          "nDCG@10": 0.0,
+          "Recall@100": 0.018018018018018018,
+          "RR@10": 0.0
+        },
+        "top5": [
+          {
+            "document_id": "2knc9fz6",
+            "rank": 1,
+            "score": 0.5710204277649407,
+            "title": "Moral Distress in the Midst of the COVID-19 Pandemic",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "fns4wfli",
+            "rank": 2,
+            "score": 0.5710204277649407,
+            "title": "Moral Distress in the Midst of the COVID-19 Pandemic.",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "znbvydos",
+            "rank": 3,
+            "score": 0.5408506103156175,
+            "title": "Emotional Health in the Midst of the Coronavirus Disease 2019 (COVID-19) Pandemic",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "pkcabhku",
+            "rank": 4,
+            "score": 0.5269079464344559,
+            "title": "Research in the Time of Coronavirus: Continuing Ongoing Studies in the Midst of the COVID-19 Pandemic",
+            "text": "",
+            "supplied_grade": null,
+            "judgment_status": "unjudged"
+          },
+          {
+            "document_id": "a6j1qz2u",
+            "rank": 5,
+            "score": 0.467027355026135,
+            "title": "Randomized Re-Opening of Training Facilities during the COVID-19 pandemic",
+            "text": "",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "22y5ewq6",
+          "rank": 36,
+          "score": 0.3117439330459291,
+          "title": "COVID-19 and the re-opening of schools: a policy maker’s dilemma",
+          "text": "The epidemic of coronavirus disease 2019 (COVID-19) broke out in Wuhan, China, in December 2019 and rapidly spread across the world. In order to counter this epidemic, several countries put in place different restrictive measures, such as the school’s closure and a total lockdown. However, as the knowledge on the disease progresses, clinical evidence showed that children mainly have asymptomatic or mild disease and it has been suggested that they are also less likely to spread the virus. Moreover, the lockdown and the school closure could have negative consequences on children, affecting their social life, their education and their mental health. As many countries have already entered or are planning a phase of gradual lifting of the containment measures of social distancing, it seems plausible that the re-opening of nursery schools and primary schools could be considered a policy to be implemented at an early stage of recovery efforts, putting in place measures to do it safely, such as the maintenance of social distance, the reorganisation of classes into smaller groups, the provision of adequate sanitization of spaces, furniture and toys, the prompt identification of cases in the school environment and their tracing. Therefore, policy makers have the task of balancing pros and cons of the school re-opening strategy, taking into account psychological, educational and social consequences for children and their families. Another issue to be considered is represented by socio-economic disparities and inequalities which could be amplified by school’s closure.",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      },
+      "bm25": {
+        "metrics": {
+          "nDCG@10": 0.8817297706311845,
+          "Recall@100": 0.07657657657657657,
+          "RR@10": 1.0
+        },
+        "top5": [
+          {
+            "document_id": "22y5ewq6",
+            "rank": 1,
+            "score": 65.38486588257368,
+            "title": "COVID-19 and the re-opening of schools: a policy maker’s dilemma",
+            "text": "The epidemic of coronavirus disease 2019 (COVID-19) broke out in Wuhan, China, in December 2019 and rapidly spread across the world. In order to counter this epidemic, several countries put in place different restrictive measures, such as the school’s closure and a total lockdown. However, as the knowledge on the disease progresses, clinical evidence showed that children mainly have asymptomatic or mild disease and it has been suggested that they are also less likely to spread the virus. Moreover, the lockdown and the school closure could have negative consequences on children, affecting their social life, their education and their mental health. As many countries have already entered or are planning a phase of gradual lifting of the containment measures of social distancing, it seems plausible that the re-opening of nursery schools and primary schools could be considered a policy to be implemented at an early stage of recovery efforts, putting in place measures to do it safely, such as the maintenance of social distance, the reorganisation of classes into smaller groups, the provision of adequate sanitization of spaces, furniture and toys, the prompt identification of cases in the school environment and their tracing. Therefore, policy makers have the task of balancing pros and cons of the school re-opening strategy, taking into account psychological, educational and social consequences for children and their families. Another issue to be considered is represented by socio-economic disparities and inequalities which could be amplified by school’s closure.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "5eg7hf6r",
+            "rank": 2,
+            "score": 65.38486588257368,
+            "title": "COVID-19 and the re-opening of schools: a policy maker's dilemma",
+            "text": "The epidemic of coronavirus disease 2019 (COVID-19) broke out in Wuhan, China, in December 2019 and rapidly spread across the world. In order to counter this epidemic, several countries put in place different restrictive measures, such as the school's closure and a total lockdown. However, as the knowledge on the disease progresses, clinical evidence showed that children mainly have asymptomatic or mild disease and it has been suggested that they are also less likely to spread the virus. Moreover, the lockdown and the school closure could have negative consequences on children, affecting their social life, their education and their mental health. As many countries have already entered or are planning a phase of gradual lifting of the containment measures of social distancing, it seems plausible that the re-opening of nursery schools and primary schools could be considered a policy to be implemented at an early stage of recovery efforts, putting in place measures to do it safely, such as the maintenance of social distance, the reorganisation of classes into smaller groups, the provision of adequate sanitization of spaces, furniture and toys, the prompt identification of cases in the school environment and their tracing. Therefore, policy makers have the task of balancing pros and cons of the school re-opening strategy, taking into account psychological, educational and social consequences for children and their families. Another issue to be considered is represented by socio-economic disparities and inequalities which could be amplified by school's closure.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "q5efqr7r",
+            "rank": 3,
+            "score": 61.45604709025069,
+            "title": "A mathematical model to guide the re-opening of economies during the COVID-19 pandemic",
+            "text": "Despite rigorous global containment and quarantine efforts, the incidence of the Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2), also known as COVID-19, continues to surge, with more than 12 million laboratory-confirmed cases and over 500,000 deaths worldwide (as of 11 July 2020). Aside from the continued surge in cases and the imperatives of public health concern and saving lives, economic devastation is also mounting with a global depression now seeming inevitable. There is limited attention directed towards people who have recovered from the virus and whether this metric can be useful in guiding when the economy can be re-opened. In this paper, a simpler model is presented in order to guide various countries on the (possible) re-opening of the economy (or re-opening in stages/phases) alongside risk categories and ratios. Factors that need to be considered when applying the model include the healthcare capacity in terms of the number of hospitals, beds and healthcare workers that are available to capacitate this virus. In addition, population size, physical distancing measures, socio-economic disparities, lockdown regulations in each country, and more importantly - the amount and accuracy of testing conducted, is also imperative to consider. Decisions adopted by leaders around the world have the most difficult decision to make (yet), and have to weigh up on what really matters; health or wealth. It is suggested that this model be applied in a number of states/counties and countries in order to gauge the risk of their location being re-opened, by observing their total number of recoveries in proximity to total number of cases.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "rn3aw7wi",
+            "rank": 4,
+            "score": 61.02807245587126,
+            "title": "The far side of the COVID-19 epidemic curve: local re-openings based on globally coordinated triggers may work best",
+            "text": "In the late stages of an epidemic, infections are often sporadic and geographically distributed. Spatially structured stochastic models can capture these important features of disease dynamics, thereby allowing a broader exploration of interventions. Here we develop a stochastic model of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) transmission amongst an interconnected group of population centres representing counties, municipalities and districts (collectively, ``counties''). The model is parameterized with demographic, epidemiological, testing, and travel data from the province of Ontario, Canada. We explore the effects of different control strategies after the epidemic curve has been flattened. We compare a local strategy of re-opening (and re-closing, as needed) schools and workplaces county-by-county according to triggers for county-specific infection prevalence, to a global strategy of province-wide re-opening and re-closing according to triggers for province-wide infection prevalence. We find that the local strategy results in far fewer person-days of closure but only slightly more coronavirus disease (COVID-19) cases, even under assumptions of high inter-county travel. However, both cases and person-days lost to closure rise significantly when county triggers are not coordinated by the province and when testing rates vary among counties. Finally, we show that local strategies can also do better in the early epidemic stage but only if testing rates are high and the trigger prevalence is low. Our results suggest that phased plans for re-opening economies on the far side of the COVID-19 epidemic curve should consider preceding larger-scale re-openings with coordinated local re-openings.",
+            "supplied_grade": 2,
+            "judgment_status": "judged"
+          },
+          {
+            "document_id": "ta9g9ceh",
+            "rank": 5,
+            "score": 60.928826952924766,
+            "title": "COVID-19: What are the risks in hypertensive patients?",
+            "text": "Considering the number of patients affected by SARS-CoV-2, the World Health Organization declared a pandemic on 11 March 2020. A number of publications regarding the course of COVID-19 infection and its relation to comorbidities have appeared since December 2019, when the first cases of atypical pneumonia were diagnosed in China. There is evidence of the higher susceptibility and higher risk of unfavourable outcomes in comorbid patients, including those with hypertension. We summarize the available data on the association with the COVID-19 infection and arterial hypertension, and discuss potential risks, e. g. the risks and benefits of antihypertensive therapy (in particular, related to the blockers of renin-angiotensin-aldosterone system) and the management approaches.",
+            "supplied_grade": 0,
+            "judgment_status": "judged"
+          }
+        ],
+        "first_relevant": {
+          "document_id": "22y5ewq6",
+          "rank": 1,
+          "score": 65.38486588257368,
+          "title": "COVID-19 and the re-opening of schools: a policy maker’s dilemma",
+          "text": "The epidemic of coronavirus disease 2019 (COVID-19) broke out in Wuhan, China, in December 2019 and rapidly spread across the world. In order to counter this epidemic, several countries put in place different restrictive measures, such as the school’s closure and a total lockdown. However, as the knowledge on the disease progresses, clinical evidence showed that children mainly have asymptomatic or mild disease and it has been suggested that they are also less likely to spread the virus. Moreover, the lockdown and the school closure could have negative consequences on children, affecting their social life, their education and their mental health. As many countries have already entered or are planning a phase of gradual lifting of the containment measures of social distancing, it seems plausible that the re-opening of nursery schools and primary schools could be considered a policy to be implemented at an early stage of recovery efforts, putting in place measures to do it safely, such as the maintenance of social distance, the reorganisation of classes into smaller groups, the provision of adequate sanitization of spaces, furniture and toys, the prompt identification of cases in the school environment and their tracing. Therefore, policy makers have the task of balancing pros and cons of the school re-opening strategy, taking into account psychological, educational and social consequences for children and their families. Another issue to be considered is represented by socio-economic disparities and inequalities which could be amplified by school’s closure.",
+          "supplied_grade": 2,
+          "judgment_status": "judged"
+        }
+      }
+    },
+    "selection": "Post-hoc illustrative best two gains/worst two losses plus known school query; not a representative sample"
+  }
+]

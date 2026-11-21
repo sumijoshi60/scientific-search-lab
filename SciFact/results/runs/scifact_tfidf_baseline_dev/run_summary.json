@@ -1,0 +1,61 @@
+{
+  "run_tag": "scifact_tfidf_baseline_dev",
+  "completed_at_utc": "2026-11-13T16:48:36.583744+00:00",
+  "query_group": "development only",
+  "queries": 619,
+  "corpus_documents": 5183,
+  "requested_results_per_query": 100,
+  "ranking_rows": 61900,
+  "all_queries_returned_top_100": true,
+  "ranking_policy": "Positive cosine scores descending; exact ties by document ID string ascending; no zero-score padding",
+  "latency_ms": {
+    "mean": 4.950258976957416,
+    "median": 5.044916993938386,
+    "p95": 5.477637588046491,
+    "minimum": 2.8003749903291464,
+    "maximum": 23.381999926641583
+  },
+  "timing_includes": "Query transform, token diagnostics, sparse dot product, sorting and result assembly",
+  "timing_excludes": "Engine/index loading, validation, output serialization and disk writes",
+  "timing_protocol": "Sequential queries in numeric ID order; one loaded engine per pass; no explicit warmup; first pass is primary timing, second is a reproducibility check; timings naturally vary",
+  "total_script_seconds_before_summary": 7.665201499941759,
+  "reproducibility": {
+    "status": "PASS",
+    "independently_loaded_passes": 2,
+    "query_ids_document_ids_ranks_and_scores_exactly_equal": true,
+    "serialized_rankings_match_repeat": true
+  },
+  "source_sha256": {
+    "queries": "1c37956c5dc8b810b60302323c24d1a9e79e26411ba8f5ad9d0888642e2a9034",
+    "query_split": "c9e3af24cd7fda920ec218f98fd91490f78d4592992c94915276193e69e79d45",
+    "index_config": "53d7fbbf7e71f3c7812e2b78185f248ff977773a7c2946821934206294efb322"
+  },
+  "code_sha256": {
+    "search.py": "a2bc1870db99f27d3c04dd68c73f0c9472db7ea94352f5d7d5b1fb7328bc7588",
+    "build_tfidf.py": "594c212113ce58fe9547f509b7fe1c1fdba577efa64237d1894c9f95fc616a52",
+    "save_development_rankings.py": "1e901e367f07f2a7aeea3eab86a8be46e567ac132ab0f0f71dfc7df79968c37a"
+  },
+  "versions": {
+    "python": "3.11.17",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "environment": {
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "machine": "arm64"
+  },
+  "final_or_set_aside_queries_run": false,
+  "relevance_judgments_read": false,
+  "quality_metrics_calculated": false,
+  "output_sha256": {
+    "index_config.json": "53d7fbbf7e71f3c7812e2b78185f248ff977773a7c2946821934206294efb322",
+    "per_query.jsonl": "d0668d8ab605fd1fdf48b1493ae287abd52d58ee73005a3d9b6c635bbcd5dc9e",
+    "queries.jsonl": "7ce3b00cdb5ab44aef94fc6f63cbc89c343d73330681df66c7794221d3c8ee9b",
+    "rankings.tsv": "c0b61bd64f8a54a1855352d16ab6192583648dbef9ce74877cb22e1384b5161a",
+    "repeat_per_query.jsonl": "9eccf6286df424e882286e5d1fd1434dec4c5bcebf9312a57bb0803b466d6836"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "exploratory": true,
+  "protected_files_unchanged": 274,
+  "shared_paper_clusters": 1,
+  "ignored_unjudged_sentinel_rows": 2,
+  "targeted_tests_passed": 2,
+  "all_50_dense_rankings_reproduced_after_reload": true,
+  "all_50_hybrid_rankings_reproduced": true,
+  "historical_bm25_reproduced": true,
+  "library_direct_arithmetic_agreement": true,
+  "no_local_training_or_qrels_used_in_retrieval": true,
+  "completed_at_utc": "2026-11-21T04:01:32.648627+00:00",
+  "CLI_hybrid_query46_matches_saved_top10": true,
+  "CLI_novel_semantic_query_passed": true,
+  "blank_query_passed": true,
+  "index_and_model_checksums_reverified": true,
+  "existing_benchmark_artifacts_verified": 27
+}

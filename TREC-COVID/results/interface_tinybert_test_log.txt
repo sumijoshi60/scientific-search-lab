@@ -1,0 +1,19 @@
+test_a_tinybert_four_way_comparison_matches_saved_results (test_streamlit_app.StreamlitChecks.test_a_tinybert_four_way_comparison_matches_saved_results) ... 2026-11-21 11:21:03.269 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_all_four_semantic_hybrid_versions_match_saved_results (test_streamlit_app.StreamlitChecks.test_all_four_semantic_hybrid_versions_match_saved_results) ... 2026-11-21 11:23:38.402 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_bm25_feedback_matches_saved_rankings_and_accepts_new_queries (test_streamlit_app.StreamlitChecks.test_bm25_feedback_matches_saved_rankings_and_accepts_new_queries) ... 2026-11-21 11:25:41.106 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_filtered_three_way_comparison_matches_saved_experiment (test_streamlit_app.StreamlitChecks.test_filtered_three_way_comparison_matches_saved_experiment) ... 2026-11-21 11:26:31.651 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_remaining_saved_models (test_streamlit_app.StreamlitChecks.test_remaining_saved_models) ... 2026-11-21 11:26:39.741 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_rocchio_comparison_matches_saved_results_and_terms (test_streamlit_app.StreamlitChecks.test_rocchio_comparison_matches_saved_results_and_terms) ... 2026-11-21 11:26:44.633 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_saved_rankings_model_switching_and_input_states (test_streamlit_app.StreamlitChecks.test_saved_rankings_model_switching_and_input_states) ... 2026-11-21 11:26:51.376 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 385.007s
+
+OK

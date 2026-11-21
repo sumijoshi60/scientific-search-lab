@@ -1,0 +1,56 @@
+{
+  "query_count": 619,
+  "corpus_count": 5183,
+  "split": "development only",
+  "reserved_queries_scored": 0,
+  "feedback": {
+    "top_papers": 5,
+    "new_terms": 20,
+    "beta": 0.2
+  },
+  "hybrid": {
+    "lexical": "original BM25",
+    "semantic": "static-retrieval-mrl-en-v1",
+    "candidates_each": 1000,
+    "rrf_k": 60,
+    "output": 100
+  },
+  "reranker": {
+    "model": "cross-encoder/ms-marco-TinyBERT-L2-v2",
+    "candidates": 100,
+    "batch_size": 16,
+    "device": "cpu",
+    "max_pair_tokens": 512
+  },
+  "source_sha256": {
+    "SciFact/extension_methods.py": "391b6954254619c10729769c71c7c59ba27fdcb9a341abb08d9d72fe447922c8",
+    "SciFact/search_extensions.py": "438faaf2a70224a2c8b1006b2aad5f3b748257cc72873ef0481730d955b56537",
+    "SciFact/run_optional_extensions.py": "3dd5be4d1dea5984d1412cf93531e04c08bbfc87cd305f52038924926bf5c998",
+    "SciFact/test_optional_extensions.py": "9019510204aaadbc6b434b5520e0621893f96ba53a51e086bf1a6388c8a13933",
+    "SciFact/experiment_models.py": "a4e312d39eb70f0e9f0d7a689cbad947a1b33f644eba52e033d7d50e9ea19b11",
+    "SciFact/evaluate.py": "48810277026ffd107a21b54e876df46d6039bdb47921ab455ddfe4d5f8c6e96b",
+    "TREC-COVID/bm25_rocchio.py": "e8fe8efa7b30378b38e1ef49ca8266e9873dca21537b9466967e14ac75018f42",
+    "TREC-COVID/semantic_core.py": "8055f7a2a8432ff2b2dd5e3b21fc69ead227067f74c0b8b114b4a99dfcd66374",
+    "TREC-COVID/semantic_encoder.py": "2c2a8f2f22ff6501b81b6daf4483edf3aceba9db54061eec9db809f31355606e",
+    "TREC-COVID/tinybert_reranker.py": "f934d4a1e970492a605f15f8f276a0c2672c621c16f9cf29bc1ca4e3f12bc941",
+    "TREC-COVID/exploratory_models.py": "4e2bf36669926e5b4740335c6a7839e751d1c5ed05b493778d99e9472e6bfa64",
+    "TREC-COVID/tfidf_pipeline.py": "afc8998c72547b4b8f58c99107dedda58bea8a126cc33fcc8b1bcef3a5a1b6f2"
+  },
+  "input_sha256": {
+    "SciFact/data/raw/corpus.parquet": "243324b35f03d82bd6d98a5f575966876e86cad7ce16e5333a35b1b793dc4f45",
+    "SciFact/data/raw/qrels/train.tsv": "a53f2114831916c096b6c37d9e54da68cef4efdcdbd5ed46533601af972acf1d",
+    "SciFact/results/draft_split/split_ids.json": "c9e3af24cd7fda920ec218f98fd91490f78d4592992c94915276193e69e79d45",
+    "SciFact/results/optional_extensions_dev/queries.jsonl": "24b2c1d57a5f8c3228b04bed72d86de9ac74f71b66b39e003bc45b6b98f596b6",
+    "SciFact/results/optional_extensions_dev/corpus.jsonl": "f0d32db0d156b526d75921ed7a76f2cb912902631c87248c5c97c617bad0b60c",
+    "SciFact/results/optional_extensions_dev/stop_words.json": "d0a3463ad5c7e66bcb1cf9bb689293f7819d3c8d972673d8cd356c2b853f48ba"
+  },
+  "limitation": "Exploratory development comparison. These queries were already used in earlier experiments. Pretrained checkpoint exposure cannot be excluded. No final/set-aside query scoring or new hyperparameter sweep.",
+  "metadata_corrections": [
+    {
+      "field": "reranker.model",
+      "original_label": "ms-marco-TinyBERT-L-2-v2",
+      "canonical_checkpoint_id": "cross-encoder/ms-marco-TinyBERT-L2-v2",
+      "reason": "Correct the handwritten model label to the canonical ID of the frozen checkpoint actually loaded. No code, checkpoint or scoring parameter changed."
+    }
+  ]
+}

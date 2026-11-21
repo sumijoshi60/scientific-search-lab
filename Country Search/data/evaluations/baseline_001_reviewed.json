@@ -1,0 +1,1394 @@
+{
+  "schema_version": 1,
+  "run_id": "baseline_001_reviewed",
+  "created_at": "2026-11-06T08:39:06.417360+00:00",
+  "settings": {
+    "split": "development",
+    "tf": "raw_count",
+    "idf": "ln(N / df)",
+    "normalization": "L2",
+    "similarity": "cosine",
+    "top_k": 3,
+    "searched_passages": 5524,
+    "judgment_policy": "Verified passage IDs; manual review of unlisted results"
+  },
+  "source_sha256": {
+    "data/development_questions.json": "d3588cc55e14b460c236bbf77103f1bc18869a32bc0243ad36d6ed376db1c81c",
+    "search.db": "4de5069fa770ea98d54842d752fe0e1a83975ddfdbaa256de688b85a39ba29e4",
+    "search.py": "8dade97d894755423fa42bd2d10ffa3a68ca2dd2165a0c6db630d9cbdfd8fe69",
+    "preprocess.py": "b9a257dd8728fa5bcef52035298b30c9a4fd28a3f95eee14f887be08b1f40b89",
+    "build_tfidf.py": "8a471fcdaeeb87783d8f224ae570f5c9855021327c483da3e1451119d006c1eb",
+    "evaluate.py": "71bfe0a13d5c6dbc2a5647daf602143553edae2166e8736918fecdbead45bbcd",
+    "data/tfidf_vectors.json": "6085742a4de5d55d0af86b1320643b4e1e3c7c9665ec6ef7629a5fca1db6245d",
+    "data/idf.json": "48e1ae6bb5961a9329eb065d852a61ca3e299d147bb2f5f9e5091d137078678c",
+    "data/vocabulary.json": "3a2f763ae70a488207c094ae36c6b439752faf9e17e282695123d4b45f290e61",
+    "data/term_frequencies.json": "eaa794afd8d5313a2a6b33487efe1267820f490696cabd305388f7fc90389c41"
+  },
+  "questions": [
+    {
+      "question_id": "dev_001",
+      "country": "Nepal",
+      "category": "capital",
+      "question": "What is the capital of Nepal?",
+      "expected_answer": "Kathmandu",
+      "supporting_passage_ids": [
+        1786
+      ],
+      "query_tokens": [
+        "capital",
+        "nepal"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.43801808127832154,
+          "passage_id": 1832,
+          "article_id": 1,
+          "position": 46,
+          "text": "Nepal pursues a policy of \"balanced relations\" with the two giant immediate neighbours, India and China; the 1950 Treaty of Peace and Friendship with India provides for a much closer relationship. Nepal and India share an open border with free movement of people, religious, cultural and marital ties. India is Nepal's largest trading partner, which it depends upon for all of its oil and gas, and a number of essential goods. Nepalis can own property in India, while Indians are free to live and work in Nepal. Relations between India and Nepal, though very close, have faced difficulties stemming from territorial disputes. Nepal established diplomatic relations with the People's Republic of China on 1 August 1955, and signed the Treaty of Peace and Friendship in 1960; relations since have been based on the Five Principles of Peaceful Coexistence. Nepal maintains neutrality in conflicts between China and India. It remains firmly committed to the One China Policy and is known to curb anti-China activities from the Tibetan refugees in Nepal. Citizens of both countries can cross the border and travel as far as 30 km without a visa. China is viewed favourably in Nepal owing to the absence of any border disputes or serious interference in internal politics, coupled with its assistance in infrastructure development and aid during emergencies; favourability has increased since China helped Nepal during the 2015 economic blockade imposed by India. Subsequently, China granted Nepal access to its ports for third-country trade, and Nepal joined China's Belt and Road Initiative.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes foreign relations and trade, without identifying the capital."
+        },
+        {
+          "rank": 2,
+          "score": 0.4327884238794047,
+          "passage_id": 1826,
+          "article_id": 1,
+          "position": 40,
+          "text": "Nepal is governed according to the Constitution of Nepal. It defines Nepal as having multi-ethnic, multi-lingual, multi-religious, multi-cultural characteristics with common aspirations of people living in diverse geographical regions, and being committed to and united by a bond of allegiance to the national independence, territorial integrity, national interest, and prosperity of Nepal. The Government of Nepal has three branches:",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes constitutional principles, without naming the capital."
+        },
+        {
+          "rank": 3,
+          "score": 0.40645291746293194,
+          "passage_id": 1853,
+          "article_id": 1,
+          "position": 67,
+          "text": "Nepal is a secular country, as declared by the Constitution of Nepal 2012 (Part 1, Article 4), where secularism 'means religious, cultural freedom, along with the protection of religion, culture handed down from time immemorial (सनातन)'. The 2011 census reported that the religion with the largest number of followers in Nepal was Hinduism (81.3% of the population), followed by Buddhism (9%); the remaining were Islam (4.4%), Kirant (3.1%), Christianity (1.4%) and Prakriti or nature worship (0.5%). By percentage of population, Nepal has the largest population of Hindus in the world. Nepal was officially a Hindu Kingdom until recently, and Shiva was considered the guardian deity of the country. Although many government policies throughout history have disregarded or marginalised minority religions, Nepalese societies generally enjoy religious tolerance and harmony among all religions, with only isolated incidents of religiously motivated violence. Nepal's constitution does not give anyone the right to convert any person to another religion. Nepal also passed a more stringent anti-conversion law on 2017. Nepal has the second-largest number of Hindus in the world after India.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes religion and secularism, without identifying the capital."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_002",
+      "country": "Nepal",
+      "category": "language",
+      "question": "What is the official language of Nepal?",
+      "expected_answer": "Nepali",
+      "supporting_passage_ids": [
+        1786,
+        1852
+      ],
+      "query_tokens": [
+        "official",
+        "language",
+        "nepal"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.37857512627841217,
+          "passage_id": 1832,
+          "article_id": 1,
+          "position": 46,
+          "text": "Nepal pursues a policy of \"balanced relations\" with the two giant immediate neighbours, India and China; the 1950 Treaty of Peace and Friendship with India provides for a much closer relationship. Nepal and India share an open border with free movement of people, religious, cultural and marital ties. India is Nepal's largest trading partner, which it depends upon for all of its oil and gas, and a number of essential goods. Nepalis can own property in India, while Indians are free to live and work in Nepal. Relations between India and Nepal, though very close, have faced difficulties stemming from territorial disputes. Nepal established diplomatic relations with the People's Republic of China on 1 August 1955, and signed the Treaty of Peace and Friendship in 1960; relations since have been based on the Five Principles of Peaceful Coexistence. Nepal maintains neutrality in conflicts between China and India. It remains firmly committed to the One China Policy and is known to curb anti-China activities from the Tibetan refugees in Nepal. Citizens of both countries can cross the border and travel as far as 30 km without a visa. China is viewed favourably in Nepal owing to the absence of any border disputes or serious interference in internal politics, coupled with its assistance in infrastructure development and aid during emergencies; favourability has increased since China helped Nepal during the 2015 economic blockade imposed by India. Subsequently, China granted Nepal access to its ports for third-country trade, and Nepal joined China's Belt and Road Initiative.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes foreign relations; it does not state an official language."
+        },
+        {
+          "rank": 2,
+          "score": 0.3740551799684109,
+          "passage_id": 1826,
+          "article_id": 1,
+          "position": 40,
+          "text": "Nepal is governed according to the Constitution of Nepal. It defines Nepal as having multi-ethnic, multi-lingual, multi-religious, multi-cultural characteristics with common aspirations of people living in diverse geographical regions, and being committed to and united by a bond of allegiance to the national independence, territorial integrity, national interest, and prosperity of Nepal. The Government of Nepal has three branches:",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Says Nepal is multilingual but does not name its official language."
+        },
+        {
+          "rank": 3,
+          "score": 0.3702575840663489,
+          "passage_id": 1851,
+          "article_id": 1,
+          "position": 65,
+          "text": "Nepal's diverse linguistic heritage stems from three major language groups: Indo-Aryan, Sino-Tibetan and various indigenous language isolates. The major languages of Nepal (percent spoken as native language) according to the 2021 census are Nepali (44.9%), Maithili (11%), Bhojpuri (6.2%), Tharu (5.9%), Tamang (4.9%), Bajjika (3.9%), Awadhi (3%), Nepal Bhasa (3%) and Magar (2.8%). Nepal is home to at least four indigenous sign languages.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Lists native-language percentages, including Nepali, but does not identify official status."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_003",
+      "country": "Nepal",
+      "category": "government",
+      "question": "How many provinces does Nepal have?",
+      "expected_answer": "Seven provinces",
+      "supporting_passage_ids": [
+        1787,
+        1810
+      ],
+      "query_tokens": [
+        "many",
+        "provinces",
+        "nepal"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.37100506747067813,
+          "passage_id": 1832,
+          "article_id": 1,
+          "position": 46,
+          "text": "Nepal pursues a policy of \"balanced relations\" with the two giant immediate neighbours, India and China; the 1950 Treaty of Peace and Friendship with India provides for a much closer relationship. Nepal and India share an open border with free movement of people, religious, cultural and marital ties. India is Nepal's largest trading partner, which it depends upon for all of its oil and gas, and a number of essential goods. Nepalis can own property in India, while Indians are free to live and work in Nepal. Relations between India and Nepal, though very close, have faced difficulties stemming from territorial disputes. Nepal established diplomatic relations with the People's Republic of China on 1 August 1955, and signed the Treaty of Peace and Friendship in 1960; relations since have been based on the Five Principles of Peaceful Coexistence. Nepal maintains neutrality in conflicts between China and India. It remains firmly committed to the One China Policy and is known to curb anti-China activities from the Tibetan refugees in Nepal. Citizens of both countries can cross the border and travel as far as 30 km without a visa. China is viewed favourably in Nepal owing to the absence of any border disputes or serious interference in internal politics, coupled with its assistance in infrastructure development and aid during emergencies; favourability has increased since China helped Nepal during the 2015 economic blockade imposed by India. Subsequently, China granted Nepal access to its ports for third-country trade, and Nepal joined China's Belt and Road Initiative.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes foreign relations, without giving the number of provinces."
+        },
+        {
+          "rank": 2,
+          "score": 0.3665755028498039,
+          "passage_id": 1826,
+          "article_id": 1,
+          "position": 40,
+          "text": "Nepal is governed according to the Constitution of Nepal. It defines Nepal as having multi-ethnic, multi-lingual, multi-religious, multi-cultural characteristics with common aspirations of people living in diverse geographical regions, and being committed to and united by a bond of allegiance to the national independence, territorial integrity, national interest, and prosperity of Nepal. The Government of Nepal has three branches:",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Mentions three government branches, not the number of provinces."
+        },
+        {
+          "rank": 3,
+          "score": 0.35731340331863665,
+          "passage_id": 1853,
+          "article_id": 1,
+          "position": 67,
+          "text": "Nepal is a secular country, as declared by the Constitution of Nepal 2012 (Part 1, Article 4), where secularism 'means religious, cultural freedom, along with the protection of religion, culture handed down from time immemorial (सनातन)'. The 2011 census reported that the religion with the largest number of followers in Nepal was Hinduism (81.3% of the population), followed by Buddhism (9%); the remaining were Islam (4.4%), Kirant (3.1%), Christianity (1.4%) and Prakriti or nature worship (0.5%). By percentage of population, Nepal has the largest population of Hindus in the world. Nepal was officially a Hindu Kingdom until recently, and Shiva was considered the guardian deity of the country. Although many government policies throughout history have disregarded or marginalised minority religions, Nepalese societies generally enjoy religious tolerance and harmony among all religions, with only isolated incidents of religiously motivated violence. Nepal's constitution does not give anyone the right to convert any person to another religion. Nepal also passed a more stringent anti-conversion law on 2017. Nepal has the second-largest number of Hindus in the world after India.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes religion, without giving the number of provinces."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_004",
+      "country": "Nepal",
+      "category": "geography",
+      "question": "How high is Mount Everest?",
+      "expected_answer": "8,848.86 metres (29,032 feet)",
+      "supporting_passage_ids": [
+        1814
+      ],
+      "query_tokens": [
+        "high",
+        "mount",
+        "everest"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.3239717664581989,
+          "passage_id": 1841,
+          "article_id": 1,
+          "position": 55,
+          "text": "Tourism is one of the largest and fastest-growing industries in Nepal, employing more than a million people and contributing 7.9% of the total GDP. The number of international visitors crossed one million in 2018 for the first time (not counting Indian tourists arriving by land). Nepal's share of visitors to South Asia is about 6%, and they spend much less on average, with Nepal sharing 1.7% of the earnings. Premier destinations include Pokhara, the Annapurna trekking circuit and the four UNESCO world heritage sites—Lumbini, Sagarmatha National Park (home to Mount Everest), seven sites in the Kathmandu Valley collectively listed as one, and Chitwan National Park. Most of Nepal's mountaineering earning comes from Mount Everest, which is more accessible from the Nepalese side.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Mentions Mount Everest as a tourism destination but gives no height."
+        },
+        {
+          "rank": 2,
+          "score": 0.25876440719231586,
+          "passage_id": 2017,
+          "article_id": 3,
+          "position": 26,
+          "text": "Large mountain ranges in the west, including the Himalayas and Tian Shan, separate China from South and Central Asia. China features both the Turpan Depression, among the deepest points on land, and the high Tibetan Plateau. The world's highest point, Mount Everest (8,848 metres or 29,029 feet above sea level), lies on the border with Nepal. China has a wide variety of ore and mineral resources.",
+          "country": "China",
+          "url": "https://en.wikipedia.org/wiki/China",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Gives 8,848 metres / 29,029 feet, which conflicts with the reference answer of 8,848.86 metres / 29,032 feet. No numerical tolerance has been agreed; treated conservatively as incorrect, not as an exact-string failure."
+        },
+        {
+          "rank": 3,
+          "score": 0.17539044758882388,
+          "passage_id": 1786,
+          "article_id": 1,
+          "position": 0,
+          "text": "Nepal is a landlocked country in South Asia. It is mainly situated in the Himalayas, but also includes parts of the Indo-Gangetic Plain. It borders the Tibet Autonomous Region of China to the north, and India to the south, east, and west, while it is narrowly separated from Bangladesh by the Siliguri Corridor, and from Bhutan by the Indian state of Sikkim. Nepal has a diverse geography, including fertile plains, subalpine forested hills, and eight of the world's ten highest mountains, including Mount Everest, the highest point above mean sea level on Earth. Kathmandu is the nation's capital and its largest city. Nepal is a multi-ethnic, multi-lingual, multi-religious, and multi-cultural sovereign state, with Nepali as the official language.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Calls Everest the highest point but gives no numeric height."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_005",
+      "country": "Japan",
+      "category": "capital",
+      "question": "Which city is Japan's capital?",
+      "expected_answer": "Tokyo",
+      "supporting_passage_ids": [
+        2100
+      ],
+      "query_tokens": [
+        "city",
+        "japan",
+        "capital"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.2724740447539054,
+          "passage_id": 2100,
+          "article_id": 4,
+          "position": 0,
+          "text": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions, and around 75% of its terrain is mountainous and heavily forested, concentrating its agriculture and highly urbanized population along its eastern coastal plains. With a population of almost 123 million as of 2026, it is the world's 11th most populous country. Tokyo is the country's capital and largest city.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "score": 0.26956929947301816,
+          "passage_id": 2138,
+          "article_id": 4,
+          "position": 38,
+          "text": "Japan is the second highest-ranked Asian country in the 2025 Global Peace Index. It spent 1.4% of its total GDP on its defense budget and maintained the tenth-largest military budget in the world in 2025. The country's military, the Japan Self-Defense Forces (JSDF), is restricted by Article 9 of the Japanese Constitution, which renounces Japan's right to declare war or use military force in international disputes. The military is governed by the Ministry of Defense, and primarily consists of the Japan Ground Self-Defense Force, the Japan Maritime Self-Defense Force, and the Japan Air Self-Defense Force. The deployment of troops to Iraq and Afghanistan marked the first overseas use of Japan's military since World War II.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes military expenditure and defense, without naming the capital."
+        },
+        {
+          "rank": 3,
+          "score": 0.26727733933699444,
+          "passage_id": 2135,
+          "article_id": 4,
+          "position": 35,
+          "text": "A member state of the United Nations since 1956, Japan is one of the G4 countries seeking reform of the Security Council. Japan is a member of the G7, APEC, and \"ASEAN Plus Three\", and is a participant in the East Asia Summit. It is the world's fifth-largest donor of official development assistance, donating US$9.2 billion in 2014. In 2024, Japan had the fourth-largest diplomatic network in the world. Japan is widely considered to be a great power due to its economic power and political, cultural, and military influence.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes international memberships and diplomacy, without naming the capital."
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_006",
+      "country": "Japan",
+      "category": "geography",
+      "question": "How many major islands make up the Japanese archipelago?",
+      "expected_answer": "Four major islands",
+      "supporting_passage_ids": [
+        2100
+      ],
+      "query_tokens": [
+        "many",
+        "major",
+        "islands",
+        "make",
+        "up",
+        "japanese",
+        "archipelago"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.23583794200588643,
+          "passage_id": 2179,
+          "article_id": 4,
+          "position": 79,
+          "text": "Japanese philosophy has historically been a fusion of both foreign, particularly Chinese and Western, and uniquely Japanese elements. In its literary forms, Japanese philosophy began about fourteen centuries ago. Confucian ideals remain evident in the Japanese concept of society and the self, and in the organization of the government and the structure of society. Buddhism has profoundly impacted Japanese psychology, metaphysics, and esthetics.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes Japanese philosophy, not the number of major islands."
+        },
+        {
+          "rank": 2,
+          "score": 0.2332293874170367,
+          "passage_id": 4167,
+          "article_id": 20,
+          "position": 61,
+          "text": "There are eleven major islands in Spain, all of which have their own governing bodies (Cabildos insulares in the Canaries, Consells insulars in Baleares). These islands are specifically mentioned by the Spanish Constitution, when fixing its Senatorial representation (Ibiza and Formentera are grouped, as they together form the Pityusic islands, part of the Balearic archipelago). These islands include Tenerife, Gran Canaria, Lanzarote, Fuerteventura, La Palma, La Gomera and El Hierro in the Canarian archipelago and Mallorca, Ibiza, Menorca and Formentera in the Balearic archipelago.",
+          "country": "Spain",
+          "url": "https://en.wikipedia.org/wiki/Spain",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Gives eleven major islands for Spain, not Japan."
+        },
+        {
+          "rank": 3,
+          "score": 0.23142468846021141,
+          "passage_id": 2128,
+          "article_id": 4,
+          "position": 28,
+          "text": "Japan has nine forest ecoregions which reflect the climate and geography of the islands. They range from subtropical moist broadleaf forests in the Ryūkyū and Bonin Islands, to temperate broadleaf and mixed forests in the mild climate regions of the main islands, to temperate coniferous forests in the cold, winter portions of the northern islands. Japan has over 90,000 species of wildlife as of 2019, including the brown bear, the Japanese macaque, the Japanese raccoon dog, the small Japanese field mouse, and the Japanese giant salamander. There are 53 Ramsar wetland sites in Japan. Five sites have been inscribed on the UNESCO World Heritage List for their outstanding natural value.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes forest ecoregions and wildlife; nine ecoregions is not a count of major islands."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_007",
+      "country": "Japan",
+      "category": "government",
+      "question": "How many administrative prefectures does Japan have?",
+      "expected_answer": "47 administrative prefectures",
+      "supporting_passage_ids": [
+        2100,
+        2134
+      ],
+      "query_tokens": [
+        "many",
+        "administrative",
+        "prefectures",
+        "japan"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.5711258385748545,
+          "passage_id": 2134,
+          "article_id": 4,
+          "position": 34,
+          "text": "Japan is divided into 47 prefectures, each overseen by an elected governor and legislature. In the following table, the prefectures are grouped by region:",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Explicitly states that Japan is divided into 47 prefectures, answering the question."
+        },
+        {
+          "rank": 2,
+          "score": 0.3041685535735072,
+          "passage_id": 2100,
+          "article_id": 4,
+          "position": 0,
+          "text": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions, and around 75% of its terrain is mountainous and heavily forested, concentrating its agriculture and highly urbanized population along its eastern coastal plains. With a population of almost 123 million as of 2026, it is the world's 11th most populous country. Tokyo is the country's capital and largest city.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "score": 0.27455096968545617,
+          "passage_id": 5783,
+          "article_id": 30,
+          "position": 66,
+          "text": "Morocco is officially divided into 12 regions (including 3 of them encompassing partially or totally the Moroccan-occupied Western Sahara), which, in turn, are subdivided into 62 provinces and 13 prefectures, each prefecture or province is further subdivided into several types of administrative units.",
+          "country": "Morocco",
+          "url": "https://en.wikipedia.org/wiki/Morocco",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Gives regional and prefectural divisions of Morocco, not Japan."
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_008",
+      "country": "Japan",
+      "category": "history",
+      "question": "In what year did the Meiji Restoration restore imperial power in Japan?",
+      "expected_answer": "1868",
+      "supporting_passage_ids": [
+        2101
+      ],
+      "query_tokens": [
+        "year",
+        "meiji",
+        "restoration",
+        "restore",
+        "imperial",
+        "power",
+        "japan"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.29463501313060825,
+          "passage_id": 2115,
+          "article_id": 4,
+          "position": 15,
+          "text": "The United States Navy sent Commodore Matthew C. Perry to force the opening of Japan to the outside world. Arriving at Uraga with four \"Black Ships\" in July 1853, the Perry Expedition resulted in the March 1854 Convention of Kanagawa. Subsequent similar treaties with other Western countries brought economic and political crises. The resignation of the shōgun led to the Boshin War and the establishment of a centralized state nominally unified under the emperor (the Meiji Restoration). Adopting Western political, judicial, and military institutions, the Cabinet organized the Privy Council, introduced the Meiji Constitution (November 29, 1890), and assembled the Imperial Diet.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Names the Meiji Restoration but does not date it; the dates in this passage refer to other events."
+        },
+        {
+          "rank": 2,
+          "score": 0.2730150594282659,
+          "passage_id": 2102,
+          "article_id": 4,
+          "position": 2,
+          "text": "The Meiji period saw Japan pursue rapid industrialization, modernization, militarism, and overseas colonization. Declaring itself an imperial power in 1889 with the promulgation of the Meiji Constitution, it annexed Taiwan in 1895, followed by Korea in 1910. In 1937, Japan invaded China and attacked the U.S. and European colonial powers in 1941, thus entering World War II as an Axis power. After being defeated in the Pacific War and suffering the U.S. atomic bombings of Hiroshima and Nagasaki, Japan surrendered in 1945 and came under Allied occupation until 1952. It underwent rapid economic growth in the following decades and became one of the first major non-NATO allies of the U.S. Since the collapse of the Japanese asset price bubble in the early 1990s, it has experienced a prolonged period of economic stagnation referred to as the Lost Decades.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Discusses the Meiji period and later events, but does not give the Restoration year."
+        },
+        {
+          "rank": 3,
+          "score": 0.17388309491262266,
+          "passage_id": 2116,
+          "article_id": 4,
+          "position": 16,
+          "text": "During the Meiji period (1868–1912), the Empire of Japan emerged as the most developed state in Asia and as an industrialized world power that pursued military conflict to expand its sphere of influence. After victories in the First Sino-Japanese War (1894–1895) and the Russo-Japanese War (1904–1905), Japan gained control of Taiwan, Korea and the southern half of Sakhalin, and annexed Korea in 1910. The Japanese population doubled from 35 million in 1873 to 70 million by 1935, with a significant shift to urbanization.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Dates the Meiji period to 1868–1912, but does not explicitly date the restoration of imperial power. Accepting the period start as the event date would require an unstated historical connection."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_009",
+      "country": "France",
+      "category": "capital",
+      "question": "What is the capital city of France?",
+      "expected_answer": "Paris",
+      "supporting_passage_ids": [
+        3690
+      ],
+      "query_tokens": [
+        "capital",
+        "city",
+        "france"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.2794471752493361,
+          "passage_id": 4611,
+          "article_id": 23,
+          "position": 72,
+          "text": "The 1999 Constitution does not mention a Federal City, and the Federal Council has yet to address the matter. Thus no city in Switzerland has the official status either of capital or of Federal City. Nevertheless, Bern is commonly referred to as \"Federal City\" (German: Bundesstadt, French: ville fédérale, Italian: città federale). However the largest city, Zurich, is used when selecting a time zone on computer systems.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Discusses Bern and Swiss capital terminology, not the capital of France."
+        },
+        {
+          "rank": 2,
+          "score": 0.2697780817860734,
+          "passage_id": 6945,
+          "article_id": 38,
+          "position": 73,
+          "text": "Antananarivo, the administrative capital and largest city of Madagascar, is located in the highlands region, near the island's geographic center. King Andrianjaka founded Antananarivo as the capital of his Imerina Kingdom around 1610 or 1625 upon the site of a captured Vazimba capital on the hilltop of Analamanga. As Merina dominance expanded over neighboring Malagasy peoples in the early 19th century to establish the Kingdom of Madagascar, Antananarivo became the administrative center for virtually the entire island. In 1896 the French colonizers of Madagascar adopted the Merina capital as their center of colonial administration, and that city remained Madagascar's capital after the country regained independence in 1960. In 2017, the capital's population was estimated at 1,391,433 inhabitants. After Antananarivo, the country's next largest cities are Antsirabe, Toamasina, and Mahajanga.",
+          "country": "Madagascar",
+          "url": "https://en.wikipedia.org/wiki/Madagascar",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Identifies the capital of Madagascar; French colonial history does not identify France's capital."
+        },
+        {
+          "rank": 3,
+          "score": 0.23724522208391116,
+          "passage_id": 3723,
+          "article_id": 17,
+          "position": 33,
+          "text": "In 1940, France was invaded and quickly defeated by Nazi Germany. France was divided into a German occupation zone in the north, an Italian occupation zone and an unoccupied territory, the rest of France, which consisted of southern France and the French empire. The Vichy government, an authoritarian regime collaborating with Germany, ruled the unoccupied territory. Free France, the government-in-exile led by Charles de Gaulle, was set up in London.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Mentions London as the base of Free France in 1940, not Paris as the capital of France."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_010",
+      "country": "France",
+      "category": "language",
+      "question": "Which language is official in France?",
+      "expected_answer": "French",
+      "supporting_passage_ids": [
+        3789
+      ],
+      "query_tokens": [
+        "language",
+        "official",
+        "france"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.40984601536850446,
+          "passage_id": 3225,
+          "article_id": 13,
+          "position": 62,
+          "text": "The official and national language of Malaysia is Malaysian Malay, a standardised form of the Malay language. The previous official terminology was Bahasa Malaysia (lit. 'Malaysian language') but now government policy uses Bahasa Melayu (Malay language) to refer to the official language and both terms remain in use. The National Language Act 1967 specifies the Latin (Rumi) script as the official script of the national language, but does not prohibit the use of the traditional Jawi script.",
+          "country": "Malaysia",
+          "url": "https://en.wikipedia.org/wiki/Malaysia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "States Malaysia's official language, not France's."
+        },
+        {
+          "rank": 2,
+          "score": 0.4084282476924366,
+          "passage_id": 3789,
+          "article_id": 17,
+          "position": 99,
+          "text": "The official language is French, a Romance language derived from Latin. Since 1635, the Académie Française has been the official authority on the French language, although its recommendations carry no legal weight. There are also regional languages spoken in France, such as Occitan, Breton, Catalan, Flemish (Dutch dialect), Alsatian (German dialect), Basque, and Corsican (Italian dialect). Italian was the official language of Corsica up to 1859. Although regional languages do not have the status of official languages, they are recognised by Article 75-1 of the constitution as part of France's heritage.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "score": 0.3909151869437943,
+          "passage_id": 4855,
+          "article_id": 24,
+          "position": 154,
+          "text": "Some supporters have also advocated making Norwegian Sign Language an official language.",
+          "country": "Norway",
+          "url": "https://en.wikipedia.org/wiki/Norway",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Discusses proposals for Norwegian Sign Language, not France's official language."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_011",
+      "country": "France",
+      "category": "history",
+      "question": "In what year did the French Revolution begin?",
+      "expected_answer": "1789",
+      "supporting_passage_ids": [
+        3692,
+        3714
+      ],
+      "query_tokens": [
+        "year",
+        "french",
+        "revolution",
+        "begin"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.22655822373051507,
+          "passage_id": 7776,
+          "article_id": 44,
+          "position": 53,
+          "text": "To the south is the Norte Chico, extending to the Aconcagua River. Los Andes begin to decrease its altitude to the south and closer to the coast, reaching 90 km away at the height of Illapel, the narrowest part of the Chilean territory. The two mountain ranges intersect, virtually eliminating the intermediate depression. The existence of rivers flowing through the territory allows the formation of transverse valleys, where agriculture has developed strongly in recent times, while the coastal plains begin to expand.",
+          "country": "Chile",
+          "url": "https://en.wikipedia.org/wiki/Chile",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes Chilean geography; does not answer the historical question."
+        },
+        {
+          "rank": 2,
+          "score": 0.17406980813212158,
+          "passage_id": 5830,
+          "article_id": 30,
+          "position": 113,
+          "text": "French is widely used in governmental institutions, media, mid-size and large companies, international commerce with French-speaking countries and often in international diplomacy. French is taught as an obligatory language in all schools. According to the 2004 census, 2.19 million Moroccans spoke a foreign language other than French. English, while far behind French in terms of number of speakers, is the first foreign language of choice, since French is obligatory, among educated youth and professionals. In 2010, there were 10,366,000 French-speakers in Morocco, or about 32% of the population.",
+          "country": "Morocco",
+          "url": "https://en.wikipedia.org/wiki/Morocco",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes French-language use in Morocco, not the French Revolution."
+        },
+        {
+          "rank": 3,
+          "score": 0.15762308557884108,
+          "passage_id": 3720,
+          "article_id": 17,
+          "position": 30,
+          "text": "The discredited Bourbon dynasty was overthrown by the July Revolution of 1830, which established the constitutional July Monarchy; French troops began the conquest of Algeria. Unrest led to the French Revolution of 1848 and the end of the July Monarchy. The abolition of slavery and the introduction of male universal suffrage was re-enacted in 1848. In 1852, president of the French Republic, Louis-Napoléon Bonaparte, Napoleon I's nephew, was proclaimed emperor of the Second Empire, as Napoleon III. He multiplied French interventions abroad, especially in Crimea, Mexico and Italy. Napoleon III was unseated following defeat in the Franco-Prussian War of 1870, and his regime was replaced by the Third Republic. By 1875, the French conquest of Algeria was complete, with approximately 825,000 Algerians killed from famine, disease, and violence. France suffered an estimated 10,000 killed and 35,000 wounded across all colonial campaigns. A few thousand died in Mexico and Vietnam, while the vast majority perished in Algeria. Disease claimed an even heavier toll; one estimate puts total French and Foreign Legion deaths from battle and disease for the entire 19th century at 110,000.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes the revolutions of 1830 and 1848, not the beginning of the 1789 French Revolution."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_012",
+      "country": "France",
+      "category": "government",
+      "question": "When was the French Fifth Republic established?",
+      "expected_answer": "1958",
+      "supporting_passage_ids": [
+        3692
+      ],
+      "query_tokens": [
+        "french",
+        "fifth",
+        "republic",
+        "established"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.29619488554757384,
+          "passage_id": 3692,
+          "article_id": 17,
+          "position": 2,
+          "text": "The French Revolution of 1789 overthrew the ancien régime and produced the Declaration of the Rights of Man, which expresses the nation's ideals to this day. France reached its political and military zenith in the early 19th century under Napoleon Bonaparte, subjugating much of continental Europe and establishing the First French Empire. Its collapse initiated a period of relative decline during which France endured the Bourbon Restoration until the founding of the French Second Republic, which was succeeded by the Second French Empire upon Napoleon III's takeover. His empire collapsed during the Franco-Prussian War in 1870. This led to the establishment of the French Third Republic, as well as a period of economic prosperity and cultural and scientific flourishing known as the Belle Époque. France was one of the major participants of World War I, from which it emerged victorious at great human and economic cost. It was among the Allies of World War II, but it surrendered and was occupied by Germany in 1940. Following its liberation in 1944, the short-lived Fourth Republic was established and later dissolved over the course of the Algerian War. The current Fifth Republic, a semi-presidential system, was formed in 1958 by Charles de Gaulle. Algeria and most French colonies became independent in the 1960s, with the majority retaining close economic and military ties with France.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "score": 0.22165817266768653,
+          "passage_id": 5830,
+          "article_id": 30,
+          "position": 113,
+          "text": "French is widely used in governmental institutions, media, mid-size and large companies, international commerce with French-speaking countries and often in international diplomacy. French is taught as an obligatory language in all schools. According to the 2004 census, 2.19 million Moroccans spoke a foreign language other than French. English, while far behind French in terms of number of speakers, is the first foreign language of choice, since French is obligatory, among educated youth and professionals. In 2010, there were 10,366,000 French-speakers in Morocco, or about 32% of the population.",
+          "country": "Morocco",
+          "url": "https://en.wikipedia.org/wiki/Morocco",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes French-language use in Morocco, not the establishment of the Fifth Republic."
+        },
+        {
+          "rank": 3,
+          "score": 0.21999025102242914,
+          "passage_id": 6986,
+          "article_id": 38,
+          "position": 114,
+          "text": "French became the official language during the colonial period, when Madagascar came under the authority of France. In the first national Constitution of 1958, Malagasy and French were named the official languages of the Malagasy Republic. Madagascar is a francophone country, and French is mostly spoken as a second language among the educated population and used for international communication. Among the upper class in large cities, French is spoken as a native language.",
+          "country": "Madagascar",
+          "url": "https://en.wikipedia.org/wiki/Madagascar",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Mentions 1958 in connection with Madagascar's constitution and languages, not France's Fifth Republic."
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_013",
+      "country": "Brazil",
+      "category": "capital",
+      "question": "What is Brazil's capital?",
+      "expected_answer": "Brasília",
+      "supporting_passage_ids": [
+        7416
+      ],
+      "query_tokens": [
+        "brazil",
+        "capital"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.4018878004675148,
+          "passage_id": 7416,
+          "article_id": 42,
+          "position": 0,
+          "text": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America. It is also the world's fifth-largest country by area and the seventh-largest by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília. Its most populous city is São Paulo, followed by Rio de Janeiro. Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "score": 0.35607176635626725,
+          "passage_id": 7516,
+          "article_id": 42,
+          "position": 100,
+          "text": "From the 19th century, Brazil opened its borders to immigration. About five million people from over 60 countries migrated to Brazil between 1808 and 1972, most of them of Portuguese, Italian, Spanish, German, English, Ukrainian, Polish, Jewish, African, Armenian, Russian, Chinese, Japanese, Korean and Arab origin. Brazil has the second-largest Jewish community in Latin America after Argentina making up 0.06% of its population. Outside of the Arab world, Brazil also has the largest population of Arab ancestry in the world, with 15–20 million people. According to Brazil's Ministry of Foreign Affairs, Brazil is home to a Lebanese diaspora of 7-10 million, surpassing the population of Lebanese individuals residing in Lebanon.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes immigration and ancestry, without naming Brazil's capital."
+        },
+        {
+          "rank": 3,
+          "score": 0.3063442012960019,
+          "passage_id": 7539,
+          "article_id": 42,
+          "position": 123,
+          "text": "The architecture of Brazil is influenced by Europe, especially Portugal. It has a history that goes back 500 years to the time, when Pedro Álvares Cabral landed in Brazil in 1500. Portuguese colonial architecture was the first wave of architecture to go to Brazil. It is the basis for all Brazilian architecture of later centuries. In the 19th century, during the time of the Empire of Brazil, the country followed European trends and adopted Neoclassical and Gothic Revival architecture. Then, in the 20th century, especially in Brasília, Brazil experimented with modernist architecture.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Mentions modernist architecture in Brasília, but does not identify it as the capital."
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_014",
+      "country": "Brazil",
+      "category": "language",
+      "question": "What is the official language of Brazil?",
+      "expected_answer": "Portuguese",
+      "supporting_passage_ids": [
+        7416,
+        7519
+      ],
+      "query_tokens": [
+        "official",
+        "language",
+        "brazil"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.4441295104722224,
+          "passage_id": 7519,
+          "article_id": 42,
+          "position": 103,
+          "text": "The official language of Brazil is Portuguese (Article 13 of the Constitution of the Federal Republic of Brazil), which almost all of the population speaks and is virtually the only language used in newspapers, radio, television, and for business and administrative purposes. Brazil is the only Portuguese-speaking nation in the Americas, making the language an important part of Brazilian national identity and giving it a national culture distinct from those of its Spanish-speaking neighbors.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Explicitly states that the official language of Brazil is Portuguese."
+        },
+        {
+          "rank": 2,
+          "score": 0.39083178344490616,
+          "passage_id": 7416,
+          "article_id": 42,
+          "position": 0,
+          "text": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America. It is also the world's fifth-largest country by area and the seventh-largest by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília. Its most populous city is São Paulo, followed by Rio de Janeiro. Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "score": 0.3888832558567257,
+          "passage_id": 3225,
+          "article_id": 13,
+          "position": 62,
+          "text": "The official and national language of Malaysia is Malaysian Malay, a standardised form of the Malay language. The previous official terminology was Bahasa Malaysia (lit. 'Malaysian language') but now government policy uses Bahasa Melayu (Malay language) to refer to the official language and both terms remain in use. The National Language Act 1967 specifies the Latin (Rumi) script as the official script of the national language, but does not prohibit the use of the traditional Jawi script.",
+          "country": "Malaysia",
+          "url": "https://en.wikipedia.org/wiki/Malaysia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Identifies Malaysian Malay as Malaysia's official language, not Brazil's."
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_015",
+      "country": "Brazil",
+      "category": "geography",
+      "question": "Which ocean borders Brazil to the east?",
+      "expected_answer": "The Atlantic Ocean",
+      "supporting_passage_ids": [
+        7417
+      ],
+      "query_tokens": [
+        "ocean",
+        "borders",
+        "brazil",
+        "east"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.41787951499852255,
+          "passage_id": 8197,
+          "article_id": 47,
+          "position": 22,
+          "text": "Costa Rica borders the Caribbean Sea to the east, and the Pacific Ocean to the west. Costa Rica also borders Nicaragua to the north and Panama to the south.",
+          "country": "Costa Rica",
+          "url": "https://en.wikipedia.org/wiki/Costa_Rica",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes Costa Rica's coasts and borders, not Brazil's eastern ocean."
+        },
+        {
+          "rank": 2,
+          "score": 0.2908522466418014,
+          "passage_id": 7935,
+          "article_id": 45,
+          "position": 43,
+          "text": "Peru is located on the central western coast of South America facing the Pacific Ocean. It lies wholly in the Southern Hemisphere, its northernmost extreme reaching to 1.8 minutes of latitude or about 3.3 km (2.1 mi) south of the equator, covers 1,285,216 km2 (496,225 sq mi) of western South America. It borders Ecuador and Colombia to the north, Brazil to the east, Bolivia to the southeast, Chile to the south, and the Pacific Ocean to the west. The Andes run parallel to the Pacific Ocean; they define the three regions traditionally used to describe the country geographically.",
+          "country": "Peru",
+          "url": "https://en.wikipedia.org/wiki/Peru",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes Peru facing the Pacific and bordering Brazil to the east; this does not identify Brazil's eastern ocean."
+        },
+        {
+          "rank": 3,
+          "score": 0.2866209649237041,
+          "passage_id": 7516,
+          "article_id": 42,
+          "position": 100,
+          "text": "From the 19th century, Brazil opened its borders to immigration. About five million people from over 60 countries migrated to Brazil between 1808 and 1972, most of them of Portuguese, Italian, Spanish, German, English, Ukrainian, Polish, Jewish, African, Armenian, Russian, Chinese, Japanese, Korean and Arab origin. Brazil has the second-largest Jewish community in Latin America after Argentina making up 0.06% of its population. Outside of the Arab world, Brazil also has the largest population of Arab ancestry in the world, with 15–20 million people. According to Brazil's Ministry of Foreign Affairs, Brazil is home to a Lebanese diaspora of 7-10 million, surpassing the population of Lebanese individuals residing in Lebanon.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes immigration and ancestry, without identifying the eastern ocean."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_016",
+      "country": "Brazil",
+      "category": "history",
+      "question": "In which year did Brazil declare independence from Portugal?",
+      "expected_answer": "1822",
+      "supporting_passage_ids": [
+        7418,
+        7432
+      ],
+      "query_tokens": [
+        "year",
+        "brazil",
+        "declare",
+        "independence",
+        "portugal"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.22237182578513992,
+          "passage_id": 7418,
+          "article_id": 42,
+          "position": 2,
+          "text": "Brazil was inhabited by various indigenous peoples prior to the landing of Portuguese explorer Pedro Álvares Cabral in 1500. The territory was subsequently claimed and settled by Portugal, which founded the country's first city, São Vicente, in 1532 and imported enslaved Africans to work on plantations. Brazil remained a colony until 1815, when it was elevated to a united kingdom with Portugal after the transfer of the Portuguese court to Rio de Janeiro. Prince Pedro of Braganza declared Brazilian independence in 1822 and, after waging a war against Portugal, established the Empire of Brazil. The country's first constitution in 1824 established a bicameral legislature and enshrined principles such as freedom of religion and the press; slavery was gradually abolished until its final abolition in 1888. Brazil became a presidential republic following a military coup d'état in 1889. An armed revolution in 1930 ended the First Republic and brought Getúlio Vargas to power. Vargas' self-coup in 1937 ushered the authoritarian Estado Novo, in which he oversaw Brazil's involvement in World War II. Democracy was restored after Vargas' ousting in 1945. An authoritarian military dictatorship emerged in 1964 with support from the United States and ruled until 1985, after which civilian governance resumed. Brazil's current constitution, enacted in 1988, defines it as a democratic federal republic.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "score": 0.22185667682379806,
+          "passage_id": 4340,
+          "article_id": 21,
+          "position": 54,
+          "text": "Portugal is part of the European single market which represents more than 450 million consumers. Portugal replaced the escudo with the euro in 2002. Its monetary policy is set by the European Central Bank. The country has been a part of the Eurozone since its inception. Portugal's central bank is the Banco de Portugal and it is part of the European System of Central Banks. In 2024, Portugal had a combined share of exports and imports that amounted to 90% of its total GDP.",
+          "country": "Portugal",
+          "url": "https://en.wikipedia.org/wiki/Portugal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes Portugal's modern economy and currency, not Brazilian independence."
+        },
+        {
+          "rank": 3,
+          "score": 0.20898630577448057,
+          "passage_id": 4365,
+          "article_id": 21,
+          "position": 79,
+          "text": "Portugal is known for its heritage and architecture, sacred sites, festivities, poetry, its music (especially the fado), and cuisine (including its wine). As of 2026, UNESCO inscribed 17 properties in Portugal on the World Heritage List. Portugal's national day is on 10 June, celebrated as the Dia de Portugal, de Camões e das Comunidades Portuguesas (Portugal, Camões, and Portuguese Communities Day).",
+          "country": "Portugal",
+          "url": "https://en.wikipedia.org/wiki/Portugal",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes Portuguese heritage and national celebrations, without dating Brazilian independence."
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_017",
+      "country": "Australia",
+      "category": "capital",
+      "question": "Which city serves as Australia's capital?",
+      "expected_answer": "Canberra",
+      "supporting_passage_ids": [
+        8270
+      ],
+      "query_tokens": [
+        "city",
+        "serves",
+        "australia",
+        "capital"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.2572422455829335,
+          "passage_id": 8296,
+          "article_id": 48,
+          "position": 28,
+          "text": "Following the abolition of the last vestiges of the White Australia policy in 1973, Australia's demography and culture transformed as a result of a large and ongoing wave of non-European immigration, mostly from Asia. During the late 20th century, Australia increased its foreign policy ties within the Asia–Pacific region. The Australia Acts of 1986 severed the remaining constitutional ties between Australia and the United Kingdom while maintaining the monarch in her independent capacity as Queen of Australia. In a 1999 constitutional referendum, 55% of voters rejected abolishing the monarchy and becoming a republic.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes immigration, constitutional ties, and the monarchy, without naming the capital."
+        },
+        {
+          "rank": 2,
+          "score": 0.2156951838420078,
+          "passage_id": 8325,
+          "article_id": 48,
+          "position": 57,
+          "text": "Australia has six states – New South Wales (NSW), Victoria (Vic), Queensland (Qld), Western Australia (WA), South Australia (SA) and Tasmania (Tas) – and two mainland self-governing territories – the Australian Capital Territory (ACT) and the Northern Territory (NT).",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Lists states and territories, including the Australian Capital Territory, but does not name Canberra."
+        },
+        {
+          "rank": 3,
+          "score": 0.21538987823151054,
+          "passage_id": 8292,
+          "article_id": 48,
+          "position": 24,
+          "text": "From 1939 to 1945, Australia joined the Allies in fighting the Second World War. Australia's armed forces fought in the Pacific, European and Mediterranean and Middle East theatres. The shock of Britain's defeat in Singapore in 1942, followed soon after by the bombing of Darwin and other Japanese attacks on Australian soil, led to a widespread belief in Australia that a Japanese invasion was imminent, and a shift from the United Kingdom to the United States as Australia's principal ally and security partner. Since 1951, Australia has maintained a mutual security alliance with the United States under the ANZUS treaty.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes wartime history and alliances, without identifying the capital."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_018",
+      "country": "Australia",
+      "category": "currency",
+      "question": "What currency does Australia use?",
+      "expected_answer": "The Australian dollar",
+      "supporting_passage_ids": [
+        8338
+      ],
+      "query_tokens": [
+        "currency",
+        "australia",
+        "use"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.32220967223103003,
+          "passage_id": 7098,
+          "article_id": 39,
+          "position": 75,
+          "text": "Of the world's 500 largest companies by revenue, 138 were headquartered in the U.S. in 2025, the highest number of any country. The U.S. dollar is the currency most used in international transactions and the world's foremost reserve currency, backed by the country's dominant economy, its military, the petrodollar system, its large U.S. treasuries market, and its linked eurodollar. Several countries use it as their official currency, and in others it is the de facto currency. The U.S. has free trade agreements with several countries, including the USMCA. Although the United States has reached a post-industrial level of economic development and is often described as having a service economy, it remains a major industrial power; in 2024, the U.S. manufacturing sector was the world's second-largest by value output after China's.",
+          "country": "United States",
+          "url": "https://en.wikipedia.org/wiki/United_States",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes the US dollar and the US economy, without identifying Australia's currency."
+        },
+        {
+          "rank": 2,
+          "score": 0.3040935044488342,
+          "passage_id": 2049,
+          "article_id": 3,
+          "position": 58,
+          "text": "China's main stock exchanges are Shanghai and Shenzhen. Its stock market is the second largest, behind the US. The Chinese banking system makes up a much larger share of the economy than most other countries. Four state-owned banks hold about 40% of the sector's assets as of 2022. China has struggled to establish its currency, the renminbi (in units of yuan), as an international reserve currency; as of 2025, it is the seventh largest currency in foreign exchange reserves.",
+          "country": "China",
+          "url": "https://en.wikipedia.org/wiki/China",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Identifies China's currency and financial system, not Australia's."
+        },
+        {
+          "rank": 3,
+          "score": 0.2738760126834058,
+          "passage_id": 8296,
+          "article_id": 48,
+          "position": 28,
+          "text": "Following the abolition of the last vestiges of the White Australia policy in 1973, Australia's demography and culture transformed as a result of a large and ongoing wave of non-European immigration, mostly from Asia. During the late 20th century, Australia increased its foreign policy ties within the Asia–Pacific region. The Australia Acts of 1986 severed the remaining constitutional ties between Australia and the United Kingdom while maintaining the monarch in her independent capacity as Queen of Australia. In a 1999 constitutional referendum, 55% of voters rejected abolishing the monarchy and becoming a republic.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes political and demographic history, without naming a currency."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "dev_019",
+      "country": "Australia",
+      "category": "history",
+      "question": "In which year did the colonies federate to form the Commonwealth of Australia?",
+      "expected_answer": "1901",
+      "supporting_passage_ids": [
+        8269,
+        8288
+      ],
+      "query_tokens": [
+        "year",
+        "colonies",
+        "federate",
+        "form",
+        "commonwealth",
+        "australia"
+      ],
+      "ignored_terms": [
+        "federate"
+      ],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.32495895076324915,
+          "passage_id": 8274,
+          "article_id": 48,
+          "position": 6,
+          "text": "Governor of New South Wales Lachlan Macquarie officially recommended the name Australia to replace New Holland in December 1817. The British Admiralty adopted the name in 1824, and the British Parliament used it in legislation in 1828. The United Kingdom Hydrographic Office used the new name in The Australia Directory of 1830. The name \"Commonwealth of Australia\" for the new federation of the six former colonies was formalised in the Commonwealth of Australia Constitution Act 1900 (UK).",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Dates the Constitution Act naming the federation to 1900, but does not state the actual federation year of 1901."
+        },
+        {
+          "rank": 2,
+          "score": 0.3122136185724773,
+          "passage_id": 8288,
+          "article_id": 48,
+          "position": 20,
+          "text": "On 1 January 1901, federation of the colonies was achieved after a decade of planning, constitutional conventions and referendums, resulting in the establishment of the Commonwealth of Australia as a nation under the new Australian Constitution.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "judgment": "correct",
+          "judgment_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "score": 0.30615306952665716,
+          "passage_id": 8537,
+          "article_id": 50,
+          "position": 61,
+          "text": "On 14 March 2014, the Commonwealth Ministerial Action Group voted to change Fiji's full suspension from the Commonwealth of Nations to a suspension from the councils of the Commonwealth, allowing them to participate in a number of Commonwealth activities, including the 2014 Commonwealth Games. The suspension was lifted in September 2014.",
+          "country": "Fiji",
+          "url": "https://en.wikipedia.org/wiki/Fiji",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes Fiji's Commonwealth suspension, not Australian federation."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_020",
+      "country": "Australia",
+      "category": "government",
+      "question": "How many states does Australia have?",
+      "expected_answer": "Six states",
+      "supporting_passage_ids": [
+        8270,
+        8325
+      ],
+      "query_tokens": [
+        "many",
+        "states",
+        "australia"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.39603750667742027,
+          "passage_id": 8296,
+          "article_id": 48,
+          "position": 28,
+          "text": "Following the abolition of the last vestiges of the White Australia policy in 1973, Australia's demography and culture transformed as a result of a large and ongoing wave of non-European immigration, mostly from Asia. During the late 20th century, Australia increased its foreign policy ties within the Asia–Pacific region. The Australia Acts of 1986 severed the remaining constitutional ties between Australia and the United Kingdom while maintaining the monarch in her independent capacity as Queen of Australia. In a 1999 constitutional referendum, 55% of voters rejected abolishing the monarchy and becoming a republic.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes political and demographic history, without a count of states."
+        },
+        {
+          "rank": 2,
+          "score": 0.38835733929822447,
+          "passage_id": 8292,
+          "article_id": 48,
+          "position": 24,
+          "text": "From 1939 to 1945, Australia joined the Allies in fighting the Second World War. Australia's armed forces fought in the Pacific, European and Mediterranean and Middle East theatres. The shock of Britain's defeat in Singapore in 1942, followed soon after by the bombing of Darwin and other Japanese attacks on Australian soil, led to a widespread belief in Australia that a Japanese invasion was imminent, and a shift from the United Kingdom to the United States as Australia's principal ally and security partner. Since 1951, Australia has maintained a mutual security alliance with the United States under the ANZUS treaty.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes wartime alliances, without a count of states."
+        },
+        {
+          "rank": 3,
+          "score": 0.3183583402355355,
+          "passage_id": 8289,
+          "article_id": 48,
+          "position": 21,
+          "text": "From 1901, Australia was a self-governing dominion within the British Empire. It was one of the founding members of the League of Nations in 1920, and the United Nations in 1945. The Statute of Westminster 1931 ended the ability of the UK to legislate for Australia at the federal level without Australia's consent. Australia adopted it in 1942, but it was backdated to 1939 to confirm the validity of legislation passed during World War II.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "judgment": "incorrect",
+          "judgment_source": "manual_review",
+          "verification_method": "assistant semantic review of full returned passage",
+          "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+          "review_notes": "Describes dominion status and constitutional autonomy, without a count of states."
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    }
+  ],
+  "summary": {
+    "total_questions": 20,
+    "questions_without_results": 0,
+    "pending_passage_reviews": 0,
+    "review_complete": true,
+    "verified_top_1_successes": 6,
+    "verified_top_3_successes": 8,
+    "top_1_success_rate": 0.3,
+    "top_3_success_rate": 0.4
+  },
+  "review_metadata": {
+    "reviewer": "Codex assistant",
+    "reviewed_at": "2026-11-06T11:25:23.864539+00:00",
+    "source_run_sha256": "0199431e36dbd21d256542b616a5bebfb2621df6d0c68f8d9eb1c5e6bf9637d1",
+    "review_labels_sha256": "15e99c30892295b3af33e51e859f5ede316f1bb01bb722f55f33176a1af7baf4",
+    "passages_reviewed": 52,
+    "additional_correct_results": 2,
+    "incorrect_results": 50,
+    "additional_verified_supports": {
+      "dev_007": [
+        2134
+      ],
+      "dev_014": [
+        7519
+      ]
+    },
+    "rubric": "The passage must communicate the requested fact; mentioning answer words or a related event is insufficient. Equivalent wording and units are accepted. No approximate numeric tolerance is assumed.",
+    "borderline_decisions": [
+      {
+        "question_id": "dev_004",
+        "passage_id": 2017,
+        "reason": "Gives 8,848 metres / 29,029 feet, which conflicts with the reference answer of 8,848.86 metres / 29,032 feet. No numerical tolerance has been agreed; treated conservatively as incorrect, not as an exact-string failure."
+      },
+      {
+        "question_id": "dev_008",
+        "passage_id": 2116,
+        "reason": "Dates the Meiji period to 1868–1912, but does not explicitly date the restoration of imperial power. Accepting the period start as the event date would require an unstated historical connection."
+      }
+    ]
+  },
+  "parent_run_id": "baseline_001",
+  "review_source_sha256": "e2d31fd4c9fd2b8f9e97eca42f7403a25a096e8e224ddf81809f78f73f7f2fc7",
+  "reviewed_at": "2026-11-06T11:25:43.335369+00:00"
+}

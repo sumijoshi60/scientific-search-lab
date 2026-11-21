@@ -1,0 +1,35 @@
+{
+  "shape": [
+    5183,
+    1024
+  ],
+  "bytes": 21229568,
+  "build_seconds": 4.847279166802764,
+  "artifact_sha256": {
+    "document_embeddings.npy": "2dde284d4c3358335d19a1ad0bc167b6b0725e393448170fe99635922aeb8d98",
+    "document_ids.json": "7753eefeb10f6ea8a63650d0f5240e16a1640f27df69f81cbeb2ea558d3108f3",
+    "corpus.jsonl": "f0d32db0d156b526d75921ed7a76f2cb912902631c87248c5c97c617bad0b60c"
+  },
+  "model_manifest": {
+    "model_id": "sentence-transformers/static-retrieval-mrl-en-v1",
+    "revision": "f60985c706f192d45d218078e49e5a8b6f15283a",
+    "downloaded_at_utc": "2026-11-21T03:52:48.248369+00:00",
+    "files_sha256": {
+      "0_StaticEmbedding/model.safetensors": "164fc63ee9f9267be7378fcbd7df99d09788a2f45244c92aa99ae5a574925716",
+      "0_StaticEmbedding/tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "README.md": "dba997a221d2ea592d9e680ede40d63e8007d463fdefaae668781b524ee24596",
+      "config_sentence_transformers.json": "5f6e0d37fdb5cc3d7812a204acd8fa26298ce75a4e5d99b903e8068d1a007653",
+      "modules.json": "bbae5b9edb81bf37718a6b45d921a404d129ccafb5918d2dc13146ef0e8ede34"
+    },
+    "versions": {
+      "torch": "2.15.0",
+      "transformers": "4.57.6",
+      "sentence-transformers": "5.7.0",
+      "numpy": "2.4.6",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.2",
+      "safetensors": "0.8.0"
+    }
+  },
+  "max_document_tokens": 1937
+}

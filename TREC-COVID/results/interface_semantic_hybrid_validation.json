@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-21T04:57:33.381938+00:00",
+  "url": "http://127.0.0.1:8503",
+  "live_health_response": "ok",
+  "interface_tests_passed": 6,
+  "checks": [
+    "Four columns match saved query46 and query48 rankings: original BM25, BM25 feedback, semantic and hybrid",
+    "10-to20 result count change retains1000 candidates per method",
+    "Standalone semantic matches saved ranking",
+    "Novel standalone semantic query retrieved live",
+    "Blank query clears stale results",
+    "Switching back to TF-IDF clears comparison state",
+    "Original eight model interfaces pass regression checks",
+    "Latest worker helper passes resource warnings as errors"
+  ],
+  "score_tolerance": {
+    "semantic_decimal_places": 6,
+    "other_decimal_places": 12
+  },
+  "validation_method": "Streamlit AppTest, current worker smoke check and live HTTP health; no browser visual inspection",
+  "preserved_artifact_counts": {
+    "rocchio": 18,
+    "filtered_rocchio": 22,
+    "bm25_feedback": 27,
+    "semantic_hybrid": 32
+  },
+  "existing_benchmark_artifacts_verified": 27,
+  "prior_protected_files_unchanged": 269,
+  "authorized_UI_docs_changes_with_verified_backups": 5,
+  "memory_policy": "Release parent large model before semantic subprocess; worker exits before BM25 loads; cache only last semantic candidate list",
+  "models_and_evaluations_unchanged": true,
+  "original_TFIDF_default_retained": true,
+  "source_and_documentation_sha256": {
+    "app.py": "f64d96a59d9fc0c452d14f786e6b7d8adcbf30ea8017048be0224d8f96743302",
+    "streamlit_engine.py": "9968916ef2c15a3c36370fdc13cabe0ec080456baa54a207d82480dcad2a8d12",
+    "semantic_streamlit.py": "1a0ebccafb66ed5959d3f2a7b2771ed4ddcf01e4f206a15a8c73bcfd7bcf3309",
+    "test_streamlit_app.py": "3c97238cee96eed9292333aa81a890141c5f00fcca219480e1132a6308222224",
+    "README.md": "44c581671f0b90462aeddab064f3aa9df341ebf4ddbb2d900362faa3f0d46f6c",
+    "REPRODUCING.md": "089848d7dffa388e9a654c535906a7be3a80d649e4bbbeb1935fb6c6de3ee26a"
+  }
+}

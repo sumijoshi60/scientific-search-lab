@@ -1,0 +1,2808 @@
+{
+  "schema_version": 2,
+  "run_id": "fresh_stemming_001_review_copy",
+  "created_at": "2026-11-07T09:55:25.479444+00:00",
+  "question_set": {
+    "path": "data/development_questions_fresh.json",
+    "sha256": "f5cdbb5d9b6829d2c7f94e00f701c53d8c0d9f0cc8ca9b2f6dfda1ac19767368",
+    "question_count": 20
+  },
+  "settings": {
+    "split": "development",
+    "tf": "logarithmic",
+    "tf_formula": "1 + ln(count), zero when absent",
+    "idf": "ln(N / df)",
+    "normalization": "L2",
+    "similarity": "cosine",
+    "top_k": 3,
+    "ranking": "coverage",
+    "ranking_formula": "cosine_similarity * unique_known_query_term_coverage",
+    "coverage_definition": "Unique known query terms present in the passage / unique known query terms",
+    "indexed_passages": 5524,
+    "retrieval": "country_aware",
+    "country_detection": "Whole country-name words from query only; no aliases; single-country filter, otherwise global",
+    "token_normalization": "snowball",
+    "stemmer_package": "snowballstemmer==3.1.1",
+    "omit_country_terms": false,
+    "query_preparation_policy": "Original query",
+    "judgment_policy": "Separate review status and relevance; only direct_answer counts toward answer success"
+  },
+  "source_sha256": {
+    "data/development_questions_fresh.json": "f5cdbb5d9b6829d2c7f94e00f701c53d8c0d9f0cc8ca9b2f6dfda1ac19767368",
+    "search.db": "4de5069fa770ea98d54842d752fe0e1a83975ddfdbaa256de688b85a39ba29e4",
+    "search.py": "7faca6a321a06073fa8123ed0bfb689af5003b761a42845ffe10eb3571cf7715",
+    "preprocess.py": "b9a257dd8728fa5bcef52035298b30c9a4fd28a3f95eee14f887be08b1f40b89",
+    "build_tfidf.py": "b1d1b5051659314630302d269c1cbcf0912c5d6228e27425a0740c9f12684cf4",
+    "evaluate.py": "e15bb77d836f838487cf8e3b18d1a0530f7de684df66e199fca863e989d03346",
+    "data/stemmed/tfidf_vectors_log.json": "22fa15b23c2b5f9c1f57f4a450c317ebc2607a814c8e14d4b935fe4a8665c3df",
+    "data/stemmed/idf.json": "aa06f0874a921fc1870a646a494cd00df5bae48f80f10172a3b25414a2b3c30b",
+    "data/stemmed/vocabulary.json": "571c6b1422ce9d8b57143c15b41d0ab7363f879b2e1531286c28b45c3139bd57",
+    "data/stemmed/term_frequencies.json": "8dd21eca06876dba1fbc2dbece67a35d8c07522ba6b4fe70554f88cc41995f5d",
+    "normalization.py": "fb3efdf4c9d22a7fee369c8a67f496d4235306f23e00672563f941138db2a19e",
+    "build_stem_index.py": "3607f64eada1fa42d44b9d28b57ec7e3d3161926180b7b6bb63fabd62ddd29f3",
+    "requirements.txt": "2a2c3a071900b74f8458be686de2839a602df1425cb36efc1f6544f1f2f2985c",
+    "countries.txt": "689bfa008612249f42c1bb963ebc9d75d13673de69759335fa41a5b98dc8c9a0"
+  },
+  "questions": [
+    {
+      "question_id": "fresh_001",
+      "country": "Canada",
+      "category": "capital",
+      "question": "What is the capital of Canada?",
+      "expected_answer": "Ottawa",
+      "supporting_passage_ids": [
+        7167
+      ],
+      "query_tokens": [
+        "capit",
+        "canada"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Canada"
+        ],
+        "selected_country": "Canada",
+        "candidate_passages": 98
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "What is the capital of Canada?",
+        "original_tokens": [
+          "capit",
+          "canada"
+        ],
+        "scoring_tokens": [
+          "capit",
+          "canada"
+        ],
+        "country_mentions": [
+          {
+            "country": "Canada",
+            "start": 23,
+            "end": 29,
+            "text": "Canada"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 7220,
+          "article_id": 40,
+          "position": 53,
+          "text": "Canada's mixed-market economy is highly developed, ranking as the world's ninth-largest by nominal GDP as of 2023, at approximately US$2.221 trillion. The country is one of the world's largest trading nations, with a highly globalized economy. In 2021, Canadian trade in goods and services reached $2.016 trillion. Canada's exports totalled over $637 billion, while its imported goods were worth over $631 billion, of which approximately $391 billion originated from the United States. The Toronto Stock Exchange is the ninth-largest stock exchange in the world by market capitalization, listing over 1,500 companies with a combined market capitalization of over US$2 trillion.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.23167554855284478,
+          "cosine_similarity": 0.23167554855284478,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "canada",
+            "capit"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Describes economic output, trade and stock-market capitalization; capitalization is not a capital city and Ottawa is not identified.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        },
+        {
+          "rank": 2,
+          "passage_id": 7174,
+          "article_id": 40,
+          "position": 7,
+          "text": "The Canada Act 1982, which brought the Constitution of Canada fully under Canadian control, referred only to Canada. Later that year, the name of the national holiday was changed from Dominion Day to Canada Day.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.18888293992738014,
+          "cosine_similarity": 0.3777658798547603,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "canada"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Discusses the Canada Act and renaming a national holiday in 1982; it does not identify Ottawa or Canada's capital.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 7249,
+          "article_id": 40,
+          "position": 82,
+          "text": "Canada's approach to governance emphasizing multiculturalism, which is based on selective immigration, social integration, and suppression of far-right politics, has wide public support. Government policies such as publicly funded health care, higher taxation to redistribute wealth, the outlawing of capital punishment, strong efforts to eliminate poverty, strict gun control, a social liberal attitude toward women's rights (like pregnancy termination) and LGBT rights, and legalized euthanasia and cannabis use are indicators of Canada's political and cultural values. Canadians also identify with the country's foreign aid policies, peacekeeping roles, the national park system, and the Canadian Charter of Rights and Freedoms.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.18615942154470988,
+          "cosine_similarity": 0.18615942154470988,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "canada",
+            "capit"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Discusses Canadian political values and capital punishment. Capital punishment is unrelated to the requested capital city.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    },
+    {
+      "question_id": "fresh_002",
+      "country": "Canada",
+      "category": "language",
+      "question": "What are Canada's two official languages at the federal level?",
+      "expected_answer": "English and French",
+      "supporting_passage_ids": [
+        7169,
+        7235,
+        7191
+      ],
+      "query_tokens": [
+        "canada",
+        "two",
+        "offici",
+        "languag",
+        "feder",
+        "level"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Canada"
+        ],
+        "selected_country": "Canada",
+        "candidate_passages": 98
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "What are Canada's two official languages at the federal level?",
+        "original_tokens": [
+          "canada",
+          "two",
+          "offici",
+          "languag",
+          "feder",
+          "level"
+        ],
+        "scoring_tokens": [
+          "canada",
+          "two",
+          "offici",
+          "languag",
+          "feder",
+          "level"
+        ],
+        "country_mentions": [
+          {
+            "country": "Canada",
+            "start": 9,
+            "end": 17,
+            "text": "Canada's"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 7235,
+          "article_id": 40,
+          "position": 68,
+          "text": "A multitude of languages are used by Canadians, with English and French (the official languages) being the mother tongues of approximately 54 percent and 19 percent of Canadians, respectively. Canada's official bilingualism policies give citizens the right to receive federal government services in either English or French with official-language minorities guaranteed their own schools in all provinces and territories.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.20090530596122705,
+          "cosine_similarity": 0.3013579589418406,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "canada",
+            "feder",
+            "languag",
+            "offici"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 7203,
+          "article_id": 40,
+          "position": 36,
+          "text": "At the federal level, Canada has been dominated by two relatively centrist parties practising \"brokerage politics\": the centre-left leaning Liberal Party of Canada and the centre-right leaning Conservative Party of Canada (or its predecessors). The historically predominant Liberals position themselves at the centre of the political scale. Five parties had representatives elected to Parliament in the 2025 election—the Liberals, who formed a minority government that transitioned into a majority government in April 2026 owing to defections from other parties; the Conservatives, who became the Official Opposition; the Bloc Québécois; the New Democratic Party (occupying the left); and the Green Party. Far-right and far-left politics have never been a prominent force in Canadian society, with the population generally identifying as ideologically centrist or moderate.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.17905277692936938,
+          "cosine_similarity": 0.21486333231524324,
+          "query_term_coverage": 0.8333333333333334,
+          "matched_query_terms": [
+            "canada",
+            "feder",
+            "level",
+            "offici",
+            "two"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes federal political parties and elections, not Canada's official languages.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 7239,
+          "article_id": 40,
+          "position": 72,
+          "text": "Canada is religiously diverse, encompassing a wide range of beliefs and customs. The Constitution of Canada refers to God; however, Canada has no official church and the government is officially committed to religious pluralism. Freedom of religion in Canada is a constitutionally protected right.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.10122178180637387,
+          "cosine_similarity": 0.3036653454191216,
+          "query_term_coverage": 0.3333333333333333,
+          "matched_query_terms": [
+            "canada",
+            "offici"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Discusses religious pluralism and no official church, not federal official languages.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_003",
+      "country": "Canada",
+      "category": "government",
+      "question": "How many provinces and how many territories does Canada have?",
+      "expected_answer": "Ten provinces and three territories",
+      "supporting_passage_ids": [
+        7167,
+        7213,
+        7208
+      ],
+      "query_tokens": [
+        "mani",
+        "provinc",
+        "mani",
+        "territori",
+        "canada"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Canada"
+        ],
+        "selected_country": "Canada",
+        "candidate_passages": 98
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "How many provinces and how many territories does Canada have?",
+        "original_tokens": [
+          "mani",
+          "provinc",
+          "mani",
+          "territori",
+          "canada"
+        ],
+        "scoring_tokens": [
+          "mani",
+          "provinc",
+          "mani",
+          "territori",
+          "canada"
+        ],
+        "country_mentions": [
+          {
+            "country": "Canada",
+            "start": 49,
+            "end": 55,
+            "text": "Canada"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 7213,
+          "article_id": 40,
+          "position": 46,
+          "text": "Canada is a federation composed of 10 federated states, called provinces, and three federal territories. These may be grouped into four main regions: Western Canada, Central Canada, Atlantic Canada, and Northern Canada (Eastern Canada refers to Central Canada and Atlantic Canada together). Provinces and territories have responsibility for healthcare, education, and social programs, as well as administration of justice (but not criminal law). Although the provinces collect more revenue than the federal government, equalization payments are made by the federal government to ensure reasonably uniform standards of services and taxation are kept between the richer and poorer provinces.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.28345773958962506,
+          "cosine_similarity": 0.37794365278616676,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "canada",
+            "provinc",
+            "territori"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 7183,
+          "article_id": 40,
+          "position": 16,
+          "text": "After the American War of Independence, the 1783 Treaty of Paris recognized the independence of the United States and set the terms of peace, ceding British North American territories south of the Great Lakes and east of the Mississippi River to the new country. The American war of independence also caused a large out-migration of Loyalists, the settlers who had fought against American independence. Many moved to Canada, particularly Atlantic Canada, where their arrival changed the demographic distribution of the existing territories. New Brunswick was in turn split from Nova Scotia as part of a reorganization of Loyalist settlements in the Maritimes, which led to the incorporation of Saint John, New Brunswick, as Canada's first city. To accommodate the influx of English-speaking Loyalists in Central Canada, the Constitutional Act of 1791 divided the Province of Quebec into French-speaking Lower Canada (later Quebec) and English-speaking Upper Canada (later Ontario), granting each its own elected legislative assembly.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.23703013285537347,
+          "cosine_similarity": 0.23703013285537347,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "canada",
+            "mani",
+            "provinc",
+            "territori"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Describes historical territories and the division into Upper and Lower Canada, not the current ten provinces and three territories.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        },
+        {
+          "rank": 3,
+          "passage_id": 7214,
+          "article_id": 40,
+          "position": 47,
+          "text": "The major difference between a Canadian province and a territory is that provinces receive their sovereignty from the Crown and power and authority from the Constitution Act, 1867, whereas territorial governments have powers delegated to them by the Parliament of Canada and the commissioners represent the King in his federal Council, rather than the monarch directly. The powers flowing from the Constitution Act, 1867, are divided between the federal government and the provincial governments to exercise exclusively and any changes to that arrangement require a constitutional amendment, while changes to the roles and powers of the territories may be performed unilaterally by the Parliament of Canada.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.2085930923480664,
+          "cosine_similarity": 0.2781241231307552,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "canada",
+            "provinc",
+            "territori"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Explains constitutional differences between provinces and territories without giving either requested count.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_004",
+      "country": "Canada",
+      "category": "history",
+      "question": "In what year did Canadian Confederation take place?",
+      "expected_answer": "1867",
+      "supporting_passage_ids": [
+        7168,
+        7173,
+        7186
+      ],
+      "query_tokens": [
+        "year",
+        "canadian",
+        "confeder",
+        "take",
+        "place"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "global",
+        "reason": "no_explicit_country_name",
+        "detected_countries": [],
+        "selected_country": null,
+        "candidate_passages": 5524
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "In what year did Canadian Confederation take place?",
+        "original_tokens": [
+          "year",
+          "canadian",
+          "confeder",
+          "take",
+          "place"
+        ],
+        "scoring_tokens": [
+          "year",
+          "canadian",
+          "confeder",
+          "take",
+          "place"
+        ],
+        "country_mentions": [],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 7186,
+          "article_id": 40,
+          "position": 19,
+          "text": "Following three constitutional conferences, the British North America Act, 1867 officially proclaimed Canadian Confederation on July 1, 1867, initially with four provinces: Ontario, Quebec, Nova Scotia, and New Brunswick. Canada assumed control of Rupert's Land and the North-Western Territory to form the Northwest Territories, where the Métis' grievances ignited the Red River Rebellion and the creation of the province of Manitoba in July 1870. British Columbia and Vancouver Island (which had been united in 1866) joined the confederation in 1871 on the promise of a transcontinental railway extending to Victoria in the province within 10 years, while Prince Edward Island joined in 1873. In 1898, during the Klondike Gold Rush in the Northwest Territories, Parliament created the Yukon Territory. Alberta and Saskatchewan became provinces in 1905. Between 1871 and 1896, almost one quarter of the Canadian population emigrated south to the US.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.1073580504122507,
+          "cosine_similarity": 0.17893008402041785,
+          "query_term_coverage": 0.6,
+          "matched_query_terms": [
+            "canadian",
+            "confeder",
+            "year"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 7218,
+          "article_id": 40,
+          "position": 51,
+          "text": "Alongside many domestic obligations, more than 3,000 Canadian Armed Forces (CAF) personnel are deployed in multiple foreign military operations. The Canadian unified forces comprise the Royal Canadian Navy, Canadian Army, and Royal Canadian Air Force. The nation employs a professional, volunteer force of approximately 68,000 active personnel and 27,000 reserve personnel. Canada will spend 2% of its GDP on defence by the 2026 fiscal year, up from 1.3% and 1.4% in previous years.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.08477314734090195,
+          "cosine_similarity": 0.21193286835225486,
+          "query_term_coverage": 0.4,
+          "matched_query_terms": [
+            "canadian",
+            "year"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes the Canadian military and defence spending, without dating Confederation.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 7254,
+          "article_id": 40,
+          "position": 87,
+          "text": "Art in Canada is marked by thousands of years of habitation by Indigenous peoples, and, in later times, artists have combined British, French, Indigenous, and American artistic traditions, at times embracing European styles while working to promote nationalism. The nature of Canadian art reflects these diverse origins, as artists have taken their traditions and adapted these influences to reflect the reality of their lives in Canada. The Group of Seven is often considered the first uniquely Canadian artistic group and style of painting. Inuit art since the 1950s has been the traditional gift given to foreign dignitaries by the Canadian government.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.06222559044072678,
+          "cosine_similarity": 0.15556397610181694,
+          "query_term_coverage": 0.4,
+          "matched_query_terms": [
+            "canadian",
+            "year"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Discusses Canadian art, not the year of Confederation.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_005",
+      "country": "Egypt",
+      "category": "capital",
+      "question": "Which city is Egypt's capital?",
+      "expected_answer": "Cairo",
+      "supporting_passage_ids": [
+        5527,
+        5575
+      ],
+      "query_tokens": [
+        "citi",
+        "egypt",
+        "capit"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Egypt"
+        ],
+        "selected_country": "Egypt",
+        "candidate_passages": 190
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "Which city is Egypt's capital?",
+        "original_tokens": [
+          "citi",
+          "egypt",
+          "capit"
+        ],
+        "scoring_tokens": [
+          "citi",
+          "egypt",
+          "capit"
+        ],
+        "country_mentions": [
+          {
+            "country": "Egypt",
+            "start": 14,
+            "end": 21,
+            "text": "Egypt's"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 5527,
+          "article_id": 29,
+          "position": 0,
+          "text": "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula. It is bordered by the Mediterranean Sea to the north, Palestine and Israel to the northeast, the Red Sea to the east, Sudan and the Sahara to the south, and Libya to the west. The Gulf of Aqaba in the northeast separates Egypt from Jordan and Saudi Arabia. Cairo is the capital, largest city, and leading cultural centre, while Alexandria is the second-largest city and an important hub of industry and tourism. With over 107 million inhabitants, Egypt is the most populous country in the Arab world, third-most populous country in Africa, and 15th-most populated in the world.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.26594101241294527,
+          "cosine_similarity": 0.26594101241294527,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capit",
+            "citi",
+            "egypt"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 5576,
+          "article_id": 29,
+          "position": 49,
+          "text": "On 13 March 2015, plans for a proposed new capital of Egypt were announced.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.24702152389986734,
+          "cosine_similarity": 0.370532285849801,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "capit",
+            "egypt"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Discusses plans for a proposed new Egyptian capital, providing context about the capital topic but naming no city or current capital.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 5528,
+          "article_id": 29,
+          "position": 1,
+          "text": "Egypt has one of the longest histories of any country, tracing its heritage along the Nile Delta back to the 6th–4th millennia BCE. Considered a cradle of civilisation, Ancient Egypt saw some of the earliest developments of writing, agriculture, urbanisation, organised religion and central government. Following nearly three millennia of pharaonic rule, Egypt came under foreign rule beginning in the 6th century BC. Egypt was an early and important centre of Christianity, later adopting Islam from the seventh century onwards. Alexandria, Egypt's former capital and currently second largest city, was a hub of global knowledge through its Library. Cairo became the capital of the Fatimid Caliphate in the tenth century and of the subsequent Mamluk Sultanate in the 13th century. Egypt then became part of the Ottoman Empire in 1517, until its local ruler Muhammad Ali established modern Egypt as an autonomous Khedivate in 1867. The country was then occupied by the British Empire along with Sudan and gained independence in 1922 as a monarchy.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.2440650038659773,
+          "cosine_similarity": 0.2440650038659773,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capit",
+            "citi",
+            "egypt"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes Cairo as capital of the historical Fatimid Caliphate and Mamluk Sultanate and Alexandria as a former capital. It gives capital-city history but does not explicitly identify the present national capital.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_006",
+      "country": "Egypt",
+      "category": "geography",
+      "question": "Which sea borders Egypt to the north?",
+      "expected_answer": "The Mediterranean Sea",
+      "supporting_passage_ids": [
+        5527
+      ],
+      "query_tokens": [
+        "sea",
+        "border",
+        "egypt",
+        "north"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Egypt"
+        ],
+        "selected_country": "Egypt",
+        "candidate_passages": 190
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "Which sea borders Egypt to the north?",
+        "original_tokens": [
+          "sea",
+          "border",
+          "egypt",
+          "north"
+        ],
+        "scoring_tokens": [
+          "sea",
+          "border",
+          "egypt",
+          "north"
+        ],
+        "country_mentions": [
+          {
+            "country": "Egypt",
+            "start": 18,
+            "end": 23,
+            "text": "Egypt"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 5527,
+          "article_id": 29,
+          "position": 0,
+          "text": "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula. It is bordered by the Mediterranean Sea to the north, Palestine and Israel to the northeast, the Red Sea to the east, Sudan and the Sahara to the south, and Libya to the west. The Gulf of Aqaba in the northeast separates Egypt from Jordan and Saudi Arabia. Cairo is the capital, largest city, and leading cultural centre, while Alexandria is the second-largest city and an important hub of industry and tourism. With over 107 million inhabitants, Egypt is the most populous country in the Arab world, third-most populous country in Africa, and 15th-most populated in the world.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.2910954976597206,
+          "cosine_similarity": 0.2910954976597206,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "border",
+            "egypt",
+            "north",
+            "sea"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 5572,
+          "article_id": 29,
+          "position": 45,
+          "text": "Egypt is bordered by Libya to the west, the Sudan to the south, and the Gaza Strip and Israel to the east. A transcontinental nation, it possesses a land bridge (the Isthmus of Suez) between Africa and Asia, traversed by a navigable waterway (the Suez Canal) that connects the Mediterranean Sea with the Indian Ocean by way of the Red Sea.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.1779973977096907,
+          "cosine_similarity": 0.2373298636129209,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "border",
+            "egypt",
+            "sea"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Names Mediterranean and Red seas as part of the Suez Canal connection, but does not identify the sea bordering Egypt to the north; follows the earlier same-passage review.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        },
+        {
+          "rank": 3,
+          "passage_id": 5640,
+          "article_id": 29,
+          "position": 113,
+          "text": "The Suez Canal, an artificial sea-level waterway, connects the Mediterranean Sea and the Red Sea, enabling direct shipping between Europe and Asia without navigating around Africa. In 2023, it generated a record $9.4 billion in revenue for Egypt. Opened in November 1869, the 193.30 km (120+1⁄8 mi) canal runs from Port Said in the north to Port Tawfiq in the south, with Ismailia situated 3 kilometres (1+7⁄8 miles) west of its midpoint.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.14728385672835523,
+          "cosine_similarity": 0.19637847563780697,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "egypt",
+            "north",
+            "sea"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes the Suez Canal connecting the Mediterranean and Red seas and its north/south endpoints. This is relevant Egyptian coastal context, but does not explicitly identify which sea borders Egypt to the north.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_007",
+      "country": "Egypt",
+      "category": "geography",
+      "question": "Which two seas does the Suez Canal connect?",
+      "expected_answer": "The Mediterranean Sea and the Red Sea",
+      "supporting_passage_ids": [
+        5640,
+        5572
+      ],
+      "query_tokens": [
+        "two",
+        "sea",
+        "suez",
+        "canal",
+        "connect"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "global",
+        "reason": "no_explicit_country_name",
+        "detected_countries": [],
+        "selected_country": null,
+        "candidate_passages": 5524
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "Which two seas does the Suez Canal connect?",
+        "original_tokens": [
+          "two",
+          "sea",
+          "suez",
+          "canal",
+          "connect"
+        ],
+        "scoring_tokens": [
+          "two",
+          "sea",
+          "suez",
+          "canal",
+          "connect"
+        ],
+        "country_mentions": [],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 5572,
+          "article_id": 29,
+          "position": 45,
+          "text": "Egypt is bordered by Libya to the west, the Sudan to the south, and the Gaza Strip and Israel to the east. A transcontinental nation, it possesses a land bridge (the Isthmus of Suez) between Africa and Asia, traversed by a navigable waterway (the Suez Canal) that connects the Mediterranean Sea with the Indian Ocean by way of the Red Sea.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.36756455977637426,
+          "cosine_similarity": 0.4594556997204678,
+          "query_term_coverage": 0.8,
+          "matched_query_terms": [
+            "canal",
+            "connect",
+            "sea",
+            "suez"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 5640,
+          "article_id": 29,
+          "position": 113,
+          "text": "The Suez Canal, an artificial sea-level waterway, connects the Mediterranean Sea and the Red Sea, enabling direct shipping between Europe and Asia without navigating around Africa. In 2023, it generated a record $9.4 billion in revenue for Egypt. Opened in November 1869, the 193.30 km (120+1⁄8 mi) canal runs from Port Said in the north to Port Tawfiq in the south, with Ismailia situated 3 kilometres (1+7⁄8 miles) west of its midpoint.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.30173579552358115,
+          "cosine_similarity": 0.3771697444044764,
+          "query_term_coverage": 0.8,
+          "matched_query_terms": [
+            "canal",
+            "connect",
+            "sea",
+            "suez"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 5558,
+          "article_id": 29,
+          "position": 31,
+          "text": "In October 1954, Egypt and the United Kingdom agreed to end the Anglo-Egyptian Condominium Agreement of 1899, granting Sudan full independence, which came into effect on 1 January 1956. In June 1956, Nasser assumed the presidency and immediately became the central figure in Egypt's domestic and foreign policy. British forces completed their withdrawal from the Suez Canal Zone on 13 June 1956. Later that year, on 26 July, Nasser nationalised the Suez Canal, provoking the Suez Crisis when Israel, with support from France and the United Kingdom, invaded the Sinai Peninsula and targeted the Canal. The conflict ended following diplomatic pressure from the United States and the Soviet Union, restoring the pre-war status quo.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.13416530392499917,
+          "cosine_similarity": 0.3354132598124979,
+          "query_term_coverage": 0.4,
+          "matched_query_terms": [
+            "canal",
+            "suez"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes Suez Canal nationalisation and the Suez Crisis but does not identify the seas connected by the canal.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_008",
+      "country": "Egypt",
+      "category": "history",
+      "question": "In what year did Britain issue a declaration of Egyptian independence?",
+      "expected_answer": "1922",
+      "supporting_passage_ids": [
+        5552
+      ],
+      "query_tokens": [
+        "year",
+        "britain",
+        "issu",
+        "declar",
+        "egyptian",
+        "independ"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "global",
+        "reason": "no_explicit_country_name",
+        "detected_countries": [],
+        "selected_country": null,
+        "candidate_passages": 5524
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "In what year did Britain issue a declaration of Egyptian independence?",
+        "original_tokens": [
+          "year",
+          "britain",
+          "issu",
+          "declar",
+          "egyptian",
+          "independ"
+        ],
+        "scoring_tokens": [
+          "year",
+          "britain",
+          "issu",
+          "declar",
+          "egyptian",
+          "independ"
+        ],
+        "country_mentions": [],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 7188,
+          "article_id": 40,
+          "position": 21,
+          "text": "Because Britain still maintained control of Canada's foreign affairs under the British North America Act, 1867, its declaration of war in 1914 automatically brought Canada into the First World War. Volunteers sent to the Western Front later became part of the Canadian Corps, which played a substantial role in the Battle of Vimy Ridge and other major engagements of the war. The Conscription Crisis of 1917 erupted when the Unionist Cabinet's proposal to augment the military's dwindling number of active members with conscription was met with vehement objections from French-speaking Quebecers. In 1919, Canada joined the League of Nations independently of Britain. After the 1926 King–Byng affair raised concerns over the governor general's use of reserve powers, the Balfour Declaration that year put Canada on a legal path to full sovereignty equal to Britain's, and the Statute of Westminster, 1931, which implemented the declaration, affirmed Canada's independence.",
+          "country": "Canada",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "score": 0.12922336659015124,
+          "cosine_similarity": 0.19383504988522687,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "britain",
+            "declar",
+            "independ",
+            "year"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Discusses declarations and sovereignty affecting Canada, not the Egyptian declaration of independence.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        },
+        {
+          "rank": 2,
+          "passage_id": 5552,
+          "article_id": 29,
+          "position": 25,
+          "text": "After World War I, nationalist sentiments surged. Saad Zaghloul and the Wafd Party secured popular support, but the British exiled Zaghloul and his colleagues to Malta on 8 March 1919, prompting the first modern revolution. This uprising pressured the UK to issue a declaration of independence on 22 February 1922. Sultan Fuad I then assumed the title of King of Egypt. Despite nominal independence, Britain retained military presence and political influence.",
+          "country": "Egypt",
+          "url": "https://en.wikipedia.org/wiki/Egypt",
+          "score": 0.127646387522803,
+          "cosine_similarity": 0.19146958128420452,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "britain",
+            "declar",
+            "independ",
+            "issu"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 7024,
+          "article_id": 39,
+          "position": 1,
+          "text": "Paleo-Indians migrated from North Asia to North America at least 15,000 years ago and formed various civilizations. Beginning in 1607, British colonization established the Thirteen Colonies. The 18th-century American Enlightenment spread values of republicanism and liberalism there, and clashes with the British Crown over taxation without parliamentary representation, among other denied rights, sparked the American Revolution. Independence from Great Britain was formally declared in the Lee Resolution of July 2, 1776, two days before the Declaration of Independence. Victory in the 1775–1783 Revolutionary War brought international recognition of U.S. sovereignty.",
+          "country": "United States",
+          "url": "https://en.wikipedia.org/wiki/United_States",
+          "score": 0.11598572091036766,
+          "cosine_similarity": 0.1739785813655515,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "britain",
+            "declar",
+            "independ",
+            "year"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Discusses US independence from Britain in 1776, a different country and event.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_009",
+      "country": "Indonesia",
+      "category": "language",
+      "question": "What is the official language of Indonesia?",
+      "expected_answer": "Indonesian, also called Bahasa Indonesia",
+      "supporting_passage_ids": [
+        2893,
+        2831
+      ],
+      "query_tokens": [
+        "offici",
+        "languag",
+        "indonesia"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Indonesia"
+        ],
+        "selected_country": "Indonesia",
+        "candidate_passages": 96
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "What is the official language of Indonesia?",
+        "original_tokens": [
+          "offici",
+          "languag",
+          "indonesia"
+        ],
+        "scoring_tokens": [
+          "offici",
+          "languag",
+          "indonesia"
+        ],
+        "country_mentions": [
+          {
+            "country": "Indonesia",
+            "start": 33,
+            "end": 42,
+            "text": "Indonesia"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 2831,
+          "article_id": 10,
+          "position": 3,
+          "text": "Indonesia has hundreds of ethnic groups and more than 700 languages, as well as diverse regional cultures. This diversity is reflected in the national motto, Bhinneka Tunggal Ika, meaning \"unity in diversity\". Indonesian, a standardised variety of Malay, is the official and national language and its lingua franca. Indonesia has the largest economy in Southeast Asia, with services and industry accounting for most output and economic activity concentrated on Java. Sea and air transport are the primary means of connecting the country's many islands. Indonesia is a middle power active in regional and global affairs and is a member of the United Nations, G20, the Non-Aligned Movement, ASEAN, and the Organisation of Islamic Cooperation.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.2832315218875913,
+          "cosine_similarity": 0.2832315218875913,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "indonesia",
+            "languag",
+            "offici"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 2893,
+          "article_id": 10,
+          "position": 65,
+          "text": "The official language, Indonesian, is a standardized variety of Malay based on the Riau-Johor literary tradition. Malay had long served as a lingua franca in the archipelago before Indonesian nationalists adopted it as a language of unity through the 1928 Youth Pledge. It gained official and formal status in 1945 under the name Bahasa Indonesia. Written in the Latin script, Indonesian has spread through education, government, and mass media, and serves as a common language across ethnic and regional boundaries.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.24597229589511904,
+          "cosine_similarity": 0.24597229589511904,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "indonesia",
+            "languag",
+            "offici"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 2894,
+          "article_id": 10,
+          "position": 66,
+          "text": "More than 700 languages are spoken across the archipelago. They are divided into two major language groups, Austronesian and Papuan. Javanese is the most widely spoken local language and has official regional status in Yogyakarta. Several regional languages in Indonesia have traditional writing systems of their own, some of which survive in only limited use today. Local languages remain part of regional identity and cultural heritage, even as Indonesian dominates national public life. Dutch never became widely spoken as Malay was already the archipelago's lingua franca. However, it remains important in some legal contexts.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.24435338693013453,
+          "cosine_similarity": 0.24435338693013453,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "indonesia",
+            "languag",
+            "offici"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes regional languages, Javanese's regional official status, and Indonesian's role in national public life. It does not explicitly designate the national official language.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_010",
+      "country": "Indonesia",
+      "category": "government",
+      "question": "How many provinces does Indonesia have?",
+      "expected_answer": "38 provinces",
+      "supporting_passage_ids": [
+        2830
+      ],
+      "query_tokens": [
+        "mani",
+        "provinc",
+        "indonesia"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Indonesia"
+        ],
+        "selected_country": "Indonesia",
+        "candidate_passages": 96
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "How many provinces does Indonesia have?",
+        "original_tokens": [
+          "mani",
+          "provinc",
+          "indonesia"
+        ],
+        "scoring_tokens": [
+          "mani",
+          "provinc",
+          "indonesia"
+        ],
+        "country_mentions": [
+          {
+            "country": "Indonesia",
+            "start": 24,
+            "end": 33,
+            "text": "Indonesia"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 2830,
+          "article_id": 10,
+          "position": 2,
+          "text": "Since independence, Indonesia has experienced separatist conflicts, corruption, political upheaval and natural disasters, alongside democratisation and rapid economic growth. The country today is a presidential republic with an elected legislature and consists of 38 provinces, some of which enjoy greater autonomy than others. Home to over 290 million people, Indonesia ranks fourth in the world by population and has the largest Muslim population of any country. More than half of Indonesians live on Java, the most heavily populated island in the world, while the capital Jakarta is the world's most populous city.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.156983889954401,
+          "cosine_similarity": 0.2354758349316015,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "indonesia",
+            "provinc"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 2864,
+          "article_id": 10,
+          "position": 36,
+          "text": "Indonesia is a unitary republic with a presidential system under the 1945 Constitution. The constitution's five principles of Pancasila are taught through civic education. After the fall of the New Order in 1998, four constitutional amendments between 1999 and 2002 altered the political system by introducing direct presidential elections, establishing new state institutions, reducing role of the People's Consultative Assembly (MPR), and giving regional autonomy a constitutional basis. Indonesia remained a unitary state, while decentralisation transferred substantial powers to the provinces, districts, and cities.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.14561691502983717,
+          "cosine_similarity": 0.21842537254475577,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "indonesia",
+            "provinc"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Discusses constitutional reforms and decentralisation without providing the requested number of provinces; this general political history does not answer the count.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 2870,
+          "article_id": 10,
+          "position": 42,
+          "text": "Indonesia is a unitary state divided into provinces, regencies, and cities, each with elected regional authorities regulated by law. Provinces are headed by governors and have provincial legislatures. Regencies and cities are headed by regents and mayors and have local legislatures. Regencies and cities are divided into districts, which are further subdivided into villages and urban villages. Villages exercise local self-government, whereas urban villages form part of the district administration.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.13821000197366023,
+          "cosine_similarity": 0.20731500296049035,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "indonesia",
+            "provinc"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes Indonesia's administrative hierarchy and provincial government, but omits the number of provinces.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_011",
+      "country": "Indonesia",
+      "category": "geography",
+      "question": "Between which two oceans is Indonesia located?",
+      "expected_answer": "The Indian Ocean and the Pacific Ocean",
+      "supporting_passage_ids": [
+        2828
+      ],
+      "query_tokens": [
+        "between",
+        "two",
+        "ocean",
+        "indonesia",
+        "locat"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Indonesia"
+        ],
+        "selected_country": "Indonesia",
+        "candidate_passages": 96
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "Between which two oceans is Indonesia located?",
+        "original_tokens": [
+          "between",
+          "two",
+          "ocean",
+          "indonesia",
+          "locat"
+        ],
+        "scoring_tokens": [
+          "between",
+          "two",
+          "ocean",
+          "indonesia",
+          "locat"
+        ],
+        "country_mentions": [
+          {
+            "country": "Indonesia",
+            "start": 28,
+            "end": 37,
+            "text": "Indonesia"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 2828,
+          "article_id": 10,
+          "position": 0,
+          "text": "Indonesia, officially the Republic of Indonesia, is a country in Southeast Asia and Oceania, between the Indian and Pacific oceans. Comprising between 13,000 and 17,000 islands—including Sumatra, Java, Sulawesi, and parts of Borneo and New Guinea—it is the world's largest archipelagic state and the 14th-largest country by area. Indonesia has extensive tropical forests and marine ecosystems that support some of the world's highest levels of biodiversity.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.1776425083604478,
+          "cosine_similarity": 0.296070847267413,
+          "query_term_coverage": 0.6,
+          "matched_query_terms": [
+            "between",
+            "indonesia",
+            "ocean"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 2854,
+          "article_id": 10,
+          "position": 26,
+          "text": "Indonesia is an equatorial archipelago of coastal plains, mountains, and volcanic islands. It lies between latitudes 11°S and 6°N and longitudes 95°E and 141°E, and is the world's largest archipelagic state, extending 5,120 kilometres (3,181 mi) from east to west and 1,760 kilometres (1,094 mi) from north to south. Several straits, including Malacca, Sunda, and Lombok, carry international traffic between the Indian and Pacific oceans, including ships transporting energy supplies and commercial cargo.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.09146426725562008,
+          "cosine_similarity": 0.15244044542603347,
+          "query_term_coverage": 0.6,
+          "matched_query_terms": [
+            "between",
+            "indonesia",
+            "ocean"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Names the Indian and Pacific oceans in a description of shipping through straits around the Indonesian archipelago. This is relevant maritime context, but it does not explicitly state Indonesia's position between the two oceans.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 2861,
+          "article_id": 10,
+          "position": 33,
+          "text": "Indonesia is among the 17 countries identified as megadiverse by Conservation International. Its many islands and geological past have helped produce a diverse flora and fauna. Wallacea is a transition zone between Asian and Australian fauna and one of the world's largest centres of endemism. In 2015, an estimated 83% of Southeast Asia's old-growth forest was in Indonesia. Mangrove forests, coral reefs and seagrass beds make up much of the coastal ecosystems.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.058378682043262256,
+          "cosine_similarity": 0.14594670510815563,
+          "query_term_coverage": 0.4,
+          "matched_query_terms": [
+            "between",
+            "indonesia"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes biodiversity and coastal ecosystems, without identifying the two oceans around Indonesia.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_012",
+      "country": "Indonesia",
+      "category": "history",
+      "question": "Who proclaimed Indonesia's independence in 1945?",
+      "expected_answer": "Sukarno",
+      "supporting_passage_ids": [
+        2846
+      ],
+      "query_tokens": [
+        "proclaim",
+        "indonesia",
+        "independ",
+        "1945"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Indonesia"
+        ],
+        "selected_country": "Indonesia",
+        "candidate_passages": 96
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "Who proclaimed Indonesia's independence in 1945?",
+        "original_tokens": [
+          "proclaim",
+          "indonesia",
+          "independ",
+          "1945"
+        ],
+        "scoring_tokens": [
+          "proclaim",
+          "indonesia",
+          "independ",
+          "1945"
+        ],
+        "country_mentions": [
+          {
+            "country": "Indonesia",
+            "start": 15,
+            "end": 26,
+            "text": "Indonesia's"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 2846,
+          "article_id": 10,
+          "position": 18,
+          "text": "However, Japan surrendered to the Allies on 15 August 1945. Two days later, Sukarno proclaimed Indonesian independence, with Hatta co-signing the declaration. They were named president and vice-president on 18 August. Dutch attempts to restore colonial rule led to a four-year military and diplomatic struggle. International opposition to the Netherlands intensified after its offensive of December 1948, and the United States subsequently pressed the Dutch into negotiations recommended by the United Nations. On 27 December 1949, the Netherlands transferred sovereignty to the federal United States of Indonesia, except over western New Guinea. The federal states soon dissolved, and a unitary republic was proclaimed on 17 August 1950.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.2801175980186332,
+          "cosine_similarity": 0.2801175980186332,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "1945",
+            "independ",
+            "indonesia",
+            "proclaim"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 2847,
+          "article_id": 10,
+          "position": 19,
+          "text": "Indonesia adopted parliamentary government under the 1950 provisional constitution. The early republic faced armed opposition from the Darul Islam rebellion, whose supporters aimed to establish an Islamic state. In February 1958, dissidents in West Sumatra proclaimed its own government before being joined by rebels in Sulawesi. They were seeking reforms to the republic rather than separation but were defeated by the central government. After the Constituent Assembly failed to secure the required majority for a permanent constitution, Sukarno dissolved it by decree in 1959 and restored the 1945 Constitution. This established the Guided Democracy, a system characterised by dominant presidential authority, less regional autonomy and reduced role for political parties.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.15953815629146662,
+          "cosine_similarity": 0.2127175417219555,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "1945",
+            "indonesia",
+            "proclaim"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Names Sukarno in connection with a 1959 decree and the 1945 Constitution, not his role in proclaiming independence in 1945.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 2829,
+          "article_id": 10,
+          "position": 1,
+          "text": "The Indonesian archipelago has been inhabited since prehistoric times, with early human presence evidenced by fossils of Homo erectus and Homo sapiens, and megalithic sites. It became connected to regional and international maritime trade networks by the first millennium BCE. Hindu and Buddhist kingdoms developed by early centuries CE, followed by the spread of Islam and the growth of Islamic states from the late medieval period. European powers later competed to monopolise trade in the Spice Islands of Maluku during the Age of Discovery. Dutch commercial and colonial control expanded from the 17th century and was consolidated over most of the archipelago during the 19th and early 20th centuries, before Indonesia proclaimed its independence in the aftermath of World War II.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.1160628790215689,
+          "cosine_similarity": 0.15475050536209187,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "independ",
+            "indonesia",
+            "proclaim"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Mentions Indonesia proclaiming independence after World War II, giving context about the requested event, but does not name the person who proclaimed it.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_013",
+      "country": "Kenya",
+      "category": "language",
+      "question": "Which two languages are official in Kenya?",
+      "expected_answer": "English and Swahili",
+      "supporting_passage_ids": [
+        6364
+      ],
+      "query_tokens": [
+        "two",
+        "languag",
+        "offici",
+        "kenya"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Kenya"
+        ],
+        "selected_country": "Kenya",
+        "candidate_passages": 178
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "Which two languages are official in Kenya?",
+        "original_tokens": [
+          "two",
+          "languag",
+          "offici",
+          "kenya"
+        ],
+        "scoring_tokens": [
+          "two",
+          "languag",
+          "offici",
+          "kenya"
+        ],
+        "country_mentions": [
+          {
+            "country": "Kenya",
+            "start": 36,
+            "end": 41,
+            "text": "Kenya"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 6364,
+          "article_id": 34,
+          "position": 127,
+          "text": "Kenya's ethnic groups typically speak their mother tongues within their own communities. The two official languages, English and Swahili, are used in varying degrees of fluency for communication with other populations. English is widely spoken in commerce, schooling, and government. Peri-urban and rural dwellers are less multilingual, with many in rural areas speaking only their native languages.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.24590364625356465,
+          "cosine_similarity": 0.24590364625356465,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "kenya",
+            "languag",
+            "offici",
+            "two"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 6366,
+          "article_id": 34,
+          "position": 129,
+          "text": "69 languages are spoken in Kenya. Most belong to two broad language families: Niger-Congo (Bantu branch) and Nilo-Saharan (Nilotic branch), spoken by the country's Bantu and Nilotic populations respectively. The Cushitic and Arab ethnic minorities speak languages belonging to the separate Afroasiatic family, with the Indian and European residents speaking languages from the Indo-European family.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.1567089865677075,
+          "cosine_similarity": 0.20894531542361,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "kenya",
+            "languag",
+            "two"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes language families and ethnic populations but does not identify Kenya's two official languages.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 6395,
+          "article_id": 34,
+          "position": 158,
+          "text": "Kenya has a diverse assortment of popular music forms, in addition to multiple types of folk music based on the variety of over 40 regional languages.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.11568791440070528,
+          "cosine_similarity": 0.23137582880141055,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "kenya",
+            "languag"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes music and regional languages, without identifying official languages.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_014",
+      "country": "Kenya",
+      "category": "government",
+      "question": "How many counties is Kenya divided into?",
+      "expected_answer": "47 counties",
+      "supporting_passage_ids": [
+        6317
+      ],
+      "query_tokens": [
+        "mani",
+        "counti",
+        "kenya",
+        "divid"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Kenya"
+        ],
+        "selected_country": "Kenya",
+        "candidate_passages": 178
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "How many counties is Kenya divided into?",
+        "original_tokens": [
+          "mani",
+          "counti",
+          "kenya",
+          "divid"
+        ],
+        "scoring_tokens": [
+          "mani",
+          "counti",
+          "kenya",
+          "divid"
+        ],
+        "country_mentions": [
+          {
+            "country": "Kenya",
+            "start": 21,
+            "end": 26,
+            "text": "Kenya"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 6317,
+          "article_id": 34,
+          "position": 80,
+          "text": "Kenya is divided into 47 semi-autonomous counties that are headed by governors. These 47 counties form the first-order divisions of Kenya.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.4425964370144506,
+          "cosine_similarity": 0.5901285826859342,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "counti",
+            "divid",
+            "kenya"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 6319,
+          "article_id": 34,
+          "position": 82,
+          "text": "Constituencies are an electoral subdivision, with each county comprising a whole number of constituencies. An interim boundaries commission was formed in 2010 to review the constituencies and in its report, it recommended the creation of an additional 80 constituencies. Previous to the 2013 elections, there were 210 constituencies in Kenya.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.10222540428782073,
+          "cosine_similarity": 0.20445080857564146,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "counti",
+            "kenya"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Describes constituencies within counties, with constituency counts, but does not give Kenya's 47 counties.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        },
+        {
+          "rank": 3,
+          "passage_id": 6246,
+          "article_id": 34,
+          "position": 9,
+          "text": "Notable prehistoric sites in the interior of Kenya include the (possibly archaeoastronomical) site Namoratunga on the west side of Lake Turkana and the walled settlement of Thimlich Ohinga in Migori County.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.10043593885202931,
+          "cosine_similarity": 0.20087187770405862,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "counti",
+            "kenya"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Lists prehistoric sites including a site in Migori County, not Kenya's administrative division or county count.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_015",
+      "country": "Kenya",
+      "category": "history",
+      "question": "On what date did Kenya gain independence?",
+      "expected_answer": "12 December 1963",
+      "supporting_passage_ids": [
+        6275
+      ],
+      "query_tokens": [
+        "date",
+        "kenya",
+        "gain",
+        "independ"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Kenya"
+        ],
+        "selected_country": "Kenya",
+        "candidate_passages": 178
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "On what date did Kenya gain independence?",
+        "original_tokens": [
+          "date",
+          "kenya",
+          "gain",
+          "independ"
+        ],
+        "scoring_tokens": [
+          "date",
+          "kenya",
+          "gain",
+          "independ"
+        ],
+        "country_mentions": [
+          {
+            "country": "Kenya",
+            "start": 17,
+            "end": 22,
+            "text": "Kenya"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 6238,
+          "article_id": 34,
+          "position": 1,
+          "text": "Kenya's earliest inhabitants included some of the first humans to evolve from ancestral members of the genus Homo. Ample fossil evidence for this evolutionary history has been found at Koobi Fora. Later, Kenya was inhabited by hunter-gatherers similar to the present-day Hadza people. According to archaeological dating of associated artefacts and skeletal material, Cushitic speakers first settled in the region's lowlands between 3,200 and 1,300 BC, a phase known as the Lowland Savanna Pastoral Neolithic. Nilotic-speaking pastoralists (ancestral to Kenya's Nilotic speakers) began migrating from present-day South Sudan into Kenya around 500 BC. Bantu people settled at the coast and the interior between 250 BC and 500 AD. European contact began in 1500 AD with the Portuguese Empire, and effective colonisation of Kenya began in the 19th century during the European exploration of Africa. Modern-day Kenya emerged from a protectorate, established by the British Empire in 1895, and the subsequent Kenya Colony, which began in 1920. Mombasa was the capital of the British East Africa Protectorate, which included most of what is now Kenya and southwestern Somalia, from 1889 to 1907. Disputes between the UK and the colony led to the Mau Mau revolution, which began in 1952, and the declaration of Kenya's independence in 1963. After independence, Kenya remained a member of the Commonwealth of Nations.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.1337504838670253,
+          "cosine_similarity": 0.17833397848936705,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "date",
+            "independ",
+            "kenya"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "States independence in 1963 but omits the requested day and month, 12 December; the full date is required by the question.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        },
+        {
+          "rank": 2,
+          "passage_id": 6275,
+          "article_id": 34,
+          "position": 38,
+          "text": "Despite British hopes of handing power to \"moderate\" local rivals, it was the Kenya African National Union (KANU) of Jomo Kenyatta that formed a government. The Colony of Kenya and the Protectorate of Kenya each came to an end on 12 December 1963, with independence conferred on all of Kenya. The UK ceded sovereignty over the Colony of Kenya. The Sultan of Zanzibar agreed that simultaneously with the independence of the Colony he would cease to have sovereignty over the Protectorate of Kenya, so that all of Kenya would become one sovereign state. In this way, Kenya became an independent country under the Kenya Independence Act 1963 of the United Kingdom. On 12 December 1964, Kenya became a republic under the name \"Republic of Kenya\".",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.12486351568777992,
+          "cosine_similarity": 0.24972703137555985,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "independ",
+            "kenya"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 6272,
+          "article_id": 34,
+          "position": 35,
+          "text": "Before Kenya got its independence, Somali ethnic people in present-day Kenya in the areas of Northern Frontier Districts petitioned Her Majesty's Government not to be included in Kenya. The colonial government decided to hold Kenya's first referendum in 1962 to check the willingness of Somalis in Kenya to join Somalia.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.11189852275721819,
+          "cosine_similarity": 0.22379704551443638,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "independ",
+            "kenya"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes political decisions immediately before Kenyan independence, including a 1962 referendum, but omits the actual independence date of 12 December 1963.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_016",
+      "country": "Kenya",
+      "category": "geography",
+      "question": "Which ocean borders Kenya to the southeast?",
+      "expected_answer": "The Indian Ocean",
+      "supporting_passage_ids": [
+        6237,
+        6332
+      ],
+      "query_tokens": [
+        "ocean",
+        "border",
+        "kenya",
+        "southeast"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Kenya"
+        ],
+        "selected_country": "Kenya",
+        "candidate_passages": 178
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "Which ocean borders Kenya to the southeast?",
+        "original_tokens": [
+          "ocean",
+          "border",
+          "kenya",
+          "southeast"
+        ],
+        "scoring_tokens": [
+          "ocean",
+          "border",
+          "kenya",
+          "southeast"
+        ],
+        "country_mentions": [
+          {
+            "country": "Kenya",
+            "start": 20,
+            "end": 25,
+            "text": "Kenya"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 6237,
+          "article_id": 34,
+          "position": 0,
+          "text": "Kenya, officially the Republic of Kenya, is a country located in East Africa. With an estimated population of more than 54.2 million as of mid-2026, it is the 26th-most populous country in the world and the seventh-most populous in Africa. Kenya's capital and largest city is Nairobi. The second-largest and oldest city is Mombasa, a port city located on Mombasa Island. Other major cities within the country include Kisumu, Nakuru and Eldoret. Going clockwise, Kenya is bordered by South Sudan to the northwest, Ethiopia to the north, Somalia to the east, the Indian Ocean to the southeast, Tanzania to the southwest, and Lake Victoria and Uganda to the west. Its geography, climate and population vary. In western Rift Valley counties, the landscape includes cold, snow-capped mountaintops (such as Batian, Nelion, and Point Lenana on Mount Kenya) with surrounding forests, wildlife, and fertile agricultural regions in temperate climates. In other areas there are dry, arid, and semi-arid climates, as well as absolute deserts (such as the Chalbi Desert and Nyiri Desert).",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.21226760679176304,
+          "cosine_similarity": 0.21226760679176304,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "border",
+            "kenya",
+            "ocean",
+            "southeast"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 6332,
+          "article_id": 34,
+          "position": 95,
+          "text": "Tourism contributes around 6% to Kenya's economy.Tourism in Kenya is the third-largest source of foreign exchange revenue, behind diaspora remittances and agriculture. The Kenya Tourism Board is responsible for maintaining information pertaining to tourism in Kenya. The main tourist attractions are photo safaris through the 60 national parks and game reserves. Game reserves include Maasai Mara Game Reserve, Samburu National Reserve, Solio Game Reserve, Shaba National Reserve, Buffalo Springs National Reserve among others. Other attractions include the wildebeest migration at the Masaai Mara; historical mosques, and colonial-era forts at Mombasa, Malindi, and Lamu; renowned scenery such as the white-capped Mount Kenya and the Great Rift Valley; tea plantations at Kericho; coffee plantations at Thika; a splendid view of Mount Kilimanjaro across the border into Tanzania; and the beaches along the Swahili Coast, in the Indian Ocean. Tourists, the largest number being from Germany and the United Kingdom, are attracted mainly to the coastal beaches and the game reserves, notably, the expansive East and Tsavo West National Park, 20,808 square kilometres (8,034 sq mi) to the southeast.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.18092177364513579,
+          "cosine_similarity": 0.18092177364513579,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "border",
+            "kenya",
+            "ocean",
+            "southeast"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 6295,
+          "article_id": 34,
+          "position": 58,
+          "text": "The Kenyan Highlands are one of the most successful agricultural production regions in Africa. The highlands are the site of the highest point in Kenya and the second highest peak on the continent: Mount Kenya, which reaches a height of 5,199 m (17,057 ft) and is the site of glaciers. Mount Kilimanjaro (5,895 m or 19,341 ft) can be seen from Kenya to the south of the Tanzanian border.",
+          "country": "Kenya",
+          "url": "https://en.wikipedia.org/wiki/Kenya",
+          "score": 0.08766538038599031,
+          "cosine_similarity": 0.17533076077198062,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "border",
+            "kenya"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Describes highlands and mountain elevations, not an ocean bordering Kenya.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_017",
+      "country": "Switzerland",
+      "category": "government",
+      "question": "Which city is the seat of Switzerland's national government?",
+      "expected_answer": "Bern",
+      "supporting_passage_ids": [
+        4540
+      ],
+      "query_tokens": [
+        "citi",
+        "seat",
+        "switzerland",
+        "nation",
+        "govern"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Switzerland"
+        ],
+        "selected_country": "Switzerland",
+        "candidate_passages": 162
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "Which city is the seat of Switzerland's national government?",
+        "original_tokens": [
+          "citi",
+          "seat",
+          "switzerland",
+          "nation",
+          "govern"
+        ],
+        "scoring_tokens": [
+          "citi",
+          "seat",
+          "switzerland",
+          "nation",
+          "govern"
+        ],
+        "country_mentions": [
+          {
+            "country": "Switzerland",
+            "start": 26,
+            "end": 39,
+            "text": "Switzerland's"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 4540,
+          "article_id": 23,
+          "position": 1,
+          "text": "Switzerland is a federal republic composed of 26 cantons, with Bern serving as the federal city and the seat of the national government. The country encompasses four principal linguistic and cultural regions—German, French, Italian, and Romansh—reflecting a long-standing tradition of multilingualism and cultural pluralism. Swiss national identity nonetheless remains fairly cohesive, rooted in a shared historical background, common values such as federalism and direct democracy, and Alpine symbolism. Swiss nationhood transcends language, ethnicity, and religion, leading to Switzerland being described as a Willensnation (\"nation of volition\") rather than a conventional nation state.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.2403436262007718,
+          "cosine_similarity": 0.2403436262007718,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "citi",
+            "govern",
+            "nation",
+            "seat",
+            "switzerland"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 4579,
+          "article_id": 23,
+          "position": 40,
+          "text": "In 2002 Switzerland became a full member of the United Nations, leaving Vatican City as the last widely recognised state without full UN membership. Switzerland is a founding member of the EFTA but not the European Economic Area (EEA). An application for membership in the European Union was sent in May 1992, but did not advance since rejecting the EEA in December 1992 when Switzerland conducted a referendum on the EEA. Several referendums on the EU issue ensued; due to opposition from the citizens, the membership application was withdrawn. Nonetheless, Swiss law is gradually changing to conform with that of the EU, and the government signed bilateral agreements with the European Union. Switzerland, together with Liechtenstein, has been surrounded by the EU since Austria's entry in 1995. On 5 June 2005, Swiss voters agreed by a 55% majority to join the Schengen treaty, a result that EU commentators regarded as a sign of support. In September 2020, a referendum calling for a vote to end the pact that allowed a free movement of people from the EU was introduced by the Swiss People's Party (SVP). However, voters rejected the attempt to retake control of immigration, defeating the motion by a roughly 63%–37% margin.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.10745892560878817,
+          "cosine_similarity": 0.1343236570109852,
+          "query_term_coverage": 0.8,
+          "matched_query_terms": [
+            "citi",
+            "govern",
+            "nation",
+            "switzerland"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes Swiss international memberships, referendums, and EU relations, without identifying the national government's seat.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 4616,
+          "article_id": 23,
+          "position": 77,
+          "text": "Switzerland became a member of the United Nations Security Council for the 2023–2024 period. According to the 2024 Global Peace Index, Switzerland is the 6th most peaceful country in the world.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.1041520516988451,
+          "cosine_similarity": 0.26038012924711273,
+          "query_term_coverage": 0.4,
+          "matched_query_terms": [
+            "nation",
+            "switzerland"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Describes Swiss UN Security Council membership and peacefulness rank, not the government's seat or city.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_018",
+      "country": "Switzerland",
+      "category": "language",
+      "question": "What are Switzerland's four national languages?",
+      "expected_answer": "German, French, Italian, and Romansh",
+      "supporting_passage_ids": [
+        4659
+      ],
+      "query_tokens": [
+        "switzerland",
+        "four",
+        "nation",
+        "languag"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Switzerland"
+        ],
+        "selected_country": "Switzerland",
+        "candidate_passages": 162
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "What are Switzerland's four national languages?",
+        "original_tokens": [
+          "switzerland",
+          "four",
+          "nation",
+          "languag"
+        ],
+        "scoring_tokens": [
+          "switzerland",
+          "four",
+          "nation",
+          "languag"
+        ],
+        "country_mentions": [
+          {
+            "country": "Switzerland",
+            "start": 9,
+            "end": 22,
+            "text": "Switzerland's"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 4659,
+          "article_id": 23,
+          "position": 120,
+          "text": "Switzerland has four national languages: mainly German (spoken natively by 62% of the population in 2026); French (22.7%) spoken natively in the west; and Italian (8.2%) spoken natively in the south. The fourth national language, Romansh (0.5%), is a Romance language spoken locally in the southeastern trilingual canton of Grisons, and is designated by Article 4 of the Federal Constitution as a national language along with German, French, and Italian. In Article 70 it is mentioned as an official language if the authorities communicate with persons who speak Romansh. However, federal laws and other official acts do not need to be decreed in Romansh.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.23940279496077568,
+          "cosine_similarity": 0.23940279496077568,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "four",
+            "languag",
+            "nation",
+            "switzerland"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 4540,
+          "article_id": 23,
+          "position": 1,
+          "text": "Switzerland is a federal republic composed of 26 cantons, with Bern serving as the federal city and the seat of the national government. The country encompasses four principal linguistic and cultural regions—German, French, Italian, and Romansh—reflecting a long-standing tradition of multilingualism and cultural pluralism. Swiss national identity nonetheless remains fairly cohesive, rooted in a shared historical background, common values such as federalism and direct democracy, and Alpine symbolism. Swiss nationhood transcends language, ethnicity, and religion, leading to Switzerland being described as a Willensnation (\"nation of volition\") rather than a conventional nation state.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.22273954860753073,
+          "cosine_similarity": 0.22273954860753073,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "four",
+            "languag",
+            "nation",
+            "switzerland"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Names German, French, Italian, and Romansh as principal linguistic and cultural regions, but does not explicitly designate national-language status. Relevant context is not treated as legal-status evidence from names alone.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 4664,
+          "article_id": 23,
+          "position": 125,
+          "text": "Learning one of the other national languages is compulsory for all Swiss pupils, hence many Swiss are supposed to be at least bilingual, especially those belonging to linguistic minority groups. Because the largest part of Switzerland is German-speaking, many French, Italian, and Romansh speakers migrating to the rest of Switzerland and the children of those non-German-speaking Swiss born within the rest of Switzerland speak German. While learning one of the other national languages at school is important, most Swiss learn English to communicate with Swiss speakers of other languages, as it is perceived as a neutral means of communication. English often functions as the de facto lingua franca.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.17789142413434647,
+          "cosine_similarity": 0.23718856551246195,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "languag",
+            "nation",
+            "switzerland"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Discusses Swiss multilingualism and mentions German, French, Italian, Romansh, and English. It does not explicitly identify which four have national-language status, so mentioning the expected names alone is insufficient.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_019",
+      "country": "Switzerland",
+      "category": "currency",
+      "question": "Which currency became Switzerland's single currency in 1850?",
+      "expected_answer": "The Swiss franc",
+      "supporting_passage_ids": [
+        4566
+      ],
+      "query_tokens": [
+        "currenc",
+        "becam",
+        "switzerland",
+        "singl",
+        "currenc",
+        "1850"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Switzerland"
+        ],
+        "selected_country": "Switzerland",
+        "candidate_passages": 162
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "Which currency became Switzerland's single currency in 1850?",
+        "original_tokens": [
+          "currenc",
+          "becam",
+          "switzerland",
+          "singl",
+          "currenc",
+          "1850"
+        ],
+        "scoring_tokens": [
+          "currenc",
+          "becam",
+          "switzerland",
+          "singl",
+          "currenc",
+          "1850"
+        ],
+        "country_mentions": [
+          {
+            "country": "Switzerland",
+            "start": 22,
+            "end": 35,
+            "text": "Switzerland's"
+          }
+        ],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 4566,
+          "article_id": 23,
+          "position": 27,
+          "text": "A single system of weights and measures was introduced, and in 1850, the Swiss franc became the Swiss single currency, complemented by the WIR franc in 1934. Article 11 of the constitution forbade sending troops to serve abroad, marking the end of foreign service. It came with the exception of serving the Holy See, and the Swiss were still obliged to serve Francis II of the Two Sicilies, with Swiss Guards present at the siege of Gaeta in 1860.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.22177883736763027,
+          "cosine_similarity": 0.2772235467095378,
+          "query_term_coverage": 0.8,
+          "matched_query_terms": [
+            "1850",
+            "becam",
+            "currenc",
+            "singl"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 4616,
+          "article_id": 23,
+          "position": 77,
+          "text": "Switzerland became a member of the United Nations Security Council for the 2023–2024 period. According to the 2024 Global Peace Index, Switzerland is the 6th most peaceful country in the world.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.06768274704069346,
+          "cosine_similarity": 0.16920686760173365,
+          "query_term_coverage": 0.4,
+          "matched_query_terms": [
+            "becam",
+            "switzerland"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes UN Security Council membership and a peace ranking, not the Swiss currency in 1850.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 4612,
+          "article_id": 23,
+          "position": 73,
+          "text": "Traditionally, Switzerland avoids alliances that might entail military, political, or direct economic action and has been neutral since the end of its expansion in 1515. Its policy of neutrality was internationally recognised at the Congress of Vienna in 1815. Swiss neutrality has been questioned at times. In 2002 Switzerland became a full member of the United Nations. It was the first state to join it by referendum. Switzerland maintains diplomatic relations with almost all countries and historically has served as an intermediary between other states. Switzerland is not a member of the European Union; the Swiss people have consistently rejected membership since the early 1990s. However, Switzerland does participate in the Schengen Area.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.04433134197226087,
+          "cosine_similarity": 0.11082835493065217,
+          "query_term_coverage": 0.4,
+          "matched_query_terms": [
+            "becam",
+            "switzerland"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Describes Swiss neutrality and international relations, not the currency introduced in 1850.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "fresh_020",
+      "country": "Switzerland",
+      "category": "government",
+      "question": "How many cantons make up the Swiss Confederation?",
+      "expected_answer": "26 cantons",
+      "supporting_passage_ids": [
+        4540,
+        4606
+      ],
+      "query_tokens": [
+        "mani",
+        "canton",
+        "make",
+        "up",
+        "swiss",
+        "confeder"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "global",
+        "reason": "no_explicit_country_name",
+        "detected_countries": [],
+        "selected_country": null,
+        "candidate_passages": 5524
+      },
+      "query_preparation": {
+        "normalization": "snowball",
+        "scoring_query": "How many cantons make up the Swiss Confederation?",
+        "original_tokens": [
+          "mani",
+          "canton",
+          "make",
+          "up",
+          "swiss",
+          "confeder"
+        ],
+        "scoring_tokens": [
+          "mani",
+          "canton",
+          "make",
+          "up",
+          "swiss",
+          "confeder"
+        ],
+        "country_mentions": [],
+        "omission_enabled": false,
+        "omission_applied": false,
+        "omission_reason": "disabled",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 4561,
+          "article_id": 23,
+          "position": 22,
+          "text": "When war broke out between France and its rivals, Russian and Austrian forces invaded Switzerland. The Swiss refused to fight alongside the French in the name of the Helvetic Republic. In 1803 Napoleon organised a meeting of the leading Swiss politicians from both sides in Paris. The Act of Mediation was the result, which largely restored Swiss autonomy and introduced a Confederation of 19 cantons. Henceforth, much of Swiss politics would concern balancing the cantons' tradition of self-rule with the need for a central government.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.17239649996286385,
+          "cosine_similarity": 0.3447929999257277,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "canton",
+            "confeder",
+            "swiss"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "fresh_country_aware_001_reviewed",
+          "review_notes": "Gives historical context about a confederation of 19 cantons in 1803, not the present Swiss Confederation's 26 cantons.",
+          "reviewed_at": "2026-11-06T18:27:30.772175+00:00",
+          "verification_method": "assistant semantic passage review authorized by user"
+        },
+        {
+          "rank": 2,
+          "passage_id": 4606,
+          "article_id": 23,
+          "position": 67,
+          "text": "The Swiss Confederation consists of 26 cantons. The cantons are federated states, with permanent constitutional status and a high degree of independence relative to the subnational divisions of most countries. Under the Federal Constitution, all 26 cantons are equal in status, except that six (referred to often as the half-cantons) are represented by one councillor instead of two in the Council of States and have only half a cantonal vote with respect to the required cantonal majority in referendums on constitutional amendments. Each canton has its own constitution and its own parliament, government, police and courts. However, considerable differences define the individual cantons, particularly in terms of population and geographical area. Their populations vary between 16,003 (Appenzell Innerrhoden) and 1,487,969 (Zurich), and their area between 37 km2 (14 sq mi) (Basel-Stadt) and 7,105 km2 (2,743 sq mi) (Grisons).",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.13915172165668302,
+          "cosine_similarity": 0.27830344331336604,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "canton",
+            "confeder",
+            "swiss"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 4544,
+          "article_id": 23,
+          "position": 5,
+          "text": "The toponym Schwyz itself was first attested in 972, as Old High German Suittes, perhaps related to swedan 'to burn' (cf. Old Norse svíða 'to singe, burn'), referring to the area of forest that was burned and cleared to build. The name was extended to the area dominated by the canton, and after the Swabian War of 1499 gradually came to be used for the entire Confederation. The Swiss German name of the country, Schwiiz, is homophonous to that of the canton and the settlement, but distinguished by the use of the definite article (d'Schwiiz for the Confederation, but simply Schwyz for the canton and the town). The long [iː] of Swiss German is historically and still often today spelled ⟨y⟩ rather than ⟨ii⟩, preserving the original identity of the two names even in writing.",
+          "country": "Switzerland",
+          "url": "https://en.wikipedia.org/wiki/Switzerland",
+          "score": 0.1328250668977377,
+          "cosine_similarity": 0.2656501337954754,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "canton",
+            "confeder",
+            "swiss"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Explains the historical names of Schwyz, canton and Confederation, but does not give the present count of 26 cantons.",
+          "reviewed_at": "2026-11-07T09:56:27.076462+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; complete requested relationship required"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    }
+  ],
+  "review_reference": {
+    "run_id": "fresh_country_aware_001_reviewed",
+    "source_sha256": "dd7b2aee903fa7729b4b10efb9781803264bdbfba17e5de91062eec43056682c",
+    "reused_judgments": 26,
+    "summary": {
+      "total_questions": 20,
+      "questions_without_results": 0,
+      "pending_passage_reviews": 0,
+      "review_complete": true,
+      "relevance_counts": {
+        "direct_answer": 24,
+        "irrelevant": 22,
+        "partially_relevant": 14
+      },
+      "verified_top_1_successes": 14,
+      "verified_top_3_successes": 19,
+      "top_1_success_rate": 0.7,
+      "top_3_success_rate": 0.95
+    }
+  },
+  "summary": {
+    "total_questions": 20,
+    "questions_without_results": 0,
+    "pending_passage_reviews": 0,
+    "review_complete": true,
+    "relevance_counts": {
+      "direct_answer": 22,
+      "irrelevant": 21,
+      "partially_relevant": 17
+    },
+    "verified_top_1_successes": 16,
+    "verified_top_3_successes": 19,
+    "top_1_success_rate": 0.8,
+    "top_3_success_rate": 0.95
+  },
+  "original_experiment_sha256": "fb142f368a3ba804c74dc3c1331dcb0a656b3f3211b8dd8afc58d6cbeb469312",
+  "review_metadata": {
+    "reviewer": "Codex assistant; authorized by user",
+    "completed_at": "2026-11-07T09:56:27.076462+00:00",
+    "new_results_reviewed": 12,
+    "new_result_relevance_counts": {
+      "irrelevant": 6,
+      "partially_relevant": 6
+    },
+    "rubric": "direct_answer requires the complete requested fact and relationship; partially_relevant supplies related but incomplete context; irrelevant has the wrong subject, entity, meaning or aspect. Full date and agreed Everest precision remain required.",
+    "new_verified_supports": []
+  },
+  "comparison": {
+    "reference_run_id": "fresh_country_aware_001_reviewed",
+    "reference_sha256": "dd7b2aee903fa7729b4b10efb9781803264bdbfba17e5de91062eec43056682c",
+    "before_summary": {
+      "total_questions": 20,
+      "questions_without_results": 0,
+      "pending_passage_reviews": 0,
+      "review_complete": true,
+      "relevance_counts": {
+        "direct_answer": 24,
+        "irrelevant": 22,
+        "partially_relevant": 14
+      },
+      "verified_top_1_successes": 14,
+      "verified_top_3_successes": 19,
+      "top_1_success_rate": 0.7,
+      "top_3_success_rate": 0.95
+    },
+    "after_summary": {
+      "total_questions": 20,
+      "questions_without_results": 0,
+      "pending_passage_reviews": 0,
+      "review_complete": true,
+      "relevance_counts": {
+        "direct_answer": 22,
+        "irrelevant": 21,
+        "partially_relevant": 17
+      },
+      "verified_top_1_successes": 16,
+      "verified_top_3_successes": 19,
+      "top_1_success_rate": 0.8,
+      "top_3_success_rate": 0.95
+    },
+    "per_question": [
+      {
+        "question_id": "fresh_001",
+        "question": "What is the capital of Canada?",
+        "before_top_1": false,
+        "after_top_1": false,
+        "before_top_3": false,
+        "after_top_3": false
+      },
+      {
+        "question_id": "fresh_002",
+        "question": "What are Canada's two official languages at the federal level?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_003",
+        "question": "How many provinces and how many territories does Canada have?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_004",
+        "question": "In what year did Canadian Confederation take place?",
+        "before_top_1": false,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_005",
+        "question": "Which city is Egypt's capital?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_006",
+        "question": "Which sea borders Egypt to the north?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_007",
+        "question": "Which two seas does the Suez Canal connect?",
+        "before_top_1": false,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_008",
+        "question": "In what year did Britain issue a declaration of Egyptian independence?",
+        "before_top_1": true,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_009",
+        "question": "What is the official language of Indonesia?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_010",
+        "question": "How many provinces does Indonesia have?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_011",
+        "question": "Between which two oceans is Indonesia located?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_012",
+        "question": "Who proclaimed Indonesia's independence in 1945?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_013",
+        "question": "Which two languages are official in Kenya?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_014",
+        "question": "How many counties is Kenya divided into?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_015",
+        "question": "On what date did Kenya gain independence?",
+        "before_top_1": false,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_016",
+        "question": "Which ocean borders Kenya to the southeast?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_017",
+        "question": "Which city is the seat of Switzerland's national government?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_018",
+        "question": "What are Switzerland's four national languages?",
+        "before_top_1": false,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_019",
+        "question": "Which currency became Switzerland's single currency in 1850?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "fresh_020",
+        "question": "How many cantons make up the Swiss Confederation?",
+        "before_top_1": false,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": true
+      }
+    ]
+  }
+}

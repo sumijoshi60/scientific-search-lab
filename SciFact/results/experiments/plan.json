@@ -1,0 +1,22 @@
+{
+  "objective": "Improve development relevance ranking, not inflate raw similarity numbers",
+  "query_group": "619 working development queries only; final and set-aside excluded",
+  "primary_metric": "nDCG@10",
+  "secondary_metrics": ["Recall@100", "MRR@10", "search latency", "index size"],
+  "selection_rule": "Compare all declared configurations and retain successes and failures. Any recommendation is development-only. No final-test or app replacement in this run.",
+  "variants": [
+    {"name": "baseline_control", "kind": "tfidf", "change": "None; reproduce original raw-TF unigram baseline"},
+    {"name": "tfidf_log_tf", "kind": "tfidf", "sublinear_tf": true, "change": "Dampen repeated word counts with 1+ln(count)"},
+    {"name": "tfidf_word_bigrams", "kind": "tfidf", "ngram_range": [1, 2], "change": "Add adjacent word pairs to unigrams"},
+    {"name": "tfidf_char_ngrams", "kind": "tfidf", "analyzer": "char_wb", "ngram_range": [3, 5], "change": "Replace word features with within-word character sequences of lengths 3 to 5"},
+    {"name": "tfidf_stemming", "kind": "tfidf", "stemming": true, "change": "English Snowball stemming after baseline tokenization"},
+    {"name": "tfidf_title_boost", "kind": "tfidf", "title_weight": 3, "change": "Triple title TF contribution; keep IDF fitted on unboosted full-corpus text"},
+    {"name": "tfidf_stopwords", "kind": "tfidf", "remove_stopwords": true, "change": "Remove sklearn English stopwords except no/not/nor/never/without"},
+    {"name": "bm25", "kind": "bm25", "k1": 1.5, "b": 0.75, "epsilon": 0.25, "change": "BM25Okapi from rank-bm25; same baseline word tokens and title+abstract"}
+  ],
+  "rank_policy": "Positive scores only, descending; ties by paper ID string ascending; up to 100 results, no zero-score padding",
+  "timing_policy": "All configurations rerun in one harness; same query order and result assembly; excludes fitting/loading, evaluation and disk writes; one fixed synthetic warmup",
+  "protections": "Protected-file SHA-256 snapshot; experiment models/results separate; no edits to working app, baseline models, source corpus, rankings, evaluation, split or Country Search",
+  "followup_limit": "At most two explicitly recorded combinations after single-change results; no broad hyperparameter sweep",
+  "raw_score_warning": "TF-IDF cosine values are geometry, not relevance probability. BM25 uses a different unbounded score scale. Scores across representations must not be interpreted as accuracy percentages."
+}

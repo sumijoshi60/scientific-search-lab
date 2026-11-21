@@ -1,0 +1,21 @@
+{
+  "metrics": {
+    "nDCG@10": 0.3888543937556434,
+    "Recall@100": 0.08140706760516299,
+    "MRR@10": 0.5131349206349206
+  },
+  "queries": 50,
+  "documents": 171332,
+  "ranking_rows": 5000,
+  "latency_ms": {
+    "mean": 214.2679391335696,
+    "median": 215.1673750486225,
+    "p95": 225.62287260079756
+  },
+  "relevant_first": 21,
+  "no_relevant_top10": 10,
+  "no_relevant_top100": 1,
+  "historical_baseline_reproduced": null,
+  "all_feedback_and_rankings_reproduced_after_reload": true,
+  "library_direct_arithmetic_agreement": true
+}

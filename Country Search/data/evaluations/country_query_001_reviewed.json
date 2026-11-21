@@ -1,0 +1,2752 @@
+{
+  "schema_version": 2,
+  "run_id": "country_query_001_reviewed",
+  "created_at": "2026-11-07T09:18:55.661059+00:00",
+  "question_set": {
+    "path": "data/development_questions.json",
+    "sha256": "cec4f2fb8a597ada270ef44cfd78c15717dae5321219eaef7be5f8b26ccdb18c",
+    "question_count": 20
+  },
+  "settings": {
+    "split": "development",
+    "tf": "logarithmic",
+    "tf_formula": "1 + ln(count), zero when absent",
+    "idf": "ln(N / df)",
+    "normalization": "L2",
+    "similarity": "cosine",
+    "top_k": 3,
+    "ranking": "coverage",
+    "ranking_formula": "cosine_similarity * unique_known_query_term_coverage",
+    "coverage_definition": "Unique known query terms present in the passage / unique known query terms",
+    "indexed_passages": 5524,
+    "retrieval": "country_aware",
+    "country_detection": "Whole country-name words from query only; no aliases; single-country filter, otherwise global",
+    "omit_country_terms": true,
+    "query_preparation_policy": "Remove matched country-name spans only after indexed single-country filtering; keep original query if no weighted terms remain",
+    "judgment_policy": "Separate review status and relevance; only direct_answer counts toward answer success"
+  },
+  "source_sha256": {
+    "data/development_questions.json": "cec4f2fb8a597ada270ef44cfd78c15717dae5321219eaef7be5f8b26ccdb18c",
+    "search.db": "4de5069fa770ea98d54842d752fe0e1a83975ddfdbaa256de688b85a39ba29e4",
+    "search.py": "4b2b723aa02cffb9aa92c8dc36d74e00052f8f38b8f52feb4312ba1c17283d8f",
+    "preprocess.py": "b9a257dd8728fa5bcef52035298b30c9a4fd28a3f95eee14f887be08b1f40b89",
+    "build_tfidf.py": "b1d1b5051659314630302d269c1cbcf0912c5d6228e27425a0740c9f12684cf4",
+    "evaluate.py": "305651a23089aacaac665342d65e939cdc6cd49f9e4acb5f3ebcb9000e38d239",
+    "data/tfidf_vectors_log.json": "25e8a5241cef4f0215d2e3e7ad60afb2829136f53728034e5c5ed2006b64bd47",
+    "data/idf.json": "48e1ae6bb5961a9329eb065d852a61ca3e299d147bb2f5f9e5091d137078678c",
+    "data/vocabulary.json": "3a2f763ae70a488207c094ae36c6b439752faf9e17e282695123d4b45f290e61",
+    "data/term_frequencies.json": "eaa794afd8d5313a2a6b33487efe1267820f490696cabd305388f7fc90389c41",
+    "countries.txt": "689bfa008612249f42c1bb963ebc9d75d13673de69759335fa41a5b98dc8c9a0"
+  },
+  "questions": [
+    {
+      "question_id": "dev_001",
+      "country": "Nepal",
+      "category": "capital",
+      "question": "What is the capital of Nepal?",
+      "expected_answer": "Kathmandu",
+      "supporting_passage_ids": [
+        1786,
+        1850
+      ],
+      "query_tokens": [
+        "capital"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Nepal"
+        ],
+        "selected_country": "Nepal",
+        "candidate_passages": 106
+      },
+      "query_preparation": {
+        "scoring_query": "What is the capital of ?",
+        "original_tokens": [
+          "capital",
+          "nepal"
+        ],
+        "scoring_tokens": [
+          "capital"
+        ],
+        "country_mentions": [
+          {
+            "country": "Nepal",
+            "start": 23,
+            "end": 28,
+            "text": "Nepal"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Nepal",
+            "start": 23,
+            "end": 28,
+            "text": "Nepal"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 1799,
+          "article_id": 1,
+          "position": 13,
+          "text": "In south-eastern Nepal on the border with Bihar, Simraungadh was the capital of the Karnats of Mithila or Tirhut around 1100 AD, and stood as a powerful kingdom for more than 200 years, even ruling over Kathmandu for a time. After another 300 years of Muslim rule, Tirhut came under the control of the Senas of Makwanpur. In the eastern hills, a confederation of Kirat principalities ruled the area between Kathmandu and Bengal.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.08915054601062286,
+          "cosine_similarity": 0.08915054601062286,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capital"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Gives historical capital-city context within the region of Nepal, including Simraungadh and Kathmandu, but identifies a medieval kingdom's capital rather than Nepal's present national capital.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        },
+        {
+          "rank": 2,
+          "passage_id": 1786,
+          "article_id": 1,
+          "position": 0,
+          "text": "Nepal is a landlocked country in South Asia. It is mainly situated in the Himalayas, but also includes parts of the Indo-Gangetic Plain. It borders the Tibet Autonomous Region of China to the north, and India to the south, east, and west, while it is narrowly separated from Bangladesh by the Siliguri Corridor, and from Bhutan by the Indian state of Sikkim. Nepal has a diverse geography, including fertile plains, subalpine forested hills, and eight of the world's ten highest mountains, including Mount Everest, the highest point above mean sea level on Earth. Kathmandu is the nation's capital and its largest city. Nepal is a multi-ethnic, multi-lingual, multi-religious, and multi-cultural sovereign state, with Nepali as the official language.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.0772101820959408,
+          "cosine_similarity": 0.0772101820959408,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capital"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 1850,
+          "article_id": 1,
+          "position": 64,
+          "text": "Nepal is one of the ten least urbanised, and the ten fastest urbanising countries in the world. As of 2014, an estimated 18.3% of the population lived in urban areas. Urbanisation rate is high in the Terai and Doon valleys of the inner Terai and valleys of the middle hills, but low in the high Himalayas. Similarly, the rate is higher in central and eastern Nepal compared to further west. The capital, Kathmandu, nicknamed the \"City of temples\", is the largest city in the country and the cultural and economic heart. Other large cities in Nepal include Pokhara, Biratnagar, Lalitpur, Bharatpur, Birgunj, Dharan, Hetauda and Nepalgunj. Congestion, pollution and drinking water shortage are some of the major problems facing the rapidly growing cities, most prominently the Kathmandu Valley.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.06903146690343921,
+          "cosine_similarity": 0.06903146690343921,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capital"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_002",
+      "country": "Nepal",
+      "category": "language",
+      "question": "What is the official language of Nepal?",
+      "expected_answer": "Nepali",
+      "supporting_passage_ids": [
+        1786,
+        1852
+      ],
+      "query_tokens": [
+        "official",
+        "language"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Nepal"
+        ],
+        "selected_country": "Nepal",
+        "candidate_passages": 106
+      },
+      "query_preparation": {
+        "scoring_query": "What is the official language of ?",
+        "original_tokens": [
+          "official",
+          "language",
+          "nepal"
+        ],
+        "scoring_tokens": [
+          "official",
+          "language"
+        ],
+        "country_mentions": [
+          {
+            "country": "Nepal",
+            "start": 33,
+            "end": 38,
+            "text": "Nepal"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Nepal",
+            "start": 33,
+            "end": 38,
+            "text": "Nepal"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 1786,
+          "article_id": 1,
+          "position": 0,
+          "text": "Nepal is a landlocked country in South Asia. It is mainly situated in the Himalayas, but also includes parts of the Indo-Gangetic Plain. It borders the Tibet Autonomous Region of China to the north, and India to the south, east, and west, while it is narrowly separated from Bangladesh by the Siliguri Corridor, and from Bhutan by the Indian state of Sikkim. Nepal has a diverse geography, including fertile plains, subalpine forested hills, and eight of the world's ten highest mountains, including Mount Everest, the highest point above mean sea level on Earth. Kathmandu is the nation's capital and its largest city. Nepal is a multi-ethnic, multi-lingual, multi-religious, and multi-cultural sovereign state, with Nepali as the official language.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.1060375061627146,
+          "cosine_similarity": 0.1060375061627146,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "language",
+            "official"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 1852,
+          "article_id": 1,
+          "position": 66,
+          "text": "Descendent of Sanskrit, Nepali is written in Devanagari script. It is the official language and serves as lingua franca among Nepali of different ethnolinguistic groups. The regional languages Maithili, Awadhi and Bhojpuri are spoken in the southern Terai region; Urdu is common among Nepali Muslims. Varieties of Tibetan are spoken in and north of the higher Himalaya where standard literary Tibetan is widely understood by those with religious education. Local dialects in the Terai and hills are mostly unwritten with efforts underway to develop systems for writing many in Devanagari or the Roman alphabet.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.10550827630826753,
+          "cosine_similarity": 0.10550827630826753,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "language",
+            "official"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 1851,
+          "article_id": 1,
+          "position": 65,
+          "text": "Nepal's diverse linguistic heritage stems from three major language groups: Indo-Aryan, Sino-Tibetan and various indigenous language isolates. The major languages of Nepal (percent spoken as native language) according to the 2021 census are Nepali (44.9%), Maithili (11%), Bhojpuri (6.2%), Tharu (5.9%), Tamang (4.9%), Bajjika (3.9%), Awadhi (3%), Nepal Bhasa (3%) and Magar (2.8%). Nepal is home to at least four indigenous sign languages.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.05813463108108635,
+          "cosine_similarity": 0.1162692621621727,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "language"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Lists major native languages including Nepali, but does not identify official-language status. This matches the earlier semantic review of this pair.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_003",
+      "country": "Nepal",
+      "category": "government",
+      "question": "How many provinces does Nepal have?",
+      "expected_answer": "Seven provinces",
+      "supporting_passage_ids": [
+        1787,
+        1810
+      ],
+      "query_tokens": [
+        "many",
+        "provinces"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Nepal"
+        ],
+        "selected_country": "Nepal",
+        "candidate_passages": 106
+      },
+      "query_preparation": {
+        "scoring_query": "How many provinces does have?",
+        "original_tokens": [
+          "many",
+          "provinces",
+          "nepal"
+        ],
+        "scoring_tokens": [
+          "many",
+          "provinces"
+        ],
+        "country_mentions": [
+          {
+            "country": "Nepal",
+            "start": 24,
+            "end": 29,
+            "text": "Nepal"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Nepal",
+            "start": 24,
+            "end": 29,
+            "text": "Nepal"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 1810,
+          "article_id": 1,
+          "position": 24,
+          "text": "Nepal became a secular state, and on 28 May 2008, it was declared a federal republic, ending its time-honoured status as the world's only Hindu kingdom. After a decade of instability and internal strife which saw two constituent assembly elections, the new constitution was promulgated on 20 September 2015, making Nepal a federal democratic republic divided into seven provinces.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.06525643071386564,
+          "cosine_similarity": 0.13051286142773127,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "provinces"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 1828,
+          "article_id": 1,
+          "position": 42,
+          "text": "The local governments enjoy executive and legislative as well as limited judicial powers in their local jurisdiction. The provinces have unicameral parliamentary Westminster system of governance. The local and provincial governments exercise some absolute powers and some powers shared with provincial or federal government. The district coordination committee, a committee composed of all elected officials from the local governments in the district, has a very limited role.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.057152939470362124,
+          "cosine_similarity": 0.11430587894072425,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "provinces"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Describes provincial government and its powers, but does not state the number of provinces.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        },
+        {
+          "rank": 3,
+          "passage_id": 1827,
+          "article_id": 1,
+          "position": 41,
+          "text": "Nepal is a federal republic comprising 7 provinces. Each province is composed of 8 to 14 districts. The districts, in turn, comprise local units known as urban and rural municipalities. There is a total of 753 local units which includes 6 metropolitan municipalities, 11 sub-metropolitan municipalities and 276 municipalities for a total of 293 urban municipalities, and 460 rural municipalities. Each local unit is composed of wards. There are 6,743 wards in total.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.04853595214769179,
+          "cosine_similarity": 0.09707190429538358,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "provinces"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "manual_review",
+          "review_notes": "Explicitly states that Nepal is a federal republic comprising 7 provinces; seven matches the expected count.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_004",
+      "country": "Nepal",
+      "category": "geography",
+      "question": "How high is Mount Everest?",
+      "expected_answer": "8,848.86 metres (29,032 feet)",
+      "supporting_passage_ids": [
+        1814
+      ],
+      "query_tokens": [
+        "high",
+        "mount",
+        "everest"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "global",
+        "reason": "no_explicit_country_name",
+        "detected_countries": [],
+        "selected_country": null,
+        "candidate_passages": 5524
+      },
+      "query_preparation": {
+        "scoring_query": "How high is Mount Everest?",
+        "original_tokens": [
+          "high",
+          "mount",
+          "everest"
+        ],
+        "scoring_tokens": [
+          "high",
+          "mount",
+          "everest"
+        ],
+        "country_mentions": [],
+        "omission_enabled": true,
+        "omission_applied": false,
+        "omission_reason": "no_single_indexed_country",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 2017,
+          "article_id": 3,
+          "position": 26,
+          "text": "Large mountain ranges in the west, including the Himalayas and Tian Shan, separate China from South and Central Asia. China features both the Turpan Depression, among the deepest points on land, and the high Tibetan Plateau. The world's highest point, Mount Everest (8,848 metres or 29,029 feet above sea level), lies on the border with Nepal. China has a wide variety of ore and mineral resources.",
+          "country": "China",
+          "url": "https://en.wikipedia.org/wiki/China",
+          "score": 0.2637605768157485,
+          "cosine_similarity": 0.2637605768157485,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "everest",
+            "high",
+            "mount"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Gives 8,848 metres / 29,029 feet rather than the reference 8,848.86 metres / 29,032 feet. The user requires the available reference precision, so this conflicting numeric answer is not accepted as useful partial evidence.",
+          "reviewed_at": "2026-11-06T12:32:57.754730+00:00",
+          "verification_method": "assistant semantic review for the question-passage pair"
+        },
+        {
+          "rank": 2,
+          "passage_id": 1841,
+          "article_id": 1,
+          "position": 55,
+          "text": "Tourism is one of the largest and fastest-growing industries in Nepal, employing more than a million people and contributing 7.9% of the total GDP. The number of international visitors crossed one million in 2018 for the first time (not counting Indian tourists arriving by land). Nepal's share of visitors to South Asia is about 6%, and they spend much less on average, with Nepal sharing 1.7% of the earnings. Premier destinations include Pokhara, the Annapurna trekking circuit and the four UNESCO world heritage sites—Lumbini, Sagarmatha National Park (home to Mount Everest), seven sites in the Kathmandu Valley collectively listed as one, and Chitwan National Park. Most of Nepal's mountaineering earning comes from Mount Everest, which is more accessible from the Nepalese side.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.19850278948064737,
+          "cosine_similarity": 0.29775418422097105,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "everest",
+            "mount"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Mentions Mount Everest as a tourism destination but gives no height.",
+          "reviewed_at": "2026-11-06T12:32:57.754730+00:00",
+          "verification_method": "assistant semantic review for the question-passage pair"
+        },
+        {
+          "rank": 3,
+          "passage_id": 1814,
+          "article_id": 1,
+          "position": 28,
+          "text": "Nepal is divided into three principal physiographic belts known as Himal–Pahad–Terai. Himal is the mountain region containing snow and situated in the Great Himalayan Range; it makes up the northern part of Nepal. It contains the highest elevations in the world including 8,848.86 metres (29,032 ft) height Mount Everest (Sagarmāthā in Nepali) on the border with China. Over 340 people have died on Mount Everest, and it is estimated that roughly 200 bodies remain on the mountain. Some of these well-preserved bodies have become recognizable landmarks along established climbing routes. Seven other of the world's \"eight-thousanders\" are in Nepal or on its border with China: Lhotse, Makalu, Cho Oyu, Kangchenjunga, Dhaulagiri, Annapurna and Manaslu. Pahad is the mountain region that does not generally contain snow. The mountains vary from 800 to 4,000 metres (2,600 to 13,100 ft) in altitude, with progression from subtropical climates below 1,200 metres (3,900 ft) to alpine climates above 3,600 metres (11,800 ft). The Lower Himalayan Range, reaching 1,500 to 3,000 metres (4,900 to 9,800 ft), is the southern limit of this region, with subtropical river valleys and \"hills\" alternating to the north of this range. Population density is high in valleys but notably less above 2,000 metres (6,600 ft) and very low above 2,500 metres (8,200 ft), where snow occasionally falls in winter. The southern lowland plains or Terai bordering India are part of the northern rim of the Indo-Gangetic Plain. Terai is the lowland region containing some hill ranges. The plains were formed and are fed by three major Himalayan rivers: the Koshi, the Narayani, and the Karnali as well as smaller rivers rising below the permanent snowline. This region has a subtropical to tropical climate. The outermost range of the foothills called Sivalik Hills or Churia Range, cresting at 700 to 1,000 metres (2,300 to 3,280 ft), marks the limits of the Gangetic Plain. Broad, low valleys called Inner Terai Valleys (Bhitri Tarai Upatyaka) lie north of these foothills in several places.",
+          "country": "Nepal",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "score": 0.16242707666842585,
+          "cosine_similarity": 0.16242707666842585,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "everest",
+            "high",
+            "mount"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_005",
+      "country": "Japan",
+      "category": "capital",
+      "question": "Which city is Japan's capital?",
+      "expected_answer": "Tokyo",
+      "supporting_passage_ids": [
+        2100,
+        2163
+      ],
+      "query_tokens": [
+        "city",
+        "capital"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Japan"
+        ],
+        "selected_country": "Japan",
+        "candidate_passages": 91
+      },
+      "query_preparation": {
+        "scoring_query": "Which city is capital?",
+        "original_tokens": [
+          "city",
+          "japan",
+          "capital"
+        ],
+        "scoring_tokens": [
+          "city",
+          "capital"
+        ],
+        "country_mentions": [
+          {
+            "country": "Japan",
+            "start": 14,
+            "end": 21,
+            "text": "Japan's"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Japan",
+            "start": 14,
+            "end": 21,
+            "text": "Japan's"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 2100,
+          "article_id": 4,
+          "position": 0,
+          "text": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions, and around 75% of its terrain is mountainous and heavily forested, concentrating its agriculture and highly urbanized population along its eastern coastal plains. With a population of almost 123 million as of 2026, it is the world's 11th most populous country. Tokyo is the country's capital and largest city.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.12562200108616695,
+          "cosine_similarity": 0.12562200108616695,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capital",
+            "city"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 2163,
+          "article_id": 4,
+          "position": 63,
+          "text": "In 2023, 92% of the Japanese population lived in cities. The capital city, Tokyo, has a population of 13.9 million (2022). It is part of the Greater Tokyo Area, the biggest metropolitan area in the world with 37.4 million people (2024). Japan is an ethnically and culturally homogeneous society, with the Japanese people forming 97.4% of the country's population. Minority ethnic groups in the country include the indigenous Ainu and Ryukyuan people. Zainichi Koreans, Chinese, Filipinos, Brazilians mostly of Japanese descent, and Peruvians mostly of Japanese descent are also among Japan's small minority groups. Burakumin make up a social minority group.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.11360342023973223,
+          "cosine_similarity": 0.11360342023973223,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capital",
+            "city"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 2143,
+          "article_id": 4,
+          "position": 43,
+          "text": "Japan has faced criticism for its gender inequality, not allowing same-sex marriages, use of racial profiling by police, and allowing capital punishment. Other human rights issues include the treatment of marginalized groups, such as ethnic minorities, refugees and asylum seekers.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.04231311053743524,
+          "cosine_similarity": 0.08462622107487049,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "capital"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Discusses capital punishment and human-rights issues, not Japan's capital city.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_006",
+      "country": "Japan",
+      "category": "geography",
+      "question": "How many major islands make up the Japanese archipelago?",
+      "expected_answer": "Four major islands",
+      "supporting_passage_ids": [
+        2100
+      ],
+      "query_tokens": [
+        "many",
+        "major",
+        "islands",
+        "make",
+        "up",
+        "japanese",
+        "archipelago"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "global",
+        "reason": "no_explicit_country_name",
+        "detected_countries": [],
+        "selected_country": null,
+        "candidate_passages": 5524
+      },
+      "query_preparation": {
+        "scoring_query": "How many major islands make up the Japanese archipelago?",
+        "original_tokens": [
+          "many",
+          "major",
+          "islands",
+          "make",
+          "up",
+          "japanese",
+          "archipelago"
+        ],
+        "scoring_tokens": [
+          "many",
+          "major",
+          "islands",
+          "make",
+          "up",
+          "japanese",
+          "archipelago"
+        ],
+        "country_mentions": [],
+        "omission_enabled": true,
+        "omission_applied": false,
+        "omission_reason": "no_single_indexed_country",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 5108,
+          "article_id": 26,
+          "position": 40,
+          "text": "Finland has about 168,000 lakes (of area larger than 500 m2 or 0.12 acres) and 179,000 islands. Its largest lake, Saimaa, is the fourth largest in Europe. The Finnish Lakeland is the area with the most lakes in the country; many of the major cities in the area, most notably Tampere, Jyväskylä and Kuopio, are located near the large lakes. Lying off the coast of Finland is the world's largest archipelago, a formation consisting of more than 50,000 islands. The greatest concentration of these islands is found in the southwest in a part of the Baltic Sea called the Archipelago Sea, between continental Finland and the island of Åland.",
+          "country": "Finland",
+          "url": "https://en.wikipedia.org/wiki/Finland",
+          "score": 0.11420320861453381,
+          "cosine_similarity": 0.19985561507543417,
+          "query_term_coverage": 0.5714285714285714,
+          "matched_query_terms": [
+            "archipelago",
+            "islands",
+            "major",
+            "many"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Gives island and archipelago counts for Finland, not Japan.",
+          "reviewed_at": "2026-11-06T16:02:25.804653+00:00",
+          "verification_method": "assistant semantic review delegated by user"
+        },
+        {
+          "rank": 2,
+          "passage_id": 2100,
+          "article_id": 4,
+          "position": 0,
+          "text": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions, and around 75% of its terrain is mountainous and heavily forested, concentrating its agriculture and highly urbanized population along its eastern coastal plains. With a population of almost 123 million as of 2026, it is the world's 11th most populous country. Tokyo is the country's capital and largest city.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.1091966754136485,
+          "cosine_similarity": 0.1910941819738849,
+          "query_term_coverage": 0.5714285714285714,
+          "matched_query_terms": [
+            "archipelago",
+            "islands",
+            "japanese",
+            "major"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 2882,
+          "article_id": 10,
+          "position": 54,
+          "text": "The country's many islands affect where economic activity takes place and how goods move across the country. Economic activity is concentrated on Java, with Jakarta in particular accounting for a disproportionate share of national output. Meanwhile, much of eastern Indonesia has weaker infrastructure and economies more dependent on agriculture. High domestic transport costs hinder production and investment outside Java and make it harder to connect producers in the outer islands with major markets.",
+          "country": "Indonesia",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "score": 0.08287275098255341,
+          "cosine_similarity": 0.14502731421946846,
+          "query_term_coverage": 0.5714285714285714,
+          "matched_query_terms": [
+            "islands",
+            "major",
+            "make",
+            "many"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Describes economic activity across Indonesian islands, not the count of Japan's major islands.",
+          "reviewed_at": "2026-11-06T17:34:49.372735+00:00",
+          "verification_method": "assistant semantic review delegated by user"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_007",
+      "country": "Japan",
+      "category": "government",
+      "question": "How many administrative prefectures does Japan have?",
+      "expected_answer": "47 administrative prefectures",
+      "supporting_passage_ids": [
+        2100,
+        2134
+      ],
+      "query_tokens": [
+        "many",
+        "administrative",
+        "prefectures"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Japan"
+        ],
+        "selected_country": "Japan",
+        "candidate_passages": 91
+      },
+      "query_preparation": {
+        "scoring_query": "How many administrative prefectures does have?",
+        "original_tokens": [
+          "many",
+          "administrative",
+          "prefectures",
+          "japan"
+        ],
+        "scoring_tokens": [
+          "many",
+          "administrative",
+          "prefectures"
+        ],
+        "country_mentions": [
+          {
+            "country": "Japan",
+            "start": 41,
+            "end": 46,
+            "text": "Japan"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Japan",
+            "start": 41,
+            "end": 46,
+            "text": "Japan"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 2134,
+          "article_id": 4,
+          "position": 34,
+          "text": "Japan is divided into 47 prefectures, each overseen by an elected governor and legislature. In the following table, the prefectures are grouped by region:",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.16529947907203196,
+          "cosine_similarity": 0.49589843721609594,
+          "query_term_coverage": 0.3333333333333333,
+          "matched_query_terms": [
+            "prefectures"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 2100,
+          "article_id": 4,
+          "position": 0,
+          "text": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions, and around 75% of its terrain is mountainous and heavily forested, concentrating its agriculture and highly urbanized population along its eastern coastal plains. With a population of almost 123 million as of 2026, it is the world's 11th most populous country. Tokyo is the country's capital and largest city.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.14702091460726208,
+          "cosine_similarity": 0.22053137191089314,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "administrative",
+            "prefectures"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 2109,
+          "article_id": 4,
+          "position": 9,
+          "text": "The Jinshin War of 672, a bloody conflict between Prince Ōama and his nephew Prince Ōtomo, became a major catalyst for further administrative reforms. These reforms culminated with the promulgation of the Taihō Code, which consolidated existing statutes and established the structure of the central and subordinate local governments. These legal reforms created the ritsuryō state, a system of Chinese-style centralized government that remained in place for half a millennium.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.01921240740493023,
+          "cosine_similarity": 0.057637222214790694,
+          "query_term_coverage": 0.3333333333333333,
+          "matched_query_terms": [
+            "administrative"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Describes ancient administrative reforms and the ritsuryo system, not the number of present-day prefectures.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_008",
+      "country": "Japan",
+      "category": "history",
+      "question": "In what year did the Meiji Restoration restore imperial power in Japan?",
+      "expected_answer": "1868",
+      "supporting_passage_ids": [
+        2101
+      ],
+      "query_tokens": [
+        "year",
+        "meiji",
+        "restoration",
+        "restore",
+        "imperial",
+        "power"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Japan"
+        ],
+        "selected_country": "Japan",
+        "candidate_passages": 91
+      },
+      "query_preparation": {
+        "scoring_query": "In what year did the Meiji Restoration restore imperial power in ?",
+        "original_tokens": [
+          "year",
+          "meiji",
+          "restoration",
+          "restore",
+          "imperial",
+          "power",
+          "japan"
+        ],
+        "scoring_tokens": [
+          "year",
+          "meiji",
+          "restoration",
+          "restore",
+          "imperial",
+          "power"
+        ],
+        "country_mentions": [
+          {
+            "country": "Japan",
+            "start": 65,
+            "end": 70,
+            "text": "Japan"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Japan",
+            "start": 65,
+            "end": 70,
+            "text": "Japan"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 2115,
+          "article_id": 4,
+          "position": 15,
+          "text": "The United States Navy sent Commodore Matthew C. Perry to force the opening of Japan to the outside world. Arriving at Uraga with four \"Black Ships\" in July 1853, the Perry Expedition resulted in the March 1854 Convention of Kanagawa. Subsequent similar treaties with other Western countries brought economic and political crises. The resignation of the shōgun led to the Boshin War and the establishment of a centralized state nominally unified under the emperor (the Meiji Restoration). Adopting Western political, judicial, and military institutions, the Cabinet organized the Privy Council, introduced the Meiji Constitution (November 29, 1890), and assembled the Imperial Diet.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.13225543695649156,
+          "cosine_similarity": 0.2645108739129831,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "imperial",
+            "meiji",
+            "restoration"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Describes the Meiji Restoration itself, but does not provide the year of the event.",
+          "reviewed_at": "2026-11-06T12:32:57.754730+00:00",
+          "verification_method": "assistant semantic review for the question-passage pair"
+        },
+        {
+          "rank": 2,
+          "passage_id": 2102,
+          "article_id": 4,
+          "position": 2,
+          "text": "The Meiji period saw Japan pursue rapid industrialization, modernization, militarism, and overseas colonization. Declaring itself an imperial power in 1889 with the promulgation of the Meiji Constitution, it annexed Taiwan in 1895, followed by Korea in 1910. In 1937, Japan invaded China and attacked the U.S. and European colonial powers in 1941, thus entering World War II as an Axis power. After being defeated in the Pacific War and suffering the U.S. atomic bombings of Hiroshima and Nagasaki, Japan surrendered in 1945 and came under Allied occupation until 1952. It underwent rapid economic growth in the following decades and became one of the first major non-NATO allies of the U.S. Since the collapse of the Japanese asset price bubble in the early 1990s, it has experienced a prolonged period of economic stagnation referred to as the Lost Decades.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.10330761179982596,
+          "cosine_similarity": 0.20661522359965193,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "imperial",
+            "meiji",
+            "power"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Discusses later Meiji-era imperial expansion and a different event in 1889; it does not describe or date the Restoration asked about.",
+          "reviewed_at": "2026-11-06T12:32:57.754730+00:00",
+          "verification_method": "assistant semantic review for the question-passage pair"
+        },
+        {
+          "rank": 3,
+          "passage_id": 2101,
+          "article_id": 4,
+          "position": 1,
+          "text": "The first known habitation of the archipelago dates to the Upper Paleolithic, with the beginning of the Japanese Paleolithic dating to c. 36,000 BC. Between the 4th and 6th centuries, its kingdoms were united under an emperor in Nara and later in Heian-kyō. From the 12th century, actual power was held by military aristocrats known as shōgun and feudal lords called daimyō, enforced by warrior nobility named samurai. After rule by the Kamakura and Ashikaga shogunates and a century of warring states, Japan was unified in 1600 by the Tokugawa shogunate, which implemented an isolationist foreign policy. In 1853, an American fleet forced Japan to open trade to the West, which led to the end of the shogunate and the restoration of imperial power in 1868.",
+          "country": "Japan",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "score": 0.05863808391482275,
+          "cosine_similarity": 0.1172761678296455,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "imperial",
+            "power",
+            "restoration"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_009",
+      "country": "France",
+      "category": "capital",
+      "question": "What is the capital city of France?",
+      "expected_answer": "Paris",
+      "supporting_passage_ids": [
+        3690
+      ],
+      "query_tokens": [
+        "capital",
+        "city"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "France"
+        ],
+        "selected_country": "France",
+        "candidate_passages": 145
+      },
+      "query_preparation": {
+        "scoring_query": "What is the capital city of ?",
+        "original_tokens": [
+          "capital",
+          "city",
+          "france"
+        ],
+        "scoring_tokens": [
+          "capital",
+          "city"
+        ],
+        "country_mentions": [
+          {
+            "country": "France",
+            "start": 28,
+            "end": 34,
+            "text": "France"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "France",
+            "start": 28,
+            "end": 34,
+            "text": "France"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 3690,
+          "article_id": 17,
+          "position": 0,
+          "text": "France, officially the French Republic, is a country primarily located in Western Europe. Its overseas regions and territories include French Guiana in South America, Saint Pierre and Miquelon in the North Atlantic, the French West Indies, and many islands in Oceania and the Indian Ocean. Metropolitan France shares borders with Belgium and Luxembourg to the north; Germany to the northeast; Switzerland to the east; Italy and Monaco to the southeast; Andorra and Spain to the south; and a maritime border with the United Kingdom to the northwest. Its metropolitan area extends from the Rhine to the Atlantic Ocean and from the Mediterranean Sea to the English Channel and the North Sea. Its 18 integral regions—five of which are overseas—span a combined area of 632,702 km2 (244,288 sq mi), with a total population estimated at over 69.1 million in 2026. Its capital, largest city and main cultural and economic centre is Paris, with a metropolitan population of over 13 million.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.10066314842432761,
+          "cosine_similarity": 0.10066314842432761,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capital",
+            "city"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 3822,
+          "article_id": 17,
+          "position": 132,
+          "text": "Fashion has been an important industry and cultural export of France since the 17th century, and modern \"haute couture\" originated in Paris in the 1860s. Today, Paris, along with London, Milan, and New York City, is considered one of the world's fashion capitals, and the city is home or headquarters to many of the premier fashion houses. The expression Haute couture is, in France, a legally protected name, guaranteeing certain quality standards.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.049299644992745674,
+          "cosine_similarity": 0.09859928998549135,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "city"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Calls Paris a fashion capital, not the national capital of France. The word capital has a different meaning here.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 3763,
+          "article_id": 17,
+          "position": 73,
+          "text": "In 2018, France was the fifth-largest trading nation and second-largest in Europe, with the value of exports representing over a fifth of GDP. Its membership in the eurozone and the broader European single market facilitates access to capital, goods, services, and skilled labour. Despite protectionist policies over certain industries, particularly in agriculture, France has generally played a leading role in fostering free trade and commercial integration in Europe to enhance its economy. According to the Bank of France (founded in 1800), the leading recipients of foreign direct investment are manufacturing, real estate, finance and insurance. The Paris Region has the highest concentration of multinational firms in mainland Europe.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.031205841628028193,
+          "cosine_similarity": 0.06241168325605639,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "capital"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Discusses financial capital, trade, and firms in the Paris region; it does not identify France's capital city.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_010",
+      "country": "France",
+      "category": "language",
+      "question": "Which language is official in France?",
+      "expected_answer": "French",
+      "supporting_passage_ids": [
+        3789,
+        3709
+      ],
+      "query_tokens": [
+        "language",
+        "official"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "France"
+        ],
+        "selected_country": "France",
+        "candidate_passages": 145
+      },
+      "query_preparation": {
+        "scoring_query": "Which language is official in ?",
+        "original_tokens": [
+          "language",
+          "official",
+          "france"
+        ],
+        "scoring_tokens": [
+          "language",
+          "official"
+        ],
+        "country_mentions": [
+          {
+            "country": "France",
+            "start": 30,
+            "end": 36,
+            "text": "France"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "France",
+            "start": 30,
+            "end": 36,
+            "text": "France"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 3789,
+          "article_id": 17,
+          "position": 99,
+          "text": "The official language is French, a Romance language derived from Latin. Since 1635, the Académie Française has been the official authority on the French language, although its recommendations carry no legal weight. There are also regional languages spoken in France, such as Occitan, Breton, Catalan, Flemish (Dutch dialect), Alsatian (German dialect), Basque, and Corsican (Italian dialect). Italian was the official language of Corsica up to 1859. Although regional languages do not have the status of official languages, they are recognised by Article 75-1 of the constitution as part of France's heritage.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.27228466562958653,
+          "cosine_similarity": 0.27228466562958653,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "language",
+            "official"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 3709,
+          "article_id": 17,
+          "position": 19,
+          "text": "The French Renaissance saw cultural development and standardisation of French, which became the official language of France and Europe's aristocracy. France became rivals of the House of Habsburg during the Italian Wars, which would dictate much of their later foreign policy until the mid-18th century. French explorers claimed lands in the Americas, paving expansion of the French colonial empire. The rise of Protestantism led France to a series of civil wars known as the French Wars of Religion. Huguenots subsequently emigrated in significant numbers to Protestant regions including England, the Dutch Republic, and German Protestant states. The wars were ended by Henri IV's Edict of Nantes, which granted some freedom of religion to the Huguenots. Spanish troops assisted the Catholics from 1589 to 1594 and invaded France in 1597. Spain and France returned to all-out war between 1635 and 1659. The Franco-Spanish War cost France 300,000 casualties; total deaths on both sides were 200,000.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.09035380130506464,
+          "cosine_similarity": 0.09035380130506464,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "language",
+            "official"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 3791,
+          "article_id": 17,
+          "position": 101,
+          "text": "According to the 2007 Adult Education Survey, part of a project by the European Union and carried out in France by INSEE and based on a sample of 15,350 persons, French was the native language of 87% of the population, or roughly 56 million people, followed by Arabic (3.6%, 2.3 million), Portuguese (1.5%, 960,000), Spanish (1.2%, 770,000) and Italian (1.0%, 640,000).",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.03711024220045787,
+          "cosine_similarity": 0.07422048440091573,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "language"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Identifies French as the dominant native language, but provides no statement of official-language status.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_011",
+      "country": "France",
+      "category": "history",
+      "question": "In what year did the French Revolution begin?",
+      "expected_answer": "1789",
+      "supporting_passage_ids": [
+        3692,
+        3714
+      ],
+      "query_tokens": [
+        "year",
+        "french",
+        "revolution",
+        "begin"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "global",
+        "reason": "no_explicit_country_name",
+        "detected_countries": [],
+        "selected_country": null,
+        "candidate_passages": 5524
+      },
+      "query_preparation": {
+        "scoring_query": "In what year did the French Revolution begin?",
+        "original_tokens": [
+          "year",
+          "french",
+          "revolution",
+          "begin"
+        ],
+        "scoring_tokens": [
+          "year",
+          "french",
+          "revolution",
+          "begin"
+        ],
+        "country_mentions": [],
+        "omission_enabled": true,
+        "omission_applied": false,
+        "omission_reason": "no_single_indexed_country",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 3714,
+          "article_id": 17,
+          "position": 24,
+          "text": "The French Revolution was a period of political and societal change that began with the Estates General of 1789, and ended with the coup of 18 Brumaire in 1799, leading to the formation of the French Consulate. Many of its ideas are fundamental principles of liberal democracy, while its values and institutions remain central to modern political discourse.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.06833927170142028,
+          "cosine_similarity": 0.13667854340284055,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "french",
+            "revolution"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 6686,
+          "article_id": 36,
+          "position": 114,
+          "text": "In October 2026, Tanzania announced a significant natural gas discovery in the Mnazi Bay area, the country’s first such discovery since 2015. The discovery of 223 billion cubic feet of natural gas was made through the Kasa-1X ST2 exploration well, which is jointly owned by state-owned Tanzania Petroleum Development Corporation (TPDC) and French oil firm Maurel & Prom. The well is expected to begin production in November 2026. Energy Minister Juma Homera described the discovery as a major milestone for Tanzania's energy sector.",
+          "country": "Tanzania",
+          "url": "https://en.wikipedia.org/wiki/Tanzania",
+          "score": 0.06467906702922913,
+          "cosine_similarity": 0.12935813405845825,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "begin",
+            "french"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Describes a Tanzanian gas discovery and a French oil company, not the French Revolution or its starting year.",
+          "reviewed_at": "2026-11-06T17:34:49.372735+00:00",
+          "verification_method": "assistant semantic review delegated by user"
+        },
+        {
+          "rank": 3,
+          "passage_id": 3713,
+          "article_id": 17,
+          "position": 23,
+          "text": "Louis XVI supported America with money, fleets and armies, helping them win independence from Great Britain. France gained revenge but verged on bankruptcy—a factor that contributed to the Revolution. Some of the Enlightenment occurred in French intellectual circles, and scientific breakthroughs, such as the naming of oxygen and the first hot air balloon carrying passengers, were achieved by French scientists. French explorers took part in the voyages of scientific exploration through maritime expeditions. Enlightenment philosophy, in which reason is advocated as the primary source of legitimacy, undermined the power of and support for the monarchy and was a factor in the Revolution.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.06410858588681258,
+          "cosine_similarity": 0.12821717177362515,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "french",
+            "revolution"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Provides historical context and causes of the French Revolution, including bankruptcy and Enlightenment philosophy, but does not give the year it began.",
+          "reviewed_at": "2026-11-06T17:34:49.372735+00:00",
+          "verification_method": "assistant semantic review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_012",
+      "country": "France",
+      "category": "government",
+      "question": "When was the French Fifth Republic established?",
+      "expected_answer": "1958",
+      "supporting_passage_ids": [
+        3692,
+        3737,
+        3726
+      ],
+      "query_tokens": [
+        "french",
+        "fifth",
+        "republic",
+        "established"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "global",
+        "reason": "no_explicit_country_name",
+        "detected_countries": [],
+        "selected_country": null,
+        "candidate_passages": 5524
+      },
+      "query_preparation": {
+        "scoring_query": "When was the French Fifth Republic established?",
+        "original_tokens": [
+          "french",
+          "fifth",
+          "republic",
+          "established"
+        ],
+        "scoring_tokens": [
+          "french",
+          "fifth",
+          "republic",
+          "established"
+        ],
+        "country_mentions": [],
+        "omission_enabled": true,
+        "omission_applied": false,
+        "omission_reason": "no_single_indexed_country",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 3692,
+          "article_id": 17,
+          "position": 2,
+          "text": "The French Revolution of 1789 overthrew the ancien régime and produced the Declaration of the Rights of Man, which expresses the nation's ideals to this day. France reached its political and military zenith in the early 19th century under Napoleon Bonaparte, subjugating much of continental Europe and establishing the First French Empire. Its collapse initiated a period of relative decline during which France endured the Bourbon Restoration until the founding of the French Second Republic, which was succeeded by the Second French Empire upon Napoleon III's takeover. His empire collapsed during the Franco-Prussian War in 1870. This led to the establishment of the French Third Republic, as well as a period of economic prosperity and cultural and scientific flourishing known as the Belle Époque. France was one of the major participants of World War I, from which it emerged victorious at great human and economic cost. It was among the Allies of World War II, but it surrendered and was occupied by Germany in 1940. Following its liberation in 1944, the short-lived Fourth Republic was established and later dissolved over the course of the Algerian War. The current Fifth Republic, a semi-presidential system, was formed in 1958 by Charles de Gaulle. Algeria and most French colonies became independent in the 1960s, with the majority retaining close economic and military ties with France.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.20635741044943604,
+          "cosine_similarity": 0.20635741044943604,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "established",
+            "fifth",
+            "french",
+            "republic"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 3737,
+          "article_id": 17,
+          "position": 47,
+          "text": "France is a representative democracy organised as a unitary semi-presidential republic. Democratic traditions and values are deeply rooted in French culture, identity and politics. The Constitution of the Fifth Republic was approved by referendum in 1958, establishing a framework consisting of executive, legislative and judicial branches. It sought to address the instability of the Third and Fourth Republics by combining elements of both the parliamentary and presidential systems, while greatly strengthening the authority of the executive relative to the legislature.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.1471382019851234,
+          "cosine_similarity": 0.19618426931349786,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "fifth",
+            "french",
+            "republic"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 3726,
+          "article_id": 17,
+          "position": 36,
+          "text": "During the May 1958 crisis, the weak Fourth Republic gave way to the Fifth Republic, which included a strengthened presidency. The war concluded with the Évian Accords in 1962 which led to Algerian independence, at a high price: between half a million and one million deaths and over 2 million internally-displaced Algerians. Around one million Pied-Noirs and Harkis fled from Algeria to France. A vestige of the empire is the French overseas departments and territories.",
+          "country": "France",
+          "url": "https://en.wikipedia.org/wiki/France",
+          "score": 0.14284942841471537,
+          "cosine_similarity": 0.19046590455295384,
+          "query_term_coverage": 0.75,
+          "matched_query_terms": [
+            "fifth",
+            "french",
+            "republic"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_013",
+      "country": "Brazil",
+      "category": "capital",
+      "question": "What is Brazil's capital?",
+      "expected_answer": "Brasília",
+      "supporting_passage_ids": [
+        7416,
+        7541
+      ],
+      "query_tokens": [
+        "capital"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Brazil"
+        ],
+        "selected_country": "Brazil",
+        "candidate_passages": 154
+      },
+      "query_preparation": {
+        "scoring_query": "What is capital?",
+        "original_tokens": [
+          "brazil",
+          "capital"
+        ],
+        "scoring_tokens": [
+          "capital"
+        ],
+        "country_mentions": [
+          {
+            "country": "Brazil",
+            "start": 8,
+            "end": 16,
+            "text": "Brazil's"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Brazil",
+            "start": 8,
+            "end": 16,
+            "text": "Brazil's"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 7513,
+          "article_id": 42,
+          "position": 97,
+          "text": "According to IBGE (Brazilian Institute of Geography and Statistics) urban areas already concentrate 84.35% of the population, while the Southeast region remains the most populated one, with over 80 million inhabitants. The largest urban agglomerations in Brazil are São Paulo, Rio de Janeiro, and Belo Horizonte—all in the Southeastern Region—with 21.1, 12.3, and 5.1 million inhabitants respectively. The majority of state capitals are the largest cities in their states, except for Vitória, the capital of Espírito Santo, and Florianópolis, the capital of Santa Catarina.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.14710875797559564,
+          "cosine_similarity": 0.14710875797559564,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capital"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Discusses urban populations and subnational state capitals, not Brazil's national capital.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        },
+        {
+          "rank": 2,
+          "passage_id": 7416,
+          "article_id": 42,
+          "position": 0,
+          "text": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America. It is also the world's fifth-largest country by area and the seventh-largest by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília. Its most populous city is São Paulo, followed by Rio de Janeiro. Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.11250273762182993,
+          "cosine_similarity": 0.11250273762182993,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capital"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 7541,
+          "article_id": 42,
+          "position": 125,
+          "text": "During the 19th century, Brazilian architecture saw the introduction of more European styles to Brazil, such as Neoclassical and Gothic Revival architecture. This was usually mixed with Brazilian influences from their own heritage. In the 1950s modernist architecture was introduced when Brasília was built as a new federal capital in the interior of Brazil to help develop the interior. The architect Oscar Niemeyer idealized and built government buildings, churches and civic buildings in the modernist style.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.0933592596970432,
+          "cosine_similarity": 0.0933592596970432,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "capital"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_014",
+      "country": "Brazil",
+      "category": "language",
+      "question": "What is the official language of Brazil?",
+      "expected_answer": "Portuguese",
+      "supporting_passage_ids": [
+        7416,
+        7519
+      ],
+      "query_tokens": [
+        "official",
+        "language"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Brazil"
+        ],
+        "selected_country": "Brazil",
+        "candidate_passages": 154
+      },
+      "query_preparation": {
+        "scoring_query": "What is the official language of ?",
+        "original_tokens": [
+          "official",
+          "language",
+          "brazil"
+        ],
+        "scoring_tokens": [
+          "official",
+          "language"
+        ],
+        "country_mentions": [
+          {
+            "country": "Brazil",
+            "start": 33,
+            "end": 39,
+            "text": "Brazil"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Brazil",
+            "start": 33,
+            "end": 39,
+            "text": "Brazil"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 7519,
+          "article_id": 42,
+          "position": 103,
+          "text": "The official language of Brazil is Portuguese (Article 13 of the Constitution of the Federal Republic of Brazil), which almost all of the population speaks and is virtually the only language used in newspapers, radio, television, and for business and administrative purposes. Brazil is the only Portuguese-speaking nation in the Americas, making the language an important part of Brazilian national identity and giving it a national culture distinct from those of its Spanish-speaking neighbors.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.242990478267856,
+          "cosine_similarity": 0.242990478267856,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "language",
+            "official"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 7523,
+          "article_id": 42,
+          "position": 107,
+          "text": "There are significant communities of German (mostly the Brazilian Hunsrückisch, a High German language dialect) and Italian (mostly the Talian, a Venetian dialect) origins in the Southern and Southeastern regions, whose ancestors' native languages were carried along to Brazil, and which, still alive there, are influenced by the Portuguese language. Talian is officially a historic heritage of Rio Grande do Sul, and two German dialects possess co-official status in a few municipalities. Italian is also recognized as \"ethnic language\" in Santa Teresa and Vila Velha, in the state of Espírito Santo.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.16884855870535204,
+          "cosine_similarity": 0.16884855870535204,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "language",
+            "official"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Discusses minority languages and local co-official status, and mentions Portuguese influence; it does not identify Portuguese as Brazil's national official language.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        },
+        {
+          "rank": 3,
+          "passage_id": 7421,
+          "article_id": 42,
+          "position": 5,
+          "text": "The official Portuguese name of the land, in original Portuguese records, was the 'Land of the Holy Cross' (Terra da Santa Cruz), but European sailors and merchants commonly called it the 'Land of Brazil' (Terra do Brasil) because of the brazilwood trade. Popular usage eclipsed and eventually supplanted the official Portuguese name. Some early sailors called it the 'Land of Parrots'. In the Guarani language, Brazil is called Pindorama, meaning 'land of the palm trees'.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.15962502518771834,
+          "cosine_similarity": 0.15962502518771834,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "language",
+            "official"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Discusses historical Portuguese names for Brazil and its name in Guarani, rather than designating the country's official language.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_015",
+      "country": "Brazil",
+      "category": "geography",
+      "question": "Which ocean borders Brazil to the east?",
+      "expected_answer": "The Atlantic Ocean",
+      "supporting_passage_ids": [
+        7417
+      ],
+      "query_tokens": [
+        "ocean",
+        "borders",
+        "east"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Brazil"
+        ],
+        "selected_country": "Brazil",
+        "candidate_passages": 154
+      },
+      "query_preparation": {
+        "scoring_query": "Which ocean borders to the east?",
+        "original_tokens": [
+          "ocean",
+          "borders",
+          "brazil",
+          "east"
+        ],
+        "scoring_tokens": [
+          "ocean",
+          "borders",
+          "east"
+        ],
+        "country_mentions": [
+          {
+            "country": "Brazil",
+            "start": 20,
+            "end": 26,
+            "text": "Brazil"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Brazil",
+            "start": 20,
+            "end": 26,
+            "text": "Brazil"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 7417,
+          "article_id": 42,
+          "position": 1,
+          "text": "Bounded by the Atlantic Ocean on the east, Brazil has a coastline of 7,491 kilometers (4,655 mi), among the longest in the world. Covering roughly half of South America's land area, it borders all other countries and territories on the continent except Ecuador and Chile. Brazil encompasses a wide range of tropical and subtropical landscapes, as well as wetlands, savannas, plateaus, and low mountains. It contains most of the Amazon basin, including the world's largest river system and most extensive virgin tropical forest. Brazil has diverse wildlife, a variety of ecological systems, and extensive natural resources spanning numerous protected habitats. It ranks first among 17 megadiverse countries, with its natural heritage being the subject of significant global interest, as environmental degradation (through processes such as deforestation) directly affect global issues such as climate change and biodiversity loss.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.14565706769020711,
+          "cosine_similarity": 0.14565706769020711,
+          "query_term_coverage": 1.0,
+          "matched_query_terms": [
+            "borders",
+            "east",
+            "ocean"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 7452,
+          "article_id": 42,
+          "position": 36,
+          "text": "Brazil occupies nearly half of the land area of South America (47.7%), including a large area along its eastern coast and much of the continent's interior. It borders Uruguay to the south; Argentina and Paraguay to the southwest; Bolivia and Peru to the west; Colombia to the northwest; and Venezuela, Guyana, Suriname, and France (French overseas region of French Guiana) to the north. It shares a border with every South American country except Ecuador and Chile.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.03126293023443481,
+          "cosine_similarity": 0.09378879070330445,
+          "query_term_coverage": 0.3333333333333333,
+          "matched_query_terms": [
+            "borders"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Describes Brazil's eastern coast and land borders but never identifies the Atlantic Ocean.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        },
+        {
+          "rank": 3,
+          "passage_id": 7428,
+          "article_id": 42,
+          "position": 12,
+          "text": "Portuguese expeditions known as bandeiras gradually expanded Brazil's original colonial frontiers in South America to its approximately current borders. In this era, other European powers tried to colonize parts of Brazil, in incursions that the Portuguese had to fight, notably the French in Rio during the 1560s, in Maranhão during the 1610s, and the Dutch in Bahia and Pernambuco, during the Dutch–Portuguese War, after the end of Iberian Union.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.02796877395695991,
+          "cosine_similarity": 0.08390632187087974,
+          "query_term_coverage": 0.3333333333333333,
+          "matched_query_terms": [
+            "borders"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Discusses expansion of colonial frontiers and European incursions, without identifying the eastern ocean.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_016",
+      "country": "Brazil",
+      "category": "history",
+      "question": "In which year did Brazil declare independence from Portugal?",
+      "expected_answer": "1822",
+      "supporting_passage_ids": [
+        7418,
+        7432
+      ],
+      "query_tokens": [
+        "year",
+        "brazil",
+        "declare",
+        "independence",
+        "portugal"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "global",
+        "reason": "multiple_country_names",
+        "detected_countries": [
+          "Brazil",
+          "Portugal"
+        ],
+        "selected_country": null,
+        "candidate_passages": 5524
+      },
+      "query_preparation": {
+        "scoring_query": "In which year did Brazil declare independence from Portugal?",
+        "original_tokens": [
+          "year",
+          "brazil",
+          "declare",
+          "independence",
+          "portugal"
+        ],
+        "scoring_tokens": [
+          "year",
+          "brazil",
+          "declare",
+          "independence",
+          "portugal"
+        ],
+        "country_mentions": [
+          {
+            "country": "Brazil",
+            "start": 18,
+            "end": 24,
+            "text": "Brazil"
+          },
+          {
+            "country": "Portugal",
+            "start": 51,
+            "end": 59,
+            "text": "Portugal"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": false,
+        "omission_reason": "no_single_indexed_country",
+        "removed_mentions": []
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 7432,
+          "article_id": 42,
+          "position": 16,
+          "text": "Tensions between Portuguese and Brazilians increased and the Portuguese Cortes, guided by the new political regime imposed by the Liberal Revolution, tried to re-establish Brazil as a colony. The Brazilians refused to yield, and Prince Pedro decided to side with them, declaring the country's independence from Portugal on 7 September 1822. A month later, Prince Pedro was proclaimed the first Emperor of Brazil, with the royal title of Dom Pedro I, resulting in the founding of the Empire of Brazil.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.09817605493637072,
+          "cosine_similarity": 0.16362675822728454,
+          "query_term_coverage": 0.6,
+          "matched_query_terms": [
+            "brazil",
+            "independence",
+            "portugal"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 7418,
+          "article_id": 42,
+          "position": 2,
+          "text": "Brazil was inhabited by various indigenous peoples prior to the landing of Portuguese explorer Pedro Álvares Cabral in 1500. The territory was subsequently claimed and settled by Portugal, which founded the country's first city, São Vicente, in 1532 and imported enslaved Africans to work on plantations. Brazil remained a colony until 1815, when it was elevated to a united kingdom with Portugal after the transfer of the Portuguese court to Rio de Janeiro. Prince Pedro of Braganza declared Brazilian independence in 1822 and, after waging a war against Portugal, established the Empire of Brazil. The country's first constitution in 1824 established a bicameral legislature and enshrined principles such as freedom of religion and the press; slavery was gradually abolished until its final abolition in 1888. Brazil became a presidential republic following a military coup d'état in 1889. An armed revolution in 1930 ended the First Republic and brought Getúlio Vargas to power. Vargas' self-coup in 1937 ushered the authoritarian Estado Novo, in which he oversaw Brazil's involvement in World War II. Democracy was restored after Vargas' ousting in 1945. An authoritarian military dictatorship emerged in 1964 with support from the United States and ruled until 1985, after which civilian governance resumed. Brazil's current constitution, enacted in 1988, defines it as a democratic federal republic.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.08745180424861666,
+          "cosine_similarity": 0.14575300708102779,
+          "query_term_coverage": 0.6,
+          "matched_query_terms": [
+            "brazil",
+            "independence",
+            "portugal"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 3,
+          "passage_id": 7437,
+          "article_id": 42,
+          "position": 21,
+          "text": "The foreign-affairs policies of the monarchy dealt with issues pertaining Brazil's neighboring countries in the Southern Cone. Long after the Cisplatine War that resulted in the independence of Uruguay, Brazil won three international wars during the 58-year reign of Pedro II: the Platine War, the Uruguayan War and the devastating Paraguayan War, the largest war effort in Brazilian history.",
+          "country": "Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "score": 0.08337940838641912,
+          "cosine_similarity": 0.13896568064403186,
+          "query_term_coverage": 0.6,
+          "matched_query_terms": [
+            "brazil",
+            "independence",
+            "year"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Discusses Brazil's later foreign wars and Uruguay's independence, not the declaration of Brazilian independence from Portugal in 1822.",
+          "reviewed_at": "2026-11-06T17:34:49.372735+00:00",
+          "verification_method": "assistant semantic review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_017",
+      "country": "Australia",
+      "category": "capital",
+      "question": "Which city serves as Australia's capital?",
+      "expected_answer": "Canberra",
+      "supporting_passage_ids": [
+        8270,
+        8290
+      ],
+      "query_tokens": [
+        "city",
+        "serves",
+        "capital"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Australia"
+        ],
+        "selected_country": "Australia",
+        "candidate_passages": 115
+      },
+      "query_preparation": {
+        "scoring_query": "Which city serves as capital?",
+        "original_tokens": [
+          "city",
+          "serves",
+          "australia",
+          "capital"
+        ],
+        "scoring_tokens": [
+          "city",
+          "serves",
+          "capital"
+        ],
+        "country_mentions": [
+          {
+            "country": "Australia",
+            "start": 21,
+            "end": 32,
+            "text": "Australia's"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Australia",
+            "start": 21,
+            "end": 32,
+            "text": "Australia's"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 8348,
+          "article_id": 48,
+          "position": 80,
+          "text": "Australia is also highly urbanised, with 67% of the population living in the Greater Capital City Statistical Areas (metropolitan areas of the state and mainland territorial capital cities) in 2018. Metropolitan areas with more than one million inhabitants are Sydney, Melbourne, Brisbane, Perth and Adelaide.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.10589087757204692,
+          "cosine_similarity": 0.15883631635807038,
+          "query_term_coverage": 0.6666666666666666,
+          "matched_query_terms": [
+            "capital",
+            "city"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Discusses metropolitan populations and subnational capital-city statistical areas. It neither identifies Canberra nor addresses the national capital.",
+          "reviewed_at": "2026-11-06T16:02:25.804653+00:00",
+          "verification_method": "assistant semantic review delegated by user"
+        },
+        {
+          "rank": 2,
+          "passage_id": 8355,
+          "article_id": 48,
+          "position": 87,
+          "text": "English has no legal status in Australia but it is the de facto official and national language due to its widespread established use. Australian English is a major variety of the language with a distinctive accent and lexicon, and differs slightly from other varieties of English in grammar and spelling. General Australian serves as the standard dialect. The Australian sign language known as Auslan was used at home by 16,242 people at the time of the 2021 census.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.03712244341293125,
+          "cosine_similarity": 0.11136733023879375,
+          "query_term_coverage": 0.3333333333333333,
+          "matched_query_terms": [
+            "serves"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Concerns English, dialects, and sign language; does not identify a capital city.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        },
+        {
+          "rank": 3,
+          "passage_id": 8290,
+          "article_id": 48,
+          "position": 22,
+          "text": "The Australian Capital Territory was formed in 1911 as the location for the future federal capital of Canberra. While it was being constructed, Melbourne served as the temporary capital from 1901 to 1927. The Northern Territory was transferred from South Australia to the Commonwealth in 1911. Australia took over the administration of the Territory of Papua (previously British New Guinea) in 1905 and of the Territory of New Guinea (formerly German New Guinea) in 1920. The two were unified as the Territory of Papua and New Guinea in 1949 and gained independence from Australia in 1975.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.031022850618265447,
+          "cosine_similarity": 0.09306855185479634,
+          "query_term_coverage": 0.3333333333333333,
+          "matched_query_terms": [
+            "capital"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_018",
+      "country": "Australia",
+      "category": "currency",
+      "question": "What currency does Australia use?",
+      "expected_answer": "The Australian dollar",
+      "supporting_passage_ids": [
+        8338
+      ],
+      "query_tokens": [
+        "currency",
+        "use"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Australia"
+        ],
+        "selected_country": "Australia",
+        "candidate_passages": 115
+      },
+      "query_preparation": {
+        "scoring_query": "What currency does use?",
+        "original_tokens": [
+          "currency",
+          "australia",
+          "use"
+        ],
+        "scoring_tokens": [
+          "currency",
+          "use"
+        ],
+        "country_mentions": [
+          {
+            "country": "Australia",
+            "start": 19,
+            "end": 28,
+            "text": "Australia"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Australia",
+            "start": 19,
+            "end": 28,
+            "text": "Australia"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 8338,
+          "article_id": 48,
+          "position": 70,
+          "text": "Australia's mixed-market economy is highly developed and rich in natural resources. It is the world's twelfth largest by nominal terms and the twenty-third largest by PPP. As of 2021, Australia has the second-highest amount of wealth per adult, after Luxembourg, and the thirteenth-highest financial assets per capita, as well as one of the highest per capita incomes globally. It has a labour force of some 14.6 million, with an unemployment rate of 4.2% as of December 2025. According to the Australian Council of Social Service, the poverty rate of Australia exceeds 13.6% of the population, encompassing over 3.2 million. It also estimated that there were 774,000 (17.7%) children under the age of 15 living in relative poverty. The Australian dollar is the national currency, which is also used by three island states in the Pacific: Kiribati, Nauru and Tuvalu.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.050142685595153065,
+          "cosine_similarity": 0.10028537119030613,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "currency"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 8357,
+          "article_id": 48,
+          "position": 89,
+          "text": "More than 250 Australian Aboriginal languages are thought to have existed at the time of first European contact. The National Indigenous Languages Survey (NILS) for 2018–19 found that more than 120 Indigenous language varieties were in use or being revived, although 70 of those in use were endangered. The 2021 census found that 167 Indigenous languages were spoken at home by 76,978 Indigenous Australians – Yumplatok (Torres Strait Creole), Djambarrpuyngu (a Yolŋu language) and Pitjantjatjara (a Western Desert language) were among the most widely spoken. NILS and the Australian Bureau of Statistics use different classifications for Indigenous Australian languages.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.04779117352094815,
+          "cosine_similarity": 0.0955823470418963,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "use"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Concerns Indigenous language use and classification, not currency.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        },
+        {
+          "rank": 3,
+          "passage_id": 8341,
+          "article_id": 48,
+          "position": 73,
+          "text": "In 2021–22, Australia's generation of electricity was sourced from black coal (37.2%), natural gas (18.8%), solar (13.3%), brown coal (12%), wind (11.1%), hydro (6.5%), bio-energy (1.2%) and others (1.7%). Total consumption of energy in this period was sourced from oil (37.3%), coal (28.4%), gas (27.4%) and renewables (7%). From 2012 to 2022, the energy sourced from renewables has increased 5.7%, while energy sourced from coal has decreased 2.6%. The use of gas also increased by 1.5%, and the use of oil stayed relatively stable with a reduction of only 0.2%.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.03929773717261222,
+          "cosine_similarity": 0.07859547434522444,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "use"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Describes electricity generation and energy consumption, not Australia's currency.",
+          "reviewed_at": "2026-11-07T07:49:48.379616+00:00",
+          "verification_method": "assistant semantic passage review delegated by user"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_019",
+      "country": "Australia",
+      "category": "history",
+      "question": "In which year did the colonies federate to form the Commonwealth of Australia?",
+      "expected_answer": "1901",
+      "supporting_passage_ids": [
+        8269,
+        8288
+      ],
+      "query_tokens": [
+        "year",
+        "colonies",
+        "federate",
+        "form",
+        "commonwealth"
+      ],
+      "ignored_terms": [
+        "federate"
+      ],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Australia"
+        ],
+        "selected_country": "Australia",
+        "candidate_passages": 115
+      },
+      "query_preparation": {
+        "scoring_query": "In which year did the colonies federate to form the Commonwealth of ?",
+        "original_tokens": [
+          "year",
+          "colonies",
+          "federate",
+          "form",
+          "commonwealth",
+          "australia"
+        ],
+        "scoring_tokens": [
+          "year",
+          "colonies",
+          "federate",
+          "form",
+          "commonwealth"
+        ],
+        "country_mentions": [
+          {
+            "country": "Australia",
+            "start": 68,
+            "end": 77,
+            "text": "Australia"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Australia",
+            "start": 68,
+            "end": 77,
+            "text": "Australia"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 8288,
+          "article_id": 48,
+          "position": 20,
+          "text": "On 1 January 1901, federation of the colonies was achieved after a decade of planning, constitutional conventions and referendums, resulting in the establishment of the Commonwealth of Australia as a nation under the new Australian Constitution.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.12937441120074528,
+          "cosine_similarity": 0.25874882240149055,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "colonies",
+            "commonwealth"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        },
+        {
+          "rank": 2,
+          "passage_id": 8274,
+          "article_id": 48,
+          "position": 6,
+          "text": "Governor of New South Wales Lachlan Macquarie officially recommended the name Australia to replace New Holland in December 1817. The British Admiralty adopted the name in 1824, and the British Parliament used it in legislation in 1828. The United Kingdom Hydrographic Office used the new name in The Australia Directory of 1830. The name \"Commonwealth of Australia\" for the new federation of the six former colonies was formalised in the Commonwealth of Australia Constitution Act 1900 (UK).",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.09676512522550332,
+          "cosine_similarity": 0.19353025045100664,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "colonies",
+            "commonwealth"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "reused_review",
+          "review_reused_from": "country_aware_001_reviewed",
+          "review_notes": "Discusses the new federation and the Constitution Act 1900 naming it, but does not give the actual federation year of 1901.",
+          "reviewed_at": "2026-11-06T12:32:57.754730+00:00",
+          "verification_method": "assistant semantic review for the question-passage pair"
+        },
+        {
+          "rank": 3,
+          "passage_id": 8269,
+          "article_id": 48,
+          "position": 1,
+          "text": "The ancestors of Aboriginal Australians began arriving from Southeast Asia 50,000 to 65,000 years ago, during the Last Glacial Period. By the time of British settlement, Aboriginal Australians spoke more than 250 distinct languages and had one of the oldest living cultures in the world. Australia's written history commenced with Dutch exploration of most of the coastline in the 17th century. British colonisation began in 1788 with the establishment of the penal colony of New South Wales. By the mid-19th century, most of the continent had been explored by European settlers and five additional self-governing British colonies were established, each gaining responsible government by 1890. The colonies federated in 1901, forming the Commonwealth of Australia. This continued a process of increasing autonomy from the United Kingdom, highlighted by the Statute of Westminster Adoption Act 1942, and culminating in the Australia Act 1986.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.07728845630877709,
+          "cosine_similarity": 0.15457691261755419,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "colonies",
+            "commonwealth"
+          ],
+          "review_status": "reviewed",
+          "relevance": "direct_answer",
+          "review_source": "supporting_passage_ids"
+        }
+      ],
+      "top_1_success": true,
+      "top_3_success": true
+    },
+    {
+      "question_id": "dev_020",
+      "country": "Australia",
+      "category": "government",
+      "question": "How many states does Australia have?",
+      "expected_answer": "Six states",
+      "supporting_passage_ids": [
+        8270,
+        8325
+      ],
+      "query_tokens": [
+        "many",
+        "states"
+      ],
+      "ignored_terms": [],
+      "search_message": "Returned 3 matching passage(s).",
+      "retrieval_scope": {
+        "mode": "country",
+        "reason": "one_explicit_country_name",
+        "detected_countries": [
+          "Australia"
+        ],
+        "selected_country": "Australia",
+        "candidate_passages": 115
+      },
+      "query_preparation": {
+        "scoring_query": "How many states does have?",
+        "original_tokens": [
+          "many",
+          "states",
+          "australia"
+        ],
+        "scoring_tokens": [
+          "many",
+          "states"
+        ],
+        "country_mentions": [
+          {
+            "country": "Australia",
+            "start": 21,
+            "end": 30,
+            "text": "Australia"
+          }
+        ],
+        "omission_enabled": true,
+        "omission_applied": true,
+        "omission_reason": "applied",
+        "removed_mentions": [
+          {
+            "country": "Australia",
+            "start": 21,
+            "end": 30,
+            "text": "Australia"
+          }
+        ]
+      },
+      "results": [
+        {
+          "rank": 1,
+          "passage_id": 8326,
+          "article_id": 48,
+          "position": 58,
+          "text": "The states have the general power to make laws except in the few areas where the constitution grants the Commonwealth (the federal level of government) exclusive powers. The Commonwealth can only make laws on topics listed in the constitution but its laws prevail over those of the states to the extent of any inconsistency. Since Federation, the Commonwealth's power relative to the states has significantly increased due to the increasingly wide interpretation given to listed Commonwealth powers – and because of the states' heavy financial reliance on Commonwealth grants.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.059827587394881025,
+          "cosine_similarity": 0.11965517478976205,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "states"
+          ],
+          "review_status": "reviewed",
+          "relevance": "partially_relevant",
+          "review_source": "manual_review",
+          "review_notes": "Explains the powers of Australian states relative to the Commonwealth but does not give the count of six.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        },
+        {
+          "rank": 2,
+          "passage_id": 8330,
+          "article_id": 48,
+          "position": 62,
+          "text": "Australia is a member of several defence, intelligence and security groupings including the Five Eyes intelligence alliance with the United States, United Kingdom, Canada and New Zealand; the ANZUS alliance with the United States and New Zealand; the AUKUS security treaty with the United States and United Kingdom; the Quadrilateral Security Dialogue with the United States, India and Japan; the Five Power Defence Arrangements with New Zealand, the United Kingdom, Malaysia and Singapore; and the Reciprocal Access defence and security agreement with Japan.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.059516013760543156,
+          "cosine_similarity": 0.11903202752108631,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "states"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Lists defence alliances involving the United States; states here does not identify or count Australian states.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        },
+        {
+          "rank": 3,
+          "passage_id": 8297,
+          "article_id": 48,
+          "position": 29,
+          "text": "Following the September 11 attacks in the United States, Australia joined the United States in fighting the Afghanistan War from 2001 to 2021 and the Iraq War from 2003 to 2009. The nation's trade relations also became increasingly oriented towards East Asia in the 21st century, with China becoming the nation's largest trading partner by a large margin.",
+          "country": "Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "score": 0.058537796862129336,
+          "cosine_similarity": 0.11707559372425867,
+          "query_term_coverage": 0.5,
+          "matched_query_terms": [
+            "states"
+          ],
+          "review_status": "reviewed",
+          "relevance": "irrelevant",
+          "review_source": "manual_review",
+          "review_notes": "Discusses wars with the United States and trade; it does not count Australia's states.",
+          "reviewed_at": "2026-11-07T09:25:18.740694+00:00",
+          "verification_method": "Semantic reading of saved passage against full question and expected answer; no external lookup or ranking change"
+        }
+      ],
+      "top_1_success": false,
+      "top_3_success": false
+    }
+  ],
+  "review_reference": {
+    "run_id": "country_aware_001_reviewed",
+    "source_sha256": "b62f9553eb55297f8a5c3720e80f51760efc663066fbf4055b7eeae466333fa6",
+    "reused_judgments": 19,
+    "summary": {
+      "total_questions": 20,
+      "questions_without_results": 0,
+      "pending_passage_reviews": 0,
+      "review_complete": true,
+      "relevance_counts": {
+        "direct_answer": 31,
+        "irrelevant": 23,
+        "partially_relevant": 6
+      },
+      "verified_top_1_successes": 14,
+      "verified_top_3_successes": 20,
+      "top_1_success_rate": 0.7,
+      "top_3_success_rate": 1.0
+    }
+  },
+  "summary": {
+    "total_questions": 20,
+    "questions_without_results": 0,
+    "pending_passage_reviews": 0,
+    "review_complete": true,
+    "relevance_counts": {
+      "direct_answer": 30,
+      "irrelevant": 20,
+      "partially_relevant": 10
+    },
+    "verified_top_1_successes": 13,
+    "verified_top_3_successes": 19,
+    "top_1_success_rate": 0.65,
+    "top_3_success_rate": 0.95
+  },
+  "original_experiment_sha256": "660c41db68ab72ce3ddfe0a62310d66f9e2b26f93546526ad086c71624c8ba47",
+  "review_metadata": {
+    "reviewer": "Codex assistant; manual semantic review authorized by user",
+    "completed_at": "2026-11-07T09:25:18.740694+00:00",
+    "new_results_reviewed": 12,
+    "new_result_relevance_counts": {
+      "partially_relevant": 6,
+      "direct_answer": 1,
+      "irrelevant": 5
+    },
+    "new_verified_question_passage_pairs": [
+      {
+        "question_id": "dev_003",
+        "passage_id": 1827
+      }
+    ],
+    "rubric": "Complete requested fact and relationship: direct_answer. Relevant but incomplete context: partially_relevant. Wrong subject, entity, or word sense: irrelevant. Only direct_answer counts toward top-1/top-3 success. Preserve previously verified/reused judgments.",
+    "label_storage": "New direct-answer judgments are saved in this review and can be reused via --reuse-reviews; question files and original snapshots are unchanged."
+  },
+  "comparison": {
+    "reference_run_id": "country_aware_001_reviewed",
+    "reference_sha256": "b62f9553eb55297f8a5c3720e80f51760efc663066fbf4055b7eeae466333fa6",
+    "before_summary": {
+      "total_questions": 20,
+      "questions_without_results": 0,
+      "pending_passage_reviews": 0,
+      "review_complete": true,
+      "relevance_counts": {
+        "direct_answer": 31,
+        "irrelevant": 23,
+        "partially_relevant": 6
+      },
+      "verified_top_1_successes": 14,
+      "verified_top_3_successes": 20,
+      "top_1_success_rate": 0.7,
+      "top_3_success_rate": 1.0
+    },
+    "after_summary": {
+      "total_questions": 20,
+      "questions_without_results": 0,
+      "pending_passage_reviews": 0,
+      "review_complete": true,
+      "relevance_counts": {
+        "direct_answer": 30,
+        "irrelevant": 20,
+        "partially_relevant": 10
+      },
+      "verified_top_1_successes": 13,
+      "verified_top_3_successes": 19,
+      "top_1_success_rate": 0.65,
+      "top_3_success_rate": 0.95
+    },
+    "per_question": [
+      {
+        "question_id": "dev_001",
+        "question": "What is the capital of Nepal?",
+        "before_top_1": false,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_002",
+        "question": "What is the official language of Nepal?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_003",
+        "question": "How many provinces does Nepal have?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_004",
+        "question": "How high is Mount Everest?",
+        "before_top_1": false,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_005",
+        "question": "Which city is Japan's capital?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_006",
+        "question": "How many major islands make up the Japanese archipelago?",
+        "before_top_1": false,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_007",
+        "question": "How many administrative prefectures does Japan have?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_008",
+        "question": "In what year did the Meiji Restoration restore imperial power in Japan?",
+        "before_top_1": false,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_009",
+        "question": "What is the capital city of France?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_010",
+        "question": "Which language is official in France?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_011",
+        "question": "In what year did the French Revolution begin?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_012",
+        "question": "When was the French Fifth Republic established?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_013",
+        "question": "What is Brazil's capital?",
+        "before_top_1": true,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_014",
+        "question": "What is the official language of Brazil?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_015",
+        "question": "Which ocean borders Brazil to the east?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_016",
+        "question": "In which year did Brazil declare independence from Portugal?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_017",
+        "question": "Which city serves as Australia's capital?",
+        "before_top_1": false,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_018",
+        "question": "What currency does Australia use?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_019",
+        "question": "In which year did the colonies federate to form the Commonwealth of Australia?",
+        "before_top_1": true,
+        "after_top_1": true,
+        "before_top_3": true,
+        "after_top_3": true
+      },
+      {
+        "question_id": "dev_020",
+        "question": "How many states does Australia have?",
+        "before_top_1": false,
+        "after_top_1": false,
+        "before_top_3": true,
+        "after_top_3": false
+      }
+    ]
+  },
+  "parent_run_id": "country_query_001_review_copy",
+  "review_source_sha256": "4d681c095505829995e2782300209ce9779dbf8ff6a733a933a42c5968772741",
+  "reviewed_at": "2026-11-07T09:25:24.521756+00:00"
+}

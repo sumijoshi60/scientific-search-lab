@@ -1,0 +1,26 @@
+{
+  "passage_count": 5524,
+  "formula": "ln(N / document_frequency)",
+  "terms": {
+    "nepal": {
+      "document_frequency": 87,
+      "idf": 4.150949395874599
+    },
+    "capital": {
+      "document_frequency": 211,
+      "idf": 3.264999381053116
+    },
+    "kathmandu": {
+      "document_frequency": 23,
+      "idf": 5.481363298600033
+    },
+    "mountains": {
+      "document_frequency": 104,
+      "idf": 3.97246661538781
+    },
+    "country": {
+      "document_frequency": 1388,
+      "idf": 1.381238373462433
+    }
+  }
+}

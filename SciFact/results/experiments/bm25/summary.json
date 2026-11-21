@@ -1,0 +1,88 @@
+{
+  "name": "bm25",
+  "config": {
+    "name": "bm25",
+    "kind": "bm25",
+    "k1": 1.5,
+    "b": 0.75,
+    "epsilon": 0.25,
+    "change": "BM25Okapi from rank-bm25; same baseline word tokens and title+abstract"
+  },
+  "plan_sha256": "559dbbd6d3232fa634d7088ad6b3b7eff4c0fa183652e3fedffbe115cf518dfa",
+  "metrics": {
+    "nDCG@10": 0.6616512435846668,
+    "Recall@100": 0.9115508885298871,
+    "MRR@10": 0.6295035515552477
+  },
+  "changes_vs_baseline": {
+    "mean_nDCG_at_10": 0.06357477904412573,
+    "wins": 168,
+    "ties": 384,
+    "regressions": 67
+  },
+  "uncertainty_nDCG_delta": {
+    "draws": 5000,
+    "seed": 20261114,
+    "query_percentile_95": [
+      0.04501834564203031,
+      0.0819589815561767
+    ],
+    "shared_relevant_paper_cluster_percentile_95": [
+      0.03967420310112194,
+      0.08913003777496079
+    ],
+    "clusters": 379,
+    "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+  },
+  "index": {
+    "fit_seconds": 0.6403415000531822,
+    "serialized_model_bytes": 5886285,
+    "matrix_shape": null,
+    "sparse_matrix_array_bytes": null,
+    "size_note": "Sparse array bytes omit Python/model overhead; serialized size is not total resident memory; BM25 uses a per-query dense score vector, never an all-query/document matrix"
+  },
+  "latency_ms": {
+    "mean": 15.06056710671459,
+    "median": 14.688083087094128,
+    "p95": 23.60634522046894
+  },
+  "timing": "Same harness for all configurations; query processing, scoring, selection, title/abstract assembly; excludes fit/load, diagnostics beyond retrieval, evaluation and serialization; one fixed warmup",
+  "score_kind": "BM25Okapi score; not cosine or probability",
+  "mean_top_score": 43.873793989692054,
+  "queries": 619,
+  "queries_returning_under_100": 0,
+  "queries_without_relevant_top10": 127,
+  "queries_without_relevant_top100": 52,
+  "rank_policy": "Positive scores only; descending then ID string ascending; up to 100; no zero padding",
+  "reproducibility": "All 619 queries reproduced after model save/reload (IDs exact; scores to 1e-12)",
+  "output_sha256": {
+    "rankings.tsv": "31bd2c2e1eef1000534fbf5b9db86dc124b8166e27dded42fdeb2a587bc065fe",
+    "per_query.tsv": "5a766a6aa8e993d747d6c92e00326b89d197add4dbf64eeb46e4bd9e16e9a472",
+    "model.joblib": "1868b79adba359143c7fdad9f0d99b9a9b8a8812102e0852582a0b6f3ebc4751"
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "rank-bm25": "0.2.2",
+    "snowballstemmer": "3.1.1",
+    "ir-measures": "0.4.3",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "python": "3.11.17",
+  "completed_at_utc": "2026-11-14T12:02:40.117454+00:00",
+  "source_hashes": {
+    "corpus": "243324b35f03d82bd6d98a5f575966876e86cad7ce16e5333a35b1b793dc4f45",
+    "queries": "7ce3b00cdb5ab44aef94fc6f63cbc89c343d73330681df66c7794221d3c8ee9b",
+    "development_qrels": "a53f2114831916c096b6c37d9e54da68cef4efdcdbd5ed46533601af972acf1d",
+    "split": "c9e3af24cd7fda920ec218f98fd91490f78d4592992c94915276193e69e79d45"
+  },
+  "code_hashes": {
+    "run_experiments.py": "236842559cab6c42b591df8a93a44bbd6f2bad54de77399d6ad8bd112cc1f7c5",
+    "experiment_models.py": "a4e312d39eb70f0e9f0d7a689cbad947a1b33f644eba52e033d7d50e9ea19b11",
+    "evaluate.py": "48810277026ffd107a21b54e876df46d6039bdb47921ab455ddfe4d5f8c6e96b"
+  },
+  "protected_files_verified": 161,
+  "final_queries_run": false,
+  "app_default_changed": false
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "completed_at_utc": "2026-11-14T11:37:23.464054+00:00",
+  "metrics": {
+    "nDCG@10": 0.598076464540541,
+    "Recall@100": 0.9116855142703285,
+    "MRR@10": 0.5549029412518912
+  },
+  "counts": {
+    "development_queries": 619,
+    "supplied_judgment_rows": 698,
+    "relevance_grades": [
+      1
+    ],
+    "first_relevant_at_rank1": 278,
+    "queries_with_relevant_in_top10": 481,
+    "queries_with_relevant_in_top100": 569,
+    "queries_with_no_relevant_in_top100": 50
+  },
+  "original_search_latency_ms": {
+    "mean": 4.950258976957416,
+    "median": 5.044916993938386,
+    "p95": 5.477637588046491,
+    "minimum": 2.8003749903291464,
+    "maximum": 23.381999926641583
+  },
+  "timing_includes": "Query transform, token diagnostics, sparse dot product, sorting and result assembly",
+  "timing_excludes": "Engine/index loading, validation, output serialization and disk writes",
+  "timing_note": "Reused original saved search measurements; evaluation runtime is not search latency",
+  "checks": "Worked example and direct arithmetic agree with library for every query and macro average; all IDs validated; saved rankings and split hashes verified",
+  "held_out_queries_evaluated": false,
+  "search_configuration_changed": false,
+  "output_sha256": {
+    "per_query.tsv": "4fcea9b2fef9cb23864dd45a1fa4db8233c4d3091e6ab461cce7a5d1650e74a9"
+  }
+}

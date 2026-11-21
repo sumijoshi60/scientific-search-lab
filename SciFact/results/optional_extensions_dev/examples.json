@@ -1,0 +1,740 @@
+{
+  "bm25_feedback": [
+    {
+      "query_id": "653",
+      "text": "Interleukin-18 plays an important role in the pathogenesis of atherosclerosis.",
+      "nDCG_delta": 0.5,
+      "relevant": {
+        "24384587": 1
+      },
+      "rankings": {
+        "bm25": [
+          {
+            "document_id": "21372171",
+            "rank": 1,
+            "relevance": 0
+          },
+          {
+            "document_id": "17421851",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "24384587",
+            "rank": 3,
+            "relevance": 1
+          },
+          {
+            "document_id": "5979056",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "6853699",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "28149602",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "14434123",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "6171953",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "2042250",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "4345315",
+            "rank": 10,
+            "relevance": 0
+          }
+        ],
+        "bm25_feedback": [
+          {
+            "document_id": "24384587",
+            "rank": 1,
+            "relevance": 1
+          },
+          {
+            "document_id": "17421851",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "21372171",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "5979056",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "6853699",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "22080671",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "7373453",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "13923069",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "4890578",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "6171953",
+            "rank": 10,
+            "relevance": 0
+          }
+        ]
+      },
+      "relevant_positions": {
+        "bm25": {
+          "24384587": 3
+        },
+        "bm25_feedback": {
+          "24384587": 1
+        }
+      }
+    },
+    {
+      "query_id": "757",
+      "text": "Many transmembrane receptors transmit signals by long-range conformational changes in the association of alpha-helices across the plasma membrane.",
+      "nDCG_delta": -0.6131471927654584,
+      "relevant": {
+        "17123657": 1
+      },
+      "rankings": {
+        "bm25": [
+          {
+            "document_id": "17123657",
+            "rank": 1,
+            "relevance": 1
+          },
+          {
+            "document_id": "2617858",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "2714623",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "31107919",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "33499189",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "24142891",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "196664003",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "13889430",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "31154082",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "5993745",
+            "rank": 10,
+            "relevance": 0
+          }
+        ],
+        "bm25_feedback": [
+          {
+            "document_id": "2714623",
+            "rank": 1,
+            "relevance": 0
+          },
+          {
+            "document_id": "33499189",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "2617858",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "31107919",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "17123657",
+            "rank": 5,
+            "relevance": 1
+          },
+          {
+            "document_id": "24142891",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "8903143",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "5914739",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "13639330",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "6788835",
+            "rank": 10,
+            "relevance": 0
+          }
+        ]
+      },
+      "relevant_positions": {
+        "bm25": {
+          "17123657": 1
+        },
+        "bm25_feedback": {
+          "17123657": 5
+        }
+      }
+    }
+  ],
+  "hybrid": [
+    {
+      "query_id": "685",
+      "text": "Lamins are associated with nuclear membrane structure maintenance.",
+      "nDCG_delta": 1.0,
+      "relevant": {
+        "4452659": 1
+      },
+      "rankings": {
+        "bm25": [
+          {
+            "document_id": "8247597",
+            "rank": 1,
+            "relevance": 0
+          },
+          {
+            "document_id": "4701662",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "37362689",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "37608303",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "834336",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "14446279",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "935034",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "26071782",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "22544171",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "26283293",
+            "rank": 10,
+            "relevance": 0
+          }
+        ],
+        "hybrid": [
+          {
+            "document_id": "4452659",
+            "rank": 1,
+            "relevance": 1
+          },
+          {
+            "document_id": "38300781",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "834336",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "4701662",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "22544171",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "26283293",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "5436081",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "14446279",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "2947540",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "37643601",
+            "rank": 10,
+            "relevance": 0
+          }
+        ]
+      },
+      "relevant_positions": {
+        "bm25": {
+          "4452659": 13
+        },
+        "hybrid": {
+          "4452659": 1
+        }
+      }
+    },
+    {
+      "query_id": "654",
+      "text": "Intra-cerebroventricular infusion of amyloid-\u03b2 oligomers increases expression of fibronectin type-III domain-containing protein 5 mRNA in mice hippocampi.",
+      "nDCG_delta": -1.0,
+      "relevant": {
+        "57574395": 1
+      },
+      "rankings": {
+        "bm25": [
+          {
+            "document_id": "57574395",
+            "rank": 1,
+            "relevance": 1
+          },
+          {
+            "document_id": "4407385",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "4361990",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "20943272",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "9194077",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "23746313",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "46266579",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "4459491",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "14275671",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "24989194",
+            "rank": 10,
+            "relevance": 0
+          }
+        ],
+        "hybrid": [
+          {
+            "document_id": "4361990",
+            "rank": 1,
+            "relevance": 0
+          },
+          {
+            "document_id": "4407385",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "4459491",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "24989194",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "9194077",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "20943272",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "46266579",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "23746313",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "10207180",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "1834762",
+            "rank": 10,
+            "relevance": 0
+          }
+        ]
+      },
+      "relevant_positions": {
+        "bm25": {
+          "57574395": 1
+        },
+        "hybrid": {
+          "57574395": 14
+        }
+      }
+    }
+  ],
+  "tinybert": [
+    {
+      "query_id": "174",
+      "text": "Beta-band coherence is diminished for visible stimuli over invisible stimuli.",
+      "nDCG_delta": 1.0,
+      "relevant": {
+        "1710116": 1
+      },
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "6985854",
+            "rank": 1,
+            "relevance": 0
+          },
+          {
+            "document_id": "25597580",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "79336156",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "10624000",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "38794814",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "4340358",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "24523573",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "23331269",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "24586989",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "11615242",
+            "rank": 10,
+            "relevance": 0
+          }
+        ],
+        "tinybert": [
+          {
+            "document_id": "1710116",
+            "rank": 1,
+            "relevance": 1
+          },
+          {
+            "document_id": "24523573",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "79336156",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "6985854",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "6955746",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "10624000",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "23331269",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "5137019",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "38794814",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "3943235",
+            "rank": 10,
+            "relevance": 0
+          }
+        ]
+      },
+      "relevant_positions": {
+        "hybrid": {
+          "1710116": 12
+        },
+        "tinybert": {
+          "1710116": 1
+        }
+      }
+    },
+    {
+      "query_id": "896",
+      "text": "Overexpressing Cnp1 N-tail variants exacerbates the temperature-sensitive growth defect of scm3-139.",
+      "nDCG_delta": -1.0,
+      "relevant": {
+        "14338915": 1
+      },
+      "rankings": {
+        "hybrid": [
+          {
+            "document_id": "14338915",
+            "rank": 1,
+            "relevance": 1
+          },
+          {
+            "document_id": "10189634",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "16686383",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "519974",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "26596106",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "24349430",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "26117607",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "3868322",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "7717468",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "13036442",
+            "rank": 10,
+            "relevance": 0
+          }
+        ],
+        "tinybert": [
+          {
+            "document_id": "16686383",
+            "rank": 1,
+            "relevance": 0
+          },
+          {
+            "document_id": "6766459",
+            "rank": 2,
+            "relevance": 0
+          },
+          {
+            "document_id": "519974",
+            "rank": 3,
+            "relevance": 0
+          },
+          {
+            "document_id": "970012",
+            "rank": 4,
+            "relevance": 0
+          },
+          {
+            "document_id": "11569583",
+            "rank": 5,
+            "relevance": 0
+          },
+          {
+            "document_id": "34016944",
+            "rank": 6,
+            "relevance": 0
+          },
+          {
+            "document_id": "26596106",
+            "rank": 7,
+            "relevance": 0
+          },
+          {
+            "document_id": "24349430",
+            "rank": 8,
+            "relevance": 0
+          },
+          {
+            "document_id": "4324278",
+            "rank": 9,
+            "relevance": 0
+          },
+          {
+            "document_id": "12887068",
+            "rank": 10,
+            "relevance": 0
+          }
+        ]
+      },
+      "relevant_positions": {
+        "hybrid": {
+          "14338915": 1
+        },
+        "tinybert": {
+          "14338915": 13
+        }
+      }
+    }
+  ]
+}

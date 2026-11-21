@@ -1,0 +1,480 @@
+{
+  "caveat": "Post-hoc illustrative examples, not an unbiased sample. Missing judgments do not establish irrelevance; score scales differ across models.",
+  "cases": [
+    {
+      "configuration": "bm25",
+      "query_id": "375",
+      "purpose": "BM25 improvement",
+      "analysis": "The supplied mortality paper moves from 27 to 1. The old first result repeatedly discusses mitochondrial processes in yeast. BM25's term-frequency saturation and length normalization plausibly reduce that repetition advantage. This comparison changes the complete scoring formula, so it does not isolate which component caused the gain.",
+      "query": "Elevated cell-free mitochondrial DNA levels are associated with mortality.",
+      "expected": [
+        {
+          "document_id": "1522647",
+          "title": "Circulating Mitochondrial DNA in Patients in the ICU as a Marker of Mortality: Derivation and Validation",
+          "abstract": "BACKGROUND Mitochondrial DNA (mtDNA) is a critical activator of inflammation and the innate immune system. However, mtDNA level has not been tested for its role as a biomarker in the intensive care unit (ICU). We hypothesized that circulating cell-free mtDNA levels would be associated with mortality and improve risk prediction in ICU patients. METHODS AND FINDINGS Analyses of mtDNA levels were performed on blood samples obtained from two prospective observational cohort studies of ICU patients (the Brigham and Women's Hospital Registry of Critical Illness [BWH RoCI, n = 200] and Molecular Epidemiology of Acute Respiratory Distress Syndrome [ME ARDS, n = 243]). mtDNA levels in plasma were assessed by measuring the copy number of the NADH dehydrogenase 1 gene using quantitative real-time PCR. Medical ICU patients with an elevated mtDNA level (≥3,200 copies/µl plasma) had increased odds of dying within 28 d of ICU admission in both the BWH RoCI (odds ratio [OR] 7.5, 95% CI 3.6-15.8, p = 1×10(-7)) and ME ARDS (OR 8.4, 95% CI 2.9-24.2, p = 9×10(-5)) cohorts, while no evidence for association was noted in non-medical ICU patients. The addition of an elevated mtDNA level improved the net reclassification index (NRI) of 28-d mortality among medical ICU patients when added to clinical models in both the BWH RoCI (NRI 79%, standard error 14%, p<1×10(-4)) and ME ARDS (NRI 55%, standard error 20%, p = 0.007) cohorts. In the BWH RoCI cohort, those with an elevated mtDNA level had an increased risk of death, even in analyses limited to patients with sepsis or acute respiratory distress syndrome. Study limitations include the lack of data elucidating the concise pathological roles of mtDNA in the patients, and the limited numbers of measurements for some of biomarkers. CONCLUSIONS Increased mtDNA levels are associated with ICU mortality, and inclusion of mtDNA level improves risk prediction in medical ICU patients. Our data suggest that mtDNA could serve as a viable plasma biomarker in medical ICU patients.",
+          "rank_in_baseline100": 27,
+          "rank_in_candidate100": 1
+        }
+      ],
+      "baseline_metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 1.0,
+        "RR@10": 0.0
+      },
+      "candidate_metrics": {
+        "nDCG@10": 1.0,
+        "Recall@100": 1.0,
+        "RR@10": 1.0
+      },
+      "baseline_top3": [
+        {
+          "document_id": "797114",
+          "rank": 1,
+          "score": 0.2775725583436563,
+          "title": "A mitochondrially targeted compound delays aging in yeast through a mechanism linking mitochondrial membrane lipid metabolism to mitochondrial redox biology☆",
+          "abstract": "A recent study revealed a mechanism of delaying aging in yeast by a natural compound which specifically impacts mitochondrial redox processes. In this mechanism, exogenously added lithocholic bile acid enters yeast cells, accumulates mainly in the inner mitochondrial membrane, and elicits an age-related remodeling of phospholipid synthesis and movement within both mitochondrial membranes. Such remodeling of mitochondrial phospholipid dynamics progresses with the chronological age of a yeast cell and ultimately causes significant changes in mitochondrial membrane lipidome. These changes in the composition of membrane phospholipids alter mitochondrial abundance and morphology, thereby triggering changes in the age-related chronology of such longevity-defining redox processes as mitochondrial respiration, the maintenance of mitochondrial membrane potential, the preservation of cellular homeostasis of mitochondrially produced reactive oxygen species, and the coupling of electron transport to ATP synthesis.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "24863571",
+          "rank": 2,
+          "score": 0.26850878527540967,
+          "title": "Radioactive labeling of mitochondrial translation products in cultured cells.",
+          "abstract": "The mammalian mitochondrial genome contains 37 genes, 13 of which encode polypeptide subunits in the enzyme complexes of the oxidative phosphorylation system. The other genes encode the rRNAs and tRNAs necessary for their translation. The mitochondrial translation machinery is located in the mitochondrial matrix, and is exclusively dedicated to the synthesis of these 13 enzyme subunits. Mitochondrial disease in humans is often associated with defects in mitochondrial translation. This can manifest as a global decrease in the rate of mitochondrial protein synthesis, a decrease in the synthesis of specific polypeptides, the synthesis of abnormal polypeptides, or in altered stability of specific translation products. All of these changes in the normal pattern of mitochondrial translation can be assessed by a straightforward technique that takes advantage of the insensitivity of the mitochondrial translation machinery to antibiotics that completely inhibit cytoplasmic translation. Thus, specific radioactive labeling of the mitochondrial translation products can be achieved in cultured cells, and the results can be visualized on gradient gels. The analysis of mitochondrial translation in cells cultured from patient biopsies is useful in the study of disease-causing mutations in both the mitochondrial and the nuclear genomes.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "21246752",
+          "rank": 3,
+          "score": 0.2671495443890517,
+          "title": "The psychiatric manifestations of mitochondrial disorders: a case and review of the literature.",
+          "abstract": "OBJECTIVE Mitochondrial disorders are caused by gene mutations in mitochondrial or nuclear DNA and affect energy-dependent organs such as the brain. Patients with psychiatric illness, particularly those with medical comorbidities, may have primary mitochondrial disorders. To date, this issue has received little attention in the literature, and mitochondrial disorders are likely underdiagnosed in psychiatric patients. DATA SOURCES This article describes a patient who presented with borderline personality disorder and treatment-resistant depression and was ultimately diagnosed with mitochondrial encephalomyopathy with lactic acidosis and stroke-like episodes (MELAS) 3271. We also searched the literature for all case reports of patients with mitochondrial disorders who initially present with prominent psychiatric symptoms by using MEDLINE (from 1948-February 2011), Embase (from 1980-February 2011), PsycINFO (from 1806-February 2011), and the search terms mitochondrial disorder, mitochondria, psychiatry, mental disorders, major depression, anxiety, schizophrenia, and psychosis. STUDY SELECTION Fifty cases of mitochondrial disorders with prominent psychiatric symptomatology were identified. DATA EXTRACTION Information about the psychiatric presentation of the cases was extracted. This information was combined with our case, the most common psychiatric manifestations of mitochondrial disorders were identified, and the important diagnostic and treatment implications for patients with psychiatric illness were reviewed. RESULTS The most common psychiatric presentations in the cases of mitochondrial disorders included mood disorder, cognitive deterioration, psychosis, and anxiety. The most common diagnosis (52% of cases) was a MELAS mutation. Other genetic mitochondrial diagnoses included polymerase gamma mutations, Kearns-Sayre syndrome, mitochondrial DNA deletions, point mutations, twinkle mutations, and novel mutations. CONCLUSIONS Patients with mitochondrial disorders can present with primary psychiatric symptomatology, including mood disorder, cognitive impairment, psychosis, and anxiety. Psychiatrists need to be aware of the clinical features that are indicative of a mitochondrial disorder, investigate patients with suggestive presentations, and be knowledgeable about the treatment implications of the diagnosis.",
+          "judgment": "unjudged"
+        }
+      ],
+      "candidate_top3": [
+        {
+          "document_id": "1522647",
+          "rank": 1,
+          "score": 27.936263073894853,
+          "title": "Circulating Mitochondrial DNA in Patients in the ICU as a Marker of Mortality: Derivation and Validation",
+          "abstract": "BACKGROUND Mitochondrial DNA (mtDNA) is a critical activator of inflammation and the innate immune system. However, mtDNA level has not been tested for its role as a biomarker in the intensive care unit (ICU). We hypothesized that circulating cell-free mtDNA levels would be associated with mortality and improve risk prediction in ICU patients. METHODS AND FINDINGS Analyses of mtDNA levels were performed on blood samples obtained from two prospective observational cohort studies of ICU patients (the Brigham and Women's Hospital Registry of Critical Illness [BWH RoCI, n = 200] and Molecular Epidemiology of Acute Respiratory Distress Syndrome [ME ARDS, n = 243]). mtDNA levels in plasma were assessed by measuring the copy number of the NADH dehydrogenase 1 gene using quantitative real-time PCR. Medical ICU patients with an elevated mtDNA level (≥3,200 copies/µl plasma) had increased odds of dying within 28 d of ICU admission in both the BWH RoCI (odds ratio [OR] 7.5, 95% CI 3.6-15.8, p = 1×10(-7)) and ME ARDS (OR 8.4, 95% CI 2.9-24.2, p = 9×10(-5)) cohorts, while no evidence for association was noted in non-medical ICU patients. The addition of an elevated mtDNA level improved the net reclassification index (NRI) of 28-d mortality among medical ICU patients when added to clinical models in both the BWH RoCI (NRI 79%, standard error 14%, p<1×10(-4)) and ME ARDS (NRI 55%, standard error 20%, p = 0.007) cohorts. In the BWH RoCI cohort, those with an elevated mtDNA level had an increased risk of death, even in analyses limited to patients with sepsis or acute respiratory distress syndrome. Study limitations include the lack of data elucidating the concise pathological roles of mtDNA in the patients, and the limited numbers of measurements for some of biomarkers. CONCLUSIONS Increased mtDNA levels are associated with ICU mortality, and inclusion of mtDNA level improves risk prediction in medical ICU patients. Our data suggest that mtDNA could serve as a viable plasma biomarker in medical ICU patients.",
+          "judgment": "supplied relevant"
+        },
+        {
+          "document_id": "20459964",
+          "rank": 2,
+          "score": 24.869692545063362,
+          "title": "Circulating mitochondrial DNA in serum of patients with granulomatosis with polyangiitis.",
+          "abstract": "Neutrophil is a key cell in pathophysiology of granulomatosis with polyangiitis. Recently, neutrophil extracellular traps were described in this disease. Mitochondrial DNA is also released during traps formation. We measured circulating cell-free mitochondrial and genomic DNA in serum of patients with granulomatosis with polyangiitis. Subjects with the disease (14 active and 11 in remission stage) and 10 healthy controls were enrolled. Quantitative real-time polymerase chain reaction (PCR) was used to measure 79 base pairs (bp) and 230 bp mtDNA fragments. Alu repeats were quantified to evaluate abundance of nuclear DNA in serum at the presence of plasmid control. Both fragments of mtDNA (79 bp and 230 bp) and genomic DNA were elevated significantly in granulomatosis with polyangiitis compared to controls. Only the shorter 79 bp mtDNA correlated with active stage of granulomatosis with polyangiitis and clinical symptoms. A mechanism of extracellular release of mitochondrial DNA accompanies the active stage of the disease. Circulating mtDNA is extremely high in untreated patients. This suggests that biomarker properties of mtDNA are useful for monitoring of treatment.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "1049501",
+          "rank": 3,
+          "score": 18.37825416934446,
+          "title": "Neutrophil extracellular traps enriched in oxidized mitochondrial DNA are interferogenic and contribute to lupus-like disease",
+          "abstract": "Neutrophil extracellular traps (NETs) are implicated in autoimmunity, but how they are generated and their roles in sterile inflammation remain unclear. Ribonucleoprotein immune complexes (RNP ICs), inducers of NETosis, require mitochondrial reactive oxygen species (ROS) for maximal NET stimulation. After RNP IC stimulation of neutrophils, mitochondria become hypopolarized and translocate to the cell surface. Extracellular release of oxidized mitochondrial DNA is proinflammatory in vitro, and when this DNA is injected into mice, it stimulates type I interferon (IFN) signaling through a pathway dependent on the DNA sensor STING. Mitochondrial ROS are also necessary for spontaneous NETosis of low-density granulocytes from individuals with systemic lupus erythematosus. This was also observed in individuals with chronic granulomatous disease, who lack NADPH oxidase activity but still develop autoimmunity and type I IFN signatures. Mitochondrial ROS inhibition in vivo reduces disease severity and type I IFN responses in a mouse model of lupus. Together, these findings highlight a role for mitochondria in the generation not only of NETs but also of pro-inflammatory oxidized mitochondrial DNA in autoimmune diseases.",
+          "judgment": "unjudged"
+        }
+      ]
+    },
+    {
+      "configuration": "bm25",
+      "query_id": "364",
+      "purpose": "BM25 regression",
+      "analysis": "The supplied Egr2/Egr3 paper falls from 1 to 13, while a myelination paper comes first. The supplied expected abstract focuses on lymphocytes; the new first result matches myelination context. This is a regression under the provided qrels, not proof that the unjudged myelination paper is useless.",
+      "query": "EGR2 is important to myelination of the peripheral nervous system.",
+      "expected": [
+        {
+          "document_id": "1550937",
+          "title": "The Transcription Factors Egr2 and Egr3 Are Essential for the Control of Inflammation and Antigen-Induced Proliferation of B and T Cells",
+          "abstract": "Lymphocytes provide optimal responses against pathogens with minimal inflammatory pathology. However, the intrinsic mechanisms regulating these responses are unknown. Here, we report that deletion of both transcription factors Egr2 and Egr3 in lymphocytes resulted in a lethal autoimmune syndrome with excessive serum proinflammatory cytokines but also impaired antigen receptor-induced proliferation of B and T cells. Egr2- and Egr3-defective B and T cells had hyperactive signal transducer and activator of transcription-1 (STAT1) and STAT3 while antigen receptor-induced activation of transcription factor AP-1 was severely impaired. We discovered that Egr2 and/or Egr3 directly induced expression of suppressor of cytokine signaling-1 (SOCS1) and SOCS3, inhibitors of STAT1 and STAT3, and also blocked the function of Batf, an AP-1 inhibitor, in B and T cells. Thus, Egr2 and Egr3 regulate B and T cell function in adaptive immune responses and homeostasis by promoting antigen receptor signaling and controlling inflammation.",
+          "rank_in_baseline100": 1,
+          "rank_in_candidate100": 13
+        }
+      ],
+      "baseline_metrics": {
+        "nDCG@10": 1.0,
+        "Recall@100": 1.0,
+        "RR@10": 1.0
+      },
+      "candidate_metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 1.0,
+        "RR@10": 0.0
+      },
+      "baseline_top3": [
+        {
+          "document_id": "1550937",
+          "rank": 1,
+          "score": 0.3090140495588989,
+          "title": "The Transcription Factors Egr2 and Egr3 Are Essential for the Control of Inflammation and Antigen-Induced Proliferation of B and T Cells",
+          "abstract": "Lymphocytes provide optimal responses against pathogens with minimal inflammatory pathology. However, the intrinsic mechanisms regulating these responses are unknown. Here, we report that deletion of both transcription factors Egr2 and Egr3 in lymphocytes resulted in a lethal autoimmune syndrome with excessive serum proinflammatory cytokines but also impaired antigen receptor-induced proliferation of B and T cells. Egr2- and Egr3-defective B and T cells had hyperactive signal transducer and activator of transcription-1 (STAT1) and STAT3 while antigen receptor-induced activation of transcription factor AP-1 was severely impaired. We discovered that Egr2 and/or Egr3 directly induced expression of suppressor of cytokine signaling-1 (SOCS1) and SOCS3, inhibitors of STAT1 and STAT3, and also blocked the function of Batf, an AP-1 inhibitor, in B and T cells. Thus, Egr2 and Egr3 regulate B and T cell function in adaptive immune responses and homeostasis by promoting antigen receptor signaling and controlling inflammation.",
+          "judgment": "supplied relevant"
+        },
+        {
+          "document_id": "14893428",
+          "rank": 2,
+          "score": 0.1705047590232155,
+          "title": "In vivo electroporation in the embryonic mouse central nervous system",
+          "abstract": "This protocol describes a basic method for in vivo electroporation in the nervous system of embryonic mice. Delivery of electric pulses following microinjection of DNA into the brain ventricle or the spinal cord central canal enables efficient transfection of genes into the nervous system. Transfection is facilitated by forceps-type electrodes, which hold the uterus and/or the yolk sac containing the embryo. More than ten embryos in a single pregnant mouse can be operated on within 30 min. More than 90% of operated embryos survive and more than 90% of these survivors express the transfected genes appropriately. Gene expression in neurons persists for a long time, even at postnatal stages, after electroporation. Thus, this method could be used to analyze roles of genes not only in embryonic development but also in higher order function of the nervous system, such as learning.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "2601324",
+          "rank": 3,
+          "score": 0.15434469183175714,
+          "title": "Glycolytic oligodendrocytes maintain myelin and long-term axonal integrity",
+          "abstract": "Oligodendrocytes, the myelin-forming glial cells of the central nervous system, maintain long-term axonal integrity. However, the underlying support mechanisms are not understood. Here we identify a metabolic component of axon–glia interactions by generating conditional Cox10 (protoheme IX farnesyltransferase) mutant mice, in which oligodendrocytes and Schwann cells fail to assemble stable mitochondrial cytochrome c oxidase (COX, also known as mitochondrial complex IV). In the peripheral nervous system, Cox10 conditional mutants exhibit severe neuropathy with dysmyelination, abnormal Remak bundles, muscle atrophy and paralysis. Notably, perturbing mitochondrial respiration did not cause glial cell death. In the adult central nervous system, we found no signs of demyelination, axonal degeneration or secondary inflammation. Unlike cultured oligodendrocytes, which are sensitive to COX inhibitors, post-myelination oligodendrocytes survive well in the absence of COX activity. More importantly, by in vivo magnetic resonance spectroscopy, brain lactate concentrations in mutants were increased compared with controls, but were detectable only in mice exposed to volatile anaesthetics. This indicates that aerobic glycolysis products derived from oligodendrocytes are rapidly metabolized within white matter tracts. Because myelinated axons can use lactate when energy-deprived, our findings suggest a model in which axon–glia metabolic coupling serves a physiological function.",
+          "judgment": "unjudged"
+        }
+      ],
+      "candidate_top3": [
+        {
+          "document_id": "2601324",
+          "rank": 1,
+          "score": 31.199761464604517,
+          "title": "Glycolytic oligodendrocytes maintain myelin and long-term axonal integrity",
+          "abstract": "Oligodendrocytes, the myelin-forming glial cells of the central nervous system, maintain long-term axonal integrity. However, the underlying support mechanisms are not understood. Here we identify a metabolic component of axon–glia interactions by generating conditional Cox10 (protoheme IX farnesyltransferase) mutant mice, in which oligodendrocytes and Schwann cells fail to assemble stable mitochondrial cytochrome c oxidase (COX, also known as mitochondrial complex IV). In the peripheral nervous system, Cox10 conditional mutants exhibit severe neuropathy with dysmyelination, abnormal Remak bundles, muscle atrophy and paralysis. Notably, perturbing mitochondrial respiration did not cause glial cell death. In the adult central nervous system, we found no signs of demyelination, axonal degeneration or secondary inflammation. Unlike cultured oligodendrocytes, which are sensitive to COX inhibitors, post-myelination oligodendrocytes survive well in the absence of COX activity. More importantly, by in vivo magnetic resonance spectroscopy, brain lactate concentrations in mutants were increased compared with controls, but were detectable only in mice exposed to volatile anaesthetics. This indicates that aerobic glycolysis products derived from oligodendrocytes are rapidly metabolized within white matter tracts. Because myelinated axons can use lactate when energy-deprived, our findings suggest a model in which axon–glia metabolic coupling serves a physiological function.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "17814815",
+          "rank": 2,
+          "score": 28.28011265627491,
+          "title": "Label-free in vivo imaging of myelinated axons in health and disease with spectral confocal reflectance microscopy",
+          "abstract": "We report a newly developed technique for high-resolution in vivo imaging of myelinated axons in the brain, spinal cord and peripheral nerve that requires no fluorescent labeling. This method, based on spectral confocal reflectance microscopy (SCoRe), uses a conventional laser-scanning confocal system to generate images by merging the simultaneously reflected signals from multiple lasers of different wavelengths. Striking color patterns unique to individual myelinated fibers are generated that facilitate their tracing in dense axonal areas. These patterns highlight nodes of Ranvier and Schmidt-Lanterman incisures and can be used to detect various myelin pathologies. Using SCoRe we carried out chronic brain imaging up to 400 μm deep, capturing de novo myelination of mouse cortical axons in vivo. We also established the feasibility of imaging myelinated axons in the human cerebral cortex. SCoRe adds a powerful component to the evolving toolbox for imaging myelination in living animals and potentially in humans.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "36618603",
+          "rank": 3,
+          "score": 26.210580045344276,
+          "title": "The murine H19 gene is activated during embryonic stem cell differentiation in vitro and at the time of implantation in the developing embryo.",
+          "abstract": "The differentiation in vitro of murine embryonic stem cells to embryoid bodies mimics events that occur in vivo shortly before and after embryonic implantation. We have used this system, together with differential cDNA cloning, to identify genes the expression of which is regulated during early embryogenesis. Here we describe the isolation of several such cDNA clones, one of which corresponds to the gene H19. This gene is activated in extraembryonic cell types at the time of implantation, suggesting that it may play a role at this stage of development, and is subsequently expressed in all of the cells of the mid-gestation embryo with the striking exception of most of those of the developing central and peripheral nervous systems. After birth, expression of this gene ceases or is dramatically reduced in all tissues.",
+          "judgment": "unjudged"
+        }
+      ]
+    },
+    {
+      "configuration": "bm25",
+      "query_id": "4",
+      "purpose": "BM25 moves a known result into the first ten",
+      "analysis": "The expected colon-screening paper moves from 13 to 10. It crosses the top-ten cutoff, so nDCG and RR become nonzero while Recall@100 remains 1. The first paper does not change. A small rank movement can matter at an evaluation cutoff.",
+      "query": "1-1% of colorectal cancer patients are diagnosed with regional or distant metastases.",
+      "expected": [
+        {
+          "document_id": "22942787",
+          "title": "Relation between Medicare screening reimbursement and stage at diagnosis for older patients with colon cancer.",
+          "abstract": "CONTEXT Medicare's reimbursement policy was changed in 1998 to provide coverage for screening colonoscopies for patients with increased colon cancer risk, and expanded further in 2001 to cover screening colonoscopies for all individuals. OBJECTIVE To determine whether the Medicare reimbursement policy changes were associated with an increase in either colonoscopy use or early stage colon cancer diagnosis. DESIGN, SETTING, AND PARTICIPANTS Patients in the Surveillance, Epidemiology, and End Results Medicare linked database who were 67 years of age and older and had a primary diagnosis of colon cancer during 1992-2002, as well as a group of Medicare beneficiaries who resided in Surveillance, Epidemiology, and End Results areas but who were not diagnosed with cancer. MAIN OUTCOME MEASURES Trends in colonoscopy and sigmoidoscopy use among Medicare beneficiaries without cancer were assessed using multivariate Poisson regression. Among the patients with cancer, stage was classified as early (stage I) vs all other (stages II-IV). Time was categorized as period 1 (no screening coverage, 1992-1997), period 2 (limited coverage, January 1998-June 2001), and period 3 (universal coverage, July 2001-December 2002). A multivariate logistic regression (outcome = early stage) was used to assess temporal trends in stage at diagnosis; an interaction term between tumor site and time was included. RESULTS Colonoscopy use increased from an average rate of 285/100,000 per quarter in period 1 to 889 and 1919/100,000 per quarter in periods 2 (P<.001) and 3 (P vs 2<.001), respectively. During the study period, 44,924 eligible patients were diagnosed with colorectal cancer. The proportion of patients diagnosed at an early stage increased from 22.5% in period 1 to 25.5% in period 2 and 26.3% in period 3 (P<.001 for each pairwise comparison). The changes in Medicare coverage were strongly associated with early stage at diagnosis for patients with proximal colon lesions (adjusted relative risk period 2 vs 1, 1.19; 95% confidence interval, 1.13-1.26; adjusted relative risk period 3 vs 2, 1.10; 95% confidence interval, 1.02-1.17) but weakly associated, if at all, for patients with distal colon lesions (adjusted relative risk period 2 vs 1, 1.07; 95% confidence interval, 1.01-1.13; adjusted relative risk period 3 vs 2, 0.97; 95% confidence interval, 0.90-1.05). CONCLUSIONS Expansion of Medicare reimbursement to cover colon cancer screening was associated with an increased use of colonoscopy for Medicare beneficiaries, and for those who were diagnosed with colon cancer, an increased probability of being diagnosed at an early stage. The selective effect of the coverage change on proximal colon lesions suggests that increased use of whole-colon screening modalities such as colonoscopy may have played a pivotal role.",
+          "rank_in_baseline100": 13,
+          "rank_in_candidate100": 10
+        }
+      ],
+      "baseline_metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 1.0,
+        "RR@10": 0.0
+      },
+      "candidate_metrics": {
+        "nDCG@10": 0.2890648263178879,
+        "Recall@100": 1.0,
+        "RR@10": 0.1
+      },
+      "baseline_top3": [
+        {
+          "document_id": "10958594",
+          "rank": 1,
+          "score": 0.27998978914014866,
+          "title": "Nationwide trends in incidence, treatment and survival of colorectal cancer patients with synchronous metastases",
+          "abstract": "The aim of this study was to determine trends in incidence, treatment and survival of colorectal cancer (CRC) patients with synchronous metastases (Stage IV) in the Netherlands. This nationwide population-based study included 160,278 patients diagnosed with CRC between 1996 and 2011. We evaluated changes in stage distribution, location of synchronous metastases and treatment in four consecutive periods, using Chi square tests for trend. Median survival in months was determined, using Kaplan–Meier analysis. The proportion of Stage IV CRC patients (n = 33,421) increased from 19 % (1996–1999) to 23 % (2008–2011, p < 0.001). This was predominantly due to a major increase in the incidence of lung metastases (1.7–5.0 % of all CRC patients). During the study period, the primary tumor was resected less often in Stage IV patients (65–46 %) and the use of systemic treatment has increased (29–60 %). Also an increase in metastasectomy was found in patients with one metastatic site, especially in patients with liver-only disease (5–18 %, p < 0.001). Median survival of all Stage IV CRC patients increased from 7 to 12 months. Especially in patients with metastases confined to the liver or lungs this improvement in survival was apparent (9–16 and 12–24 months respectively, both p < 0.001). In the last two decades, more lung metastases were detected and an increasing proportion of Stage IV CRC patients was treated with systemic therapy and/or metastasectomy. Survival of patients has significantly improved. However, the prognosis of Stage IV patients becomes increasingly diverse.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "23639838",
+          "rank": 2,
+          "score": 0.2571957662359771,
+          "title": "Surgical Resection for Patients with Solid Brain Metastases: Current Status",
+          "abstract": "Brain metastases occur in up to 40% of patients with cancer. Their management has been revolutionized in the last decade by three developments: improved imaging and detection of metastases, better treatment of systemic disease with the result that metastases occur more often; and improved surgical techniques including image-guided surgery to treat metastatic lesions. Class 1 data suggest that surgery is a better treatment for metastases than whole brain radiation. Other data suggest that metastases even in eloquent cortex can be removed safely. The complication rate is low and the recurrence rate is less than 10%. In general, indications for surgery include a mass with an unknown primary; a symptomatic mass including one in eloquent areas; a mass with considerable edema requiring high dose steroids; a mass greater than 3 cm; or patient preference when radiosurgery may also be an option. The question of radiosurgery or whole brain radiation as adjunct to surgical removal requires further evaluation.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "52188256",
+          "rank": 3,
+          "score": 0.25209069005707224,
+          "title": "Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries.",
+          "abstract": "This article provides a status report on the global burden of cancer worldwide using the GLOBOCAN 2018 estimates of cancer incidence and mortality produced by the International Agency for Research on Cancer, with a focus on geographic variability across 20 world regions. There will be an estimated 18.1 million new cancer cases (17.0 million excluding nonmelanoma skin cancer) and 9.6 million cancer deaths (9.5 million excluding nonmelanoma skin cancer) in 2018. In both sexes combined, lung cancer is the most commonly diagnosed cancer (11.6% of the total cases) and the leading cause of cancer death (18.4% of the total cancer deaths), closely followed by female breast cancer (11.6%), prostate cancer (7.1%), and colorectal cancer (6.1%) for incidence and colorectal cancer (9.2%), stomach cancer (8.2%), and liver cancer (8.2%) for mortality. Lung cancer is the most frequent cancer and the leading cause of cancer death among males, followed by prostate and colorectal cancer (for incidence) and liver and stomach cancer (for mortality). Among females, breast cancer is the most commonly diagnosed cancer and the leading cause of cancer death, followed by colorectal and lung cancer (for incidence), and vice versa (for mortality); cervical cancer ranks fourth for both incidence and mortality. The most frequently diagnosed cancer and the leading cause of cancer death, however, substantially vary across countries and within each country depending on the degree of economic development and associated social and life style factors. It is noteworthy that high-quality cancer registry data, the basis for planning and implementing evidence-based cancer control programs, are not available in most low- and middle-income countries. The Global Initiative for Cancer Registry Development is an international partnership that supports better estimation, as well as the collection and use of local data, to prioritize and evaluate national cancer control efforts. CA: A Cancer Journal for Clinicians 2018;0:1-31. © 2018 American Cancer Society.",
+          "judgment": "unjudged"
+        }
+      ],
+      "candidate_top3": [
+        {
+          "document_id": "10958594",
+          "rank": 1,
+          "score": 34.013635243063725,
+          "title": "Nationwide trends in incidence, treatment and survival of colorectal cancer patients with synchronous metastases",
+          "abstract": "The aim of this study was to determine trends in incidence, treatment and survival of colorectal cancer (CRC) patients with synchronous metastases (Stage IV) in the Netherlands. This nationwide population-based study included 160,278 patients diagnosed with CRC between 1996 and 2011. We evaluated changes in stage distribution, location of synchronous metastases and treatment in four consecutive periods, using Chi square tests for trend. Median survival in months was determined, using Kaplan–Meier analysis. The proportion of Stage IV CRC patients (n = 33,421) increased from 19 % (1996–1999) to 23 % (2008–2011, p < 0.001). This was predominantly due to a major increase in the incidence of lung metastases (1.7–5.0 % of all CRC patients). During the study period, the primary tumor was resected less often in Stage IV patients (65–46 %) and the use of systemic treatment has increased (29–60 %). Also an increase in metastasectomy was found in patients with one metastatic site, especially in patients with liver-only disease (5–18 %, p < 0.001). Median survival of all Stage IV CRC patients increased from 7 to 12 months. Especially in patients with metastases confined to the liver or lungs this improvement in survival was apparent (9–16 and 12–24 months respectively, both p < 0.001). In the last two decades, more lung metastases were detected and an increasing proportion of Stage IV CRC patients was treated with systemic therapy and/or metastasectomy. Survival of patients has significantly improved. However, the prognosis of Stage IV patients becomes increasingly diverse.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "1387104",
+          "rank": 2,
+          "score": 32.80219537463702,
+          "title": "Malignancies, prothrombotic mutations, and the risk of venous thrombosis.",
+          "abstract": "CONTEXT Venous thrombosis is a common complication in patients with cancer, leading to additional morbidity and compromising quality of life. OBJECTIVE To identify individuals with cancer with an increased thrombotic risk, evaluating different tumor sites, the presence of distant metastases, and carrier status of prothrombotic mutations. DESIGN, SETTING, AND PATIENTS A large population-based, case-control (Multiple Environmental and Genetic Assessment [MEGA] of risk factors for venous thrombosis) study of 3220 consecutive patients aged 18 to 70 years, with a first deep venous thrombosis of the leg or pulmonary embolism, between March 1, 1999, and May 31, 2002, at 6 anticoagulation clinics in the Netherlands, and separate 2131 control participants (partners of the patients) reported via a questionnaire on acquired risk factors for venous thrombosis. Three months after discontinuation of the anticoagulant therapy, all patients and controls were interviewed, a blood sample was taken, and DNA was isolated to ascertain the factor V Leiden and prothrombin 20210A mutations. MAIN OUTCOME MEASURE Risk of venous thrombosis. RESULTS The overall risk of venous thrombosis was increased 7-fold in patients with a malignancy (odds ratio [OR], 6.7; 95% confidence interval [CI], 5.2-8.6) vs persons without malignancy. Patients with hematological malignancies had the highest risk of venous thrombosis, adjusted for age and sex (adjusted OR, 28.0; 95% CI, 4.0-199.7), followed by lung cancer and gastrointestinal cancer. The risk of venous thrombosis was highest in the first few months after the diagnosis of malignancy (adjusted OR, 53.5; 95% CI, 8.6-334.3). Patients with cancer with distant metastases had a higher risk vs patients without distant metastases (adjusted OR, 19.8; 95% CI, 2.6-149.1). Carriers of the factor V Leiden mutation who also had cancer had a 12-fold increased risk vs individuals without cancer and factor V Leiden (adjusted OR, 12.1; 95% CI, 1.6-88.1). Similar results were indirectly calculated for the prothrombin 20210A mutation in patients with cancer. CONCLUSIONS Patients with cancer have a highly increased risk of venous thrombosis especially in the first few months after diagnosis and in the presence of distant metastases. Carriers of the factor V Leiden and prothrombin 20210A mutations appear to have an even higher risk.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "24980622",
+          "rank": 3,
+          "score": 32.153181356453445,
+          "title": "Hypoxia in relation to vasculature and proliferation in liver metastases in patients with colorectal cancer.",
+          "abstract": "PURPOSE To investigate hypoxia measured by pimonidazole binding, glucose transporter 1 (GLUT1) and carbonic anhydrase IX (CA-IX) expression, proliferation, and vascularity in liver metastases of colorectal cancer and to compare GLUT1 and CA-IX expression in corresponding primary tumors. METHODS AND MATERIALS Twenty-five patients with liver metastases of colorectal cancer, planned for metastasectomy, were included. The hypoxia marker pimonidazole and proliferation marker iododeoxyuridine were administered before surgery. After immunofluorescent staining of the frozen metastases, pimonidazole binding, vascularity, and proliferation were analyzed quantitatively. Thirteen paraffin-embedded primary tumors were stained immunohistochemically for GLUT1 and CA-IX expression, which was analyzed semiquantitatively in primary tumors and corresponding liver metastases. RESULTS In liver metastases, pimonidazole binding showed a pattern consistent with diffusion-limited hypoxia. The mean pimonidazole-positive fraction was 0.146; the mean distance from vessels to pimonidazole-positive areas was 80 microm. When expressed, often co-localization was observed between pimonidazole binding and GLUT1 or CA-IX expression, but microregional areas of mismatch were also observed. No correlation between the level of pimonidazole binding and GLUT1 or CA-IX expression was observed. In some patients, a large fraction (up to 30%) of proliferating cells was present in pimonidazole-stained areas. Expression of CA-IX in primary tumors and metastases showed a significant correlation, which was absent for GLUT1 expression. CONCLUSIONS Compared with other tumor types, liver metastases of colorectal cancer contain large amounts of hypoxic cells. The lack of correlation with pimonidazole binding brings into question the value of GLUT1 and CA-IX as endogenous markers of hypoxia.",
+          "judgment": "unjudged"
+        }
+      ]
+    },
+    {
+      "configuration": "tfidf_log_stemming",
+      "query_id": "126",
+      "purpose": "Best-candidate improvement",
+      "analysis": "The supplied HTLV paper moves from 36 to 1. Stemming joins infected/infection and people/peoples-style forms where present, while logarithmic TF reduces repetition advantages. Token-level inspection confirms new contributions from infect and peopl in the expected paper. This demonstrates a useful combination, not universal synonym understanding.",
+      "query": "Approximately 250,000 people are infected with human T-cell lymphotropic virus type 1 in the United Kingdom.",
+      "expected": [
+        {
+          "document_id": "24512064",
+          "title": "HTLV-I/II associated disease in England and Wales, 1993-7: retrospective review of serology requests.",
+          "abstract": "Apart from HIV two exogenous retroviruses (human T cell leukaemia viruses type I (HTLV-I) and type II (HTLV-II)) infect humans. HTLV-I infection is endemic in Japan, the Caribbean, Africa, and Melanesia and is found among immigrants from these regions in Europe. HTLV-I infection is associated with a 1-5% lifetime risk of adult T cell leukaemia/lymphoma, 1 a 0.25% lifetime risk of HTLV-I associated myelopathy, 2 and other inflammatory conditions (uveitis, alveolitis, and arthritis).1 HTLV-II infection is endemic in some native American and African peoples and among injecting drug users and has been associated with neurological disease.1 Between 1986 and 1992, 100 cases of HTLV-I associated myelopathy and 44 cases of adult T cell leukaemia/lymphoma were diagnosed in the United Kingdom.3 Adult T cell leukaemia/lymphoma was first described in 1977 and patients with it have a mean life expectancy of only six months, so most of the 44 cases were probably incident cases. …",
+          "rank_in_baseline100": 36,
+          "rank_in_candidate100": 1
+        }
+      ],
+      "baseline_metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 1.0,
+        "RR@10": 0.0
+      },
+      "candidate_metrics": {
+        "nDCG@10": 1.0,
+        "Recall@100": 1.0,
+        "RR@10": 1.0
+      },
+      "baseline_top3": [
+        {
+          "document_id": "27063470",
+          "rank": 1,
+          "score": 0.19995927932106702,
+          "title": "Sporadic Creutzfeldt-Jakob disease in the United Kingdom: analysis of epidemiological surveillance data for 1970-96.",
+          "abstract": "OBJECTIVE To identify changes in the occurrence of Creutzfeldt-Jakob disease that might be related to the epidemic of bovine spongiform encephalopathy. DESIGN Epidemiological surveillance of the United Kingdom population for Creutzfeldt-Jakob disease based on (a) referral of suspected cases by neurologists, neuropathologists, and neurophysiologists and (b) death certificates. SETTING England and Wales during 1970-84, and whole of the United Kingdom during 1985-96. SUBJECTS All 662 patients identified as sporadic cases of Creutzfeldt-Jakob disease. MAIN OUTCOME MEASURES Age distribution of patients, age specific time trends of disease, occupational exposure to cattle, potential exposure to causative agent of bovine spongiform encephalopathy. RESULTS During 1970-96 there was an increase in the number of sporadic cases of Creutzfeldt-Jakob disease recorded yearly in England and Wales. The greatest increase was among people aged over 70. There was a statistically significant excess of cases among dairy farm workers and their spouses and among people at increased risk of contact with live cattle infected with bovine spongiform encephalopathy. During 1994-6 there were six deaths from sporadic Creutzfeldt-Jakob disease in the United Kingdom in patients aged under 30. CONCLUSIONS The increase in the incidence of sporadic Creutzfeldt-Jakob disease and the high incidence in dairy farmers in the United Kingdom may be unrelated to bovine spongiform encephalopathy. The most striking change in the pattern of Creutzfeldt-Jakob disease in the United Kingdom after the epidemic of bovine spongiform encephalopathy is provided by the incidence in a group of exceptionally young patients with a consistent and unusual neuropathological profile. The outcome of mouse transmission studies and the future incidence of the disease in the United Kingdom and elsewhere, will be important in judging whether the agent causing bovine spongiform encephalopathy has infected humans.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "5867846",
+          "rank": 2,
+          "score": 0.18688142098681787,
+          "title": "Analysis of the interaction of primate retroviruses with the human RNA interference machinery.",
+          "abstract": "The question of whether retroviruses, including human immunodeficiency virus type 1 (HIV-1), interact with the cellular RNA interference machinery has been controversial. Here, we present data showing that neither HIV-1 nor human T-cell leukemia virus type 1 (HTLV-1) expresses significant levels of either small interfering RNAs or microRNAs in persistently infected T cells. We also demonstrate that the retroviral nuclear transcription factors HIV-1 Tat and HTLV-1 Tax, as well as the Tas transactivator encoded by primate foamy virus, fail to inhibit RNA interference in human cells. Moreover, the stable expression of physiological levels of HIV-1 Tat did not globally inhibit microRNA production or expression in infected human cells. Together, these data argue that HIV-1 and HTLV-1 neither induce the production of viral small interfering RNAs or microRNAs nor repress the cellular RNA interference machinery in infected cells.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "12100963",
+          "rank": 3,
+          "score": 0.18011445658953384,
+          "title": "Tissue exit: a novel control point in the accumulation of antigen-specific CD8 T cells in the influenza a virus-infected lung.",
+          "abstract": "Memory/effector T cells efficiently migrate into extralymphoid tissues and sites of infection, providing immunosurveillance and a first line of defense against invading pathogens. Even though it is a potential means to regulate the size, quality, and duration of a tissue infiltrate, T cell egress from infected tissues is poorly understood. Using a mouse model of influenza A virus infection, we found that CD8 effector T cells egressed from the infected lung in a CCR7-dependent manner. In contrast, following antigen recognition, effector CD8 T cell egress decreased and CCR7 function was reduced in vivo and in vitro, indicating that the exit of CD8 T cells from infected tissues is tightly regulated. Our data suggest that the regulation of T cell egress is a mechanism to retain antigen-specific effectors at the site of infection to promote viral clearance, while decreasing the numbers of bystander T cells and preventing overt inflammation.",
+          "judgment": "unjudged"
+        }
+      ],
+      "candidate_top3": [
+        {
+          "document_id": "24512064",
+          "rank": 1,
+          "score": 0.18995855489891272,
+          "title": "HTLV-I/II associated disease in England and Wales, 1993-7: retrospective review of serology requests.",
+          "abstract": "Apart from HIV two exogenous retroviruses (human T cell leukaemia viruses type I (HTLV-I) and type II (HTLV-II)) infect humans. HTLV-I infection is endemic in Japan, the Caribbean, Africa, and Melanesia and is found among immigrants from these regions in Europe. HTLV-I infection is associated with a 1-5% lifetime risk of adult T cell leukaemia/lymphoma, 1 a 0.25% lifetime risk of HTLV-I associated myelopathy, 2 and other inflammatory conditions (uveitis, alveolitis, and arthritis).1 HTLV-II infection is endemic in some native American and African peoples and among injecting drug users and has been associated with neurological disease.1 Between 1986 and 1992, 100 cases of HTLV-I associated myelopathy and 44 cases of adult T cell leukaemia/lymphoma were diagnosed in the United Kingdom.3 Adult T cell leukaemia/lymphoma was first described in 1977 and patients with it have a mean life expectancy of only six months, so most of the 44 cases were probably incident cases. …",
+          "judgment": "supplied relevant"
+        },
+        {
+          "document_id": "46202852",
+          "rank": 2,
+          "score": 0.17172578714515804,
+          "title": "Nef induces multiple genes involved in cholesterol synthesis and uptake in human immunodeficiency virus type 1-infected T cells.",
+          "abstract": "Several recent reports indicate that cholesterol might play an important role in human immunodeficiency virus type 1 (HIV-1) replication. We investigated the effects of HIV-1 infection on cholesterol biosynthesis and uptake using microarrays. HIV-1 increased gene expression of cholesterol genes in both transformed T-cell lines and primary CD4(+) T cells. Consistent with our microarray data, (14)C-labeled mevalonate and acetate incorporation was increased in HIV-1-infected cells. Our data also demonstrate that changes in cholesterol biosynthesis and uptake are only observed in the presence of functional Nef, suggesting that increased cholesterol synthesis may contribute to Nef-mediated enhancement of virion infectivity and viral replication.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "27063470",
+          "rank": 3,
+          "score": 0.16663096076214992,
+          "title": "Sporadic Creutzfeldt-Jakob disease in the United Kingdom: analysis of epidemiological surveillance data for 1970-96.",
+          "abstract": "OBJECTIVE To identify changes in the occurrence of Creutzfeldt-Jakob disease that might be related to the epidemic of bovine spongiform encephalopathy. DESIGN Epidemiological surveillance of the United Kingdom population for Creutzfeldt-Jakob disease based on (a) referral of suspected cases by neurologists, neuropathologists, and neurophysiologists and (b) death certificates. SETTING England and Wales during 1970-84, and whole of the United Kingdom during 1985-96. SUBJECTS All 662 patients identified as sporadic cases of Creutzfeldt-Jakob disease. MAIN OUTCOME MEASURES Age distribution of patients, age specific time trends of disease, occupational exposure to cattle, potential exposure to causative agent of bovine spongiform encephalopathy. RESULTS During 1970-96 there was an increase in the number of sporadic cases of Creutzfeldt-Jakob disease recorded yearly in England and Wales. The greatest increase was among people aged over 70. There was a statistically significant excess of cases among dairy farm workers and their spouses and among people at increased risk of contact with live cattle infected with bovine spongiform encephalopathy. During 1994-6 there were six deaths from sporadic Creutzfeldt-Jakob disease in the United Kingdom in patients aged under 30. CONCLUSIONS The increase in the incidence of sporadic Creutzfeldt-Jakob disease and the high incidence in dairy farmers in the United Kingdom may be unrelated to bovine spongiform encephalopathy. The most striking change in the pattern of Creutzfeldt-Jakob disease in the United Kingdom after the epidemic of bovine spongiform encephalopathy is provided by the incidence in a group of exceptionally young patients with a consistent and unusual neuropathological profile. The outcome of mouse transmission studies and the future incidence of the disease in the United Kingdom and elsewhere, will be important in judging whether the agent causing bovine spongiform encephalopathy has infected humans.",
+          "judgment": "unjudged"
+        }
+      ]
+    },
+    {
+      "configuration": "tfidf_log_stemming",
+      "query_id": "211",
+      "purpose": "Best-candidate regression",
+      "analysis": "The supplied COPI paper falls from 1 to 14. Its baseline cosine contribution from copi was about 0.422; in the combined model it is about 0.146. Damping repetition reduces the exact identifier advantage, and broader viral/replication matches rise. The expected abstract itself discusses lipid homeostasis rather than viral replication, illustrating limitations of abstract-only supplied judgments.",
+      "query": "COPI coatmer is involved in viral replication.",
+      "expected": [
+        {
+          "document_id": "13794374",
+          "title": "COPI Complex Is a Regulator of Lipid Homeostasis",
+          "abstract": "Lipid droplets are ubiquitous triglyceride and sterol ester storage organelles required for energy storage homeostasis and biosynthesis. Although little is known about lipid droplet formation and regulation, it is clear that members of the PAT (perilipin, adipocyte differentiation related protein, tail interacting protein of 47 kDa) protein family coat the droplet surface and mediate interactions with lipases that remobilize the stored lipids. We identified key Drosophila candidate genes for lipid droplet regulation by RNA interference (RNAi) screening with an image segmentation-based optical read-out system, and show that these regulatory functions are conserved in the mouse. Those include the vesicle-mediated Coat Protein Complex I (COPI) transport complex, which is required for limiting lipid storage. We found that COPI components regulate the PAT protein composition at the lipid droplet surface, and promote the association of adipocyte triglyceride lipase (ATGL) with the lipid droplet surface to mediate lipolysis. Two compounds known to inhibit COPI function, Exo1 and Brefeldin A, phenocopy COPI knockdowns. Furthermore, RNAi inhibition of ATGL and simultaneous drug treatment indicate that COPI and ATGL function in the same pathway. These data indicate that the COPI complex is an evolutionarily conserved regulator of lipid homeostasis, and highlight an interaction between vesicle transport systems and lipid droplets.",
+          "rank_in_baseline100": 1,
+          "rank_in_candidate100": 14
+        }
+      ],
+      "baseline_metrics": {
+        "nDCG@10": 1.0,
+        "Recall@100": 1.0,
+        "RR@10": 1.0
+      },
+      "candidate_metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 1.0,
+        "RR@10": 0.0
+      },
+      "baseline_top3": [
+        {
+          "document_id": "13794374",
+          "rank": 1,
+          "score": 0.4301493200682408,
+          "title": "COPI Complex Is a Regulator of Lipid Homeostasis",
+          "abstract": "Lipid droplets are ubiquitous triglyceride and sterol ester storage organelles required for energy storage homeostasis and biosynthesis. Although little is known about lipid droplet formation and regulation, it is clear that members of the PAT (perilipin, adipocyte differentiation related protein, tail interacting protein of 47 kDa) protein family coat the droplet surface and mediate interactions with lipases that remobilize the stored lipids. We identified key Drosophila candidate genes for lipid droplet regulation by RNA interference (RNAi) screening with an image segmentation-based optical read-out system, and show that these regulatory functions are conserved in the mouse. Those include the vesicle-mediated Coat Protein Complex I (COPI) transport complex, which is required for limiting lipid storage. We found that COPI components regulate the PAT protein composition at the lipid droplet surface, and promote the association of adipocyte triglyceride lipase (ATGL) with the lipid droplet surface to mediate lipolysis. Two compounds known to inhibit COPI function, Exo1 and Brefeldin A, phenocopy COPI knockdowns. Furthermore, RNAi inhibition of ATGL and simultaneous drug treatment indicate that COPI and ATGL function in the same pathway. These data indicate that the COPI complex is an evolutionarily conserved regulator of lipid homeostasis, and highlight an interaction between vesicle transport systems and lipid droplets.",
+          "judgment": "supplied relevant"
+        },
+        {
+          "document_id": "32556431",
+          "rank": 2,
+          "score": 0.20000651560975471,
+          "title": "Virus-encoded microRNAs.",
+          "abstract": "MicroRNAs (miRNAs) are the subject of enormous interest. They are small non-coding RNAs that play a regulatory role in numerous and diverse cellular processes such as immune function, apoptosis and tumorigenesis. Several virus families have been shown to encode miRNAs, and an appreciation for their roles in the viral infectious cycle continues to grow. Despite the identification of numerous (>225) viral miRNAs, an in depth functional understanding of most virus-encoded miRNAs is lacking. Here we focus on a few viral miRNAs with well-defined functions. We use these examples to extrapolate general themes of viral miRNA activities including autoregulation of viral gene expression, avoidance of host defenses, and a likely important role in maintaining latent and persistent infections. We hypothesize that although the molecular mechanisms and machinery are similar, the majority of viral miRNAs may utilize a target strategy that differs from host miRNAs. That is, many viral miRNAs may have evolved to regulate viral-encoded transcripts or networks of host genes that are unique to viral miRNAs. Included in this latter category is a likely abundant class of viral miRNAs that may regulate only one or a few principal host genes. Key steps forward for the field are discussed, including the need for additional functional studies that utilize surgical viral miRNA mutants combined with relevant models of infection.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "4767806",
+          "rank": 3,
+          "score": 0.19782330913410212,
+          "title": "Exploring and exploiting the systemic effects of deregulated replication licensing.",
+          "abstract": "Maintenance and accurate propagation of the genetic material are key features for physiological development and wellbeing. The replication licensing machinery is crucial for replication precision as it ensures that replication takes place once per cell cycle. Thus, the expression status of the components comprising the replication licensing apparatus is tightly regulated to avoid re-replication; a form of replication stress that leads to genomic instability, a hallmark of cancer. In the present review we discuss the mechanistic basis of replication licensing deregulation, which leads to systemic effects, exemplified by its role in carcinogenesis and a variety of genetic syndromes. In addition, new insights demonstrate that above a particular threshold, the replication licensing factor Cdc6 acts as global transcriptional regulator, outlining new lines of exploration. The role of the putative replication licensing factor ChlR1/DDX11, mutated in the Warsaw Breakage Syndrome, in cancer is also considered. Finally, future perspectives focused on the potential therapeutic advantage by targeting replication licensing factors, and particularly Cdc6, are discussed.",
+          "judgment": "unjudged"
+        }
+      ],
+      "candidate_top3": [
+        {
+          "document_id": "44737533",
+          "rank": 1,
+          "score": 0.2529229138029774,
+          "title": "Simian immunodeficiency viruses replication dynamics in African non-human primate hosts: common patterns and species-specific differences.",
+          "abstract": "METHODS To define potential common features of simian immunodeficiency virus (SIV) infections in different naturally infected host species, we compared the dynamics of viral replication in 31 African green monkeys (10 sabeus, 15 vervets and seven Caribbean AGMs), 14 mandrills and three sooty mangabeys (SMs) that were experimentally infected with their species-specific viruses. RESULTS After infection, these SIVs replicated rapidly reaching viral loads (VLs) of 10(5)-10(9) copies/ml of plasma between days 9-14 post-infection (p.i). Set point viremia was established between days 42 and 60 p.i., with levels of approximately 10(5)-10(6) copies/ml in SM and mandrills, and lower levels (10(3)-10(5) copies/ml) in AGMs. VL during the chronic phase did not correlate with viral genome structure: SIVmnd-2 (a vpx-containing virus) and SIVmnd-1 (which does not contain vpu or vpx) replicated to similar levels in mandrills. VL was dependent on virus strain: vervets infected with three different viral strains showed different patterns of viral replication. The pattern of viral replication of SIVagm.sab, which uses both CCR5 and CXCR4 co-receptors was similar to those of the other viruses. CONCLUSIONS Our results show a common pattern of SIV replication in naturally and experimentally infected hosts. This is similar overall to that observed in pathogenic SIV infection of macaques. This result indicates that differences in clinical outcome between pathogenic and non-pathogenic infections rely on host responses rather than the characteristics of the virus itself.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "14019636",
+          "rank": 2,
+          "score": 0.2146366249002592,
+          "title": "Ribosomal DNA copy number loss and sequence variation in cancer",
+          "abstract": "Ribosomal DNA is one of the most variable regions in the human genome with respect to copy number. Despite the importance of rDNA for cellular function, we know virtually nothing about what governs its copy number, stability, and sequence in the mammalian genome due to challenges associated with mapping and analysis. We applied computational and droplet digital PCR approaches to measure rDNA copy number in normal and cancer states in human and mouse genomes. We find that copy number and sequence can change in cancer genomes. Counterintuitively, human cancer genomes show a loss of copies, accompanied by global copy number co-variation. The sequence can also be more variable in the cancer genome. Cancer genomes with lower copies have mutational evidence of mTOR hyperactivity. The PTEN phosphatase is a tumor suppressor that is critical for genome stability and a negative regulator of the mTOR kinase pathway. Surprisingly, but consistent with the human cancer genomes, hematopoietic cancer stem cells from a Pten-/- mouse model for leukemia have lower rDNA copy number than normal tissue, despite increased proliferation, rRNA production, and protein synthesis. Loss of copies occurs early and is associated with hypersensitivity to DNA damage. Therefore, copy loss is a recurrent feature in cancers associated with mTOR activation. Ribosomal DNA copy number may be a simple and useful indicator of whether a cancer will be sensitive to DNA damaging treatments.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "6290112",
+          "rank": 3,
+          "score": 0.20488433841724202,
+          "title": "Low copy number of the salivary amylase gene predisposes to obesity",
+          "abstract": "Common multi-allelic copy number variants (CNVs) appear enriched for phenotypic associations compared to their biallelic counterparts. Here we investigated the influence of gene dosage effects on adiposity through a CNV association study of gene expression levels in adipose tissue. We identified significant association of a multi-allelic CNV encompassing the salivary amylase gene (AMY1) with body mass index (BMI) and obesity, and we replicated this finding in 6,200 subjects. Increased AMY1 copy number was positively associated with both amylase gene expression (P = 2.31 × 10(-14)) and serum enzyme levels (P < 2.20 × 10(-16)), whereas reduced AMY1 copy number was associated with increased BMI (change in BMI per estimated copy = -0.15 (0.02) kg/m(2); P = 6.93 × 10(-10)) and obesity risk (odds ratio (OR) per estimated copy = 1.19, 95% confidence interval (CI) = 1.13-1.26; P = 1.46 × 10(-10)). The OR value of 1.19 per copy of AMY1 translates into about an eightfold difference in risk of obesity between subjects in the top (copy number > 9) and bottom (copy number < 4) 10% of the copy number distribution. Our study provides a first genetic link between carbohydrate metabolism and BMI and demonstrates the power of integrated genomic approaches beyond genome-wide association studies.",
+          "judgment": "unjudged"
+        }
+      ]
+    },
+    {
+      "configuration": "tfidf_log_stemming",
+      "query_id": "955",
+      "purpose": "Original acronym weakness remains partly unresolved",
+      "analysis": "Expected papers move from outside 100 and rank 79 to ranks 69 and 42. Recall improves from 0.5 to 1, but neither reaches the first ten. Stemming adds interact matches; it does not equate OCT3/4 with Oct4. A Pax7 pioneer-factor paper comes first, so the specific-entity problem remains.",
+      "query": "Pioneer factor OCT3/4 interacts with major chromatin remodeling factors.",
+      "expected": [
+        {
+          "document_id": "2078658",
+          "title": "Oct4 links multiple epigenetic pathways to the pluripotency network",
+          "abstract": "Oct4 is a well-known transcription factor that plays fundamental roles in stem cell self-renewal, pluripotency, and somatic cell reprogramming. However, limited information is available on Oct4-associated protein complexes and their intrinsic protein-protein interactions that dictate Oct4's critical regulatory activities. Here we employed an improved affinity purification approach combined with mass spectrometry to purify Oct4 protein complexes in mouse embryonic stem cells (mESCs), and discovered many novel Oct4 partners important for self-renewal and pluripotency of mESCs. Notably, we found that Oct4 is associated with multiple chromatin-modifying complexes with documented as well as newly proved functional significance in stem cell maintenance and somatic cell reprogramming. Our study establishes a solid biochemical basis for genetic and epigenetic regulation of stem cell pluripotency and provides a framework for exploring alternative factor-based reprogramming strategies.",
+          "rank_in_baseline100": null,
+          "rank_in_candidate100": 69
+        },
+        {
+          "document_id": "30507607",
+          "title": "An Oct4-Centered Protein Interaction Network in Embryonic Stem Cells",
+          "abstract": "Transcription factors, such as Oct4, are critical for establishing and maintaining pluripotent cell identity. Whereas the genomic locations of several pluripotency transcription factors have been reported, the spectrum of their interaction partners is underexplored. Here, we use an improved affinity protocol to purify Oct4-interacting proteins from mouse embryonic stem cells (ESCs). Subsequent purification of Oct4 partners Sall4, Tcfcp2l1, Dax1, and Esrrb resulted in an Oct4 interactome of 166 proteins, including transcription factors and chromatin-modifying complexes with documented roles in self-renewal, but also many factors not previously associated with the ESC network. We find that Esrrb associated with the basal transcription machinery and also detect interactions between transcription factors and components of the TGF-beta, Notch, and Wnt signaling pathways. Acute depletion of Oct4 reduced binding of Tcfcp2l1, Dax1, and Esrrb to several target genes. In conclusion, our purification protocol allowed us to bring greater definition to the circuitry controlling pluripotent cell identity.",
+          "rank_in_baseline100": 79,
+          "rank_in_candidate100": 42
+        }
+      ],
+      "baseline_metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 0.5,
+        "RR@10": 0.0
+      },
+      "candidate_metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 1.0,
+        "RR@10": 0.0
+      },
+      "baseline_top3": [
+        {
+          "document_id": "24530633",
+          "rank": 1,
+          "score": 0.3164112867299804,
+          "title": "Identification and characterization of subpopulations in undifferentiated ES cell culture.",
+          "abstract": "Embryonic stem (ES) cells are pluripotent cells derived from the inner cell mass (ICM) and the epiblast, and have been suggested to be a homogeneous population with characteristics intermediate between them. These cells express Oct3/4 and Rex1 genes, which have been used as markers to indicate the undifferentiated state of ES cells. Whereas Oct3/4 is expressed in totipotent and pluripotent cells in the mouse life cycle, Rex1 expression is restricted to the ICM, and is downregulated in pluripotent cell populations in the later stages, i.e. the epiblast and primitive ectoderm (PrE). To address whether ES cells comprise a homogeneous population equivalent to a certain developmental stage of pluripotent cells or a heterogeneous population composed of cells corresponding to various stages of differentiation, we established knock-in ES cell lines in which genes for fluorescent proteins were inserted into the Rex1 and Oct3/4 gene loci to visualize the expression of these genes. We found that undifferentiated ES cells included at least two different populations, Rex1(+)/Oct3/4(+) cells and Rex1(-)/Oct3/4(+) cells. The Rex1(-)/Oct3/4(+) and Rex1(+)/Oct3/4(+) populations could convert into each other in the presence of LIF. In accordance with our assumption that Rex1(+)/Oct3/4(+) cells and Rex1(-)/Oct3/4(+) cells have characteristics similar to those of ICM and early-PrE cells, Rex1(+)/Oct3/4(+) cells predominantly differentiated into primitive ectoderm and contributed to chimera formation, whereas Rex1(-)/Oct3/4(+) cells differentiated into cells of the somatic lineage more efficiently than non-fractionated ES cells in vitro and showed poor ability to contribute to chimera formation. These results confirmed that undifferentiated ES cell culture contains subpopulations corresponding to ICM, epiblast and PrE.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "23208167",
+          "rank": 2,
+          "score": 0.294825962953874,
+          "title": "Catalytic-Independent Functions of PARP-1 Determine Sox2 Pioneer Activity at Intractable Genomic Loci.",
+          "abstract": "Pioneer transcription factors (TFs) function as genomic first responders, binding to inaccessible regions of chromatin to promote enhancer formation. The mechanism by which pioneer TFs gain access to chromatin remains an important unanswered question. Here we show that PARP-1, a nucleosome-binding protein, cooperates with intrinsic properties of the pioneer TF Sox2 to facilitate its binding to intractable genomic loci in embryonic stem cells. These actions of PARP-1 occur independently of its poly(ADP-ribosyl) transferase activity. PARP-1-dependent Sox2-binding sites reside in euchromatic regions of the genome with relatively high nucleosome occupancy and low co-occupancy by other transcription factors. PARP-1 stabilizes Sox2 binding to nucleosomes at suboptimal sites through cooperative interactions on DNA. Our results define intrinsic and extrinsic features that determine Sox2 pioneer activity. The conditional pioneer activity observed with Sox2 at a subset of binding sites may be a key feature of other pioneer TFs operating at intractable genomic loci.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "11011905",
+          "rank": 3,
+          "score": 0.26567509320843635,
+          "title": "Pioneer Transcription Factors Target Partial DNA Motifs on Nucleosomes to Initiate Reprogramming",
+          "abstract": "Pioneer transcription factors (TFs) access silent chromatin and initiate cell-fate changes, using diverse types of DNA binding domains (DBDs). FoxA, the paradigm pioneer TF, has a winged helix DBD that resembles linker histone and thereby binds its target sites on nucleosomes and in compacted chromatin. Herein, we compare the nucleosome and chromatin targeting activities of Oct4 (POU DBD), Sox2 (HMG box DBD), Klf4 (zinc finger DBD), and c-Myc (bHLH DBD), which together reprogram somatic cells to pluripotency. Purified Oct4, Sox2, and Klf4 proteins can bind nucleosomes in vitro, and in vivo they preferentially target silent sites enriched for nucleosomes. Pioneer activity relates simply to the ability of a given DBD to target partial motifs displayed on the nucleosome surface. Such partial motif recognition can occur by coordinate binding between factors. Our findings provide insight into how pioneer factors can target naive chromatin sites.",
+          "judgment": "unjudged"
+        }
+      ],
+      "candidate_top3": [
+        {
+          "document_id": "4896726",
+          "rank": 1,
+          "score": 0.2842447358511449,
+          "title": "Pioneer factor Pax7 deploys a stable enhancer repertoire for specification of cell fate",
+          "abstract": "Pioneer transcription factors establish new cell-fate competence by triggering chromatin remodeling. However, many features of pioneer action, such as their kinetics and stability, remain poorly defined. Here, we show that Pax7, by opening a unique repertoire of enhancers, is necessary and sufficient for specification of one pituitary lineage. Pax7 binds its targeted enhancers rapidly, but chromatin remodeling and gene activation are slower. Enhancers opened by Pax7 show a loss of DNA methylation and acquire stable epigenetic memory, as evidenced by binding of nonpioneer factors after Pax7 withdrawal. This work shows that transient Pax7 expression is sufficient for stable specification of cell identity. Analysis of Pax7 dynamics during pituitary lineage specification shows that Pax7 binds rapidly at uniquely marked heterochromatin pioneer sites and initiates chromatin opening that remains stable after Pax7 withdrawal, with loss of DNA hypermethylation at pioneered enhancers.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "23208167",
+          "rank": 2,
+          "score": 0.24790602024383177,
+          "title": "Catalytic-Independent Functions of PARP-1 Determine Sox2 Pioneer Activity at Intractable Genomic Loci.",
+          "abstract": "Pioneer transcription factors (TFs) function as genomic first responders, binding to inaccessible regions of chromatin to promote enhancer formation. The mechanism by which pioneer TFs gain access to chromatin remains an important unanswered question. Here we show that PARP-1, a nucleosome-binding protein, cooperates with intrinsic properties of the pioneer TF Sox2 to facilitate its binding to intractable genomic loci in embryonic stem cells. These actions of PARP-1 occur independently of its poly(ADP-ribosyl) transferase activity. PARP-1-dependent Sox2-binding sites reside in euchromatic regions of the genome with relatively high nucleosome occupancy and low co-occupancy by other transcription factors. PARP-1 stabilizes Sox2 binding to nucleosomes at suboptimal sites through cooperative interactions on DNA. Our results define intrinsic and extrinsic features that determine Sox2 pioneer activity. The conditional pioneer activity observed with Sox2 at a subset of binding sites may be a key feature of other pioneer TFs operating at intractable genomic loci.",
+          "judgment": "unjudged"
+        },
+        {
+          "document_id": "13242763",
+          "rank": 3,
+          "score": 0.24273906300947143,
+          "title": "Interaction between Oct3/4 and Cdx2 Determines Trophectoderm Differentiation",
+          "abstract": "Trophectoderm (TE), the first differentiated cell lineage of mammalian embryogenesis, forms the placenta, a structure unique to mammalian development. The differentiation of TE is a hallmark event in early mammalian development, but molecular mechanisms underlying this first differentiation event remain obscure. Embryonic stem (ES) cells can be induced to differentiate into the TE lineage by forced repression of the POU-family transcription factor, Oct3/4. We show here that this event can be mimicked by overexpression of Caudal-related homeobox 2 (Cdx2), which is sufficient to generate proper trophoblast stem (TS) cells. Cdx2 is dispensable for trophectoderm differentiation induced by Oct3/4 repression but essential for TS cell self-renewal. In preimplantation embryos, Cdx2 is initially coexpressed with Oct3/4 and they form a complex for the reciprocal repression of their target genes in ES cells. This suggests that reciprocal inhibition between lineage-specific transcription factors might be involved in the first differentiation event of mammalian development.",
+          "judgment": "unjudged"
+        }
+      ]
+    }
+  ]
+}

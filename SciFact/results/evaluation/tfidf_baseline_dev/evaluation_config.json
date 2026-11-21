@@ -1,0 +1,42 @@
+{
+  "query_group": "619 working development queries; final and set-aside excluded",
+  "measures": {
+    "nDCG@10": "nDCG@10",
+    "Recall@100": "R@100",
+    "RR@10": "RR@10"
+  },
+  "providers": {
+    "nDCG@10": "ir_measures pytrec_eval",
+    "Recall@100": "ir_measures pytrec_eval",
+    "RR@10": "ir_measures msmarco"
+  },
+  "binary_relevance_threshold": 1,
+  "ndcg_gain": "Supplied nonnegative integer grade (linear gain); log2(rank+1) discount; ideal uses all supplied judgments, cut at 10",
+  "unjudged_policy": "Retain unjudged papers in the ranking and give zero relevance credit. Absence is not proof of irrelevance; no condensed/judged-only evaluation.",
+  "aggregation": "Unweighted arithmetic mean across all 619 queries, including zero scores; not a pooled count",
+  "tie_policy": "Preserve saved ranks with unique evaluator order scores 100,99,...,1; original cosine scores are unchanged in source rankings",
+  "zero_positive_query_policy": "Fail for explicit review instead of silently dropping a query",
+  "versions": {
+    "ir-measures": "0.4.3",
+    "pytrec-eval-terrier": "0.5.11",
+    "numpy": "2.4.6",
+    "pyarrow": "26.0.1"
+  },
+  "python": "3.11.17",
+  "input_sha256": {
+    "data/raw/qrels/train.tsv": "a53f2114831916c096b6c37d9e54da68cef4efdcdbd5ed46533601af972acf1d",
+    "data/raw/queries.parquet": "1c37956c5dc8b810b60302323c24d1a9e79e26411ba8f5ad9d0888642e2a9034",
+    "data/raw/corpus.parquet": "243324b35f03d82bd6d98a5f575966876e86cad7ce16e5333a35b1b793dc4f45",
+    "results/draft_split/split_ids.json": "c9e3af24cd7fda920ec218f98fd91490f78d4592992c94915276193e69e79d45",
+    "results/runs/scifact_tfidf_baseline_dev/rankings.tsv": "c0b61bd64f8a54a1855352d16ab6192583648dbef9ce74877cb22e1384b5161a",
+    "results/runs/scifact_tfidf_baseline_dev/queries.jsonl": "7ce3b00cdb5ab44aef94fc6f63cbc89c343d73330681df66c7794221d3c8ee9b",
+    "results/runs/scifact_tfidf_baseline_dev/per_query.jsonl": "d0668d8ab605fd1fdf48b1493ae287abd52d58ee73005a3d9b6c635bbcd5dc9e",
+    "results/runs/scifact_tfidf_baseline_dev/run_summary.json": "417d62ce43e528fd5949a3b0e7b8554e79525b7f8fe1cf7fce89026d83e7e2ac",
+    "results/runs/scifact_tfidf_baseline_dev/index_config.json": "53d7fbbf7e71f3c7812e2b78185f248ff977773a7c2946821934206294efb322"
+  },
+  "code_sha256": "48810277026ffd107a21b54e876df46d6039bdb47921ab455ddfe4d5f8c6e96b",
+  "documentation": [
+    "https://ir-measur.es/en/latest/measures.html",
+    "https://ir-measur.es/en/latest/getting-started.html"
+  ]
+}

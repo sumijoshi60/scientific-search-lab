@@ -1,0 +1,338 @@
+{
+  "bm25_feedback_vs_bm25": {
+    "nDCG@10": {
+      "mean_delta": -0.0010384205821377232,
+      "wins": 61,
+      "ties": 503,
+      "regressions": 55,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.009155199847022658,
+        0.006997460104388192
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.01037445036146227,
+        0.008416047043093552
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "Recall@100": {
+      "mean_delta": 0.007404415724286483,
+      "wins": 7,
+      "ties": 611,
+      "regressions": 1,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        0.00026925148088314464,
+        0.015751211631663976
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.0006830601092896176,
+        0.017389380193835454
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "RR@10": {
+      "mean_delta": -0.004322127343128959,
+      "wins": 54,
+      "ties": 512,
+      "regressions": 53,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.014337657383901326,
+        0.005806921045208595
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.016033027868437126,
+        0.007205414324649341
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    }
+  },
+  "hybrid_vs_bm25": {
+    "nDCG@10": {
+      "mean_delta": 0.0054886713461083664,
+      "wins": 124,
+      "ties": 412,
+      "regressions": 83,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.012129310914223675,
+        0.023168893043211528
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.0182889358150149,
+        0.0280084758665098
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "Recall@100": {
+      "mean_delta": 0.03406031233171782,
+      "wins": 29,
+      "ties": 585,
+      "regressions": 5,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        0.017094103392568658,
+        0.05102652127086694
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        0.013888888888888886,
+        0.05510444289582112
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "RR@10": {
+      "mean_delta": -0.0003557965997384409,
+      "wins": 118,
+      "ties": 428,
+      "regressions": 73,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.02073262045798395,
+        0.01981463317691104
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.02753226986678592,
+        0.025231377457163875
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    }
+  },
+  "tinybert_vs_hybrid": {
+    "nDCG@10": {
+      "mean_delta": 0.028924589605523483,
+      "wins": 145,
+      "ties": 353,
+      "regressions": 121,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        0.006840498775931782,
+        0.050289250062652766
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        0.000411212815003136,
+        0.0578734216810772
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "Recall@100": {
+      "mean_delta": 0.0,
+      "wins": 0,
+      "ties": 619,
+      "regressions": 0,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        0.0,
+        0.0
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        0.0,
+        0.0
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "RR@10": {
+      "mean_delta": 0.03579506115855066,
+      "wins": 134,
+      "ties": 372,
+      "regressions": 113,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        0.010103036772059388,
+        0.06117739826140473
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        0.00333111448218467,
+        0.07053892791030011
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    }
+  },
+  "bm25_feedback_vs_tfidf_log_stemming": {
+    "nDCG@10": {
+      "mean_delta": -0.02438483551094508,
+      "wins": 105,
+      "ties": 396,
+      "regressions": 118,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.042602746528370275,
+        -0.0061727411799110555
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.04748576585822785,
+        -0.0015908973150376418
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "Recall@100": {
+      "mean_delta": -0.01332794830371567,
+      "wins": 9,
+      "ties": 593,
+      "regressions": 17,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.02827140549273021,
+        0.0012116316639741518
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.032852846244131456,
+        0.004887810590357203
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "RR@10": {
+      "mean_delta": -0.02278316280739544,
+      "wins": 92,
+      "ties": 410,
+      "regressions": 117,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.0435784323153063,
+        -0.002304696515116574
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.047614545602247954,
+        0.002182255333131127
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    }
+  },
+  "hybrid_vs_tfidf_log_stemming": {
+    "nDCG@10": {
+      "mean_delta": -0.01785774358269899,
+      "wins": 112,
+      "ties": 389,
+      "regressions": 118,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.03798919881280226,
+        0.0024755043103492566
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.04403750614928769,
+        0.00795243404108953
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "Recall@100": {
+      "mean_delta": 0.01332794830371567,
+      "wins": 14,
+      "ties": 600,
+      "regressions": 5,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        0.0012116316639741518,
+        0.025040387722132473
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        0.0,
+        0.028481622164576458
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "RR@10": {
+      "mean_delta": -0.018816832064004925,
+      "wins": 105,
+      "ties": 401,
+      "regressions": 113,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.041866778213708745,
+        0.0042672673538990125
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.04886339989379381,
+        0.011348234452053473
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    }
+  },
+  "tinybert_vs_tfidf_log_stemming": {
+    "nDCG@10": {
+      "mean_delta": 0.011066846022824492,
+      "wins": 132,
+      "ties": 365,
+      "regressions": 122,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.011017200112340015,
+        0.03211797112333787
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.01623050160921819,
+        0.03872400261444834
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "Recall@100": {
+      "mean_delta": 0.01332794830371567,
+      "wins": 14,
+      "ties": 600,
+      "regressions": 5,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        0.0012116316639741518,
+        0.025040387722132473
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        0.0,
+        0.028481622164576458
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    },
+    "RR@10": {
+      "mean_delta": 0.016978229094545733,
+      "wins": 122,
+      "ties": 384,
+      "regressions": 113,
+      "draws": 5000,
+      "seed": 20261114,
+      "query_percentile_95": [
+        -0.008731424853193833,
+        0.0420082153755417
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        -0.015266373064744385,
+        0.04936447907188352
+      ],
+      "clusters": 379,
+      "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+    }
+  }
+}

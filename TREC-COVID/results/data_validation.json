@@ -1,0 +1,69 @@
+{
+  "status": "PASS: integrity/ID checks; two documented unjudged sentinel rows retained",
+  "inspected_at_utc": "2026-11-16T08:12:19.789596+00:00",
+  "dataset": "Matched BEIR trec-covid archive",
+  "documents": 171332,
+  "queries": 50,
+  "qrel_rows": 66336,
+  "assessed_judgment_rows": 66334,
+  "grade_counts": {
+    "-1": 2,
+    "0": 41661,
+    "1": 10456,
+    "2": 14217
+  },
+  "unique_judged_papers": 35479,
+  "documents_referenced_by_any_qrel_row": 35480,
+  "missing_qrel_document_references": 0,
+  "duplicate_query_ids": 0,
+  "duplicate_paper_ids": 0,
+  "duplicate_judgment_pairs": 0,
+  "corpus_field_record_counts": {
+    "_id": 171332,
+    "title": 171332,
+    "text": 171332,
+    "metadata": 171332
+  },
+  "missing_text_counts": {
+    "title_empty_or_missing": 7,
+    "text_empty_or_missing": 42140,
+    "title_null_or_absent": 0,
+    "text_null_or_absent": 0,
+    "combined_empty": 1
+  },
+  "empty_combined_text_ids": [
+    "ivoyalxq"
+  ],
+  "qrel_rows_referencing_empty_combined_text": 0,
+  "combined_text_characters": {
+    "total": 191505216,
+    "median": 1174,
+    "p95": 2319,
+    "maximum": 122459
+  },
+  "relevant_papers_per_query": {
+    "minimum": 111,
+    "maximum": 1266,
+    "queries_with_more_than_100": 50
+  },
+  "unjudged_sentinel_rows": [
+    {
+      "query_id": "38",
+      "document_id": "9hbib8b3",
+      "raw_grade": -1
+    },
+    {
+      "query_id": "50",
+      "document_id": "svo94kuo",
+      "raw_grade": -1
+    }
+  ],
+  "unjudged_sentinel_definition": "NIST trec_eval qrels format defines -1 as unjudged, not a negative relevance gain",
+  "unjudged_sentinel_source": "https://github.com/usnistgov/trec_eval/blob/main/formats.c",
+  "future_evaluation_policy": "Preserve raw qrels unchanged. Omit -1 entries from the nonnegative assessment map; retain retrieved papers at their ranks with zero credit under the unjudged policy. Do not relabel them as judged grade 0.",
+  "query_field_policy": "Use packaged text; retain metadata.query and metadata.narrative as metadata only",
+  "id_policy": "Keep query IDs and alphanumeric corpus IDs as strings; join qrel query-id to query _id and qrel corpus-id to paper _id",
+  "no_model_built": true,
+  "no_search_or_relevance_evaluation_run": true,
+  "preparation_followup": "Missing text is not a reason to silently remove records. Fit vocabulary/IDF only after discussing the build step; handle empty paper vectors explicitly."
+}

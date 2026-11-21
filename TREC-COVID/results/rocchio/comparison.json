@@ -1,0 +1,241 @@
+{
+  "status": "COMPLETE",
+  "models": {
+    "baseline_control": {
+      "metrics": {
+        "nDCG@10": 0.3992042560336504,
+        "Recall@100": 0.08043712433272235,
+        "MRR@10": 0.5738809523809523
+      },
+      "queries": 50,
+      "documents": 171332,
+      "ranking_rows": 5000,
+      "latency_ms": {
+        "mean": 100.6233716243878,
+        "median": 101.34654142893851,
+        "p95": 107.08578961202875
+      },
+      "relevant_first": 23,
+      "no_relevant_top10": 7,
+      "no_relevant_top100": 0,
+      "historical_baseline_reproduced": true,
+      "all_feedback_and_rankings_reproduced_after_reload": null,
+      "library_direct_arithmetic_agreement": true
+    },
+    "rocchio": {
+      "metrics": {
+        "nDCG@10": 0.3888543937556434,
+        "Recall@100": 0.08140706760516299,
+        "MRR@10": 0.5131349206349206
+      },
+      "queries": 50,
+      "documents": 171332,
+      "ranking_rows": 5000,
+      "latency_ms": {
+        "mean": 214.2679391335696,
+        "median": 215.1673750486225,
+        "p95": 225.62287260079756
+      },
+      "relevant_first": 21,
+      "no_relevant_top10": 10,
+      "no_relevant_top100": 1,
+      "historical_baseline_reproduced": null,
+      "all_feedback_and_rankings_reproduced_after_reload": true,
+      "library_direct_arithmetic_agreement": true
+    }
+  },
+  "bm25_historical": {
+    "name": "bm25",
+    "phase": "exploratory",
+    "metrics": {
+      "nDCG@10": 0.5755442346549012,
+      "Recall@100": 0.09371444233134371,
+      "MRR@10": 0.758
+    },
+    "queries": 50,
+    "corpus_documents": 171332,
+    "ranking_rows": 5000,
+    "latency_ms": {
+      "mean": 489.1310982359573,
+      "median": 469.9415209470317,
+      "p95": 766.9121581129727
+    },
+    "queries_relevant_at_rank1": 31,
+    "queries_without_relevant_top10": 1,
+    "queries_without_relevant_top100": 0,
+    "queries_returning_under_100": 0,
+    "build_or_derive_seconds": 10.313276250148192,
+    "load_or_build_and_save_seconds": 49.64619137509726,
+    "evaluation_seconds": 0.16746462509036064,
+    "total_worker_seconds": 117.2721525831148,
+    "peak_RSS_bytes": 2690023424,
+    "sparse_array_bytes": null,
+    "serialized_model_bytes": 384994745,
+    "matrix_shape": null,
+    "matrix_nnz": null,
+    "bm25_settings": {
+      "k1": 1.5,
+      "b": 0.75,
+      "epsilon": 0.25,
+      "average_document_length": 169.42885742301496
+    },
+    "removed_stems": null,
+    "versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "rank-bm25": "0.2.2",
+      "snowballstemmer": "3.1.1",
+      "ir-measures": "0.4.3",
+      "pytrec-eval-terrier": "0.5.11"
+    },
+    "model_sha256": "12f97b5b88ed7650af855fb365c66fdfbd71db865c179a552c79ce58deb3ed34",
+    "ignored_unjudged_sentinel_rows": [
+      {
+        "query-id": "38",
+        "corpus-id": "9hbib8b3",
+        "score": "-1"
+      },
+      {
+        "query-id": "50",
+        "corpus-id": "svo94kuo",
+        "score": "-1"
+      }
+    ],
+    "all_50_rankings_reproduced_after_reload": true,
+    "library_direct_arithmetic_agreement": true,
+    "score_kind": "BM25 ranking score",
+    "timing": "One identical nonfinal warmup; one measured retrieval per query, including transform/scoring/top-100/record assembly; excludes load/build/save, evaluation and reproducibility replay. Sequential one-model-at-a-time runs; machine/order effects possible.",
+    "exploratory": true,
+    "completed_at_utc": "2026-11-16T09:32:14.508097+00:00",
+    "output_sha256": {
+      "model.joblib": "12f97b5b88ed7650af855fb365c66fdfbd71db865c179a552c79ce58deb3ed34",
+      "per_query.tsv": "ab6ad6a5e191562aad0833907273a5673d67299d6e9482b84a7f92f38dd343a2",
+      "rankings.tsv": "b93c7a0a514065c0c8a676f7e8f4ac465a489361dc25383cd2e2e397581e24b8"
+    }
+  },
+  "comparisons": {
+    "baseline_control": {
+      "nDCG@10": {
+        "mean_delta": -0.010349862278007011,
+        "query_paired_percentile_95": [
+          -0.03439429893262031,
+          0.012370799234521482
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 17,
+        "ties": 14,
+        "regressions": 19,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "Recall@100": {
+        "mean_delta": 0.0009699432724406432,
+        "query_paired_percentile_95": [
+          -0.0033103754484401678,
+          0.0055056075157783576
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 21,
+        "ties": 4,
+        "regressions": 25,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "MRR@10": {
+        "mean_delta": -0.06074603174603175,
+        "query_paired_percentile_95": [
+          -0.11363551587301589,
+          -0.019442261904761934
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 3,
+        "ties": 35,
+        "regressions": 12,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    },
+    "bm25": {
+      "nDCG@10": {
+        "mean_delta": -0.1866898408992577,
+        "query_paired_percentile_95": [
+          -0.2733453724625199,
+          -0.10077393748448728
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 12,
+        "ties": 2,
+        "regressions": 36,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "Recall@100": {
+        "mean_delta": -0.01230737472618074,
+        "query_paired_percentile_95": [
+          -0.02117227418465837,
+          -0.002663734170210644
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 14,
+        "ties": 2,
+        "regressions": 34,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "MRR@10": {
+        "mean_delta": -0.24486507936507934,
+        "query_paired_percentile_95": [
+          -0.3766998015873016,
+          -0.11005793650793658
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 6,
+        "ties": 17,
+        "regressions": 27,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    }
+  },
+  "feedback_mean_added_terms": 15.1,
+  "mean_stage_ms": {
+    "first_pass_seconds": 100.34057502169162,
+    "feedback_seconds": 1.0439675021916628,
+    "second_pass_seconds": 112.85564923193306
+  },
+  "shared_paper_clusters": 1,
+  "ignored_unjudged_sentinel_rows": [
+    {
+      "query-id": "38",
+      "corpus-id": "9hbib8b3",
+      "score": "-1"
+    },
+    {
+      "query-id": "50",
+      "corpus-id": "svo94kuo",
+      "score": "-1"
+    }
+  ],
+  "total_seconds": 37.04253058298491,
+  "evaluation_and_comparison_seconds": 1.6589060418773443,
+  "peak_RSS_bytes": 977813504,
+  "protected_files_unchanged": 189,
+  "original_matrix_unchanged_in_memory_and_on_disk": true,
+  "exploratory": true,
+  "no_parameter_sweep": true,
+  "no_qrels_loaded_until_after_retrieval": true,
+  "completed_at_utc": "2026-11-20T08:17:50.153248+00:00"
+}

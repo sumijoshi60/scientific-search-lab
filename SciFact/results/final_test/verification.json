@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "saved_artifact_hashes_verified": 11,
+  "frozen_input_and_model_hashes_verified": 11,
+  "code_hashes_verified": 5,
+  "ranking_rows": {
+    "baseline": 30000,
+    "improved": 30000
+  },
+  "original_protected_files_verified": 161,
+  "existing_final_run_overwrite_refused": true,
+  "per_query_and_macro_arithmetic_checks": "Passed in evaluation for both models",
+  "reload_reproducibility": true
+}

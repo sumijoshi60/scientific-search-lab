@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "resource_only": true,
+  "devices_tested": [
+    "cpu",
+    "mps"
+  ],
+  "batch_sizes_tested": [
+    16,
+    32
+  ],
+  "all_inference_outputs_finite": true,
+  "scores_discarded": true,
+  "quality_evaluation_performed": false,
+  "source_unchanged": true,
+  "protected_files_unchanged": 118,
+  "model_checksums_reverified": true
+}

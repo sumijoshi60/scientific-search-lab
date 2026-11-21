@@ -1,0 +1,136 @@
+{
+  "status": "COMPLETE: evaluation and integrity checks passed; this is not a relevance pass threshold",
+  "completed_at_utc": "2026-11-15T08:57:59.155613+00:00",
+  "models": {
+    "baseline": {
+      "metrics": {
+        "nDCG@10": 0.5774507435843532,
+        "Recall@100": 0.8835555555555555,
+        "MRR@10": 0.5438227513227513
+      },
+      "queries": 300,
+      "first_relevant_at_rank1": 136,
+      "queries_with_relevant_top10": 219,
+      "queries_with_relevant_top100": 267,
+      "queries_returning_under_100": 0,
+      "latency_ms": {
+        "mean": 4.249265694913144,
+        "median": 4.380624974146485,
+        "p95": 4.68279353226535
+      }
+    },
+    "improved": {
+      "metrics": {
+        "nDCG@10": 0.6592196914311107,
+        "Recall@100": 0.9165555555555557,
+        "MRR@10": 0.61765873015873
+      },
+      "queries": 300,
+      "first_relevant_at_rank1": 151,
+      "queries_with_relevant_top10": 251,
+      "queries_with_relevant_top100": 276,
+      "queries_returning_under_100": 0,
+      "latency_ms": {
+        "mean": 4.448808591114357,
+        "median": 4.52264555497095,
+        "p95": 5.071552708977833
+      }
+    }
+  },
+  "comparison": {
+    "nDCG@10": {
+      "mean_delta": 0.08176894784675798,
+      "query_paired_percentile_95": [
+        0.0512478026391309,
+        0.11206899295096676
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        0.04797056972699788,
+        0.11674288039896913
+      ],
+      "wins": 95,
+      "ties": 168,
+      "regressions": 37
+    },
+    "Recall@100": {
+      "mean_delta": 0.033,
+      "query_paired_percentile_95": [
+        0.012325000000000003,
+        0.05566666666666666
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        0.009695795666523177,
+        0.060001650165016476
+      ],
+      "wins": 13,
+      "ties": 286,
+      "regressions": 1
+    },
+    "MRR@10": {
+      "mean_delta": 0.07383597883597884,
+      "query_paired_percentile_95": [
+        0.03875079365079366,
+        0.10776722883597883
+      ],
+      "shared_relevant_paper_cluster_percentile_95": [
+        0.035712974172719944,
+        0.11280555340823196
+      ],
+      "wins": 91,
+      "ties": 174,
+      "regressions": 35
+    }
+  },
+  "bootstrap_clusters": 247,
+  "protected_files_verified": 161,
+  "final_queries_evaluated": 300,
+  "set_aside_queries_evaluated": 0,
+  "all_final_rankings_reproduced_after_model_reload": true,
+  "no_model_refitting_or_tuning": true,
+  "review": {
+    "status": "PASS: existing protocol reproduced without changing original artifacts",
+    "counts": {
+      "development": 619,
+      "final": 300,
+      "set_aside": 190
+    },
+    "corpus_documents": 5183,
+    "reviewed_pairs": 336,
+    "official_test_ids_preserved": true,
+    "normalized_exact_development_final_duplicates": 0,
+    "final_judgment_rows": 339,
+    "final_relevance_grades": [
+      1
+    ],
+    "final_queries_sharing_a_relevant_paper_with_development": 59,
+    "protected_files_verified": 161,
+    "checks": [
+      "Rebuilt split, manifest, reviewed pairs, families and summary into temporary storage; hashes identical",
+      "Original builder rechecked all review decisions, Jaccard values, exclusion paths and propagation coverage",
+      "All query groups disjoint, cover all records, and preserve official test membership",
+      "All qrel query/document references valid, unique and nonnegative; every query has positive judgments",
+      "No normalized exact duplicate between retained development and final queries"
+    ],
+    "limitations": [
+      "Agent review, not independent Hritika/Dipesh approval",
+      "Word-overlap screening and nearest-match review do not prove semantic independence",
+      "Queries can share relevant papers; corpus-wide document IDF fitting is permitted, query/qrel fitting is not",
+      "Custom reduced-development protocol uses 619 rather than all 809 official train queries",
+      "Final query texts were previously inspected for overlap; held-out refers to retrieval scores and tuning"
+    ],
+    "common_scoring_path": "Both models reproduce all 619 saved development rankings; IDs exact, scores within 1e-12"
+  },
+  "output_sha256": {
+    "baseline/per_query.tsv": "d43cc393eba4423a2f22c82c0dc7c86fbae44d62673c7cf0f7115d9963e1f3f3",
+    "baseline/rankings.tsv": "750a2c4fdca8f8296e4ccab3b5e5336f90c74c00d208ecadacf6966ce934bf79",
+    "baseline/summary.json": "d4fccf5b3351987b64c5a97f14604956997cd79ecb98ae1d35f9aa60cc6609e3",
+    "improved/per_query.tsv": "c9a7e8c9a3e5875bb6d428e34e1df6c9f095ff7277f8ab585f9523012173363c",
+    "improved/rankings.tsv": "48edc0111f9f4e6e5c7cb9b9179278a963af6d6aedf4be99d306e91df07b3f6b",
+    "improved/summary.json": "09ecb47c33601fc11c7d66fcc41998f0e84b5197b3039e0323d25c432dfc6ffd",
+    "paired_per_query.tsv": "07b32bdb6400ceb7d1f1ff9087f56922d4ef3c92fa68378715458725353164f9",
+    "protocol.json": "74dfce68364f2255b62fd614ce441c8042f3da2d78d45d942abf9bd15e32b492",
+    "queries.jsonl": "669664af2990e497e69728ccf04c7734806eb4132a25970ab4dea308ed922688",
+    "split_setup_review.json": "cfe9f46509bde54f1989c33da3577b0e82f8461dac9e28bc5ed1f3a91d86b46b",
+    "worked_metric_example.json": "fb2dcc567d058df841c0ce093d21f6ca0bbb72d0cba4c1a8f4e6e94038512ea8"
+  }
+}

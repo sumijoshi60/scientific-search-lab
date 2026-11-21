@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Rocchio: one query, two searches</title><link rel="stylesheet" href="../assets/teaching.css"><script defer src="../assets/retrieval-check.js"></script><main>
+<nav>Lesson 06 · <a href="0003-follow-a-query-through-the-app.html">Query vectors</a> · <a href="../reference/rocchio.html">Formula reference</a> · <a href="#practice">Practice</a></nav>
+<p class="eyebrow">Scientific Search Lab · about 4 minutes</p><h1>Borrow words from the first results</h1>
+<p class="lead">Your tangible win: calculate how one query acquires two new features before its second search.</p>
+<p>Rocchio adjusts the query vector using document vectors. The proposed automatic version first retrieves papers, assumes the top few are useful, borrows their weighted features, and searches again. This assumption is called <a href="https://nlp.stanford.edu/IR-book/html/htmledition/pseudo-relevance-feedback-1.html">pseudo-relevance feedback</a>. It is not a confirmation that those papers are relevant.</p>
+<h2>1. Start with one query</h2>
+<blockquote>schools</blockquote>
+<p>Use three features for this teaching example: <strong>schools, students, classrooms</strong>. These are invented normalized weights, not real TREC-COVID measurements.</p>
+<pre><code>Original query weights: [1, 0, 0]</code></pre>
+<h2>2. Inspect two top results from the first search</h2>
+<table><thead><tr><th>Text</th><th>schools</th><th>students</th><th>classrooms</th></tr></thead><tbody><tr><td>Query</td><td>1</td><td>0</td><td>0</td></tr><tr><td>Paper A</td><td>0.8</td><td>0.6</td><td>0</td></tr><tr><td>Paper B</td><td>0.6</td><td>0</td><td>0.8</td></tr></tbody></table>
+<p>Initially, A scores 0.8 and B scores 0.6 against the query. We use them because they ranked highest, without reading supplied relevance judgments.</p>
+<h2>3. Average their weights</h2>
+<pre><code>schools:    (0.8 + 0.6) ÷ 2 = 0.7
+students:   (0.6 + 0.0) ÷ 2 = 0.3
+classrooms: (0.0 + 0.8) ÷ 2 = 0.4
+
+Average paper vector: [0.7, 0.3, 0.4]</code></pre>
+<p>Averaging stops the feedback automatically becoming stronger merely because we choose more papers. We can separately choose its influence.</p>
+<h2>4. Mix feedback with the original query</h2>
+<p>For illustration, keep the original query and add half of the average paper vector. The 0.5 weight was a teaching choice here. A later <a href="../TREC-COVID/results/rocchio/REPORT.md">project experiment</a> also used 0.5, with five feedback papers and twenty new terms; the vectors in this lesson are still invented.</p>
+<pre><code>New weights = original + 0.5 × average papers
+            = [1, 0, 0] + 0.5 × [0.7, 0.3, 0.4]
+            = [1.35, 0.15, 0.20]</code></pre>
+<p class="callout">The query now includes <strong>students</strong> and <strong>classrooms</strong>, although the user typed only <strong>schools</strong>.</p>
+<p>We changed a numeric vector, not necessarily the text shown in the search box. The new features come from selected papers in the existing vocabulary.</p>
+<h2>5. Normalize and search again</h2>
+<p>To use cosine as a dot product, normalize the updated query to length 1. The result is approximately <code>[0.9833, 0.1093, 0.1457]</code>. The paper matrix stays unchanged.</p>
+<p>Imagine Paper C has vector <code>[0, 0.6, 0.8]</code>: it contains students/classrooms features but no schools feature. It scored 0 originally; it now scores approximately <strong>0.1821</strong>. It can enter the candidate list, although that does not guarantee true relevance.</p>
+<h2>The risk: borrowing the wrong topic</h2>
+<p>If the first results are misleading, the added features may make the second search worse. Our actual weather query already returned metaphorical “weathering the storm” titles under one model. Borrowing crisis-related vocabulary from such results could reinforce the wrong direction. This possibility is called <strong>query drift</strong>; we have not run Rocchio on that query.</p>
+<p>Traditional Rocchio can use reader-marked relevant/nonrelevant papers. The proposed automatic experiment would use top-ranked papers as assumed positive feedback, no negative feedback, and no answer-sheet labels. <a href="https://www.cl.cam.ac.uk/teaching/1718/InfoRtrv/slides/lecture7-relevance-feedback.pdf">Primary formula reference</a>.</p>
+<h2 id="practice">Recall the mechanism</h2>
+<fieldset data-answer="papers" data-correct="Correct. The first retrieved papers supply weighted features. The supplied answer sheet is kept for evaluation." data-retry="For pseudo-feedback we assume top-ranked papers are useful; we do not choose features using their answer-sheet labels."><legend>Where do the extra features come from?</legend><label><input type="radio" name="source" value="qrels">The supplied judgments</label><label><input type="radio" name="source" value="papers">The retrieved papers</label><output aria-live="polite"></output></fieldset>
+<fieldset data-answer="15" data-correct="Correct: average students weight 0.3 × feedback weight 0.5 = 0.15. Its original query weight was zero." data-retry="Use the average students weight, then multiply it by 0.5; do not use its weight from only one paper."><legend>What is the new students weight before normalization?</legend><label><input type="radio" name="weight" value="15">0.15</label><label><input type="radio" name="weight" value="30">0.30</label><output aria-live="polite"></output></fieldset>
+<fieldset data-answer="query" data-correct="Correct. Rocchio updates the query; our saved paper vectors can be reused unchanged." data-retry="We blend document information into the query, then compare it against the same index."><legend>Which stored representation do we update for this search?</legend><label><input type="radio" name="update" value="matrix">The paper matrix</label><label><input type="radio" name="update" value="query">The query vector</label><output aria-live="polite"></output></fieldset>
+<p>Tomorrow, try remembering the three actions: average top-paper vectors, mix with the original query, search again.</p>
+<footer>No search-system code or benchmark was changed in this lesson. Primary reading: <a href="https://nlp.stanford.edu/IR-book/html/htmledition/pseudo-relevance-feedback-1.html">Stanford pseudo-relevance feedback</a>. The <a href="../reference/rocchio.html#glossary">small glossary</a> keeps the terminology together. Ask your teaching agent about any step before implementation.</footer></main></html>

@@ -1,0 +1,68 @@
+{
+  "name": "log_only",
+  "phase": "exploratory",
+  "metrics": {
+    "nDCG@10": 0.30250860675042546,
+    "Recall@100": 0.05633039590446245,
+    "MRR@10": 0.5027698412698413
+  },
+  "queries": 50,
+  "corpus_documents": 171332,
+  "ranking_rows": 5000,
+  "latency_ms": {
+    "mean": 66.15204078610986,
+    "median": 66.9751453679055,
+    "p95": 69.82077069114894
+  },
+  "queries_relevant_at_rank1": 20,
+  "queries_without_relevant_top10": 11,
+  "queries_without_relevant_top100": 1,
+  "queries_returning_under_100": 0,
+  "build_or_derive_seconds": 10.448630917118862,
+  "load_or_build_and_save_seconds": 12.787395875202492,
+  "evaluation_seconds": 0.11419691704213619,
+  "total_worker_seconds": 20.906363541958854,
+  "peak_RSS_bytes": 1424998400,
+  "sparse_array_bytes": 195709260,
+  "serialized_model_bytes": 398429534,
+  "matrix_shape": [
+    171332,
+    214752
+  ],
+  "matrix_nnz": 16251994,
+  "bm25_settings": null,
+  "removed_stems": null,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "rank-bm25": "0.2.2",
+    "snowballstemmer": "3.1.1",
+    "ir-measures": "0.4.3",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "model_sha256": "0632cbeacd4489613805a16019ff3f1f6b1be53e30f7b225ea2a514150bfaf67",
+  "ignored_unjudged_sentinel_rows": [
+    {
+      "query-id": "38",
+      "corpus-id": "9hbib8b3",
+      "score": "-1"
+    },
+    {
+      "query-id": "50",
+      "corpus-id": "svo94kuo",
+      "score": "-1"
+    }
+  ],
+  "all_50_rankings_reproduced_after_reload": true,
+  "library_direct_arithmetic_agreement": true,
+  "score_kind": "L2 TF-IDF cosine",
+  "timing": "One identical nonfinal warmup; one measured retrieval per query, including transform/scoring/top-100/record assembly; excludes load/build/save, evaluation and reproducibility replay. Sequential one-model-at-a-time runs; machine/order effects possible.",
+  "exploratory": true,
+  "completed_at_utc": "2026-11-16T09:30:15.437865+00:00",
+  "output_sha256": {
+    "model.joblib": "0632cbeacd4489613805a16019ff3f1f6b1be53e30f7b225ea2a514150bfaf67",
+    "per_query.tsv": "1377190017a7d59c85451dcaa4ed2a48bd0e9221d00b7878f1321ecacc13b74b",
+    "rankings.tsv": "5e4de00b8a53b26f5cf3d3c0fa17aea91c276227f61d0d40d823a1a0a961c779"
+  }
+}

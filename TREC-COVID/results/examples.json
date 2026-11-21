@@ -1,0 +1,1615 @@
+{
+  "selection": "Weakest fixed improved nDCG, numeric-ID tie break; plus largest best-exploratory gain/loss versus original. Illustrative, not representative.",
+  "cases": [
+    {
+      "query_id": "1",
+      "query": "what is the origin of COVID-19",
+      "purpose": "One of three weakest fixed improved queries",
+      "models": {
+        "baseline": {
+          "metrics": {
+            "nDCG@10": 0.05502294157452004,
+            "Recall@100": 0.0141287284144427,
+            "RR@10": 0.3333333333333333
+          },
+          "first_relevant": {
+            "document_id": "dv9m19yk",
+            "rank": 3,
+            "score": 0.6445670028039212,
+            "supplied_grade": 1,
+            "judgment_status": "judged",
+            "title": "[What is the origin of SARS-CoV-2?]",
+            "text": "Every time a pandemic occurs, dozens of theories emerge to attribute the origin of the event to different facts. The COVID-19 pandemic that has hit virtually all the globe has been no exception. What is known so far about the origin of the virus that causes COVID 19? The first investigations on the origin of this disease have determined that it is a new type of virus, the origin of which is most likely zoonotic."
+          },
+          "top5": [
+            {
+              "document_id": "gdfxiosc",
+              "rank": 1,
+              "score": 0.7158625304679661,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is COVID‐19?",
+              "text": ""
+            },
+            {
+              "document_id": "rzpbpxw2",
+              "rank": 2,
+              "score": 0.7158625304679661,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is COVID-19?",
+              "text": ""
+            },
+            {
+              "document_id": "dv9m19yk",
+              "rank": 3,
+              "score": 0.6445670028039212,
+              "supplied_grade": 1,
+              "judgment_status": "judged",
+              "title": "[What is the origin of SARS-CoV-2?]",
+              "text": "Every time a pandemic occurs, dozens of theories emerge to attribute the origin of the event to different facts. The COVID-19 pandemic that has hit virtually all the globe has been no exception. What is known so far about the origin of the virus that causes COVID 19? The first investigations on the origin of this disease have determined that it is a new type of virus, the origin of which is most likely zoonotic."
+            },
+            {
+              "document_id": "fo4dtg3y",
+              "rank": 4,
+              "score": 0.5710030170390865,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+              "text": ""
+            },
+            {
+              "document_id": "hywvmdjb",
+              "rank": 5,
+              "score": 0.5710030170390865,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+              "text": ""
+            }
+          ]
+        },
+        "improved": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.004709576138147566,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "dv9m19yk",
+            "rank": 14,
+            "score": 0.501349025458516,
+            "supplied_grade": 1,
+            "judgment_status": "judged",
+            "title": "[What is the origin of SARS-CoV-2?]",
+            "text": "Every time a pandemic occurs, dozens of theories emerge to attribute the origin of the event to different facts. The COVID-19 pandemic that has hit virtually all the globe has been no exception. What is known so far about the origin of the virus that causes COVID 19? The first investigations on the origin of this disease have determined that it is a new type of virus, the origin of which is most likely zoonotic."
+          },
+          "top5": [
+            {
+              "document_id": "gdfxiosc",
+              "rank": 1,
+              "score": 0.7683858397436355,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is COVID‐19?",
+              "text": ""
+            },
+            {
+              "document_id": "rzpbpxw2",
+              "rank": 2,
+              "score": 0.7683858397436355,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is COVID-19?",
+              "text": ""
+            },
+            {
+              "document_id": "fo4dtg3y",
+              "rank": 3,
+              "score": 0.5984251743368948,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+              "text": ""
+            },
+            {
+              "document_id": "hywvmdjb",
+              "rank": 4,
+              "score": 0.5984251743368948,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+              "text": ""
+            },
+            {
+              "document_id": "r4w291wr",
+              "rank": 5,
+              "score": 0.5604757327853969,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is a pandemic?",
+              "text": ""
+            }
+          ]
+        },
+        "log_only": {
+          "metrics": {
+            "nDCG@10": 0.033127111727194514,
+            "Recall@100": 0.012558869701726845,
+            "RR@10": 0.1111111111111111
+          },
+          "first_relevant": {
+            "document_id": "dv9m19yk",
+            "rank": 9,
+            "score": 0.48474108080336764,
+            "supplied_grade": 1,
+            "judgment_status": "judged",
+            "title": "[What is the origin of SARS-CoV-2?]",
+            "text": "Every time a pandemic occurs, dozens of theories emerge to attribute the origin of the event to different facts. The COVID-19 pandemic that has hit virtually all the globe has been no exception. What is known so far about the origin of the virus that causes COVID 19? The first investigations on the origin of this disease have determined that it is a new type of virus, the origin of which is most likely zoonotic."
+          },
+          "top5": [
+            {
+              "document_id": "gdfxiosc",
+              "rank": 1,
+              "score": 0.7158625304679661,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is COVID‐19?",
+              "text": ""
+            },
+            {
+              "document_id": "rzpbpxw2",
+              "rank": 2,
+              "score": 0.7158625304679661,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is COVID-19?",
+              "text": ""
+            },
+            {
+              "document_id": "fo4dtg3y",
+              "rank": 3,
+              "score": 0.5504509288381358,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+              "text": ""
+            },
+            {
+              "document_id": "hywvmdjb",
+              "rank": 4,
+              "score": 0.5504509288381358,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+              "text": ""
+            },
+            {
+              "document_id": "r4w291wr",
+              "rank": 5,
+              "score": 0.5209803428345576,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is a pandemic?",
+              "text": ""
+            }
+          ]
+        },
+        "bm25": {
+          "metrics": {
+            "nDCG@10": 0.21615906613549737,
+            "Recall@100": 0.03139717425431711,
+            "RR@10": 1.0
+          },
+          "first_relevant": {
+            "document_id": "dv9m19yk",
+            "rank": 1,
+            "score": 34.781959100812756,
+            "supplied_grade": 1,
+            "judgment_status": "judged",
+            "title": "[What is the origin of SARS-CoV-2?]",
+            "text": "Every time a pandemic occurs, dozens of theories emerge to attribute the origin of the event to different facts. The COVID-19 pandemic that has hit virtually all the globe has been no exception. What is known so far about the origin of the virus that causes COVID 19? The first investigations on the origin of this disease have determined that it is a new type of virus, the origin of which is most likely zoonotic."
+          },
+          "top5": [
+            {
+              "document_id": "dv9m19yk",
+              "rank": 1,
+              "score": 34.781959100812756,
+              "supplied_grade": 1,
+              "judgment_status": "judged",
+              "title": "[What is the origin of SARS-CoV-2?]",
+              "text": "Every time a pandemic occurs, dozens of theories emerge to attribute the origin of the event to different facts. The COVID-19 pandemic that has hit virtually all the globe has been no exception. What is known so far about the origin of the virus that causes COVID 19? The first investigations on the origin of this disease have determined that it is a new type of virus, the origin of which is most likely zoonotic."
+            },
+            {
+              "document_id": "hmvo5b0q",
+              "rank": 2,
+              "score": 27.617420093814644,
+              "supplied_grade": 1,
+              "judgment_status": "judged",
+              "title": "Understanding Coronavirus",
+              "text": "Since the identification of the first cases of the coronavirus in December 2019 in Wuhan, China, there has been a significant amount of confusion regarding the origin and spread of the so-called 'coronavirus', officially named SARS-CoV-2, and the cause of the disease COVID-19 Conflicting messages from the media and officials across different countries and organizations, the abundance of disparate sources of information, unfounded conspiracy theories on the origins of the newly emerging virus and the inconsistent public health measures across different countries, have all served to increase the level of anxiety in the population Where did the virus come from? How is it transmitted? How does it cause disease? Is it like flu? What is a pandemic? What can we do to stop its spread? Written by a leading expert, this concise and accessible introduction provides answers to the most common questions surrounding coronavirus for a general audience"
+            },
+            {
+              "document_id": "5d7zien3",
+              "rank": 3,
+              "score": 27.343509739418163,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "The COVID‐19 epidemic of manuscripts",
+              "text": "In the midst of the novel coronavirus pandemic—referred to as COVID‐19—there has been much uncertainty. We remain uncertain about its precise origin, its structure and composition, how best to test for it, or for resulting immunity, whether or not exposure leads to immunity, whether or not disposable surgical masks are effective, why men and some ethnic minorities are more susceptible and just exactly what the death rate as a result of this virus is. However, one thing is absolutely clear, there has been an epidemic of manuscripts on the subject of COVID‐19 to nursing journals and, amongst these new manuscripts the rejection rate is, unfortunately, very high."
+            },
+            {
+              "document_id": "0paafp5j",
+              "rank": 4,
+              "score": 27.3104435037615,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Anesthesia and COVID-19: What We Should Know and What We Should Do.",
+              "text": "Coronavirus disease 2019 (COVID-19), caused by Severe Acute Respiratory Syndrome-Coronavirus-2 (SARS-CoV-2), was first reported in Wuhan, Hubei, China, and has spread to more than 200 other countries around the world. COVID-19 is a highly contagious disease with continuous human-to-human transmission. The origin of the virus is unknown. Airway manipulations and intubations, which are common during anesthesia procedures may increasingly expose anesthesia providers and intensive care unit team members to SARS-CoV-2. Through a comprehensive review of existing studies on COVID-19, this article presents the epidemiological and clinical characteristics of COVID-19, reviews current medical management, and suggests ways to improve the safety of anesthetic procedures. Owing to the highly contagious nature of the virus and the lack of therapeutic drugs or vaccines, precautions should be taken to prevent medical staff from COVID-19."
+            },
+            {
+              "document_id": "96zsd27n",
+              "rank": 5,
+              "score": 27.3104435037615,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Anesthesia and COVID-19: What We Should Know and What We Should Do",
+              "text": "Coronavirus disease 2019 (COVID-19), caused by Severe Acute Respiratory Syndrome-Coronavirus-2 (SARS-CoV-2), was first reported in Wuhan, Hubei, China, and has spread to more than 200 other countries around the world. COVID-19 is a highly contagious disease with continuous human-to-human transmission. The origin of the virus is unknown. Airway manipulations and intubations, which are common during anesthesia procedures may increasingly expose anesthesia providers and intensive care unit team members to SARS-CoV-2. Through a comprehensive review of existing studies on COVID-19, this article presents the epidemiological and clinical characteristics of COVID-19, reviews current medical management, and suggests ways to improve the safety of anesthetic procedures. Owing to the highly contagious nature of the virus and the lack of therapeutic drugs or vaccines, precautions should be taken to prevent medical staff from COVID-19."
+            }
+          ]
+        },
+        "stem_stopwords": {
+          "metrics": {
+            "nDCG@10": 0.11004588314904008,
+            "Recall@100": 0.02040816326530612,
+            "RR@10": 1.0
+          },
+          "first_relevant": {
+            "document_id": "u7u75sl0",
+            "rank": 1,
+            "score": 0.6221897610806537,
+            "supplied_grade": 1,
+            "judgment_status": "judged",
+            "title": "Strategies to trace back the origin of COVID-19",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "u7u75sl0",
+              "rank": 1,
+              "score": 0.6221897610806537,
+              "supplied_grade": 1,
+              "judgment_status": "judged",
+              "title": "Strategies to trace back the origin of COVID-19",
+              "text": ""
+            },
+            {
+              "document_id": "4977dzxz",
+              "rank": 2,
+              "score": 0.5654703268658583,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Ideas and the origin of evidence during the COVID-19 pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "kvb7moqt",
+              "rank": 3,
+              "score": 0.5654703268658583,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Ideas and the origin of evidence during the COVID-19 pandemic.",
+              "text": ""
+            },
+            {
+              "document_id": "1q2gqh22",
+              "rank": 4,
+              "score": 0.5475232735272045,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "COVID‐19",
+              "text": ""
+            },
+            {
+              "document_id": "3lsixdti",
+              "rank": 5,
+              "score": 0.5475232735272045,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "COVID-19 – Where should we go now?",
+              "text": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "query_id": "2",
+      "query": "how does the coronavirus respond to changes in the weather",
+      "purpose": "One of three weakest fixed improved queries",
+      "models": {
+        "baseline": {
+          "metrics": {
+            "nDCG@10": 0.6417056148710959,
+            "Recall@100": 0.11464968152866242,
+            "RR@10": 1.0
+          },
+          "first_relevant": {
+            "document_id": "526elsrf",
+            "rank": 1,
+            "score": 0.4240937591151983,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+            "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations."
+          },
+          "top5": [
+            {
+              "document_id": "526elsrf",
+              "rank": 1,
+              "score": 0.4240937591151983,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+              "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations."
+            },
+            {
+              "document_id": "akb96git",
+              "rank": 2,
+              "score": 0.4205561933375776,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "The Weather Impacts the Outbreak of COVID-19 in Mainland China",
+              "text": "Recent literature has suggested that climate conditions have considerably significant influences on the transmission of coronavirus COVID-19. However, there is a lack of comprehensive study that investigates the relationships between multiple weather factors and the development of COVID-19 pandemic while excluding the impact of social factors. In this paper, we study the relationships between six main weather factors and the infection statistics of COVID-19 on 250 cities in Mainland China. Our correlation analysis using weather and infection statistics indicates that all the studied weather factors are correlated with the spread of COVID-19, where precipitation shows the strongest correlation. We also build a weather-aware predictive model that forecasts the number of infected cases should there be a second wave of the outbreak in Mainland China. Our predicted results show that cities located in different geographical areas are likely to be challenged with the second wave of COVID-19 at very different time periods and the severity of the outbreak varies to a large degree, in correspondence with the varying weather conditions."
+            },
+            {
+              "document_id": "7n2q40ms",
+              "rank": 3,
+              "score": 0.39752749546212396,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Uncertainty and COVID-19: how are we to respond?",
+              "text": ""
+            },
+            {
+              "document_id": "q2mn9y70",
+              "rank": 4,
+              "score": 0.38398565385331446,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Effect of weather on COVID-19 spread in the US: A prediction model for India in 2020",
+              "text": "The effect of weather on COVID-19 spread is poorly understood. Recently, few studies have claimed that warm weather can possibly slowdown the global pandemic, which has already affected over 1.6 million people worldwide. Clarification of such relationships in the worst affected country, the US, can be immensely beneficial to understand the role of weather in transmission of the disease in the highly populated countries, such as India. We collected the daily data of new cases in 50 US states between Jan 1-Apr 9, 2020 and also the corresponding weather information (i.e., temperature (T) and absolute humidity (AH)). Distribution modeling of new cases across AH and T, helped identify the narrow and vulnerable AH range. We validated the results for 10-day intervals against monthly observations, and also worldwide trends. The results were used to predict Indian regions which would be vulnerable to weather based spread in upcoming months of 2020. COVID-19 spread in the US is significant for states with 4 < AH < 6 g/m3 and number of new cases > 10,000, irrespective of the chosen time intervals for study parameters. These trends are consistent with worldwide observations, but do not correlate well with India so far possibly due the total cases reported per interval < 10,000. The results clarify the relationship between weather parameters and COVID-19 spread. The vulnerable weather parameters will help classify the risky geographic areas in different countries. Specifically, with further reporting of new cases in India, prediction of states with high risk of weather based spread will be apparent."
+            },
+            {
+              "document_id": "1llox90t",
+              "rank": 5,
+              "score": 0.3838016089446786,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Effect of weather on COVID-19 spread in the US: A prediction model for India in 2020",
+              "text": "Abstract The effect of weather on COVID-19 spread is poorly understood. Recently, few studies have claimed that warm weather can possibly slowdown the global pandemic, which has already affected over 1.6 million people worldwide. Clarification of such relationships in the worst affected country, the US, can be immensely beneficial to understand the role of weather in transmission of the disease in the highly populated countries, such as India. We collected the daily data of new cases in 50 US states between Jan 1–Apr 9, 2020 and also the corresponding weather information (i.e., temperature (T) and absolute humidity (AH)). Distribution modeling of new cases across AH and T, helped identify the narrow and vulnerable AH range. We validated the results for 10-day intervals against monthly observations, and also worldwide trends. The results were used to predict Indian regions which would be vulnerable to weather based spread in upcoming months of 2020. COVID-19 spread in the US is significant for states with 4 < AH < 6 g/m3 and number of new cases > 10,000, irrespective of the chosen time intervals for study parameters. These trends are consistent with worldwide observations, but do not correlate well with India so far possibly due the total cases reported per interval < 10,000. The results clarify the relationship between weather parameters and COVID-19 spread. The vulnerable weather parameters will help classify the risky geographic areas in different countries. Specifically, with further reporting of new cases in India, prediction of states with high risk of weather based spread will be apparent."
+            }
+          ]
+        },
+        "improved": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.041401273885350316,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "akb96git",
+            "rank": 15,
+            "score": 0.29171852635876183,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "The Weather Impacts the Outbreak of COVID-19 in Mainland China",
+            "text": "Recent literature has suggested that climate conditions have considerably significant influences on the transmission of coronavirus COVID-19. However, there is a lack of comprehensive study that investigates the relationships between multiple weather factors and the development of COVID-19 pandemic while excluding the impact of social factors. In this paper, we study the relationships between six main weather factors and the infection statistics of COVID-19 on 250 cities in Mainland China. Our correlation analysis using weather and infection statistics indicates that all the studied weather factors are correlated with the spread of COVID-19, where precipitation shows the strongest correlation. We also build a weather-aware predictive model that forecasts the number of infected cases should there be a second wave of the outbreak in Mainland China. Our predicted results show that cities located in different geographical areas are likely to be challenged with the second wave of COVID-19 at very different time periods and the severity of the outbreak varies to a large degree, in correspondence with the varying weather conditions."
+          },
+          "top5": [
+            {
+              "document_id": "qnjo4iow",
+              "rank": 1,
+              "score": 0.47813167499057513,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Covid-19: Weathering the storm",
+              "text": ""
+            },
+            {
+              "document_id": "eksiyh9q",
+              "rank": 2,
+              "score": 0.4061320496471861,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Vulnerable Populations: Weathering the Pandemic Storm",
+              "text": ""
+            },
+            {
+              "document_id": "5s3en8g5",
+              "rank": 3,
+              "score": 0.375733442211642,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Coronavirus and Malta: weathering the storm",
+              "text": ""
+            },
+            {
+              "document_id": "s5q6pxhh",
+              "rank": 4,
+              "score": 0.3668624232355342,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Weathering the Cytokine Storm in Susceptible Patients with Severe SARS-CoV-2 Infection",
+              "text": ""
+            },
+            {
+              "document_id": "7n2q40ms",
+              "rank": 5,
+              "score": 0.3504956532006999,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Uncertainty and COVID-19: how are we to respond?",
+              "text": ""
+            }
+          ]
+        },
+        "log_only": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.06050955414012739,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "akb96git",
+            "rank": 19,
+            "score": 0.2543777392733238,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "The Weather Impacts the Outbreak of COVID-19 in Mainland China",
+            "text": "Recent literature has suggested that climate conditions have considerably significant influences on the transmission of coronavirus COVID-19. However, there is a lack of comprehensive study that investigates the relationships between multiple weather factors and the development of COVID-19 pandemic while excluding the impact of social factors. In this paper, we study the relationships between six main weather factors and the infection statistics of COVID-19 on 250 cities in Mainland China. Our correlation analysis using weather and infection statistics indicates that all the studied weather factors are correlated with the spread of COVID-19, where precipitation shows the strongest correlation. We also build a weather-aware predictive model that forecasts the number of infected cases should there be a second wave of the outbreak in Mainland China. Our predicted results show that cities located in different geographical areas are likely to be challenged with the second wave of COVID-19 at very different time periods and the severity of the outbreak varies to a large degree, in correspondence with the varying weather conditions."
+          },
+          "top5": [
+            {
+              "document_id": "7n2q40ms",
+              "rank": 1,
+              "score": 0.39954385209505494,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Uncertainty and COVID-19: how are we to respond?",
+              "text": ""
+            },
+            {
+              "document_id": "q3dywvmk",
+              "rank": 2,
+              "score": 0.3744494234886264,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "The authors respond.",
+              "text": ""
+            },
+            {
+              "document_id": "znz0bmj2",
+              "rank": 3,
+              "score": 0.32134303257572844,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Pandemic corona virus issue - how do we respond?",
+              "text": ""
+            },
+            {
+              "document_id": "4u9c8lqr",
+              "rank": 4,
+              "score": 0.30133943040709965,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Does the coronavirus a global threat?",
+              "text": ""
+            },
+            {
+              "document_id": "w67cryfp",
+              "rank": 5,
+              "score": 0.29951607251396234,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "How COVID-19 could ruin weather forecasts and climate records.",
+              "text": ""
+            }
+          ]
+        },
+        "bm25": {
+          "metrics": {
+            "nDCG@10": 0.4658996209235437,
+            "Recall@100": 0.10509554140127389,
+            "RR@10": 0.3333333333333333
+          },
+          "first_relevant": {
+            "document_id": "526elsrf",
+            "rank": 3,
+            "score": 37.434092855696065,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+            "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations."
+          },
+          "top5": [
+            {
+              "document_id": "4cjlolp6",
+              "rank": 1,
+              "score": 38.3222799314656,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Defence in Depth Against Human Extinction: Prevention, Response, Resilience, and Why They All Matter",
+              "text": "We look at classifying extinction risks in three different ways, which affect how we can intervene to reduce risk. First, how does it start causing damage? Second, how does it reach the scale of a global catastrophe? Third, how does it reach everyone? In all of these three phases there is a defence layer that blocks most risks: First, we can prevent catastrophes from occurring. Second, we can respond to catastrophes before they reach a global scale. Third, humanity is resilient against extinction even in the face of global catastrophes. The largest probability of extinction is posed when all of these defences are weak, that is, by risks we are unlikely to prevent, unlikely to successfully respond to, and unlikely to be resilient against. We find that it’s usually best to invest significantly into strengthening all three defence layers. We also suggest ways to do so tailored to the classes of risk we identify. Lastly, we discuss the importance of underlying risk factors – events or structural conditions that may weaken the defence layers even without posing a risk of immediate extinction themselves."
+            },
+            {
+              "document_id": "ma27v97d",
+              "rank": 2,
+              "score": 37.83639004209256,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Mental health and capacity laws in Northern Ireland and the COVID-19 pandemic: Examining powers, procedures and protections under emergency legislation",
+              "text": "This article examines the changes made to mental health and capacity laws in Northern Ireland through temporary emergency legislation, known as the Coronavirus Act 2020. The purpose of the legislation was to respond to the emergency situation created by the COVID-19 pandemic, in particular the increase pressure placed on health services in the United Kingdom. An overview is provided of the government's rationale for the changes to Northern Ireland mental health and capacity laws, as well as exploring how they are likely to be operationalised in practice. Consideration is also given as to how such changes may impact upon existing human rights protections for persons assessed as lacking mental capacity. It is argued that it is important that regular parliamentary oversight is maintained in relation to the potential impact and consequences of such changes during the period they are in force. This should be done in order to assess whether they remain a necessary, proportionate and least restrictive response to the challenges faced in managing mental health and capacity issues in Northern Ireland during this public health emergency."
+            },
+            {
+              "document_id": "526elsrf",
+              "rank": 3,
+              "score": 37.434092855696065,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Weather Conditions and COVID-19 Transmission: Estimates and Projections",
+              "text": "Background: Understanding and projecting the spread of COVID-19 requires reliable estimates of how weather components are associated with the transmission of the virus. Prior research on this topic has been inconclusive. Identifying key challenges to reliable estimation of weather impact on transmission we study this question using one of the largest assembled databases of COVID-19 infections and weather. Methods: We assemble a dataset that includes virus transmission and weather data across 3,739 locations from December 12, 2019 to April 22, 2020. Using simulation, we identify key challenges to reliable estimation of weather impacts on transmission, design a statistical method to overcome these challenges, and validate it in a blinded simulation study. Using this method and controlling for location-specific response trends we estimate how different weather variables are associated with the reproduction number for COVID-19. We then use the estimates to project the relative weather-related risk of COVID-19 transmission across the world and in large cities. Results: We show that the delay between exposure and detection of infection complicates the estimation of weather impact on COVID-19 transmission, potentially explaining significant variability in results to-date. Correcting for that distributed delay and offering conservative estimates, we find a negative relationship between temperatures above 25 degrees Celsius and estimated reproduction number ([R]), with each degree Celsius associated with a 3.1% (95% CI, 1.5% to 4.8%) reduction in [R]. Higher levels of relative humidity strengthen the negative effect of temperature above 25 degrees. Moreover, one millibar of additional pressure increases [R] by approximately 0.8 percent (95% CI, 0.6% to 1%) at the median pressure (1016 millibars) in our sample. We also find significant positive effects for wind speed, precipitation, and diurnal temperature on [R]. Sensitivity analysis and simulations show that results are robust to multiple assumptions. Despite conservative estimates, weather effects are associated with a 43% change in [R] between the 5th and 95th percentile of weather conditions in our sample. Conclusions: These results provide evidence for the relationship between several weather variables and the spread of COVID-19. However, the (conservatively) estimated relationships are not strong enough to seasonally control the epidemic in most locations."
+            },
+            {
+              "document_id": "w5kjmw88",
+              "rank": 4,
+              "score": 37.25189052569671,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Weathering the pandemic: How the Caribbean Basin can use viral and environmental patterns to predict, prepare, and respond to COVID-19",
+              "text": "The 2020 coronavirus pandemic is developing at different paces throughout the world. Some areas, like the Caribbean Basin, have yet to see the virus strike at full force. When it does, there is reasonable evidence to suggest the consequent COVID-19 outbreaks will overwhelm healthcare systems and economies. This is particularly concerning in the Caribbean as pandemics can have disproportionately higher mortality impacts on lower and middle-income countries. Preliminary observations from our team and others suggest that temperature and climatological factors could influence the spread of this novel coronavirus, making spatiotemporal predictions of its infectiousness possible. This review studies geographic and time-based distribution of known respiratory viruses in the Caribbean Basin in an attempt to foresee how the pandemic will develop in this region. This review is meant to aid in planning short- and long-term interventions to manage outbreaks at the international, national, and subnational levels in the region."
+            },
+            {
+              "document_id": "qp77vl6h",
+              "rank": 5,
+              "score": 37.084636440530765,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Analysis on Novel Coronavirus (COVID-19) Using Machine Learning Methods",
+              "text": "In this paper, we are working on a pandemic of novel coronavirus (COVID-19). COVID-19 is an infectious disease, it creates severe damage in the lungs. COVID-19 causes illness in humans and has killed many people in the entire world. However, this virus is reported as a pandemic by the World Health Organization (WHO) and all countries are trying to control and lockdown all places. The main objective of this work is to solve the five different tasks such as I) Predicting the spread of coronavirus across regions. II) Analyzing the growth rates and the types of mitigation across countries. III) Predicting how the epidemic will end. IV) Analyzing the transmission rate of the virus. V) Correlating the coronavirus and weather conditions. The advantage of doing these tasks to minimize the virus spread by various mitigation, how well the mitigations are working, how many cases have been prevented by this mitigations, an idea about the number of patients that will recover from the infection with old medication, understand how much time will it take to for this pandemic to end, we will be able to understand and analyze how fast or slow the virus is spreading among regions and the infected patient to reduce the spread based clear understanding of the correlation between the spread and weather conditions. In this paper, we propose a novel Support Vector Regression method to analysis five different tasks related to novel coronavirus. In this work, instead of simple regression line we use the supported vectors also to get better classification accuracy. Our approach is evaluated and compared with other well-known regression models on standard available datasets. The promising results demonstrate its superiority in both efficiency and accuracy."
+            }
+          ]
+        },
+        "stem_stopwords": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.054140127388535034,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "akb96git",
+            "rank": 12,
+            "score": 0.3110349296186993,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "The Weather Impacts the Outbreak of COVID-19 in Mainland China",
+            "text": "Recent literature has suggested that climate conditions have considerably significant influences on the transmission of coronavirus COVID-19. However, there is a lack of comprehensive study that investigates the relationships between multiple weather factors and the development of COVID-19 pandemic while excluding the impact of social factors. In this paper, we study the relationships between six main weather factors and the infection statistics of COVID-19 on 250 cities in Mainland China. Our correlation analysis using weather and infection statistics indicates that all the studied weather factors are correlated with the spread of COVID-19, where precipitation shows the strongest correlation. We also build a weather-aware predictive model that forecasts the number of infected cases should there be a second wave of the outbreak in Mainland China. Our predicted results show that cities located in different geographical areas are likely to be challenged with the second wave of COVID-19 at very different time periods and the severity of the outbreak varies to a large degree, in correspondence with the varying weather conditions."
+          },
+          "top5": [
+            {
+              "document_id": "qnjo4iow",
+              "rank": 1,
+              "score": 0.5020103357072507,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Covid-19: Weathering the storm",
+              "text": ""
+            },
+            {
+              "document_id": "eksiyh9q",
+              "rank": 2,
+              "score": 0.42555638091578213,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Vulnerable Populations: Weathering the Pandemic Storm",
+              "text": ""
+            },
+            {
+              "document_id": "5s3en8g5",
+              "rank": 3,
+              "score": 0.39637017894428495,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Coronavirus and Malta: weathering the storm",
+              "text": ""
+            },
+            {
+              "document_id": "s5q6pxhh",
+              "rank": 4,
+              "score": 0.3853941048063072,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Weathering the Cytokine Storm in Susceptible Patients with Severe SARS-CoV-2 Infection",
+              "text": ""
+            },
+            {
+              "document_id": "2e2iwi3k",
+              "rank": 5,
+              "score": 0.3626442177854287,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Weathering COVID-19 storm: Successful control measures of five Asian countries",
+              "text": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "query_id": "3",
+      "query": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+      "purpose": "One of three weakest fixed improved queries",
+      "models": {
+        "baseline": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.014331210191082803,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "eo4ehcjv",
+            "rank": 14,
+            "score": 0.2778608528756863,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "Children's vaccines do not induce cross reactivity against SARS-CoV.",
+            "text": "In contrast with adults, children infected by severe acute respiratory syndrome-corona virus (SARS-CoV) develop milder clinical symptoms. Because of this, it is speculated that children vaccinated with various childhood vaccines might develop cross immunity against SARS-CoV. Antisera and T cells from mice immunised with various vaccines were used to determine whether they developed cross reactivity against SARS-CoV. The results showed no marked cross reactivity against SARS-CoV, which implies that the reduced symptoms among children infected by SARS-CoV may be caused by other factors."
+          },
+          "top5": [
+            {
+              "document_id": "aanwoum5",
+              "rank": 1,
+              "score": 0.35629317486947265,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "SARS respiratory protection.",
+              "text": ""
+            },
+            {
+              "document_id": "ne9xika4",
+              "rank": 2,
+              "score": 0.33697884823411645,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "The pathogenesis and alternative treatment of SARS-CoV2",
+              "text": ""
+            },
+            {
+              "document_id": "ikjivfce",
+              "rank": 3,
+              "score": 0.3134611848015415,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Causes of hypogeusia/hyposmia in SARS‐CoV2 infected patients",
+              "text": "It is well appreciated that SARS‐CoV2 does not exclusively affect the lungs.(1,2) Virus‐RNA can be detected in most of the body compartments, including the cerebrospinal fluid (CSF).(3) Neurological manifestations have been recently investigated in a retrospective study of 214 SARS‐CoV2‐infected patients.(1) This article is protected by copyright. All rights reserved."
+            },
+            {
+              "document_id": "x0emxtwf",
+              "rank": 4,
+              "score": 0.3006110670881827,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Is the brain a reservoir organ for SARS-CoV2?",
+              "text": ""
+            },
+            {
+              "document_id": "idsrfxbj",
+              "rank": 5,
+              "score": 0.2995450443420179,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Mortality risk in post-operative head and neck cancer patients during the SARS-Cov2 pandemic: early experiences",
+              "text": "PURPOSE: The objective of this report is to outline our early experience with head and neck cancer patients in a tertiary referral center, during the SARS-Cov2 pandemic, and to describe the poor outcomes of patients who acquired the infection. METHODS: In this case series from a single-center, national tertiary referral center for head and neck cancer we describe three consecutive head and neck cancer patients who contracted SARS-Cov2 during their inpatient stay. RESULTS: Of the three patients described in our case series that contracted SARS-Cov2, two patients died from SARS-Cov2 related illness. CONCLUSION: We have demonstrated the significant implications that SARS-Cov2 has on head and neck cancer patients, with 3 patients acquiring SARS-Cov2 in hospital, and 2 deaths in our that cohort. We propose a complete separation in the location of where these patients are being managed, and also dedicated non-SARS-Cov2 staff for their peri-operative management. LEVEL OF EVIDENCE: IV."
+            }
+          ]
+        },
+        "improved": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.011146496815286623,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "es908m37",
+            "rank": 11,
+            "score": 0.32569482487620677,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "COVID-19 is milder in children possibly due to cross-immunity",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "ne9xika4",
+              "rank": 1,
+              "score": 0.38408151945177327,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "The pathogenesis and alternative treatment of SARS-CoV2",
+              "text": ""
+            },
+            {
+              "document_id": "wcnyncld",
+              "rank": 2,
+              "score": 0.37615151411233655,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Observation and analysis of 26 cases of asymptomatic SARS-COV2 infection",
+              "text": ""
+            },
+            {
+              "document_id": "djriqr0c",
+              "rank": 3,
+              "score": 0.3699517910443361,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "SARS-CoV2 infection and primary school closure",
+              "text": ""
+            },
+            {
+              "document_id": "x0emxtwf",
+              "rank": 4,
+              "score": 0.34921006094349905,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Is the brain a reservoir organ for SARS-CoV2?",
+              "text": ""
+            },
+            {
+              "document_id": "dzf66xu7",
+              "rank": 5,
+              "score": 0.3360275790673074,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Re-emergence of SARS-CoV2 in a discharged COVID-19 case",
+              "text": ""
+            }
+          ]
+        },
+        "log_only": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.014331210191082803,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "cpp5zzgx",
+            "rank": 15,
+            "score": 0.26870670102739425,
+            "supplied_grade": 1,
+            "judgment_status": "judged",
+            "title": "Coronavirus, Infection and Immunity",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "aanwoum5",
+              "rank": 1,
+              "score": 0.35629317486947265,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "SARS respiratory protection.",
+              "text": ""
+            },
+            {
+              "document_id": "ne9xika4",
+              "rank": 2,
+              "score": 0.33697884823411645,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "The pathogenesis and alternative treatment of SARS-CoV2",
+              "text": ""
+            },
+            {
+              "document_id": "x0emxtwf",
+              "rank": 3,
+              "score": 0.3006110670881827,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Is the brain a reservoir organ for SARS-CoV2?",
+              "text": ""
+            },
+            {
+              "document_id": "v7h9rxqn",
+              "rank": 4,
+              "score": 0.29700421528731263,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "People.",
+              "text": ""
+            },
+            {
+              "document_id": "o7mfgehj",
+              "rank": 5,
+              "score": 0.295502424763925,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Immunity to infection",
+              "text": ""
+            }
+          ]
+        },
+        "bm25": {
+          "metrics": {
+            "nDCG@10": 0.6471864012386492,
+            "Recall@100": 0.06050955414012739,
+            "RR@10": 1.0
+          },
+          "first_relevant": {
+            "document_id": "eo4ehcjv",
+            "rank": 1,
+            "score": 27.74871448804196,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "Children's vaccines do not induce cross reactivity against SARS-CoV.",
+            "text": "In contrast with adults, children infected by severe acute respiratory syndrome-corona virus (SARS-CoV) develop milder clinical symptoms. Because of this, it is speculated that children vaccinated with various childhood vaccines might develop cross immunity against SARS-CoV. Antisera and T cells from mice immunised with various vaccines were used to determine whether they developed cross reactivity against SARS-CoV. The results showed no marked cross reactivity against SARS-CoV, which implies that the reduced symptoms among children infected by SARS-CoV may be caused by other factors."
+          },
+          "top5": [
+            {
+              "document_id": "eo4ehcjv",
+              "rank": 1,
+              "score": 27.74871448804196,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Children's vaccines do not induce cross reactivity against SARS-CoV.",
+              "text": "In contrast with adults, children infected by severe acute respiratory syndrome-corona virus (SARS-CoV) develop milder clinical symptoms. Because of this, it is speculated that children vaccinated with various childhood vaccines might develop cross immunity against SARS-CoV. Antisera and T cells from mice immunised with various vaccines were used to determine whether they developed cross reactivity against SARS-CoV. The results showed no marked cross reactivity against SARS-CoV, which implies that the reduced symptoms among children infected by SARS-CoV may be caused by other factors."
+            },
+            {
+              "document_id": "x5jfr9u0",
+              "rank": 2,
+              "score": 27.198310897753906,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Why is COVID-19 so mild in children?",
+              "text": "There is an urgent need to understand why the course of the coronavirus that started in late 2019 (COVID-19) is affecting different groups of individuals with varying severity during the ongoing global pandemic. Greater knowledge of the disease, which is caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV2), will help us to prioritise our limited health resources. Because the virus is new, and no vaccine is yet available, everyone is naïve and susceptible to being infected with SARS-CoV2. The virus will continue to spread until an effective vaccine exists or sufficient members of our global population have been infected to establish herd immunity. At the moment, the best way to minimize loss of life and severe cases requiring intensive care is to try and shelter vulnerable groups of individuals and slow down the spread of the virus."
+            },
+            {
+              "document_id": "wfftfkam",
+              "rank": 3,
+              "score": 26.231505213175808,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "COVID‐19 is milder in children possibly due to cross immunity",
+              "text": "It has been unclear why the new severe acute respiratory syndrome coronavirus (sars‐CoV‐2) hits a small minority hard, while the vast majority of children appear to be protected and develop mild or no disease (1,2). The editorial by Brodin suggests some possible mechanisms why it is so (1). I would like to emphasize the significance of cross immunity due to previous exposure to seasonal coronavirus; it may be a plausible explanation for why children appear to be protected (2,3)."
+            },
+            {
+              "document_id": "7dw32xby",
+              "rank": 4,
+              "score": 24.919484571907965,
+              "supplied_grade": 1,
+              "judgment_status": "judged",
+              "title": "In Silico design and characterization of multi-epitopes vaccine for SARS-CoV2 from its spike proteins",
+              "text": "COVID 19 is disease caused by novel corona virus, SARS-CoV2 originated in China most probably of Bat origin. Till date, no specific vaccine or drug has been discovered to tackle the infections caused by SARS-CoV2. In response to this pandemic, we utilized bioinformatics knowledge to develop efficient vaccine candidate against SARS-CoV2. Designed vaccine was rich in effective BCR and TCR epitopes screened from the sequence of S-protein of SARS-CoV2. Predicted BCR and TCR epitopes were antigenic in nature non-toxic and probably non-allergen. Modelled and refined tertiary structure was predicted as valid for further use. Protein-Protein interaction prediction of TLR2/4 and designed vaccine indicates promising binding. Designed multiepitope vaccine has induced cell mediated and humoral immunity along with increased interferon gamma response. Macrophages and dendritic cells were also found increased over the vaccine exposure. In silico codon optimization and cloning in expression vector indicates that vaccine can be efficiently expressed in E. coli. In conclusion, predicted vaccine is a good antigen, probable no allergen and has potential to induce cellular and humoral immunity."
+            },
+            {
+              "document_id": "yzffm05r",
+              "rank": 5,
+              "score": 24.731581722950537,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "A systematic review of antibody mediated immunity to coronaviruses: antibody kinetics, correlates of protection, and association of antibody responses with severity of disease",
+              "text": "The duration and nature of immunity generated in response to SARS-CoV-2 infection is unknown. Many public health responses and modeled scenarios for COVID-19 outbreaks caused by SARSCoV-2 assume that infection results in an immune response that protects individuals from future infections or illness for some amount of time. The timescale of protection is a critical determinant of the future impact of the pathogen. The presence or absence of protective immunity due to infection or vaccination (when available) will affect future transmission and illness severity. The dynamics of immunity and nature of protection are relevant to discussions surrounding therapeutic use of convalescent sera as well as efforts to identify individuals with protective immunity. Here, we review the scientific literature on antibody immunity to coronaviruses, including SARS-CoV-2 as well as the related SARS-CoV-1, MERS-CoV and human endemic coronaviruses (HCoVs). We reviewed 1281 abstracts and identified 322 manuscripts relevant to 5 areas of focus: 1) antibody kinetics, 2) correlates of protection, 3) immunopathogenesis, 4) antigenic diversity and cross-reactivity, and 5) population seroprevalence. While studies of SARS-CoV-2 are necessary to determine immune responses to it, evidence from other coronaviruses can provide clues and guide future research."
+            }
+          ]
+        },
+        "stem_stopwords": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.014331210191082803,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "es908m37",
+            "rank": 11,
+            "score": 0.3471153666142,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "COVID-19 is milder in children possibly due to cross-immunity",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "ne9xika4",
+              "rank": 1,
+              "score": 0.41367763771963384,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "The pathogenesis and alternative treatment of SARS-CoV2",
+              "text": ""
+            },
+            {
+              "document_id": "wcnyncld",
+              "rank": 2,
+              "score": 0.405241765706775,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Observation and analysis of 26 cases of asymptomatic SARS-COV2 infection",
+              "text": ""
+            },
+            {
+              "document_id": "dzf66xu7",
+              "rank": 3,
+              "score": 0.40389031842900486,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Re-emergence of SARS-CoV2 in a discharged COVID-19 case",
+              "text": ""
+            },
+            {
+              "document_id": "djriqr0c",
+              "rank": 4,
+              "score": 0.3922079162470184,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "SARS-CoV2 infection and primary school closure",
+              "text": ""
+            },
+            {
+              "document_id": "t8prlj9r",
+              "rank": 5,
+              "score": 0.3703232249207499,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "May Parkinson's disease be a protective factor against CNS involvement by SARS-CoV2?",
+              "text": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "query_id": "48",
+      "query": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+      "purpose": "Post-hoc exploratory illustration",
+      "models": {
+        "baseline": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.036036036036036036,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "101aqyd5",
+            "rank": 11,
+            "score": 0.3416824032467349,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "Re-Opening Schools Safely: The Case for Collaboration, Constructive Disruption of Pre-COVID Expectations, and Creative Solutions",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "a6j1qz2u",
+              "rank": 1,
+              "score": 0.4290867962040848,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Randomized Re-Opening of Training Facilities during the COVID-19 pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "znbvydos",
+              "rank": 2,
+              "score": 0.4023612580404196,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Emotional Health in the Midst of the Coronavirus Disease 2019 (COVID-19) Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "2knc9fz6",
+              "rank": 3,
+              "score": 0.39558197761958125,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Moral Distress in the Midst of the COVID-19 Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "fns4wfli",
+              "rank": 4,
+              "score": 0.39558197761958125,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Moral Distress in the Midst of the COVID-19 Pandemic.",
+              "text": ""
+            },
+            {
+              "document_id": "pkcabhku",
+              "rank": 5,
+              "score": 0.3906985636893342,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Research in the Time of Coronavirus: Continuing Ongoing Studies in the Midst of the COVID-19 Pandemic",
+              "text": ""
+            }
+          ]
+        },
+        "improved": {
+          "metrics": {
+            "nDCG@10": 0.06362078819895171,
+            "Recall@100": 0.03153153153153153,
+            "RR@10": 0.1
+          },
+          "first_relevant": {
+            "document_id": "f4kck879",
+            "rank": 10,
+            "score": 0.36843698326411806,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "Paediatric COVID-19 admissions in a region with open schools during the two first months of the pandemic",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "pkcabhku",
+              "rank": 1,
+              "score": 0.45920446703201856,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Research in the Time of Coronavirus: Continuing Ongoing Studies in the Midst of the COVID-19 Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "znbvydos",
+              "rank": 2,
+              "score": 0.4496370618927901,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Emotional Health in the Midst of the Coronavirus Disease 2019 (COVID-19) Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "2knc9fz6",
+              "rank": 3,
+              "score": 0.4413840660571827,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Moral Distress in the Midst of the COVID-19 Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "fns4wfli",
+              "rank": 4,
+              "score": 0.4413840660571827,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Moral Distress in the Midst of the COVID-19 Pandemic.",
+              "text": ""
+            },
+            {
+              "document_id": "8ve0aqoq",
+              "rank": 5,
+              "score": 0.431294869750193,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "COVID-19 Preparedness in Nursing Homes in the Midst of the Pandemic",
+              "text": ""
+            }
+          ]
+        },
+        "log_only": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.02252252252252252,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "101aqyd5",
+            "rank": 11,
+            "score": 0.3420555129616913,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "Re-Opening Schools Safely: The Case for Collaboration, Constructive Disruption of Pre-COVID Expectations, and Creative Solutions",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "a6j1qz2u",
+              "rank": 1,
+              "score": 0.4276233852834031,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Randomized Re-Opening of Training Facilities during the COVID-19 pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "znbvydos",
+              "rank": 2,
+              "score": 0.3914876489549118,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Emotional Health in the Midst of the Coronavirus Disease 2019 (COVID-19) Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "2knc9fz6",
+              "rank": 3,
+              "score": 0.3848246987809458,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Moral Distress in the Midst of the COVID-19 Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "fns4wfli",
+              "rank": 4,
+              "score": 0.3848246987809458,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Moral Distress in the Midst of the COVID-19 Pandemic.",
+              "text": ""
+            },
+            {
+              "document_id": "pkcabhku",
+              "rank": 5,
+              "score": 0.369216817357321,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Research in the Time of Coronavirus: Continuing Ongoing Studies in the Midst of the COVID-19 Pandemic",
+              "text": ""
+            }
+          ]
+        },
+        "bm25": {
+          "metrics": {
+            "nDCG@10": 0.8817297706311845,
+            "Recall@100": 0.07657657657657657,
+            "RR@10": 1.0
+          },
+          "first_relevant": {
+            "document_id": "22y5ewq6",
+            "rank": 1,
+            "score": 65.38486588257368,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "COVID-19 and the re-opening of schools: a policy maker’s dilemma",
+            "text": "The epidemic of coronavirus disease 2019 (COVID-19) broke out in Wuhan, China, in December 2019 and rapidly spread across the world. In order to counter this epidemic, several countries put in place different restrictive measures, such as the school’s closure and a total lockdown. However, as the knowledge on the disease progresses, clinical evidence showed that children mainly have asymptomatic or mild disease and it has been suggested that they are also less likely to spread the virus. Moreover, the lockdown and the school closure could have negative consequences on children, affecting their social life, their education and their mental health. As many countries have already entered or are planning a phase of gradual lifting of the containment measures of social distancing, it seems plausible that the re-opening of nursery schools and primary schools could be considered a policy to be implemented at an early stage of recovery efforts, putting in place measures to do it safely, such as the maintenance of social distance, the reorganisation of classes into smaller groups, the provision of adequate sanitization of spaces, furniture and toys, the prompt identification of cases in the school environment and their tracing. Therefore, policy makers have the task of balancing pros and cons of the school re-opening strategy, taking into account psychological, educational and social consequences for children and their families. Another issue to be considered is represented by socio-economic disparities and inequalities which could be amplified by school’s closure."
+          },
+          "top5": [
+            {
+              "document_id": "22y5ewq6",
+              "rank": 1,
+              "score": 65.38486588257368,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "COVID-19 and the re-opening of schools: a policy maker’s dilemma",
+              "text": "The epidemic of coronavirus disease 2019 (COVID-19) broke out in Wuhan, China, in December 2019 and rapidly spread across the world. In order to counter this epidemic, several countries put in place different restrictive measures, such as the school’s closure and a total lockdown. However, as the knowledge on the disease progresses, clinical evidence showed that children mainly have asymptomatic or mild disease and it has been suggested that they are also less likely to spread the virus. Moreover, the lockdown and the school closure could have negative consequences on children, affecting their social life, their education and their mental health. As many countries have already entered or are planning a phase of gradual lifting of the containment measures of social distancing, it seems plausible that the re-opening of nursery schools and primary schools could be considered a policy to be implemented at an early stage of recovery efforts, putting in place measures to do it safely, such as the maintenance of social distance, the reorganisation of classes into smaller groups, the provision of adequate sanitization of spaces, furniture and toys, the prompt identification of cases in the school environment and their tracing. Therefore, policy makers have the task of balancing pros and cons of the school re-opening strategy, taking into account psychological, educational and social consequences for children and their families. Another issue to be considered is represented by socio-economic disparities and inequalities which could be amplified by school’s closure."
+            },
+            {
+              "document_id": "5eg7hf6r",
+              "rank": 2,
+              "score": 65.38486588257368,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "COVID-19 and the re-opening of schools: a policy maker's dilemma",
+              "text": "The epidemic of coronavirus disease 2019 (COVID-19) broke out in Wuhan, China, in December 2019 and rapidly spread across the world. In order to counter this epidemic, several countries put in place different restrictive measures, such as the school's closure and a total lockdown. However, as the knowledge on the disease progresses, clinical evidence showed that children mainly have asymptomatic or mild disease and it has been suggested that they are also less likely to spread the virus. Moreover, the lockdown and the school closure could have negative consequences on children, affecting their social life, their education and their mental health. As many countries have already entered or are planning a phase of gradual lifting of the containment measures of social distancing, it seems plausible that the re-opening of nursery schools and primary schools could be considered a policy to be implemented at an early stage of recovery efforts, putting in place measures to do it safely, such as the maintenance of social distance, the reorganisation of classes into smaller groups, the provision of adequate sanitization of spaces, furniture and toys, the prompt identification of cases in the school environment and their tracing. Therefore, policy makers have the task of balancing pros and cons of the school re-opening strategy, taking into account psychological, educational and social consequences for children and their families. Another issue to be considered is represented by socio-economic disparities and inequalities which could be amplified by school's closure."
+            },
+            {
+              "document_id": "q5efqr7r",
+              "rank": 3,
+              "score": 61.45604709025069,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "A mathematical model to guide the re-opening of economies during the COVID-19 pandemic",
+              "text": "Despite rigorous global containment and quarantine efforts, the incidence of the Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2), also known as COVID-19, continues to surge, with more than 12 million laboratory-confirmed cases and over 500,000 deaths worldwide (as of 11 July 2020). Aside from the continued surge in cases and the imperatives of public health concern and saving lives, economic devastation is also mounting with a global depression now seeming inevitable. There is limited attention directed towards people who have recovered from the virus and whether this metric can be useful in guiding when the economy can be re-opened. In this paper, a simpler model is presented in order to guide various countries on the (possible) re-opening of the economy (or re-opening in stages/phases) alongside risk categories and ratios. Factors that need to be considered when applying the model include the healthcare capacity in terms of the number of hospitals, beds and healthcare workers that are available to capacitate this virus. In addition, population size, physical distancing measures, socio-economic disparities, lockdown regulations in each country, and more importantly - the amount and accuracy of testing conducted, is also imperative to consider. Decisions adopted by leaders around the world have the most difficult decision to make (yet), and have to weigh up on what really matters; health or wealth. It is suggested that this model be applied in a number of states/counties and countries in order to gauge the risk of their location being re-opened, by observing their total number of recoveries in proximity to total number of cases."
+            },
+            {
+              "document_id": "rn3aw7wi",
+              "rank": 4,
+              "score": 61.02807245587126,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "The far side of the COVID-19 epidemic curve: local re-openings based on globally coordinated triggers may work best",
+              "text": "In the late stages of an epidemic, infections are often sporadic and geographically distributed. Spatially structured stochastic models can capture these important features of disease dynamics, thereby allowing a broader exploration of interventions. Here we develop a stochastic model of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) transmission amongst an interconnected group of population centres representing counties, municipalities and districts (collectively, ``counties''). The model is parameterized with demographic, epidemiological, testing, and travel data from the province of Ontario, Canada. We explore the effects of different control strategies after the epidemic curve has been flattened. We compare a local strategy of re-opening (and re-closing, as needed) schools and workplaces county-by-county according to triggers for county-specific infection prevalence, to a global strategy of province-wide re-opening and re-closing according to triggers for province-wide infection prevalence. We find that the local strategy results in far fewer person-days of closure but only slightly more coronavirus disease (COVID-19) cases, even under assumptions of high inter-county travel. However, both cases and person-days lost to closure rise significantly when county triggers are not coordinated by the province and when testing rates vary among counties. Finally, we show that local strategies can also do better in the early epidemic stage but only if testing rates are high and the trigger prevalence is low. Our results suggest that phased plans for re-opening economies on the far side of the COVID-19 epidemic curve should consider preceding larger-scale re-openings with coordinated local re-openings."
+            },
+            {
+              "document_id": "ta9g9ceh",
+              "rank": 5,
+              "score": 60.928826952924766,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "COVID-19: What are the risks in hypertensive patients?",
+              "text": "Considering the number of patients affected by SARS-CoV-2, the World Health Organization declared a pandemic on 11 March 2020. A number of publications regarding the course of COVID-19 infection and its relation to comorbidities have appeared since December 2019, when the first cases of atypical pneumonia were diagnosed in China. There is evidence of the higher susceptibility and higher risk of unfavourable outcomes in comorbid patients, including those with hypertension. We summarize the available data on the association with the COVID-19 infection and arterial hypertension, and discuss potential risks, e. g. the risks and benefits of antihypertensive therapy (in particular, related to the blockers of renin-angiotensin-aldosterone system) and the management approaches."
+            }
+          ]
+        },
+        "stem_stopwords": {
+          "metrics": {
+            "nDCG@10": 0.0,
+            "Recall@100": 0.05405405405405406,
+            "RR@10": 0.0
+          },
+          "first_relevant": {
+            "document_id": "f4kck879",
+            "rank": 12,
+            "score": 0.4301524678714101,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "Paediatric COVID-19 admissions in a region with open schools during the two first months of the pandemic",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "znbvydos",
+              "rank": 1,
+              "score": 0.48968111873954107,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Emotional Health in the Midst of the Coronavirus Disease 2019 (COVID-19) Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "pkcabhku",
+              "rank": 2,
+              "score": 0.48907494808160595,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Research in the Time of Coronavirus: Continuing Ongoing Studies in the Midst of the COVID-19 Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "2knc9fz6",
+              "rank": 3,
+              "score": 0.4802642611325114,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Moral Distress in the Midst of the COVID-19 Pandemic",
+              "text": ""
+            },
+            {
+              "document_id": "fns4wfli",
+              "rank": 4,
+              "score": 0.4802642611325114,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Moral Distress in the Midst of the COVID-19 Pandemic.",
+              "text": ""
+            },
+            {
+              "document_id": "8ve0aqoq",
+              "rank": 5,
+              "score": 0.4667126633002953,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "COVID-19 Preparedness in Nursing Homes in the Midst of the Pandemic",
+              "text": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "query_id": "46",
+      "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+      "purpose": "Post-hoc exploratory illustration",
+      "models": {
+        "baseline": {
+          "metrics": {
+            "nDCG@10": 0.7348391465033532,
+            "Recall@100": 0.13186813186813187,
+            "RR@10": 1.0
+          },
+          "first_relevant": {
+            "document_id": "tw3luwll",
+            "rank": 1,
+            "score": 0.6690616959943217,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "The use of dexamethasone in the treatment of COVID-19",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "tw3luwll",
+              "rank": 1,
+              "score": 0.6690616959943217,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "The use of dexamethasone in the treatment of COVID-19",
+              "text": ""
+            },
+            {
+              "document_id": "6l0kb0v3",
+              "rank": 2,
+              "score": 0.6404440036984231,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone in the management of covid -19.",
+              "text": ""
+            },
+            {
+              "document_id": "7r7rzq36",
+              "rank": 3,
+              "score": 0.6404440036984231,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone in the management of covid -19",
+              "text": ""
+            },
+            {
+              "document_id": "yalhkgcl",
+              "rank": 4,
+              "score": 0.5035971963730294,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone to the rescue",
+              "text": ""
+            },
+            {
+              "document_id": "gdfxiosc",
+              "rank": 5,
+              "score": 0.4843803343050955,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is COVID‐19?",
+              "text": ""
+            }
+          ]
+        },
+        "improved": {
+          "metrics": {
+            "nDCG@10": 0.7303454303932464,
+            "Recall@100": 0.1043956043956044,
+            "RR@10": 1.0
+          },
+          "first_relevant": {
+            "document_id": "tw3luwll",
+            "rank": 1,
+            "score": 0.7064276729097786,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "The use of dexamethasone in the treatment of COVID-19",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "tw3luwll",
+              "rank": 1,
+              "score": 0.7064276729097786,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "The use of dexamethasone in the treatment of COVID-19",
+              "text": ""
+            },
+            {
+              "document_id": "6l0kb0v3",
+              "rank": 2,
+              "score": 0.653752187472415,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone in the management of covid -19.",
+              "text": ""
+            },
+            {
+              "document_id": "7r7rzq36",
+              "rank": 3,
+              "score": 0.653752187472415,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone in the management of covid -19",
+              "text": ""
+            },
+            {
+              "document_id": "yalhkgcl",
+              "rank": 4,
+              "score": 0.5192111580715346,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone to the rescue",
+              "text": ""
+            },
+            {
+              "document_id": "gdfxiosc",
+              "rank": 5,
+              "score": 0.49020966136175903,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is COVID‐19?",
+              "text": ""
+            }
+          ]
+        },
+        "log_only": {
+          "metrics": {
+            "nDCG@10": 0.6699016406766829,
+            "Recall@100": 0.08791208791208792,
+            "RR@10": 1.0
+          },
+          "first_relevant": {
+            "document_id": "tw3luwll",
+            "rank": 1,
+            "score": 0.6857494877650584,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "The use of dexamethasone in the treatment of COVID-19",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "tw3luwll",
+              "rank": 1,
+              "score": 0.6857494877650584,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "The use of dexamethasone in the treatment of COVID-19",
+              "text": ""
+            },
+            {
+              "document_id": "6l0kb0v3",
+              "rank": 2,
+              "score": 0.6460568347992761,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone in the management of covid -19.",
+              "text": ""
+            },
+            {
+              "document_id": "7r7rzq36",
+              "rank": 3,
+              "score": 0.6460568347992761,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone in the management of covid -19",
+              "text": ""
+            },
+            {
+              "document_id": "yalhkgcl",
+              "rank": 4,
+              "score": 0.5080107063595105,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone to the rescue",
+              "text": ""
+            },
+            {
+              "document_id": "gdfxiosc",
+              "rank": 5,
+              "score": 0.4886254283169514,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "What is COVID‐19?",
+              "text": ""
+            }
+          ]
+        },
+        "bm25": {
+          "metrics": {
+            "nDCG@10": 0.22101098802379993,
+            "Recall@100": 0.08791208791208792,
+            "RR@10": 0.2
+          },
+          "first_relevant": {
+            "document_id": "za3qypgg",
+            "rank": 5,
+            "score": 32.78937079973393,
+            "supplied_grade": 1,
+            "judgment_status": "judged",
+            "title": "Associations between immune-suppressive and stimulating drugs and novel COVID-19—a systematic review of current evidence",
+            "text": "BACKGROUND: Cancer and transplant patients with COVID-19 have a higher risk of developing severe and even fatal respiratory diseases, especially as they may be treated with immune-suppressive or immune-stimulating drugs. This review focuses on the effects of these drugs on host immunity against COVID-19. METHODS: Using Ovid MEDLINE, we reviewed current evidence for immune-suppressing or -stimulating drugs: cytotoxic chemotherapy, low-dose steroids, tumour necrosis factorα (TNFα) blockers, interlukin-6 (IL-6) blockade, Janus kinase (JAK) inhibitors, IL-1 blockade, mycophenolate, tacrolimus, anti-CD20 and CTLA4-Ig. RESULTS: 89 studies were included. Cytotoxic chemotherapy has been shown to be a specific inhibitor for severe acute respiratory syndrome coronavirus in in vitro studies, but no specific studies exist as of yet for COVID-19. No conclusive evidence for or against the use of non-steroidal anti-inflammatory drugs (NSAIDs) in the treatment of COVID-19 patients is available, nor is there evidence indicating that TNFα blockade is harmful to patients in the context of COVID-19. COVID-19 has been observed to induce a pro-inflammatory cytokine generation and secretion of cytokines, such as IL-6, but there is no evidence of the beneficial impact of IL-6 inhibitors on the modulation of COVID-19. Although there are potential targets in the JAK-STAT pathway that can be manipulated in treatment for coronaviruses and it is evident that IL-1 is elevated in patients with a coronavirus, there is currently no evidence for a role of these drugs in treatment of COVID-19. CONCLUSION: The COVID-19 pandemic has led to challenging decision-making about treatment of critically unwell patients. Low-dose prednisolone and tacrolimus may have beneficial impacts on COVID-19. The mycophenolate mofetil picture is less clear, with conflicting data from pre-clinical studies. There is no definitive evidence that specific cytotoxic drugs, low-dose methotrexate for auto-immune disease, NSAIDs, JAK kinase inhibitors or anti-TNFα agents are contraindicated. There is clear evidence that IL-6 peak levels are associated with severity of pulmonary complications."
+          },
+          "top5": [
+            {
+              "document_id": "0eyi1gql",
+              "rank": 1,
+              "score": 37.59946938960906,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Multiple Myeloma in the Time of COVID-19",
+              "text": "We provide our recommendations (not evidence based) for managing multiple myeloma patients during the pandemic of COVID-19. We do not recommend therapy for smoldering myeloma patients (standard or high risk). Screening for COVID-19 should be done in all patients before therapy. For standard-risk patients, we recommend the following: ixazomib, lenalidomide, and dexamethasone (IRd) (preferred), cyclophosphamide lenalidomide and dexamethasone (CRd), daratumumab lenalidomide and dexamethasone (DRd), lenalidomide, bortezomib, and dexamethasone (RVd), or cyclophosphamide, bortezomib, and dexamethasone (CyBorD). For high-risk patients we recommend carfilzomib, lenalidomide, and dexamethasone (KRd) (preferred) or RVd. Decreasing the dose of dexamethasone to 20 mg and giving bortezomib subcutaneously once a week is recommended. We recommend delaying autologous stem cell transplant (ASCT), unless the patient has high-risk disease that is not responding well, or if the patient has plasma cell leukemia (PCL). Testing for COVID-19 should be done before ASCT. If a patient achieves a very good partial response or better, doses and frequency of drug administration can be modified. After 10-12 cycles, lenalidomide maintenance is recommended for standard-risk patients and bortezomib or ixazomib are recommended for high-risk patients. Daratumumab-based regimens are recommended for relapsed patients. Routine ASCT is not recommended for relapse during the epidemic unless the patient has an aggressive relapse or secondary PCL. Patients on current maintenance should continue their therapy."
+            },
+            {
+              "document_id": "omen8vvq",
+              "rank": 2,
+              "score": 37.59946938960906,
+              "supplied_grade": 0,
+              "judgment_status": "judged",
+              "title": "Multiple Myeloma in the Time of COVID-19",
+              "text": "We provide our recommendations (not evidence based) for managing multiple myeloma patients during the pandemic of COVID-19. We do not recommend therapy for smoldering myeloma patients (standard or high risk). Screening for COVID-19 should be done in all patients before therapy. For standard-risk patients, we recommend the following: ixazomib, lenalidomide, and dexamethasone (IRd) (preferred), cyclophosphamide lenalidomide and dexamethasone (CRd), daratumumab lenalidomide and dexamethasone (DRd), lenalidomide, bortezomib, and dexamethasone (RVd), or cyclophosphamide, bortezomib, and dexamethasone (CyBorD). For high-risk patients we recommend carfilzomib, lenalidomide, and dexamethasone (KRd) (preferred) or RVd. Decreasing the dose of dexamethasone to 20 mg and giving bortezomib subcutaneously once a week is recommended. We recommend delaying autologous stem cell transplant (ASCT), unless the patient has high-risk disease that is not responding well, or if the patient has plasma cell leukemia (PCL). Testing for COVID-19 should be done before ASCT. If a patient achieves a very good partial response or better, doses and frequency of drug administration can be modified. After 10–12 cycles, lenalidomide maintenance is recommended for standard-risk patients and bortezomib or ixazomib are recommended for high-risk patients. Daratumumab-based regimens are recommended for relapsed patients. Routine ASCT is not recommended for relapse during the epidemic unless the patient has an aggressive relapse or secondary PCL. Patients on current maintenance should continue their therapy."
+            },
+            {
+              "document_id": "34f1ie66",
+              "rank": 3,
+              "score": 34.44747109259228,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "[Vitamin D and coronavirus: a new field of use?]",
+              "text": "Given the succession of communications in scientific and popular circuits, tending to take for granted a role for vitamin D in the control of the coronavirus pandemic, the authors conducted an analysis of the literature currently available in order to recognize what is supported by opinions personal and what evidence of effectiveness. At the end of the bibliographic survey there is the current absence of evidence of efficacy in favor of vitamin D in the treatment of coronavirus infection in its various expressions. The diffusion of personal opinions as if they were evidence can be a disturbing factor for adequate assistance and for correct research."
+            },
+            {
+              "document_id": "gfyx3nz2",
+              "rank": 4,
+              "score": 33.879966084456456,
+              "supplied_grade": null,
+              "judgment_status": "unjudged",
+              "title": "Viramina D e coronavirus: un nuovo campo di impiego?/ [Vitamin D and coronavirus: a new field of use?]",
+              "text": "Given the succession of communications in scientific and popular circuits, tending to take for granted a role for vitamin D in the control of the coronavirus pandemic, the authors conducted an analysis of the literature currently available in order to recognize what is supported by opinions personal and what evidence of effectiveness. At the end of the bibliographic survey there is the current absence of evidence of efficacy in favor of vitamin D in the treatment of coronavirus infection in its various expressions. The diffusion of personal opinions as if they were evidence can be a disturbing factor for adequate assistance and for correct research."
+            },
+            {
+              "document_id": "za3qypgg",
+              "rank": 5,
+              "score": 32.78937079973393,
+              "supplied_grade": 1,
+              "judgment_status": "judged",
+              "title": "Associations between immune-suppressive and stimulating drugs and novel COVID-19—a systematic review of current evidence",
+              "text": "BACKGROUND: Cancer and transplant patients with COVID-19 have a higher risk of developing severe and even fatal respiratory diseases, especially as they may be treated with immune-suppressive or immune-stimulating drugs. This review focuses on the effects of these drugs on host immunity against COVID-19. METHODS: Using Ovid MEDLINE, we reviewed current evidence for immune-suppressing or -stimulating drugs: cytotoxic chemotherapy, low-dose steroids, tumour necrosis factorα (TNFα) blockers, interlukin-6 (IL-6) blockade, Janus kinase (JAK) inhibitors, IL-1 blockade, mycophenolate, tacrolimus, anti-CD20 and CTLA4-Ig. RESULTS: 89 studies were included. Cytotoxic chemotherapy has been shown to be a specific inhibitor for severe acute respiratory syndrome coronavirus in in vitro studies, but no specific studies exist as of yet for COVID-19. No conclusive evidence for or against the use of non-steroidal anti-inflammatory drugs (NSAIDs) in the treatment of COVID-19 patients is available, nor is there evidence indicating that TNFα blockade is harmful to patients in the context of COVID-19. COVID-19 has been observed to induce a pro-inflammatory cytokine generation and secretion of cytokines, such as IL-6, but there is no evidence of the beneficial impact of IL-6 inhibitors on the modulation of COVID-19. Although there are potential targets in the JAK-STAT pathway that can be manipulated in treatment for coronaviruses and it is evident that IL-1 is elevated in patients with a coronavirus, there is currently no evidence for a role of these drugs in treatment of COVID-19. CONCLUSION: The COVID-19 pandemic has led to challenging decision-making about treatment of critically unwell patients. Low-dose prednisolone and tacrolimus may have beneficial impacts on COVID-19. The mycophenolate mofetil picture is less clear, with conflicting data from pre-clinical studies. There is no definitive evidence that specific cytotoxic drugs, low-dose methotrexate for auto-immune disease, NSAIDs, JAK kinase inhibitors or anti-TNFα agents are contraindicated. There is clear evidence that IL-6 peak levels are associated with severity of pulmonary complications."
+            }
+          ]
+        },
+        "stem_stopwords": {
+          "metrics": {
+            "nDCG@10": 0.9574284411791895,
+            "Recall@100": 0.15934065934065933,
+            "RR@10": 1.0
+          },
+          "first_relevant": {
+            "document_id": "tw3luwll",
+            "rank": 1,
+            "score": 0.90928027345214,
+            "supplied_grade": 2,
+            "judgment_status": "judged",
+            "title": "The use of dexamethasone in the treatment of COVID-19",
+            "text": ""
+          },
+          "top5": [
+            {
+              "document_id": "tw3luwll",
+              "rank": 1,
+              "score": 0.90928027345214,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "The use of dexamethasone in the treatment of COVID-19",
+              "text": ""
+            },
+            {
+              "document_id": "6l0kb0v3",
+              "rank": 2,
+              "score": 0.8174623846534008,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone in the management of covid -19.",
+              "text": ""
+            },
+            {
+              "document_id": "7r7rzq36",
+              "rank": 3,
+              "score": 0.8174623846534008,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone in the management of covid -19",
+              "text": ""
+            },
+            {
+              "document_id": "yalhkgcl",
+              "rank": 4,
+              "score": 0.6423081608136582,
+              "supplied_grade": 2,
+              "judgment_status": "judged",
+              "title": "Dexamethasone to the rescue",
+              "text": ""
+            },
+            {
+              "document_id": "cejdjwc5",
+              "rank": 5,
+              "score": 0.598334205433852,
+              "supplied_grade": 1,
+              "judgment_status": "judged",
+              "title": "Dexamethasone in community-acquired pneumonia",
+              "text": ""
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

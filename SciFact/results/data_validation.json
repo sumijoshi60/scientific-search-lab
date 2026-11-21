@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "corpus": {
+    "documents": 5183,
+    "unique_document_ids": 5183,
+    "empty_titles": 0,
+    "empty_abstracts": 0
+  },
+  "queries": 1109,
+  "qrels": {
+    "train": {
+      "rows": 919,
+      "queries": 809,
+      "referenced_documents": 565,
+      "missing_document_ids": [],
+      "missing_query_ids": [],
+      "duplicate_query_document_pairs": 0
+    },
+    "test": {
+      "rows": 339,
+      "queries": 300,
+      "referenced_documents": 283,
+      "missing_document_ids": [],
+      "missing_query_ids": [],
+      "duplicate_query_document_pairs": 0
+    }
+  },
+  "working_groups": {
+    "development": 619,
+    "final": 300,
+    "set_aside": 190
+  },
+  "retrieval_or_evaluation_run": false,
+  "final_judgments_usage": "ID-reference validation only; no ranking or metric calculation",
+  "corpus_source": "https://huggingface.co/datasets/BeIR/scifact/resolve/59b30fe/corpus/corpus-00000-of-00001.parquet",
+  "corpus_sha256": "243324b35f03d82bd6d98a5f575966876e86cad7ce16e5333a35b1b793dc4f45"
+}

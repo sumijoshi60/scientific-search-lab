@@ -1,0 +1,32 @@
+{
+  "model_id": "cross-encoder/ms-marco-TinyBERT-L2-v2",
+  "revision": "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+  "model_path": "resource_pilots/cross_encoder_tinybert/model",
+  "model_files_sha256": {
+    "README.md": "f131d0239b7c3e3c96fd8190c8c282630664521396ea83b8711899b90ed3dcdb",
+    "config.json": "2144195e107cd7ea61556478e7add12986ebfbc3085f924fc0b90c2410604879",
+    "model.safetensors": "a0e7364ddf91ff7028f1102e1b91ac7a72e3db4061241bd84efe45c72c9af03a",
+    "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "parameters": {
+    "device": "cpu",
+    "batch_size": 16,
+    "precision": "float32",
+    "max_pair_tokens": 512,
+    "truncation": "only_second"
+  },
+  "source_sha256": {
+    "TREC-COVID/tinybert_reranker.py": "f934d4a1e970492a605f15f8f276a0c2672c621c16f9cf29bc1ca4e3f12bc941",
+    "TREC-COVID/run_tinybert_rerank.py": "d7f431e9cc64d2ab39b7a87bed910a6374a88bdfb38cc154d5b2568b4a890543",
+    "TREC-COVID/test_tinybert_rerank.py": "d31aa2597ad0b35bb9d7a7b5debb23886ebfce832cf0f350486ee6ec2430dbed",
+    "TREC-COVID/search_reranked.py": "110971b9709739181738e4fae9166c2b4c74dae7506d8be8c3a3ad896f5a6223",
+    "TREC-COVID/evaluation_support.py": "15feccf43c9f7f33e64e704d19beea6fd8c5b008c15255a4c75687039742b291"
+  },
+  "activation": "Identity: raw scalar logits",
+  "candidate_depth": 100,
+  "input_format": "query paired with title + newline + abstract",
+  "tie_rule": "Descending logit then original paper-ID string; retain negative/zero scores"
+}

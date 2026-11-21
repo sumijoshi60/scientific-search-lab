@@ -1,0 +1,9 @@
+{
+  "stage": "Two combinations after the declared single-change comparisons",
+  "reason": "Logarithmic TF was the strongest TF-IDF single change (nDCG@10 0.65185). Combine it separately with stemming and word pairs to check interactions, not a broad parameter search. BM25 remains a separate comparison.",
+  "variants": [
+    {"name": "tfidf_log_stemming", "kind": "tfidf", "sublinear_tf": true, "stemming": true, "change": "Combination: logarithmic TF plus English Snowball stemming"},
+    {"name": "tfidf_log_bigrams", "kind": "tfidf", "sublinear_tf": true, "ngram_range": [1, 2], "change": "Combination: logarithmic TF plus word unigrams and bigrams"}
+  ],
+  "limits": "Exactly two combinations. Same corpus, development queries, timing harness and evaluation conventions. No final queries, app changes, or score rescaling. Development-selected results remain exploratory."
+}

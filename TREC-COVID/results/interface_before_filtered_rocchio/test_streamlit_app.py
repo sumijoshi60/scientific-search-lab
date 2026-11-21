@@ -1,0 +1,120 @@
+import csv
+import json
+import unittest
+from pathlib import Path
+
+from streamlit.testing.v1 import AppTest
+
+
+ROOT = Path(__file__).resolve().parent
+
+
+class StreamlitChecks(unittest.TestCase):
+    def test_rocchio_comparison_matches_saved_results_and_terms(self):
+        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+        self.assertEqual(app.selectbox(key="trec_model").value, "Original TF-IDF")
+        label = "Original TF-IDF + Rocchio — exploratory"
+        traces = {r["query_id"]: r for r in map(json.loads, (ROOT / "results/rocchio/feedback_traces.jsonl").read_text().splitlines())}
+        query = traces["43"]["query"]
+        app.selectbox(key="trec_model").select(label)
+        app.text_area[0].set_value(query)
+        app.button[0].click().run()
+        self.assertEqual(len(app.exception), 0)
+        self.assertEqual(len(app.error), 0)
+        result = app.session_state["trec_result"]
+        for folder, key in [("rocchio", "results"), ("baseline_control", "original_results")]:
+            with (ROOT / f"results/rocchio/{folder}/rankings.tsv").open() as stream:
+                expected = [r for r in csv.DictReader(stream, delimiter="\t") if r["query_id"] == "43"][:5]
+            self.assertEqual([r["document_id"] for r in result[key]], [r["document_id"] for r in expected])
+            for actual, saved in zip(result[key], expected):
+                self.assertAlmostEqual(actual["score"], float(saved["score"]), places=12)
+        self.assertEqual(result["rocchio_trace"]["added_terms"], traces["43"]["added_terms"])
+        self.assertEqual([p["document_id"] for p in result["feedback_papers"]], [p["document_id"] for p in traces["43"]["feedback_documents"]])
+        self.assertTrue(any("Added terms:" in m.value for m in app.markdown))
+        self.assertTrue(any(h.value == "Original TF-IDF" for h in app.subheader))
+        self.assertTrue(any(h.value == "TF-IDF + Rocchio" for h in app.subheader))
+        app.selectbox(key="trec_count").select(10)
+        app.button[0].click().run()
+        result = app.session_state["trec_result"]
+        self.assertEqual(len(result["results"]), 10)
+        self.assertEqual(len(result["original_results"]), 10)
+        app.text_area[0].set_value("zzzxxyyunknown")
+        app.button[0].click().run()
+        self.assertEqual(app.session_state["trec_result"]["results"], [])
+        self.assertTrue(app.info)
+        app.text_area[0].set_value("   ")
+        app.button[0].click().run()
+        self.assertNotIn("trec_result", app.session_state)
+        self.assertTrue(app.warning)
+        self.assertEqual(len(app.exception), 0)
+        # Return to the original method without a second cached model or stale trace.
+        app.selectbox(key="trec_model").select("Original TF-IDF")
+        app.text_area[0].set_value(query)
+        app.button[0].click().run()
+        self.assertEqual(app.session_state["trec_result"]["model"], "baseline")
+        self.assertNotIn("rocchio_trace", app.session_state["trec_result"])
+        self.assertEqual(len(app.exception), 0)
+
+    def test_remaining_saved_models(self):
+        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+        query = "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?"
+        for label, name in [
+            ("Log TF + stemming + stop-word filtering — exploratory", "stem_stopwords"),
+            ("Log TF only — exploratory", "log_only"),
+        ]:
+            app.selectbox(key="trec_model").select(label)
+            app.text_area[0].set_value(query)
+            app.button[0].click().run()
+            self.assertEqual(len(app.exception), 0)
+            self.assertEqual(len(app.error), 0)
+            with (ROOT / f"results/exploratory/{name}/rankings.tsv").open() as stream:
+                expected = [r for r in csv.DictReader(stream, delimiter="\t") if r["query_id"] == "48"][:5]
+            result = app.session_state["trec_result"]
+            self.assertTrue(result["experimental"])
+            self.assertEqual([r["document_id"] for r in result["results"]], [r["document_id"] for r in expected])
+            for actual, saved in zip(result["results"], expected):
+                self.assertAlmostEqual(actual["score"], float(saved["score"]), places=12)
+
+    def test_saved_rankings_model_switching_and_input_states(self):
+        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+        self.assertEqual(len(app.exception), 0)
+        self.assertEqual(app.selectbox(key="trec_model").value, "Original TF-IDF")
+        query = "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?"
+        for label, name, phase in [
+            ("Original TF-IDF", "baseline", "evaluation"),
+            ("BM25 — exploratory", "bm25", "exploratory"),
+            ("Log TF + stemming (selected on SciFact)", "improved", "evaluation"),
+        ]:
+            app.selectbox(key="trec_model").select(label)
+            app.text_area[0].set_value(query)
+            app.button[0].click().run()
+            self.assertEqual(len(app.exception), 0)
+            self.assertEqual(len(app.error), 0)
+            result = app.session_state["trec_result"]
+            with (ROOT / f"results/{phase}/{name}/rankings.tsv").open() as stream:
+                expected = [r for r in csv.DictReader(stream, delimiter="\t") if r["query_id"] == "48"][:5]
+            self.assertEqual([r["document_id"] for r in result["results"]], [r["document_id"] for r in expected])
+            for actual, old in zip(result["results"], expected):
+                self.assertAlmostEqual(actual["score"], float(old["score"]), places=12)
+            self.assertTrue(any(label in r.value for r in app.caption))
+            score_name = "BM25 score" if name == "bm25" else "Cosine similarity"
+            self.assertTrue(any(score_name in r.value for r in app.caption))
+            first = result["results"][0]
+            if first["text"]:
+                self.assertTrue(any(first["text"] in r.value for r in app.markdown))
+        app.selectbox(key="trec_count").select(10)
+        app.button[0].click().run()
+        self.assertEqual(len(app.session_state["trec_result"]["results"]), 10)
+        app.text_area[0].set_value("zzzxxyyunknown")
+        app.button[0].click().run()
+        self.assertEqual(app.session_state["trec_result"]["results"], [])
+        self.assertTrue(app.info)
+        app.text_area[0].set_value("   ")
+        app.button[0].click().run()
+        self.assertTrue(app.warning)
+        self.assertNotIn("trec_result", app.session_state)
+        self.assertEqual(len(app.exception), 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

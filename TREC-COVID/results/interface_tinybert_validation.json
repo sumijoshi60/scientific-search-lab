@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-21T05:42:57.280207+00:00",
+  "url": "http://127.0.0.1:8503",
+  "live_health_response": "ok",
+  "interface_tests_passed": 7,
+  "checks": [
+    "Four methods match saved dexamethasone46 and testing-underreporting8 top10 results",
+    "20-result comparison matches saved rankings",
+    "All100 hybrid candidate IDs and all100 old/new positions match saved runs",
+    "TinyBERT truncation flags match saved traces",
+    "Display-count change reuses complete cached comparison",
+    "New query retrieves hybrid100 and reranks live",
+    "Blank input clears stale results",
+    "Switching to original TF-IDF clears neural comparison state",
+    "Existing ten options pass regression checks"
+  ],
+  "score_tolerance": {
+    "neural_and_dense_decimal_places": 6,
+    "other_decimal_places": 12
+  },
+  "validation_method": "Streamlit AppTest and live HTTP health; no browser visual inspection",
+  "preserved_artifact_counts": {
+    "rocchio": 18,
+    "filtered_rocchio": 22,
+    "bm25_feedback": 27,
+    "semantic_hybrid": 32,
+    "tinybert": 20
+  },
+  "existing_benchmark_artifacts_verified": 27,
+  "prior_protected_files_unchanged": 325,
+  "authorized_UI_docs_changes_with_verified_backups": 5,
+  "memory_policy": "Semantic worker exits before BM25 loads; BM25 is released before TinyBERT worker; cached comparisons contain result records only",
+  "models_and_evaluations_unchanged": true,
+  "original_TFIDF_default_retained": true,
+  "source_and_documentation_sha256": {
+    "app.py": "0fe221bff7d7f02b5a4c0f657964a129480d96cae38ed7f79657589236078bd8",
+    "streamlit_engine.py": "43ec2008c5386e188756440b8750c07ab32741a4937d49fb405209deff3d20cc",
+    "tinybert_streamlit.py": "73686bf40706ca102889e688de3442d6b1df10706ddc2e9532ff2507c3e10e76",
+    "test_streamlit_app.py": "6f253cac031d429506809dfc71a85db12b2e7a93256b3a7eaf536956456645bd",
+    "README.md": "9b6071bc32e6a82b43c02241e29fa132203eabf77b7b5f078aaa2060efb967ae",
+    "REPRODUCING.md": "22dc05b59bf0f0a8913b091b17c4fe491b698b6c4b34f7d6bdb601a302328fa8"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "PASS: existing protocol reproduced without changing original artifacts",
+  "counts": {
+    "development": 619,
+    "final": 300,
+    "set_aside": 190
+  },
+  "corpus_documents": 5183,
+  "reviewed_pairs": 336,
+  "official_test_ids_preserved": true,
+  "normalized_exact_development_final_duplicates": 0,
+  "final_judgment_rows": 339,
+  "final_relevance_grades": [
+    1
+  ],
+  "final_queries_sharing_a_relevant_paper_with_development": 59,
+  "protected_files_verified": 161,
+  "checks": [
+    "Rebuilt split, manifest, reviewed pairs, families and summary into temporary storage; hashes identical",
+    "Original builder rechecked all review decisions, Jaccard values, exclusion paths and propagation coverage",
+    "All query groups disjoint, cover all records, and preserve official test membership",
+    "All qrel query/document references valid, unique and nonnegative; every query has positive judgments",
+    "No normalized exact duplicate between retained development and final queries"
+  ],
+  "limitations": [
+    "Agent review, not independent Hritika/Dipesh approval",
+    "Word-overlap screening and nearest-match review do not prove semantic independence",
+    "Queries can share relevant papers; corpus-wide document IDF fitting is permitted, query/qrel fitting is not",
+    "Custom reduced-development protocol uses 619 rather than all 809 official train queries",
+    "Final query texts were previously inspected for overlap; held-out refers to retrieval scores and tuning"
+  ],
+  "common_scoring_path": "Both models reproduce all 619 saved development rankings; IDs exact, scores within 1e-12"
+}

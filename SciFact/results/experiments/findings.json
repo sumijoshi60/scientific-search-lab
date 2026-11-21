@@ -1,0 +1,64 @@
+{
+  "status": "Development experiments complete; no app/default or final-test change",
+  "tested_configurations": 10,
+  "recommended_candidate": "tfidf_log_stemming",
+  "selection_metric": "development nDCG@10",
+  "baseline": {
+    "nDCG@10": 0.598076464540541,
+    "Recall@100": 0.9116855142703285,
+    "MRR@10": 0.5549029412518912
+  },
+  "candidate": {
+    "nDCG@10": 0.6849976585134745,
+    "Recall@100": 0.9322832525578891,
+    "MRR@10": 0.6479645870195143
+  },
+  "absolute_nDCG_gain": 0.08692119397293352,
+  "relative_nDCG_gain": 0.14533458366349317,
+  "candidate_query_changes": {
+    "mean_nDCG_at_10": 0.08692119397293309,
+    "wins": 190,
+    "ties": 378,
+    "regressions": 51
+  },
+  "uncertainty": {
+    "draws": 5000,
+    "seed": 20261114,
+    "query_percentile_95": [
+      0.06794797580462966,
+      0.10598863923867528
+    ],
+    "shared_relevant_paper_cluster_percentile_95": [
+      0.06261934617719206,
+      0.11235943686797438
+    ],
+    "clusters": 379,
+    "limitation": "Exploratory development intervals; no multiple-comparison or model-selection adjustment. Shared-paper groups do not capture every dependence."
+  },
+  "top10_misses_before": 138,
+  "top10_misses_after": 100,
+  "top100_misses_before": 50,
+  "top100_misses_after": 40,
+  "scores_not_accuracy": {
+    "baseline_mean_top_cosine": 0.3588559326682057,
+    "candidate_mean_top_cosine": 0.3245390880268259,
+    "log_tf_mean_top_cosine": 0.28070520731636867,
+    "listed_relevant_below_half": 213
+  },
+  "protected_files_verified": 161,
+  "final_or_set_aside_queries_evaluated": false,
+  "app_default_changed": false,
+  "limitations": "Development selection and multiple comparisons; exploratory intervals are not confirmatory; incomplete supplied judgments and query dependencies remain.",
+  "summary_sha256": {
+    "baseline_control": "0f789587260818867498bb96d96208db4ee44f264f4c275a0f603d48fd4b6c08",
+    "bm25": "1a412c30c802847803686709f575561c5a6c62116d619c6ef16e9bfbb2dc87ec",
+    "tfidf_char_ngrams": "bf6f0f6604728b446b9048d1a2a55236e650587b45c5ba04221e1197fb3811e5",
+    "tfidf_log_bigrams": "26d7daf95ba2f910c5d95118d09ce622b16c8b014c0fa978305b1bf0e4543d5e",
+    "tfidf_log_stemming": "adcea480abda4e22abbd17e20f54b8f1f6f78bbf69d36d03b58abdeadd8d950a",
+    "tfidf_log_tf": "63811249e1198a3b9de755abc4f48d3fe896b31e2f1752968592d936fa6829a0",
+    "tfidf_stemming": "6dfa5f98faba50211c6dc91f30e94e4e395e68be936c185417ffea24aafa9173",
+    "tfidf_stopwords": "a8d5bc01a0937c0f6c0c80f05f6324de51e968c61ae7b6fa3015dde291060616",
+    "tfidf_title_boost": "202a67225681da929f1211483d2d9249c21077d1944e6ca0a9c726df6d4ca537",
+    "tfidf_word_bigrams": "d1ff105a18e81491db4536fa5070b73a3f7870d5d53ce6a4b315aba4d378eab7"
+  }
+}

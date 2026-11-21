@@ -1,0 +1,1262 @@
+[
+  {
+    "query_id": "23",
+    "query": "what kinds of complications related to COVID-19 are associated with hypertension?",
+    "models": {
+      "bm25_control": {
+        "query_id": "23",
+        "query": "what kinds of complications related to COVID-19 are associated with hypertension?",
+        "Recall@100": 0.09973045822102426,
+        "nDCG@10": 0.7188269019525751,
+        "RR@10": 1.0,
+        "latency_ms": 627.1330411545932,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 7,
+        "unjudged_top10": 3,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "gwefujal",
+            "title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+            "score": 33.356165913501044,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 1,
+            "semantic_candidate_rank": 74
+          },
+          {
+            "rank": 2,
+            "document_id": "n4dgqo73",
+            "title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+            "score": 33.32795761088118,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 2,
+            "semantic_candidate_rank": 76
+          },
+          {
+            "rank": 3,
+            "document_id": "qk0cyee2",
+            "title": "Disparities in Vulnerability to Severe Complications from COVID-19 in the United States",
+            "score": 31.649621424618076,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 3,
+            "semantic_candidate_rank": 161
+          },
+          {
+            "rank": 4,
+            "document_id": "b5efo2fm",
+            "title": "Mental Health Care Providers Dealing With Coronavirus Disease 2019 (COVID-19): What Is the Definition of a Case, How Is That Changing, and What Kinds of Tests Are Available?",
+            "score": 31.55351058224435,
+            "supplied_grade": null,
+            "bm25_candidate_rank": 4,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 5,
+            "document_id": "ha7csiy0",
+            "title": "Risks",
+            "score": 30.99269323837699,
+            "supplied_grade": null,
+            "bm25_candidate_rank": 5,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 6,
+            "document_id": "95wclabe",
+            "title": "Clinical Features of COVID-19 in Patients With Essential Hypertension and the Impacts of Renin-angiotensin-aldosterone System Inhibitors on the Prognosis of COVID-19 Patients.",
+            "score": 30.799663130380083,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 6,
+            "semantic_candidate_rank": 41
+          },
+          {
+            "rank": 7,
+            "document_id": "komx6t5h",
+            "title": "Hypertension and its severity or mortality in Coronavirus Disease 2019 (COVID-19): a pooled analysis.",
+            "score": 30.542232772243274,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 7,
+            "semantic_candidate_rank": 24
+          },
+          {
+            "rank": 8,
+            "document_id": "5smothfb",
+            "title": "Catheter-based renal denervation for treatment of resistant hypertension.",
+            "score": 30.49322225534833,
+            "supplied_grade": null,
+            "bm25_candidate_rank": 8,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 9,
+            "document_id": "ta9g9ceh",
+            "title": "COVID-19: What are the risks in hypertensive patients?",
+            "score": 30.4420734719137,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 9,
+            "semantic_candidate_rank": 574
+          },
+          {
+            "rank": 10,
+            "document_id": "o6a30irm",
+            "title": "Cardiovascular comorbidities and complications associated with coronavirus disease 2019",
+            "score": 29.994462869666375,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 10,
+            "semantic_candidate_rank": 232
+          }
+        ]
+      },
+      "semantic": {
+        "query_id": "23",
+        "query": "what kinds of complications related to COVID-19 are associated with hypertension?",
+        "Recall@100": 0.09703504043126684,
+        "nDCG@10": 0.8553475075669357,
+        "RR@10": 1.0,
+        "latency_ms": 198.79387505352497,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 8,
+        "unjudged_top10": 2,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "6xntcvmb",
+            "title": "COVID-19 and hypertension",
+            "score": 0.8009892702102661,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 1
+          },
+          {
+            "rank": 2,
+            "document_id": "bzz8ydcs",
+            "title": "Hypertension and COVID-19",
+            "score": 0.8009892702102661,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "2c0yen83",
+            "title": "Are COVID-19 patients with hypertension at higher risk in China?",
+            "score": 0.6693660020828247,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 3
+          },
+          {
+            "rank": 4,
+            "document_id": "9nbj3ckb",
+            "title": "COVID-19 and arterial hypertension: Hypothesis or evidence?",
+            "score": 0.6676265597343445,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 172,
+            "semantic_candidate_rank": 4
+          },
+          {
+            "rank": 5,
+            "document_id": "hzb2fkj5",
+            "title": "COVID‐19 and arterial hypertension: Hypothesis or evidence?",
+            "score": 0.6519259810447693,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 173,
+            "semantic_candidate_rank": 5
+          },
+          {
+            "rank": 6,
+            "document_id": "sxwfnwak",
+            "title": "Related molecular mechanisms of COVID-19, hypertension, and diabetes",
+            "score": 0.6476437449455261,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 6
+          },
+          {
+            "rank": 7,
+            "document_id": "bwkad2s0",
+            "title": "COVID-19, hypertension and cardiovascular diseases: Should we change the therapy?",
+            "score": 0.6423187255859375,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 41,
+            "semantic_candidate_rank": 7
+          },
+          {
+            "rank": 8,
+            "document_id": "g484ymy9",
+            "title": "Hypertension in patients with coronavirus disease 2019 (COVID-19): a pooled analysis",
+            "score": 0.6356948018074036,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 21,
+            "semantic_candidate_rank": 8
+          },
+          {
+            "rank": 9,
+            "document_id": "ba5zus8h",
+            "title": "Arterial hypertension and the risk of severity and mortality of COVID-19",
+            "score": 0.6313257217407227,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 9
+          },
+          {
+            "rank": 10,
+            "document_id": "gmraihg6",
+            "title": "A Significance of High Prevalence of Diabetes and Hypertension in Severe COVID-19 Patients",
+            "score": 0.626333475112915,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 10
+          }
+        ]
+      },
+      "hybrid": {
+        "query_id": "23",
+        "query": "what kinds of complications related to COVID-19 are associated with hypertension?",
+        "Recall@100": 0.14285714285714285,
+        "nDCG@10": 0.8587933552050568,
+        "RR@10": 1.0,
+        "latency_ms": 826.9183742813766,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 9,
+        "unjudged_top10": 0,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "g484ymy9",
+            "title": "Hypertension in patients with coronavirus disease 2019 (COVID-19): a pooled analysis",
+            "score": 0.027051561365286855,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 21,
+            "semantic_candidate_rank": 8
+          },
+          {
+            "rank": 2,
+            "document_id": "komx6t5h",
+            "title": "Hypertension and its severity or mortality in Coronavirus Disease 2019 (COVID-19): a pooled analysis.",
+            "score": 0.026830135039090264,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 7,
+            "semantic_candidate_rank": 24
+          },
+          {
+            "rank": 3,
+            "document_id": "95wclabe",
+            "title": "Clinical Features of COVID-19 in Patients With Essential Hypertension and the Impacts of Renin-angiotensin-aldosterone System Inhibitors on the Prognosis of COVID-19 Patients.",
+            "score": 0.025052505250525055,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 6,
+            "semantic_candidate_rank": 41
+          },
+          {
+            "rank": 4,
+            "document_id": "bwkad2s0",
+            "title": "COVID-19, hypertension and cardiovascular diseases: Should we change the therapy?",
+            "score": 0.02482636323333826,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 41,
+            "semantic_candidate_rank": 7
+          },
+          {
+            "rank": 5,
+            "document_id": "gwefujal",
+            "title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+            "score": 0.023856129190115,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 1,
+            "semantic_candidate_rank": 74
+          },
+          {
+            "rank": 6,
+            "document_id": "n4dgqo73",
+            "title": "Is Hypertension a Real Risk Factor for Poor Prognosis in the COVID-19 Pandemic?",
+            "score": 0.023481973434535106,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 2,
+            "semantic_candidate_rank": 76
+          },
+          {
+            "rank": 7,
+            "document_id": "7icw3be3",
+            "title": "The Heart and COVID-19: What Cardiologists Need to Know.",
+            "score": 0.02133696515718988,
+            "supplied_grade": 0,
+            "bm25_candidate_rank": 39,
+            "semantic_candidate_rank": 29
+          },
+          {
+            "rank": 8,
+            "document_id": "io8hm94a",
+            "title": "Familial hypercholesterolemia and COVID-19: triggering of increased sustained cardiovascular risk.",
+            "score": 0.021198668146503882,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 46,
+            "semantic_candidate_rank": 25
+          },
+          {
+            "rank": 9,
+            "document_id": "xpn39pt8",
+            "title": "The association between obesity, type 2 diabetes, and hypertension with severe COVID-19 on admission among Mexicans",
+            "score": 0.02106158919263908,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 59,
+            "semantic_candidate_rank": 19
+          },
+          {
+            "rank": 10,
+            "document_id": "qk0cyee2",
+            "title": "Disparities in Vulnerability to Severe Complications from COVID-19 in the United States",
+            "score": 0.020397902750843928,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 3,
+            "semantic_candidate_rank": 161
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "42",
+    "query": "Does Vitamin D impact COVID-19 prevention and treatment?",
+    "models": {
+      "bm25_control": {
+        "query_id": "42",
+        "query": "Does Vitamin D impact COVID-19 prevention and treatment?",
+        "Recall@100": 0.2880658436213992,
+        "nDCG@10": 0.8813562702265283,
+        "RR@10": 1.0,
+        "latency_ms": 483.8941670022905,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 9,
+        "unjudged_top10": 0,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "m22h669g",
+            "title": "Does vitamin D deficiency increase the severity of COVID-19?",
+            "score": 33.30787110891075,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 1,
+            "semantic_candidate_rank": 535
+          },
+          {
+            "rank": 2,
+            "document_id": "4v71xohx",
+            "title": "Association of Vitamin D Deficiency and Treatment with COVID-19 Incidence",
+            "score": 31.970697242255937,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 2,
+            "semantic_candidate_rank": 9
+          },
+          {
+            "rank": 3,
+            "document_id": "waujy98e",
+            "title": "What is the role of supplementation with ascorbic acid, zinc, vitamin D, or N-acetylcysteine for prevention or treatment of COVID-19?",
+            "score": 31.742956518548546,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 3,
+            "semantic_candidate_rank": 57
+          },
+          {
+            "rank": 4,
+            "document_id": "67gsn4sy",
+            "title": "Strong Correlation Between Prevalence of Severe Vitamin D Deficiency and Population Mortality Rate from COVID-19 in Europe",
+            "score": 30.642758307360364,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 4,
+            "semantic_candidate_rank": 286
+          },
+          {
+            "rank": 5,
+            "document_id": "x4ietehr",
+            "title": "Does Vitamin D play a role in the management of Covid-19 in Brazil?",
+            "score": 30.138340540221925,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 5,
+            "semantic_candidate_rank": 961
+          },
+          {
+            "rank": 6,
+            "document_id": "8hvve871",
+            "title": "The Role of Vitamin D in The Age of COVID-19: A Systematic Review and Meta-Analysis Along with an Ecological Approach",
+            "score": 30.045863925227586,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 6,
+            "semantic_candidate_rank": 148
+          },
+          {
+            "rank": 7,
+            "document_id": "bpfwcssk",
+            "title": "Vitamin D Levels and COVID-19 Susceptibility: Is there any Correlation?",
+            "score": 29.91660051965473,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 7,
+            "semantic_candidate_rank": 11
+          },
+          {
+            "rank": 8,
+            "document_id": "478wbtfb",
+            "title": "Nutrients in prevention, treatment, and management of viral infections; special focus on Coronavirus.",
+            "score": 29.78123550898233,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 8,
+            "semantic_candidate_rank": 96
+          },
+          {
+            "rank": 9,
+            "document_id": "jk0ysuy4",
+            "title": "Nutrients in prevention, treatment, and management of viral infections; special focus on Coronavirus",
+            "score": 29.78123550898233,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 9,
+            "semantic_candidate_rank": 99
+          },
+          {
+            "rank": 10,
+            "document_id": "fm5h7vg0",
+            "title": "Beneficial role of vitamin D3 in the prevention of certain respiratory diseases.",
+            "score": 29.56415184968145,
+            "supplied_grade": 0,
+            "bm25_candidate_rank": 10,
+            "semantic_candidate_rank": null
+          }
+        ]
+      },
+      "semantic": {
+        "query_id": "42",
+        "query": "Does Vitamin D impact COVID-19 prevention and treatment?",
+        "Recall@100": 0.18518518518518517,
+        "nDCG@10": 0.6145870006788592,
+        "RR@10": 1.0,
+        "latency_ms": 199.0278330631554,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 6,
+        "unjudged_top10": 4,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "vjgrq22k",
+            "title": "Vitamin D and COVID-19",
+            "score": 0.7784926891326904,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 116,
+            "semantic_candidate_rank": 1
+          },
+          {
+            "rank": 2,
+            "document_id": "3vpx738n",
+            "title": "Combination prevention for COVID-19",
+            "score": 0.7387294769287109,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "b4w5k7lh",
+            "title": "Vitamin D, Covid-19 and Children",
+            "score": 0.7381187677383423,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 120,
+            "semantic_candidate_rank": 3
+          },
+          {
+            "rank": 4,
+            "document_id": "gg194jvb",
+            "title": "Combination prevention for COVID-19.",
+            "score": 0.7359863519668579,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 4
+          },
+          {
+            "rank": 5,
+            "document_id": "gwf79fj6",
+            "title": "Vitamin D, Covid-19 and Children.",
+            "score": 0.7354049682617188,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 121,
+            "semantic_candidate_rank": 5
+          },
+          {
+            "rank": 6,
+            "document_id": "6hch5vdj",
+            "title": "Prevention and Control of COVID-19",
+            "score": 0.7223374247550964,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 6
+          },
+          {
+            "rank": 7,
+            "document_id": "am4vvqo6",
+            "title": "COVID-19 Therapeutic and Prevention",
+            "score": 0.7137211561203003,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 7
+          },
+          {
+            "rank": 8,
+            "document_id": "1c1etyto",
+            "title": "Covid-19: Public health agencies review whether vitamin D supplements could reduce risk",
+            "score": 0.7054499387741089,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 295,
+            "semantic_candidate_rank": 8
+          },
+          {
+            "rank": 9,
+            "document_id": "4v71xohx",
+            "title": "Association of Vitamin D Deficiency and Treatment with COVID-19 Incidence",
+            "score": 0.7046716213226318,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 2,
+            "semantic_candidate_rank": 9
+          },
+          {
+            "rank": 10,
+            "document_id": "c393bp1g",
+            "title": "Covid-19: Public health agencies review whether vitamin D supplements could reduce risk.",
+            "score": 0.7037872076034546,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 296,
+            "semantic_candidate_rank": 10
+          }
+        ]
+      },
+      "hybrid": {
+        "query_id": "42",
+        "query": "Does Vitamin D impact COVID-19 prevention and treatment?",
+        "Recall@100": 0.3004115226337449,
+        "nDCG@10": 0.8894032934925935,
+        "RR@10": 1.0,
+        "latency_ms": 683.8932500686496,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 10,
+        "unjudged_top10": 0,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "4v71xohx",
+            "title": "Association of Vitamin D Deficiency and Treatment with COVID-19 Incidence",
+            "score": 0.030621785881252923,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 2,
+            "semantic_candidate_rank": 9
+          },
+          {
+            "rank": 2,
+            "document_id": "bpfwcssk",
+            "title": "Vitamin D Levels and COVID-19 Susceptibility: Is there any Correlation?",
+            "score": 0.02900988017658188,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 7,
+            "semantic_candidate_rank": 11
+          },
+          {
+            "rank": 3,
+            "document_id": "svc2xeh1",
+            "title": "Vitamin D Supplementation in Influenza and COVID-19 Infections Comment on: “Evidence that Vitamin D Supplementation Could Reduce Risk of Influenza and COVID-19 Infections and Deaths” Nutrients 2020, 12(4), 988",
+            "score": 0.025206087507926443,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 23,
+            "semantic_candidate_rank": 16
+          },
+          {
+            "rank": 4,
+            "document_id": "pt1i1au3",
+            "title": "Vitamin D Supplementation in Influenza and COVID-19 Infections Comment on: \"Evidence that Vitamin D Supplementation Could Reduce Risk of Influenza and COVID-19 Infections and Deaths\" Nutrients 2020, 12(4), 988",
+            "score": 0.0251821349382325,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 22,
+            "semantic_candidate_rank": 17
+          },
+          {
+            "rank": 5,
+            "document_id": "fe7e60dl",
+            "title": "Vitamin D deficiency and COVID-19 pandemic",
+            "score": 0.024502524502524506,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 31,
+            "semantic_candidate_rank": 14
+          },
+          {
+            "rank": 6,
+            "document_id": "waujy98e",
+            "title": "What is the role of supplementation with ascorbic acid, zinc, vitamin D, or N-acetylcysteine for prevention or treatment of COVID-19?",
+            "score": 0.02442002442002442,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 3,
+            "semantic_candidate_rank": 57
+          },
+          {
+            "rank": 7,
+            "document_id": "gu5vrd2v",
+            "title": "Myth Busters: Dietary Supplements and COVID-19",
+            "score": 0.022862309480754326,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 19,
+            "semantic_candidate_rank": 38
+          },
+          {
+            "rank": 8,
+            "document_id": "jykb5thv",
+            "title": "Myth Busters: Dietary Supplements and COVID-19.",
+            "score": 0.0226010101010101,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 20,
+            "semantic_candidate_rank": 39
+          },
+          {
+            "rank": 9,
+            "document_id": "8ceblnkz",
+            "title": "Role of vitamin D in preventing of COVID-19 infection, progression and severity",
+            "score": 0.022363818090954522,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 27,
+            "semantic_candidate_rank": 32
+          },
+          {
+            "rank": 10,
+            "document_id": "vjgrq22k",
+            "title": "Vitamin D and COVID-19",
+            "score": 0.022075260804769,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 116,
+            "semantic_candidate_rank": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "48",
+    "query": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+    "models": {
+      "bm25_control": {
+        "query_id": "48",
+        "query": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+        "Recall@100": 0.07657657657657657,
+        "nDCG@10": 0.8817297706311845,
+        "RR@10": 1.0,
+        "latency_ms": 908.3256248850375,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 9,
+        "unjudged_top10": 0,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "22y5ewq6",
+            "title": "COVID-19 and the re-opening of schools: a policy maker’s dilemma",
+            "score": 65.38486588257368,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 1,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 2,
+            "document_id": "5eg7hf6r",
+            "title": "COVID-19 and the re-opening of schools: a policy maker's dilemma",
+            "score": 65.38486588257368,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 2,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 3,
+            "document_id": "q5efqr7r",
+            "title": "A mathematical model to guide the re-opening of economies during the COVID-19 pandemic",
+            "score": 61.45604709025069,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 3,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 4,
+            "document_id": "rn3aw7wi",
+            "title": "The far side of the COVID-19 epidemic curve: local re-openings based on globally coordinated triggers may work best",
+            "score": 61.02807245587126,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 4,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 5,
+            "document_id": "ta9g9ceh",
+            "title": "COVID-19: What are the risks in hypertensive patients?",
+            "score": 60.928826952924766,
+            "supplied_grade": 0,
+            "bm25_candidate_rank": 5,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 6,
+            "document_id": "n1jmqx6m",
+            "title": "Predicting the second wave of COVID-19 in Washtenaw County, MI",
+            "score": 59.1091243275421,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 6,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 7,
+            "document_id": "njxqf8bn",
+            "title": "COVID-19: How to Relax Social Distancing If You Must",
+            "score": 58.92737026223078,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 7,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 8,
+            "document_id": "rd8dqeot",
+            "title": "Planning of School Teaching during COVID-19",
+            "score": 58.62816183349721,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 8,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 9,
+            "document_id": "ghrgj3e5",
+            "title": "Increased stressful impact among general population in mainland China amid the COVID-19 pandemic: A nationwide cross-sectional study conducted after Wuhan city's travel ban was lifted.",
+            "score": 58.42771830992026,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 9,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 10,
+            "document_id": "kdsbw4ji",
+            "title": "Mathematic modeling of COVID-19 in the United States",
+            "score": 58.28374118924417,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 10,
+            "semantic_candidate_rank": null
+          }
+        ]
+      },
+      "semantic": {
+        "query_id": "48",
+        "query": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+        "Recall@100": 0.0045045045045045045,
+        "nDCG@10": 0.0,
+        "RR@10": 0.0,
+        "latency_ms": 228.4565840382129,
+        "first_relevant_rank": 15,
+        "relevant_found_top10": 0,
+        "unjudged_top10": 10,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "schb9kvh",
+            "title": "COVID-19 pandemic",
+            "score": 0.7505370378494263,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 1
+          },
+          {
+            "rank": 2,
+            "document_id": "qtqa8b0u",
+            "title": "The COVID-19 pandemic",
+            "score": 0.7498255968093872,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "tuquspgi",
+            "title": "The COVID-19 Pandemic",
+            "score": 0.7498255968093872,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 3
+          },
+          {
+            "rank": 4,
+            "document_id": "qa6nudh4",
+            "title": "Rural areas at risk during COVID-19 pandemic",
+            "score": 0.7496364712715149,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 4
+          },
+          {
+            "rank": 5,
+            "document_id": "56l7o3no",
+            "title": "The COVID-19 pandemic.",
+            "score": 0.7496362328529358,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 5
+          },
+          {
+            "rank": 6,
+            "document_id": "rvgn12nj",
+            "title": "Preventing a covid-19 pandemic",
+            "score": 0.7477564811706543,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 6
+          },
+          {
+            "rank": 7,
+            "document_id": "b358eb10",
+            "title": "Preventing a covid-19 pandemic.",
+            "score": 0.7473872900009155,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 7
+          },
+          {
+            "rank": 8,
+            "document_id": "fo4dtg3y",
+            "title": "What's Important: What Is Our Role in the COVID-19 Pandemic?",
+            "score": 0.7465963959693909,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 8
+          },
+          {
+            "rank": 9,
+            "document_id": "hywvmdjb",
+            "title": "What’s Important: What Is Our Role in the COVID-19 Pandemic?",
+            "score": 0.7453545331954956,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 9
+          },
+          {
+            "rank": 10,
+            "document_id": "83uflkgw",
+            "title": "Engaging students during the COVID-19 pandemic.",
+            "score": 0.7451210021972656,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 10
+          }
+        ]
+      },
+      "hybrid": {
+        "query_id": "48",
+        "query": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+        "Recall@100": 0.04954954954954955,
+        "nDCG@10": 0.5983950669742499,
+        "RR@10": 1.0,
+        "latency_ms": 1137.6998340710998,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 5,
+        "unjudged_top10": 5,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "x6x6a35w",
+            "title": "COVID-19 Related School Closings and Risk of Weight Gain Among Children.",
+            "score": 0.016944444444444443,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 40,
+            "semantic_candidate_rank": 84
+          },
+          {
+            "rank": 2,
+            "document_id": "22y5ewq6",
+            "title": "COVID-19 and the re-opening of schools: a policy maker’s dilemma",
+            "score": 0.01639344262295082,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 1,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 3,
+            "document_id": "schb9kvh",
+            "title": "COVID-19 pandemic",
+            "score": 0.01639344262295082,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 1
+          },
+          {
+            "rank": 4,
+            "document_id": "5eg7hf6r",
+            "title": "COVID-19 and the re-opening of schools: a policy maker's dilemma",
+            "score": 0.016129032258064516,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 2,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 5,
+            "document_id": "qtqa8b0u",
+            "title": "The COVID-19 pandemic",
+            "score": 0.016129032258064516,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 2
+          },
+          {
+            "rank": 6,
+            "document_id": "q5efqr7r",
+            "title": "A mathematical model to guide the re-opening of economies during the COVID-19 pandemic",
+            "score": 0.015873015873015872,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 3,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 7,
+            "document_id": "tuquspgi",
+            "title": "The COVID-19 Pandemic",
+            "score": 0.015873015873015872,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 3
+          },
+          {
+            "rank": 8,
+            "document_id": "qa6nudh4",
+            "title": "Rural areas at risk during COVID-19 pandemic",
+            "score": 0.015625,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 4
+          },
+          {
+            "rank": 9,
+            "document_id": "rn3aw7wi",
+            "title": "The far side of the COVID-19 epidemic curve: local re-openings based on globally coordinated triggers may work best",
+            "score": 0.015625,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 4,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 10,
+            "document_id": "56l7o3no",
+            "title": "The COVID-19 pandemic.",
+            "score": 0.015384615384615385,
+            "supplied_grade": null,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "46",
+    "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+    "models": {
+      "bm25_control": {
+        "query_id": "46",
+        "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+        "Recall@100": 0.08791208791208792,
+        "nDCG@10": 0.22101098802379993,
+        "RR@10": 0.2,
+        "latency_ms": 649.4377080816776,
+        "first_relevant_rank": 5,
+        "relevant_found_top10": 5,
+        "unjudged_top10": 2,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "0eyi1gql",
+            "title": "Multiple Myeloma in the Time of COVID-19",
+            "score": 37.59946938960906,
+            "supplied_grade": 0,
+            "bm25_candidate_rank": 1,
+            "semantic_candidate_rank": 32
+          },
+          {
+            "rank": 2,
+            "document_id": "omen8vvq",
+            "title": "Multiple Myeloma in the Time of COVID-19",
+            "score": 37.59946938960906,
+            "supplied_grade": 0,
+            "bm25_candidate_rank": 2,
+            "semantic_candidate_rank": 31
+          },
+          {
+            "rank": 3,
+            "document_id": "34f1ie66",
+            "title": "[Vitamin D and coronavirus: a new field of use?]",
+            "score": 34.44747109259228,
+            "supplied_grade": null,
+            "bm25_candidate_rank": 3,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 4,
+            "document_id": "gfyx3nz2",
+            "title": "Viramina D e coronavirus: un nuovo campo di impiego?/ [Vitamin D and coronavirus: a new field of use?]",
+            "score": 33.879966084456456,
+            "supplied_grade": null,
+            "bm25_candidate_rank": 4,
+            "semantic_candidate_rank": null
+          },
+          {
+            "rank": 5,
+            "document_id": "za3qypgg",
+            "title": "Associations between immune-suppressive and stimulating drugs and novel COVID-19—a systematic review of current evidence",
+            "score": 32.78937079973393,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 5,
+            "semantic_candidate_rank": 283
+          },
+          {
+            "rank": 6,
+            "document_id": "2697ts31",
+            "title": "Evidence based management guideline for the COVID-19 pandemic - Review article",
+            "score": 32.423732453442966,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 6,
+            "semantic_candidate_rank": 157
+          },
+          {
+            "rank": 7,
+            "document_id": "ver7x3lx",
+            "title": "Evidence Based Management Guideline for the COVID-19 Pandemic - Review article",
+            "score": 32.423732453442966,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 7,
+            "semantic_candidate_rank": 151
+          },
+          {
+            "rank": 8,
+            "document_id": "dgy7qbl5",
+            "title": "COVID-19-associated ARDS treated with DEXamethasone (CoDEX): Study design and rationale for a randomized trial.",
+            "score": 32.172071679951294,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 8,
+            "semantic_candidate_rank": 28
+          },
+          {
+            "rank": 9,
+            "document_id": "b8p4l0yp",
+            "title": "Reducing dexamethasone antiemetic prophylaxis during the COVID-19 pandemic: recommendations from Ontario, Canada",
+            "score": 32.159539327098756,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 9,
+            "semantic_candidate_rank": 5
+          },
+          {
+            "rank": 10,
+            "document_id": "eq8yjxy3",
+            "title": "CryptoDex: A randomised, double-blind, placebo-controlled phase III trial of adjunctive dexamethasone in HIV-infected adults with cryptococcal meningitis: study protocol for a randomised control trial",
+            "score": 32.136295617480265,
+            "supplied_grade": 0,
+            "bm25_candidate_rank": 10,
+            "semantic_candidate_rank": 175
+          }
+        ]
+      },
+      "semantic": {
+        "query_id": "46",
+        "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+        "Recall@100": 0.17582417582417584,
+        "nDCG@10": 0.8769071472672197,
+        "RR@10": 1.0,
+        "latency_ms": 199.39141697250307,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 10,
+        "unjudged_top10": 0,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "tw3luwll",
+            "title": "The use of dexamethasone in the treatment of COVID-19",
+            "score": 0.9623033404350281,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 1
+          },
+          {
+            "rank": 2,
+            "document_id": "7r7rzq36",
+            "title": "Dexamethasone in the management of covid -19",
+            "score": 0.8994638323783875,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 2
+          },
+          {
+            "rank": 3,
+            "document_id": "6l0kb0v3",
+            "title": "Dexamethasone in the management of covid -19.",
+            "score": 0.8984792232513428,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 3
+          },
+          {
+            "rank": 4,
+            "document_id": "gd6dd4qm",
+            "title": "Reducing dexamethasone antiemetic prophylaxis during the COVID-19 pandemic: recommendations from Ontario, Canada",
+            "score": 0.748744010925293,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 11,
+            "semantic_candidate_rank": 4
+          },
+          {
+            "rank": 5,
+            "document_id": "b8p4l0yp",
+            "title": "Reducing dexamethasone antiemetic prophylaxis during the COVID-19 pandemic: recommendations from Ontario, Canada",
+            "score": 0.7479116916656494,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 9,
+            "semantic_candidate_rank": 5
+          },
+          {
+            "rank": 6,
+            "document_id": "mtscqxzv",
+            "title": "Covid-19: Demand for dexamethasone surges as RECOVERY trial publishes preprint.",
+            "score": 0.7212896347045898,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 6
+          },
+          {
+            "rank": 7,
+            "document_id": "71u261na",
+            "title": "Covid-19: Demand for dexamethasone surges as RECOVERY trial publishes preprint",
+            "score": 0.720781147480011,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 7
+          },
+          {
+            "rank": 8,
+            "document_id": "yalhkgcl",
+            "title": "Dexamethasone to the rescue",
+            "score": 0.7005412578582764,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 8
+          },
+          {
+            "rank": 9,
+            "document_id": "cejdjwc5",
+            "title": "Dexamethasone in community-acquired pneumonia",
+            "score": 0.685259997844696,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": null,
+            "semantic_candidate_rank": 9
+          },
+          {
+            "rank": 10,
+            "document_id": "br3ahtf7",
+            "title": "Dexamethasone for COVID-19? Not so fast.",
+            "score": 0.6722222566604614,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 41,
+            "semantic_candidate_rank": 10
+          }
+        ]
+      },
+      "hybrid": {
+        "query_id": "46",
+        "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+        "Recall@100": 0.17582417582417584,
+        "nDCG@10": 0.6156886473955918,
+        "RR@10": 1.0,
+        "latency_ms": 849.8024169821292,
+        "first_relevant_rank": 1,
+        "relevant_found_top10": 8,
+        "unjudged_top10": 0,
+        "top10": [
+          {
+            "rank": 1,
+            "document_id": "b8p4l0yp",
+            "title": "Reducing dexamethasone antiemetic prophylaxis during the COVID-19 pandemic: recommendations from Ontario, Canada",
+            "score": 0.029877369007803793,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 9,
+            "semantic_candidate_rank": 5
+          },
+          {
+            "rank": 2,
+            "document_id": "gd6dd4qm",
+            "title": "Reducing dexamethasone antiemetic prophylaxis during the COVID-19 pandemic: recommendations from Ontario, Canada",
+            "score": 0.029709507042253523,
+            "supplied_grade": 1,
+            "bm25_candidate_rank": 11,
+            "semantic_candidate_rank": 4
+          },
+          {
+            "rank": 3,
+            "document_id": "0eyi1gql",
+            "title": "Multiple Myeloma in the Time of COVID-19",
+            "score": 0.027263007840342125,
+            "supplied_grade": 0,
+            "bm25_candidate_rank": 1,
+            "semantic_candidate_rank": 32
+          },
+          {
+            "rank": 4,
+            "document_id": "omen8vvq",
+            "title": "Multiple Myeloma in the Time of COVID-19",
+            "score": 0.027118043247075507,
+            "supplied_grade": 0,
+            "bm25_candidate_rank": 2,
+            "semantic_candidate_rank": 31
+          },
+          {
+            "rank": 5,
+            "document_id": "ztd7awzv",
+            "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients.",
+            "score": 0.026153846153846153,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 18,
+            "semantic_candidate_rank": 15
+          },
+          {
+            "rank": 6,
+            "document_id": "fqh77aaa",
+            "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients",
+            "score": 0.026144907723855092,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 17,
+            "semantic_candidate_rank": 16
+          },
+          {
+            "rank": 7,
+            "document_id": "dgy7qbl5",
+            "title": "COVID-19-associated ARDS treated with DEXamethasone (CoDEX): Study design and rationale for a randomized trial.",
+            "score": 0.02606951871657754,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 8,
+            "semantic_candidate_rank": 28
+          },
+          {
+            "rank": 8,
+            "document_id": "br3ahtf7",
+            "title": "Dexamethasone for COVID-19? Not so fast.",
+            "score": 0.024186704384724186,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 41,
+            "semantic_candidate_rank": 10
+          },
+          {
+            "rank": 9,
+            "document_id": "6q0y3ewu",
+            "title": "Dexamethasone for COVID-19? Not so fast",
+            "score": 0.02408450704225352,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 40,
+            "semantic_candidate_rank": 11
+          },
+          {
+            "rank": 10,
+            "document_id": "oqgw6ao6",
+            "title": "Short-Term Corticosteroids in SARS-CoV2 Patients: Hospitalists' Perspective",
+            "score": 0.022616917965755177,
+            "supplied_grade": 2,
+            "bm25_candidate_rank": 31,
+            "semantic_candidate_rank": 26
+          }
+        ]
+      }
+    }
+  }
+]

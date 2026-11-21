@@ -1,0 +1,24 @@
+{
+  "milestone": "ENG-18 / 12.3",
+  "status": "complete",
+  "streamlit_version": "1.67.0",
+  "unit_and_integration_tests_passed": 11,
+  "ui_checks": [
+    "Query submission displays ranks, titles, IDs, cosine scores and full abstracts",
+    "Results match the existing five-result development preview",
+    "Result count can change from 5 to 10",
+    "Blank submission clears stale results and displays a prompt",
+    "Unknown words produce a no-match message without an exception"
+  ],
+  "browser_smoke_test": {
+    "url": "http://127.0.0.1:8501",
+    "query": "diffusion imaging newborn brain",
+    "returned": 5,
+    "first_document_id": "4983",
+    "displayed_first_cosine": 0.2647,
+    "first_abstract_visible": true
+  },
+  "ranking_algorithm_changed": false,
+  "quality_metrics_calculated": false,
+  "final_query_batch_run": false
+}

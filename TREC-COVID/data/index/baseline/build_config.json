@@ -1,0 +1,65 @@
+{
+  "name": "baseline",
+  "documents": 171332,
+  "matrix_shape": [
+    171332,
+    214752
+  ],
+  "matrix_nnz": 16251994,
+  "sparse_array_bytes": 195709260,
+  "matrix_sha256": "9ca869792edaa561323db0a79ea36d8d7838d42d7e43cc08f97989e8c91f6e93",
+  "idf_array_sha256": "84fb3e54b1b9227a8dc2184516e5aa3b2504770fb5627fa4815c010b98a0f9ee",
+  "settings": {
+    "analyzer": "word",
+    "lowercase": true,
+    "strip_accents": null,
+    "token_pattern": "(?u)[^\\W_]+",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "stop_words": null,
+    "min_df": 1,
+    "max_df": 1.0,
+    "max_features": null,
+    "binary": false,
+    "sublinear_tf": false,
+    "use_idf": true,
+    "smooth_idf": true,
+    "norm": "l2"
+  },
+  "source_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+  "zero_vector_document_ids": [
+    "ivoyalxq"
+  ],
+  "build_seconds": 17.597328583011404,
+  "peak_RSS_after_build_bytes": 967786496,
+  "no_final_queries_or_judgments_used": true,
+  "fitting": "All corpus titles + abstracts; no query/qrel fitting",
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "snowballstemmer": "3.1.1",
+    "joblib": "1.6.0"
+  },
+  "code_sha256": {
+    "TREC-COVID/build_full_indexes.py": "accf76b6be5b7f3e30b1094d0bfd86390974693303639c61432404c4fe600c3e",
+    "TREC-COVID/tfidf_pipeline.py": "afc8998c72547b4b8f58c99107dedda58bea8a126cc33fcc8b1bcef3a5a1b6f2",
+    "SciFact/build_tfidf.py": "594c212113ce58fe9547f509b7fe1c1fdba577efa64237d1894c9f95fc616a52",
+    "SciFact/experiment_models.py": "a4e312d39eb70f0e9f0d7a689cbad947a1b33f644eba52e033d7d50e9ea19b11"
+  },
+  "ranking_policy": "Positive cosine descending; exact ties by paper ID string ascending; no zero padding",
+  "save_seconds": 3.6715063331648707,
+  "reload_seconds": 1.7692133749369532,
+  "completed_at_utc": "2026-11-16T09:08:07.550881+00:00",
+  "elapsed_worker_seconds": 25.881975082913414,
+  "peak_RSS_entire_build_and_verification_bytes": 1213464576,
+  "serialized_model_bytes": 398429534,
+  "artifact_sha256": {
+    "document_ids.json": "69603d254fb0191a1b830f2cf83fd8ac61d514911a2625afafefc3c69299bdba",
+    "model.joblib": "d685b907e625b8e88cffaf3aa8f030ae978dd1db99ef994e0bca6bc281caad8a",
+    "technical_checks.json": "fefb9a0852e2bd7c73f263638d3e0dceb2f75fcdb0b4d6896cba419303ebedff",
+    "vocabulary.json": "b86b2cdd694292f0ff797b2e4b1a0df7be444dea9941a741fed8bb9a33a4bc8c"
+  }
+}

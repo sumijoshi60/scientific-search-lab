@@ -1,0 +1,74 @@
+{
+  "model": "tfidf_log_stemming",
+  "query": "diffusion imaging newborn brain",
+  "tokens": [
+    "diffus",
+    "imag",
+    "newborn",
+    "brain"
+  ],
+  "matrix_shape": [
+    5183,
+    26630
+  ],
+  "query_shape": [
+    1,
+    26630
+  ],
+  "query_nonzero": 4,
+  "features": [
+    {
+      "term": "brain",
+      "column": 4778,
+      "idf": 3.876578435763829,
+      "query_weight": 0.37044629329995704,
+      "top_paper_weight": 0.04651632918526892,
+      "contribution": 0.017231801724603483
+    },
+    {
+      "term": "diffus",
+      "column": 7892,
+      "idf": 5.276666119016055,
+      "query_weight": 0.5042388377176781,
+      "top_paper_weight": 0.2091079242911258,
+      "contribution": 0.10544033670211349
+    },
+    {
+      "term": "imag",
+      "column": 12523,
+      "idf": 4.4473867641315294,
+      "query_weight": 0.4249928045939805,
+      "top_paper_weight": 0.09035589054805375,
+      "contribution": 0.03840060333560409
+    },
+    {
+      "term": "newborn",
+      "column": 16702,
+      "idf": 6.845282036929901,
+      "query_weight": 0.6541359601495625,
+      "top_paper_weight": 0.08213877208268056,
+      "contribution": 0.05372992454181033
+    }
+  ],
+  "top3": [
+    {
+      "rank": 1,
+      "document_id": "4983",
+      "title": "Microstructural development of human newborn cerebral white matter assessed in vivo by diffusion tensor magnetic resonance imaging.",
+      "score": 0.21480266630413142
+    },
+    {
+      "rank": 2,
+      "document_id": "19685306",
+      "title": "Orientationally invariant indices of axon diameter and density from diffusion MRI.",
+      "score": 0.17968908226205088
+    },
+    {
+      "rank": 3,
+      "document_id": "39390206",
+      "title": "A diffusion tensor magnetic resonance imaging study of brain tissue from patients with migraine.",
+      "score": 0.1735487822887203
+    }
+  ],
+  "model_sha256": "198e330455637eafb9d5d878011ed5aa2248b4384433ec7877292eda45b02866"
+}

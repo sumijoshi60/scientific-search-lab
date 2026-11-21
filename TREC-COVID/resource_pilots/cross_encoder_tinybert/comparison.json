@@ -1,0 +1,441 @@
+{
+  "status": "COMPLETE",
+  "results": [
+    {
+      "status": "PASS",
+      "device": "cpu",
+      "batch_size": 16,
+      "precision": "float32",
+      "query_ids": [
+        "1",
+        "25",
+        "50"
+      ],
+      "measured_pairs": 1200,
+      "repeats": 3,
+      "max_pair_tokens": 512,
+      "model_load_seconds": 0.1296575830783695,
+      "model_parameters": 4386049,
+      "mean_seconds_per100": 0.3095340743505706,
+      "median_seconds_per100": 0.3373685840051621,
+      "p95_seconds_per100": 0.3838056083768606,
+      "stress_mean_seconds_per100": 0.4416438890621066,
+      "peak_RSS_MiB": 651.484375,
+      "input_stats": {
+        "all_pairs": 5000,
+        "truncated_pairs": 255,
+        "truncation_fraction": 0.051,
+        "max_raw_pair_tokens": 1582,
+        "selected_pairs": 300,
+        "selected_truncated_pairs": 22,
+        "raw_pair_token_p50": 246.0,
+        "raw_pair_token_p95": 514.0
+      },
+      "all_outputs_finite": true,
+      "no_scores_or_rankings_saved": true,
+      "records": [
+        {
+          "group": "1",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.23360100015997887
+        },
+        {
+          "group": "25",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.3904827078804374
+        },
+        {
+          "group": "50",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.35170466685667634
+        },
+        {
+          "group": "longest100",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.439347832929343
+        },
+        {
+          "group": "25",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.35957200010307133
+        },
+        {
+          "group": "50",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.3373685840051621
+        },
+        {
+          "group": "longest100",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.444002625066787
+        },
+        {
+          "group": "1",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.20528004202060401
+        },
+        {
+          "group": "50",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.3287509169895202
+        },
+        {
+          "group": "longest100",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.44158120919018984
+        },
+        {
+          "group": "1",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.20525679201819003
+        },
+        {
+          "group": "25",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.3737899591214955
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "device": "cpu",
+      "batch_size": 32,
+      "precision": "float32",
+      "query_ids": [
+        "1",
+        "25",
+        "50"
+      ],
+      "measured_pairs": 1200,
+      "repeats": 3,
+      "max_pair_tokens": 512,
+      "model_load_seconds": 0.09597820811904967,
+      "model_parameters": 4386049,
+      "mean_seconds_per100": 0.3325199122644133,
+      "median_seconds_per100": 0.37461429205723107,
+      "p95_seconds_per100": 0.40592215033248064,
+      "stress_mean_seconds_per100": 0.44283734704367816,
+      "peak_RSS_MiB": 843.125,
+      "input_stats": {
+        "all_pairs": 5000,
+        "truncated_pairs": 255,
+        "truncation_fraction": 0.051,
+        "max_raw_pair_tokens": 1582,
+        "selected_pairs": 300,
+        "selected_truncated_pairs": 22,
+        "raw_pair_token_p50": 246.0,
+        "raw_pair_token_p95": 514.0
+      },
+      "all_outputs_finite": true,
+      "no_scores_or_rankings_saved": true,
+      "records": [
+        {
+          "group": "1",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.24232795811258256
+        },
+        {
+          "group": "25",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.41562741715461016
+        },
+        {
+          "group": "50",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.376922250026837
+        },
+        {
+          "group": "longest100",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.43416066700592637
+        },
+        {
+          "group": "25",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.3761770420242101
+        },
+        {
+          "group": "50",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.3688163748010993
+        },
+        {
+          "group": "longest100",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.4360277911182493
+        },
+        {
+          "group": "1",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.22646733396686614
+        },
+        {
+          "group": "50",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.39136425009928644
+        },
+        {
+          "group": "longest100",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.4583235830068588
+        },
+        {
+          "group": "1",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.22036229213699698
+        },
+        {
+          "group": "25",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.37461429205723107
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "device": "mps",
+      "batch_size": 16,
+      "precision": "float32",
+      "query_ids": [
+        "1",
+        "25",
+        "50"
+      ],
+      "measured_pairs": 1200,
+      "repeats": 3,
+      "max_pair_tokens": 512,
+      "model_load_seconds": 0.5799505419563502,
+      "model_parameters": 4386049,
+      "mean_seconds_per100": 0.35890906027311253,
+      "median_seconds_per100": 0.32287829206325114,
+      "p95_seconds_per100": 0.6858795333653687,
+      "stress_mean_seconds_per100": 0.3903907364389549,
+      "peak_RSS_MiB": 424.8125,
+      "input_stats": {
+        "all_pairs": 5000,
+        "truncated_pairs": 255,
+        "truncation_fraction": 0.051,
+        "max_raw_pair_tokens": 1582,
+        "selected_pairs": 300,
+        "selected_truncated_pairs": 22,
+        "raw_pair_token_p50": 246.0,
+        "raw_pair_token_p95": 514.0
+      },
+      "all_outputs_finite": true,
+      "no_scores_or_rankings_saved": true,
+      "records": [
+        {
+          "group": "1",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.9094883329235017
+        },
+        {
+          "group": "25",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.3037261248100549
+        },
+        {
+          "group": "50",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.2787964998278767
+        },
+        {
+          "group": "longest100",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.38218237506225705
+        },
+        {
+          "group": "25",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.32287829206325114
+        },
+        {
+          "group": "50",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.34071391681209207
+        },
+        {
+          "group": "longest100",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.3978132090996951
+        },
+        {
+          "group": "1",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.20500575006008148
+        },
+        {
+          "group": "50",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.32777433283627033
+        },
+        {
+          "group": "longest100",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.39117662515491247
+        },
+        {
+          "group": "1",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.19133195909671485
+        },
+        {
+          "group": "25",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.3504663340281695
+        }
+      ],
+      "gpu_tensor_MiB": 16.836181640625,
+      "gpu_driver_MiB": 1040.625
+    },
+    {
+      "status": "PASS",
+      "device": "mps",
+      "batch_size": 32,
+      "precision": "float32",
+      "query_ids": [
+        "1",
+        "25",
+        "50"
+      ],
+      "measured_pairs": 1200,
+      "repeats": 3,
+      "max_pair_tokens": 512,
+      "model_load_seconds": 0.22140775015577674,
+      "model_parameters": 4386049,
+      "mean_seconds_per100": 0.3250864399079647,
+      "median_seconds_per100": 0.3429782090242952,
+      "p95_seconds_per100": 0.4054407415911555,
+      "stress_mean_seconds_per100": 0.3973404443822801,
+      "peak_RSS_MiB": 460.625,
+      "input_stats": {
+        "all_pairs": 5000,
+        "truncated_pairs": 255,
+        "truncation_fraction": 0.051,
+        "max_raw_pair_tokens": 1582,
+        "selected_pairs": 300,
+        "selected_truncated_pairs": 22,
+        "raw_pair_token_p50": 246.0,
+        "raw_pair_token_p95": 514.0
+      },
+      "all_outputs_finite": true,
+      "no_scores_or_rankings_saved": true,
+      "records": [
+        {
+          "group": "1",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.24464195896871388
+        },
+        {
+          "group": "25",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.41452554194256663
+        },
+        {
+          "group": "50",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.33737441594712436
+        },
+        {
+          "group": "longest100",
+          "repeat": 1,
+          "pairs": 100,
+          "seconds": 0.405496709048748
+        },
+        {
+          "group": "25",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.38439866714179516
+        },
+        {
+          "group": "50",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.3429782090242952
+        },
+        {
+          "group": "longest100",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.3954807079862803
+        },
+        {
+          "group": "1",
+          "repeat": 2,
+          "pairs": 100,
+          "seconds": 0.22557858400978148
+        },
+        {
+          "group": "50",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.3431711250450462
+        },
+        {
+          "group": "longest100",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.391043916111812
+        },
+        {
+          "group": "1",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.2412959160283208
+        },
+        {
+          "group": "25",
+          "repeat": 3,
+          "pairs": 100,
+          "seconds": 0.3918135410640389
+        }
+      ],
+      "gpu_tensor_MiB": 16.836181640625,
+      "gpu_driver_MiB": 1040.625
+    }
+  ],
+  "protected_files_unchanged": 118,
+  "resource_check_only": true,
+  "relevance_evaluation_performed": false,
+  "rankings_or_app_changed": false
+}

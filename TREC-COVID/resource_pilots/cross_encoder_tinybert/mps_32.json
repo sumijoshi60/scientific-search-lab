@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "device": "mps",
+  "batch_size": 32,
+  "precision": "float32",
+  "query_ids": [
+    "1",
+    "25",
+    "50"
+  ],
+  "measured_pairs": 1200,
+  "repeats": 3,
+  "max_pair_tokens": 512,
+  "model_load_seconds": 0.22140775015577674,
+  "model_parameters": 4386049,
+  "mean_seconds_per100": 0.3250864399079647,
+  "median_seconds_per100": 0.3429782090242952,
+  "p95_seconds_per100": 0.4054407415911555,
+  "stress_mean_seconds_per100": 0.3973404443822801,
+  "peak_RSS_MiB": 460.625,
+  "input_stats": {
+    "all_pairs": 5000,
+    "truncated_pairs": 255,
+    "truncation_fraction": 0.051,
+    "max_raw_pair_tokens": 1582,
+    "selected_pairs": 300,
+    "selected_truncated_pairs": 22,
+    "raw_pair_token_p50": 246.0,
+    "raw_pair_token_p95": 514.0
+  },
+  "all_outputs_finite": true,
+  "no_scores_or_rankings_saved": true,
+  "records": [
+    {
+      "group": "1",
+      "repeat": 1,
+      "pairs": 100,
+      "seconds": 0.24464195896871388
+    },
+    {
+      "group": "25",
+      "repeat": 1,
+      "pairs": 100,
+      "seconds": 0.41452554194256663
+    },
+    {
+      "group": "50",
+      "repeat": 1,
+      "pairs": 100,
+      "seconds": 0.33737441594712436
+    },
+    {
+      "group": "longest100",
+      "repeat": 1,
+      "pairs": 100,
+      "seconds": 0.405496709048748
+    },
+    {
+      "group": "25",
+      "repeat": 2,
+      "pairs": 100,
+      "seconds": 0.38439866714179516
+    },
+    {
+      "group": "50",
+      "repeat": 2,
+      "pairs": 100,
+      "seconds": 0.3429782090242952
+    },
+    {
+      "group": "longest100",
+      "repeat": 2,
+      "pairs": 100,
+      "seconds": 0.3954807079862803
+    },
+    {
+      "group": "1",
+      "repeat": 2,
+      "pairs": 100,
+      "seconds": 0.22557858400978148
+    },
+    {
+      "group": "50",
+      "repeat": 3,
+      "pairs": 100,
+      "seconds": 0.3431711250450462
+    },
+    {
+      "group": "longest100",
+      "repeat": 3,
+      "pairs": 100,
+      "seconds": 0.391043916111812
+    },
+    {
+      "group": "1",
+      "repeat": 3,
+      "pairs": 100,
+      "seconds": 0.2412959160283208
+    },
+    {
+      "group": "25",
+      "repeat": 3,
+      "pairs": 100,
+      "seconds": 0.3918135410640389
+    }
+  ],
+  "gpu_tensor_MiB": 16.836181640625,
+  "gpu_driver_MiB": 1040.625
+}

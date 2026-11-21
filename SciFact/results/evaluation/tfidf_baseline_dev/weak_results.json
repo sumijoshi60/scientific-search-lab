@@ -1,0 +1,559 @@
+{
+  "selection": "Three illustrative weaknesses chosen after development evaluation: an absent top-100 match, acronym/word-form mismatch, and an outside-top-10 match. They are not a representative sample or a frequency estimate.",
+  "diagnostic_policy": "Same fitted index, tokenizer and scoring settings. Full positive-score ranks inspected only for these three development queries; saved rankings unchanged. Diagnostic score agreement checked to 1e-12.",
+  "qrels_caveat": "Expected means listed in supplied BEIR judgments, not independently verified evidence or factual agreement. Unjudged returned papers are not relabeled irrelevant.",
+  "search_configuration_changed": false,
+  "final_queries_inspected": false,
+  "index_config_sha256": "53d7fbbf7e71f3c7812e2b78185f248ff977773a7c2946821934206294efb322",
+  "evaluation_aggregate_sha256": "26428842cd72b498400382e0aa9a89b5af563b8bc2a937b23db2618685f3c4db",
+  "diagnostic_script_sha256": "986166f547cfde0c89f251139c3d91d6d464865053945d4363ae385b6e0bfa58",
+  "cases": [
+    {
+      "query_id": "173",
+      "query": "Bcp1 is a chaperone for Rpl23.",
+      "category": "Specific entity names missing from the searchable text",
+      "explanation": "The query's bcp1 and rpl23 tokens are absent from the fitted vocabulary. The listed paper also lacks chaperone in its title/abstract; only a, is and for contribute to its score. The first result scores strongly on chaperone but does not identify the requested entities.",
+      "interpretation": "This is a limitation of matching the supplied titles/abstracts. A listed relevant paper need not state the specific claim in its abstract. This observation does not establish that the qrel is wrong or that another algorithm would recover the missing evidence.",
+      "possible_followup": "After discussing improvements, investigate entity-aware retrieval or additional source text. Stemming alone cannot invent absent entity names.",
+      "metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 0.0,
+        "RR@10": 0.0
+      },
+      "unknown_query_terms": [
+        "bcp1",
+        "rpl23"
+      ],
+      "expected_papers": [
+        {
+          "document_id": "8126244",
+          "title": "Rational Extension of the Ribosome Biogenesis Pathway Using Network-Guided Genetics",
+          "abstract": "Biogenesis of ribosomes is an essential cellular process conserved across all eukaryotes and is known to require >170 genes for the assembly, modification, and trafficking of ribosome components through multiple cellular compartments. Despite intensive study, this pathway likely involves many additional genes. Here, we employ network-guided genetics-an approach for associating candidate genes with biological processes that capitalizes on recent advances in functional genomic and proteomic studies-to computationally identify additional ribosomal biogenesis genes. We experimentally evaluated >100 candidate yeast genes in a battery of assays, confirming involvement of at least 15 new genes, including previously uncharacterized genes (YDL063C, YIL091C, YOR287C, YOR006C/TSR3, YOL022C/TSR4). We associate the new genes with specific aspects of ribosomal subunit maturation, ribosomal particle association, and ribosomal subunit nuclear export, and we identify genes specifically required for the processing of 5S, 7S, 20S, 27S, and 35S rRNAs. These results reveal new connections between ribosome biogenesis and mRNA splicing and add >10% new genes-most with human orthologs-to the biogenesis pathway, significantly extending our understanding of a universally conserved eukaryotic process.",
+          "supplied_relevance": 1,
+          "judgment_status": "supplied relevant",
+          "rank_in_saved_top100": null,
+          "diagnostic_rank_among_positive_scores": 1303,
+          "diagnostic_cosine": 0.01887625948355577,
+          "query_terms_missing_from_paper": [
+            "bcp1",
+            "chaperone",
+            "rpl23"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "for",
+              "contribution": 0.008592426586788318
+            },
+            {
+              "term": "is",
+              "contribution": 0.006209826447625016
+            },
+            {
+              "term": "a",
+              "contribution": 0.004074006449142438
+            }
+          ]
+        }
+      ],
+      "returned_top3": [
+        {
+          "document_id": "20524091",
+          "title": "Chaperoning stem cells: a role for heat shock proteins in the modulation of stem cell self-renewal and differentiation?",
+          "abstract": "Self-renewal and differentiation of stem cells are tightly regulated processes subject to intrinsic and extrinsic signals. Molecular chaperones and co-chaperones, especially heat shock proteins (Hsp), are ubiquitous molecules involved in the modulation of protein conformational and complexation states. The function of Hsp, which are typically associated with stress response and tolerance, is well characterized in differentiated cells, while their role in stem cells remains unclear. It appears that embryonic stem cells exhibit increased stress tolerance and concomitant high levels of chaperone expression. This review critically evaluates stem cell research from a molecular chaperone perspective. Furthermore, we propose a model of chaperone-modulated self-renewal in mouse embryonic stem cells.",
+          "supplied_relevance": null,
+          "judgment_status": "unjudged",
+          "rank_in_saved_top100": 1,
+          "diagnostic_rank_among_positive_scores": 1,
+          "diagnostic_cosine": 0.3071600157923722,
+          "query_terms_missing_from_paper": [
+            "bcp1",
+            "rpl23"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "chaperone",
+              "contribution": 0.2913043559942488
+            },
+            {
+              "term": "a",
+              "contribution": 0.00802099075315503
+            },
+            {
+              "term": "is",
+              "contribution": 0.004075346233646929
+            },
+            {
+              "term": "for",
+              "contribution": 0.003759322811321402
+            }
+          ]
+        },
+        {
+          "document_id": "13907427",
+          "title": "DNA repair factor APLF is a histone chaperone.",
+          "abstract": "Poly(ADP-ribosyl)ation plays a major role in DNA repair, where it regulates chromatin relaxation as one of the critical events in the repair process. However, the molecular mechanism by which poly(ADP-ribose) modulates chromatin remains poorly understood. Here we identify the poly(ADP-ribose)-regulated protein APLF as a DNA-damage-specific histone chaperone. APLF preferentially binds to the histone H3/H4 tetramer via its C-terminal acidic motif, which is homologous to the motif conserved in the histone chaperones of the NAP1L family (NAP1L motif). We further demonstrate that APLF exhibits histone chaperone activities in a manner that is dependent on its acidic domain and that the NAP1L motif is critical for the repair capacity of APLF in vivo. Finally, we identify structural analogs of APLF in lower eukaryotes with the ability to bind histones and localize to the sites of DNA-damage-induced poly(ADP-ribosyl)ation. Collectively, these findings define the involvement of histone chaperones in poly(ADP-ribose)-regulated DNA repair reactions.",
+          "supplied_relevance": null,
+          "judgment_status": "unjudged",
+          "rank_in_saved_top100": 2,
+          "diagnostic_rank_among_positive_scores": 2,
+          "diagnostic_cosine": 0.19203324221812765,
+          "query_terms_missing_from_paper": [
+            "bcp1",
+            "rpl23"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "chaperone",
+              "contribution": 0.17369486717473784
+            },
+            {
+              "term": "is",
+              "contribution": 0.009719960696479894
+            },
+            {
+              "term": "a",
+              "contribution": 0.00637685817741574
+            },
+            {
+              "term": "for",
+              "contribution": 0.0022415561694941652
+            }
+          ]
+        },
+        {
+          "document_id": "37164306",
+          "title": "Knockdown of the co-chaperone Hop promotes extranuclear accumulation of Stat3 in mouse embryonic stem cells.",
+          "abstract": "A key event in the mechanism of mouse embryonic stem cell (mESC) pluripotency is phosphorylation, dimerisation and translocation to the nucleus of the signal transducer and activator of transcription3, Stat3. We used RNAi to suppress the levels of the co-chaperone Hsp70/Hsp90 organising protein (Hop) in an mESC line. Hop knockdown caused 68% depletion in Stat3 mRNA levels, decreased soluble pYStat3 levels, and led to an extranuclear accumulation of Stat3. The major binding partner of Hop, Hsp90, co-localised with a small non-nuclear fraction of Stat3 in mESCs, and both Stat3 and Hop co-precipitated with Hsp90. Hop knockdown did not affect Nanog and Oct4 protein levels; however, Nanog mRNA levels were decreased. We found that in the absence of Hop, mESCs lost their pluripotent ability to form embryoid bodies with a basement membrane. These data suggest that Hop facilitates the phosphorylation and nuclear translocation of Stat3, implying a role for the Hsp70/Hsp90 chaperone heterocomplex machinery in pluripotency signalling.",
+          "supplied_relevance": null,
+          "judgment_status": "unjudged",
+          "rank_in_saved_top100": 3,
+          "diagnostic_rank_among_positive_scores": 3,
+          "diagnostic_cosine": 0.17620833920183962,
+          "query_terms_missing_from_paper": [
+            "bcp1",
+            "rpl23"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "chaperone",
+              "contribution": 0.16567035861066137
+            },
+            {
+              "term": "a",
+              "contribution": 0.006082254462931216
+            },
+            {
+              "term": "is",
+              "contribution": 0.0023177273463230483
+            },
+            {
+              "term": "for",
+              "contribution": 0.0021379987819239903
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query_id": "955",
+      "query": "Pioneer factor OCT3/4 interacts with major chromatin remodeling factors.",
+      "category": "Acronym and word-form mismatch",
+      "explanation": "The tokenizer splits OCT3/4 into oct3 and 4. Both listed papers instead use Oct4. It also keeps interacts distinct from interactions/interacting, and remodeling distinct from modifying. The first result obtains most of its score from oct3, while one listed paper is at 79 and the other at 162.",
+      "interpretation": "The high-ranked paper mentions the query's exact acronym but is not listed in this query's judgments. That does not prove it irrelevant. The lexical representation favors exact forms over the interaction relation requested by the query.",
+      "possible_followup": "Discuss controlled abbreviation normalization and word/character n-gram experiments on development queries; do not assume they will improve results.",
+      "metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 0.5,
+        "RR@10": 0.0
+      },
+      "unknown_query_terms": [],
+      "expected_papers": [
+        {
+          "document_id": "2078658",
+          "title": "Oct4 links multiple epigenetic pathways to the pluripotency network",
+          "abstract": "Oct4 is a well-known transcription factor that plays fundamental roles in stem cell self-renewal, pluripotency, and somatic cell reprogramming. However, limited information is available on Oct4-associated protein complexes and their intrinsic protein-protein interactions that dictate Oct4's critical regulatory activities. Here we employed an improved affinity purification approach combined with mass spectrometry to purify Oct4 protein complexes in mouse embryonic stem cells (mESCs), and discovered many novel Oct4 partners important for self-renewal and pluripotency of mESCs. Notably, we found that Oct4 is associated with multiple chromatin-modifying complexes with documented as well as newly proved functional significance in stem cell maintenance and somatic cell reprogramming. Our study establishes a solid biochemical basis for genetic and epigenetic regulation of stem cell pluripotency and provides a framework for exploring alternative factor-based reprogramming strategies.",
+          "supplied_relevance": 1,
+          "judgment_status": "supplied relevant",
+          "rank_in_saved_top100": null,
+          "diagnostic_rank_among_positive_scores": 162,
+          "diagnostic_cosine": 0.03652679508301128,
+          "query_terms_missing_from_paper": [
+            "4",
+            "factors",
+            "interacts",
+            "major",
+            "oct3",
+            "pioneer",
+            "remodeling"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "chromatin",
+              "contribution": 0.016196004342985154
+            },
+            {
+              "term": "factor",
+              "contribution": 0.01583963427758636
+            },
+            {
+              "term": "with",
+              "contribution": 0.004491156462439766
+            }
+          ]
+        },
+        {
+          "document_id": "30507607",
+          "title": "An Oct4-Centered Protein Interaction Network in Embryonic Stem Cells",
+          "abstract": "Transcription factors, such as Oct4, are critical for establishing and maintaining pluripotent cell identity. Whereas the genomic locations of several pluripotency transcription factors have been reported, the spectrum of their interaction partners is underexplored. Here, we use an improved affinity protocol to purify Oct4-interacting proteins from mouse embryonic stem cells (ESCs). Subsequent purification of Oct4 partners Sall4, Tcfcp2l1, Dax1, and Esrrb resulted in an Oct4 interactome of 166 proteins, including transcription factors and chromatin-modifying complexes with documented roles in self-renewal, but also many factors not previously associated with the ESC network. We find that Esrrb associated with the basal transcription machinery and also detect interactions between transcription factors and components of the TGF-beta, Notch, and Wnt signaling pathways. Acute depletion of Oct4 reduced binding of Tcfcp2l1, Dax1, and Esrrb to several target genes. In conclusion, our purification protocol allowed us to bring greater definition to the circuitry controlling pluripotent cell identity.",
+          "supplied_relevance": 1,
+          "judgment_status": "supplied relevant",
+          "rank_in_saved_top100": 79,
+          "diagnostic_rank_among_positive_scores": 79,
+          "diagnostic_cosine": 0.05752212211895285,
+          "query_terms_missing_from_paper": [
+            "4",
+            "factor",
+            "interacts",
+            "major",
+            "oct3",
+            "pioneer",
+            "remodeling"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "factors",
+              "contribution": 0.03821636403218237
+            },
+            {
+              "term": "chromatin",
+              "contribution": 0.01511450240846779
+            },
+            {
+              "term": "with",
+              "contribution": 0.004191255678302687
+            }
+          ]
+        }
+      ],
+      "returned_top3": [
+        {
+          "document_id": "24530633",
+          "title": "Identification and characterization of subpopulations in undifferentiated ES cell culture.",
+          "abstract": "Embryonic stem (ES) cells are pluripotent cells derived from the inner cell mass (ICM) and the epiblast, and have been suggested to be a homogeneous population with characteristics intermediate between them. These cells express Oct3/4 and Rex1 genes, which have been used as markers to indicate the undifferentiated state of ES cells. Whereas Oct3/4 is expressed in totipotent and pluripotent cells in the mouse life cycle, Rex1 expression is restricted to the ICM, and is downregulated in pluripotent cell populations in the later stages, i.e. the epiblast and primitive ectoderm (PrE). To address whether ES cells comprise a homogeneous population equivalent to a certain developmental stage of pluripotent cells or a heterogeneous population composed of cells corresponding to various stages of differentiation, we established knock-in ES cell lines in which genes for fluorescent proteins were inserted into the Rex1 and Oct3/4 gene loci to visualize the expression of these genes. We found that undifferentiated ES cells included at least two different populations, Rex1(+)/Oct3/4(+) cells and Rex1(-)/Oct3/4(+) cells. The Rex1(-)/Oct3/4(+) and Rex1(+)/Oct3/4(+) populations could convert into each other in the presence of LIF. In accordance with our assumption that Rex1(+)/Oct3/4(+) cells and Rex1(-)/Oct3/4(+) cells have characteristics similar to those of ICM and early-PrE cells, Rex1(+)/Oct3/4(+) cells predominantly differentiated into primitive ectoderm and contributed to chimera formation, whereas Rex1(-)/Oct3/4(+) cells differentiated into cells of the somatic lineage more efficiently than non-fractionated ES cells in vitro and showed poor ability to contribute to chimera formation. These results confirmed that undifferentiated ES cell culture contains subpopulations corresponding to ICM, epiblast and PrE.",
+          "supplied_relevance": null,
+          "judgment_status": "unjudged",
+          "rank_in_saved_top100": 1,
+          "diagnostic_rank_among_positive_scores": 1,
+          "diagnostic_cosine": 0.3164112867299804,
+          "query_terms_missing_from_paper": [
+            "chromatin",
+            "factor",
+            "factors",
+            "interacts",
+            "major",
+            "pioneer",
+            "remodeling"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "oct3",
+              "contribution": 0.28453097711562064
+            },
+            {
+              "term": "4",
+              "contribution": 0.03064252731230401
+            },
+            {
+              "term": "with",
+              "contribution": 0.001237782302055791
+            }
+          ]
+        },
+        {
+          "document_id": "23208167",
+          "title": "Catalytic-Independent Functions of PARP-1 Determine Sox2 Pioneer Activity at Intractable Genomic Loci.",
+          "abstract": "Pioneer transcription factors (TFs) function as genomic first responders, binding to inaccessible regions of chromatin to promote enhancer formation. The mechanism by which pioneer TFs gain access to chromatin remains an important unanswered question. Here we show that PARP-1, a nucleosome-binding protein, cooperates with intrinsic properties of the pioneer TF Sox2 to facilitate its binding to intractable genomic loci in embryonic stem cells. These actions of PARP-1 occur independently of its poly(ADP-ribosyl) transferase activity. PARP-1-dependent Sox2-binding sites reside in euchromatic regions of the genome with relatively high nucleosome occupancy and low co-occupancy by other transcription factors. PARP-1 stabilizes Sox2 binding to nucleosomes at suboptimal sites through cooperative interactions on DNA. Our results define intrinsic and extrinsic features that determine Sox2 pioneer activity. The conditional pioneer activity observed with Sox2 at a subset of binding sites may be a key feature of other pioneer TFs operating at intractable genomic loci.",
+          "supplied_relevance": null,
+          "judgment_status": "unjudged",
+          "rank_in_saved_top100": 2,
+          "diagnostic_rank_among_positive_scores": 2,
+          "diagnostic_cosine": 0.294825962953874,
+          "query_terms_missing_from_paper": [
+            "4",
+            "factor",
+            "interacts",
+            "major",
+            "oct3",
+            "remodeling"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "pioneer",
+              "contribution": 0.25744184667690234
+            },
+            {
+              "term": "chromatin",
+              "contribution": 0.022735007929408028
+            },
+            {
+              "term": "factors",
+              "contribution": 0.011496896369119549
+            },
+            {
+              "term": "with",
+              "contribution": 0.0031522119784440764
+            }
+          ]
+        },
+        {
+          "document_id": "11011905",
+          "title": "Pioneer Transcription Factors Target Partial DNA Motifs on Nucleosomes to Initiate Reprogramming",
+          "abstract": "Pioneer transcription factors (TFs) access silent chromatin and initiate cell-fate changes, using diverse types of DNA binding domains (DBDs). FoxA, the paradigm pioneer TF, has a winged helix DBD that resembles linker histone and thereby binds its target sites on nucleosomes and in compacted chromatin. Herein, we compare the nucleosome and chromatin targeting activities of Oct4 (POU DBD), Sox2 (HMG box DBD), Klf4 (zinc finger DBD), and c-Myc (bHLH DBD), which together reprogram somatic cells to pluripotency. Purified Oct4, Sox2, and Klf4 proteins can bind nucleosomes in vitro, and in vivo they preferentially target silent sites enriched for nucleosomes. Pioneer activity relates simply to the ability of a given DBD to target partial motifs displayed on the nucleosome surface. Such partial motif recognition can occur by coordinate binding between factors. Our findings provide insight into how pioneer factors can target naive chromatin sites.",
+          "supplied_relevance": null,
+          "judgment_status": "unjudged",
+          "rank_in_saved_top100": 3,
+          "diagnostic_rank_among_positive_scores": 3,
+          "diagnostic_cosine": 0.26567509320843635,
+          "query_terms_missing_from_paper": [
+            "4",
+            "factor",
+            "interacts",
+            "major",
+            "oct3",
+            "remodeling",
+            "with"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "pioneer",
+              "contribution": 0.19359636111164508
+            },
+            {
+              "term": "chromatin",
+              "contribution": 0.04787085554666945
+            },
+            {
+              "term": "factors",
+              "contribution": 0.024207876550121826
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query_id": "4",
+      "query": "1-1% of colorectal cancer patients are diagnosed with regional or distant metastases.",
+      "category": "Retrieved relevant paper but poor placement in the first ten",
+      "explanation": "The supplied relevant paper is at rank 13. Its title/abstract lacks regional, distant and metastases, while the first result contains metastases repeatedly and receives a large score contribution from that word. This produces Recall@100 of 1 but nDCG@10 and RR@10 of 0.",
+      "interpretation": "The first paper is topically plausible but unjudged for this query. This is a failure against the supplied benchmark expectation, not proof that the first result is useless. The unusual original query wording 1-1% is preserved as supplied, not corrected.",
+      "possible_followup": "Inspect term weighting and title/body effects as later controlled experiments. Keep the original query and judgments intact.",
+      "metrics": {
+        "nDCG@10": 0.0,
+        "Recall@100": 1.0,
+        "RR@10": 0.0
+      },
+      "unknown_query_terms": [],
+      "expected_papers": [
+        {
+          "document_id": "22942787",
+          "title": "Relation between Medicare screening reimbursement and stage at diagnosis for older patients with colon cancer.",
+          "abstract": "CONTEXT Medicare's reimbursement policy was changed in 1998 to provide coverage for screening colonoscopies for patients with increased colon cancer risk, and expanded further in 2001 to cover screening colonoscopies for all individuals. OBJECTIVE To determine whether the Medicare reimbursement policy changes were associated with an increase in either colonoscopy use or early stage colon cancer diagnosis. DESIGN, SETTING, AND PARTICIPANTS Patients in the Surveillance, Epidemiology, and End Results Medicare linked database who were 67 years of age and older and had a primary diagnosis of colon cancer during 1992-2002, as well as a group of Medicare beneficiaries who resided in Surveillance, Epidemiology, and End Results areas but who were not diagnosed with cancer. MAIN OUTCOME MEASURES Trends in colonoscopy and sigmoidoscopy use among Medicare beneficiaries without cancer were assessed using multivariate Poisson regression. Among the patients with cancer, stage was classified as early (stage I) vs all other (stages II-IV). Time was categorized as period 1 (no screening coverage, 1992-1997), period 2 (limited coverage, January 1998-June 2001), and period 3 (universal coverage, July 2001-December 2002). A multivariate logistic regression (outcome = early stage) was used to assess temporal trends in stage at diagnosis; an interaction term between tumor site and time was included. RESULTS Colonoscopy use increased from an average rate of 285/100,000 per quarter in period 1 to 889 and 1919/100,000 per quarter in periods 2 (P<.001) and 3 (P vs 2<.001), respectively. During the study period, 44,924 eligible patients were diagnosed with colorectal cancer. The proportion of patients diagnosed at an early stage increased from 22.5% in period 1 to 25.5% in period 2 and 26.3% in period 3 (P<.001 for each pairwise comparison). The changes in Medicare coverage were strongly associated with early stage at diagnosis for patients with proximal colon lesions (adjusted relative risk period 2 vs 1, 1.19; 95% confidence interval, 1.13-1.26; adjusted relative risk period 3 vs 2, 1.10; 95% confidence interval, 1.02-1.17) but weakly associated, if at all, for patients with distal colon lesions (adjusted relative risk period 2 vs 1, 1.07; 95% confidence interval, 1.01-1.13; adjusted relative risk period 3 vs 2, 0.97; 95% confidence interval, 0.90-1.05). CONCLUSIONS Expansion of Medicare reimbursement to cover colon cancer screening was associated with an increased use of colonoscopy for Medicare beneficiaries, and for those who were diagnosed with colon cancer, an increased probability of being diagnosed at an early stage. The selective effect of the coverage change on proximal colon lesions suggests that increased use of whole-colon screening modalities such as colonoscopy may have played a pivotal role.",
+          "supplied_relevance": 1,
+          "judgment_status": "supplied relevant",
+          "rank_in_saved_top100": 13,
+          "diagnostic_rank_among_positive_scores": 13,
+          "diagnostic_cosine": 0.1824317806725113,
+          "query_terms_missing_from_paper": [
+            "are",
+            "distant",
+            "metastases",
+            "regional"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "1",
+              "contribution": 0.05175221321916029
+            },
+            {
+              "term": "diagnosed",
+              "contribution": 0.051327049073688215
+            },
+            {
+              "term": "cancer",
+              "contribution": 0.033547250902141224
+            },
+            {
+              "term": "patients",
+              "contribution": 0.02169969176524345
+            },
+            {
+              "term": "colorectal",
+              "contribution": 0.011872934608088723
+            },
+            {
+              "term": "with",
+              "contribution": 0.006994119943868993
+            },
+            {
+              "term": "of",
+              "contribution": 0.003999533769577823
+            },
+            {
+              "term": "or",
+              "contribution": 0.0012389873907426038
+            }
+          ]
+        }
+      ],
+      "returned_top3": [
+        {
+          "document_id": "10958594",
+          "title": "Nationwide trends in incidence, treatment and survival of colorectal cancer patients with synchronous metastases",
+          "abstract": "The aim of this study was to determine trends in incidence, treatment and survival of colorectal cancer (CRC) patients with synchronous metastases (Stage IV) in the Netherlands. This nationwide population-based study included 160,278 patients diagnosed with CRC between 1996 and 2011. We evaluated changes in stage distribution, location of synchronous metastases and treatment in four consecutive periods, using Chi square tests for trend. Median survival in months was determined, using Kaplan–Meier analysis. The proportion of Stage IV CRC patients (n = 33,421) increased from 19 % (1996–1999) to 23 % (2008–2011, p < 0.001). This was predominantly due to a major increase in the incidence of lung metastases (1.7–5.0 % of all CRC patients). During the study period, the primary tumor was resected less often in Stage IV patients (65–46 %) and the use of systemic treatment has increased (29–60 %). Also an increase in metastasectomy was found in patients with one metastatic site, especially in patients with liver-only disease (5–18 %, p < 0.001). Median survival of all Stage IV CRC patients increased from 7 to 12 months. Especially in patients with metastases confined to the liver or lungs this improvement in survival was apparent (9–16 and 12–24 months respectively, both p < 0.001). In the last two decades, more lung metastases were detected and an increasing proportion of Stage IV CRC patients was treated with systemic therapy and/or metastasectomy. Survival of patients has significantly improved. However, the prognosis of Stage IV patients becomes increasingly diverse.",
+          "supplied_relevance": null,
+          "judgment_status": "unjudged",
+          "rank_in_saved_top100": 1,
+          "diagnostic_rank_among_positive_scores": 1,
+          "diagnostic_cosine": 0.27998978914014866,
+          "query_terms_missing_from_paper": [
+            "are",
+            "distant",
+            "regional"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "metastases",
+              "contribution": 0.1379911836064565
+            },
+            {
+              "term": "patients",
+              "contribution": 0.05492644329311315
+            },
+            {
+              "term": "colorectal",
+              "contribution": 0.03698815074449392
+            },
+            {
+              "term": "diagnosed",
+              "contribution": 0.015990087464258607
+            },
+            {
+              "term": "cancer",
+              "contribution": 0.01045108740501611
+            },
+            {
+              "term": "of",
+              "contribution": 0.007475928884981173
+            },
+            {
+              "term": "with",
+              "contribution": 0.006932868745128815
+            },
+            {
+              "term": "1",
+              "contribution": 0.005374180091380228
+            },
+            {
+              "term": "or",
+              "contribution": 0.003859858905320113
+            }
+          ]
+        },
+        {
+          "document_id": "23639838",
+          "title": "Surgical Resection for Patients with Solid Brain Metastases: Current Status",
+          "abstract": "Brain metastases occur in up to 40% of patients with cancer. Their management has been revolutionized in the last decade by three developments: improved imaging and detection of metastases, better treatment of systemic disease with the result that metastases occur more often; and improved surgical techniques including image-guided surgery to treat metastatic lesions. Class 1 data suggest that surgery is a better treatment for metastases than whole brain radiation. Other data suggest that metastases even in eloquent cortex can be removed safely. The complication rate is low and the recurrence rate is less than 10%. In general, indications for surgery include a mass with an unknown primary; a symptomatic mass including one in eloquent areas; a mass with considerable edema requiring high dose steroids; a mass greater than 3 cm; or patient preference when radiosurgery may also be an option. The question of radiosurgery or whole brain radiation as adjunct to surgical removal requires further evaluation.",
+          "supplied_relevance": null,
+          "judgment_status": "unjudged",
+          "rank_in_saved_top100": 2,
+          "diagnostic_rank_among_positive_scores": 2,
+          "diagnostic_cosine": 0.2571957662359771,
+          "query_terms_missing_from_paper": [
+            "are",
+            "colorectal",
+            "diagnosed",
+            "distant",
+            "regional"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "metastases",
+              "contribution": 0.21082149931865757
+            },
+            {
+              "term": "patients",
+              "contribution": 0.012910161610056696
+            },
+            {
+              "term": "1",
+              "contribution": 0.008210616612322818
+            },
+            {
+              "term": "cancer",
+              "contribution": 0.007983531478792036
+            },
+            {
+              "term": "with",
+              "contribution": 0.007565689266869165
+            },
+            {
+              "term": "or",
+              "contribution": 0.005897052408064018
+            },
+            {
+              "term": "of",
+              "contribution": 0.0038072155412148295
+            }
+          ]
+        },
+        {
+          "document_id": "52188256",
+          "title": "Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries.",
+          "abstract": "This article provides a status report on the global burden of cancer worldwide using the GLOBOCAN 2018 estimates of cancer incidence and mortality produced by the International Agency for Research on Cancer, with a focus on geographic variability across 20 world regions. There will be an estimated 18.1 million new cancer cases (17.0 million excluding nonmelanoma skin cancer) and 9.6 million cancer deaths (9.5 million excluding nonmelanoma skin cancer) in 2018. In both sexes combined, lung cancer is the most commonly diagnosed cancer (11.6% of the total cases) and the leading cause of cancer death (18.4% of the total cancer deaths), closely followed by female breast cancer (11.6%), prostate cancer (7.1%), and colorectal cancer (6.1%) for incidence and colorectal cancer (9.2%), stomach cancer (8.2%), and liver cancer (8.2%) for mortality. Lung cancer is the most frequent cancer and the leading cause of cancer death among males, followed by prostate and colorectal cancer (for incidence) and liver and stomach cancer (for mortality). Among females, breast cancer is the most commonly diagnosed cancer and the leading cause of cancer death, followed by colorectal and lung cancer (for incidence), and vice versa (for mortality); cervical cancer ranks fourth for both incidence and mortality. The most frequently diagnosed cancer and the leading cause of cancer death, however, substantially vary across countries and within each country depending on the degree of economic development and associated social and life style factors. It is noteworthy that high-quality cancer registry data, the basis for planning and implementing evidence-based cancer control programs, are not available in most low- and middle-income countries. The Global Initiative for Cancer Registry Development is an international partnership that supports better estimation, as well as the collection and use of local data, to prioritize and evaluate national cancer control efforts. CA: A Cancer Journal for Clinicians 2018;0:1-31. © 2018 American Cancer Society.",
+          "supplied_relevance": null,
+          "judgment_status": "unjudged",
+          "rank_in_saved_top100": 3,
+          "diagnostic_rank_among_positive_scores": 3,
+          "diagnostic_cosine": 0.25209069005707224,
+          "query_terms_missing_from_paper": [
+            "distant",
+            "metastases",
+            "or",
+            "patients",
+            "regional"
+          ],
+          "strongest_score_contributions": [
+            {
+              "term": "cancer",
+              "contribution": 0.13905768674841124
+            },
+            {
+              "term": "colorectal",
+              "contribution": 0.054683163369649616
+            },
+            {
+              "term": "diagnosed",
+              "contribution": 0.03545954099502535
+            },
+            {
+              "term": "1",
+              "contribution": 0.015890341203857575
+            },
+            {
+              "term": "of",
+              "contribution": 0.005065678417296694
+            },
+            {
+              "term": "are",
+              "contribution": 0.0012021699724056487
+            },
+            {
+              "term": "with",
+              "contribution": 0.0007321093504261369
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

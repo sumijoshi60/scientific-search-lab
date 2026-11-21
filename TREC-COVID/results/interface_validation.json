@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-18T11:26:33.539092+00:00",
+  "url": "http://127.0.0.1:8503",
+  "live_health_response": "ok",
+  "interface_tests_passed": 2,
+  "models_checked": [
+    "baseline",
+    "bm25",
+    "improved",
+    "stem_stopwords",
+    "log_only"
+  ],
+  "saved_query_48_rankings_match_all_5_models": true,
+  "score_tolerance": 1e-12,
+  "checks": [
+    "Version switching",
+    "Correct BM25/cosine labels",
+    "Original IDs and abstract display",
+    "Ten-result selection",
+    "Unknown/blank inputs and stale-result clearing",
+    "Single-model cache with synchronized loading/search"
+  ],
+  "original_projects_and_benchmark_artifacts_preserved": true,
+  "ui_code_sha256": {
+    "app.py": "86369a153ca5bafc231d38223c2558895d8afd8c049bdc9adc6fb582823295b6",
+    "streamlit_engine.py": "2b483a0c1c154cbeab0c0a585ea35ccd197adba045ead6693061fad3a9846f19",
+    "test_streamlit_app.py": "385a1dbd194b743829489b0a7edb79df10d5d7d96d8114290751bee445134ca4"
+  },
+  "documentation_changes": {
+    "README.md": {
+      "previous_completion_sha256": "82260ca88c5c623a20c94468befc06d7a0e4d0c21d97c85bc5d4fc817f9ba811",
+      "current_sha256": "7730d181c78d04d4872ebbdafd8c3260512580dab5c046547a15ee115281e515"
+    },
+    "REPRODUCING.md": {
+      "previous_completion_sha256": "ec2f6c14eeb4a6a3140bd848149916f4baabaf5ff63c0f64eddf68c9bea8a0ec",
+      "current_sha256": "eafcf0138ca0e214180b7739b07c67631484b6e8ce5e63bcfe354b274864c711"
+    }
+  },
+  "provenance_note": "UI and documentation added after completed benchmark at user request. Historical completion manifest retained; model and frozen-evaluation files unchanged."
+}

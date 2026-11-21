@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read one ranking with three metrics</title>
+<link rel="stylesheet" href="../assets/teaching.css">
+<script defer src="../assets/retrieval-check.js"></script>
+<main>
+<nav>Lesson 02 · <a href="0001-how-we-wired-bm25.html">Previous lesson</a> · <a href="../reference/evaluation-metrics.html">Metric reference</a> · <a href="#practice">Practice</a></nav>
+<p class="eyebrow">Scientific Search Lab · about 5 minutes</p>
+<h1>One ranking. Three questions.</h1>
+<p class="lead">Your tangible win: explain why the same search can earn different evaluation scores.</p>
+<p>Our mission is to understand and explain your search experiments. A paper’s cosine or BM25 score helps produce a ranking. An evaluation metric checks that ranking against supplied judgments. We do not put the cosine scores into these metric formulas.</p>
+
+<h2 id="example">One answer sheet and one result list</h2>
+<p>The answer sheet lists three relevant papers: <strong>A, B and C</strong>, each with relevance grade 1. These letters are teaching IDs, not actual SciFact paper IDs. This is the same synthetic example checked by our saved <a href="../SciFact/results/final_test/worked_metric_example.json">manual and library calculations</a>.</p>
+<table><caption>Our search results</caption><thead><tr><th>Rank</th><th>Paper</th><th>Supplied relevance credit</th></tr></thead><tbody><tr><td>1</td><td>X</td><td>0</td></tr><tr><td>2</td><td>A</td><td>1</td></tr><tr><td>3</td><td>Y</td><td>0</td></tr><tr><td>4</td><td>B</td><td>1</td></tr><tr><td>5–100</td><td>Other unjudged papers</td><td>0</td></tr></tbody></table>
+<p>C is absent from the top 100. Unjudged papers keep their positions and get zero evaluation credit; this does not prove they are scientifically irrelevant. The <strong>@</strong> gives the cutoff: @10 checks ranks 1 through 10, inclusive.</p>
+
+<h2 id="recall">1. Recall@100: how many listed relevant papers did we find?</h2>
+<p>We found A and B: <strong>2 out of the 3</strong> listed relevant papers.</p>
+<pre><code>Recall@100 = relevant papers found in top 100
+             ÷ all supplied relevant papers
+           = 2 ÷ 3 ≈ 0.6667</code></pre>
+<p>The denominator is 3, not 100. The 100 tells us where to stop looking. A at rank 2 or rank 90 counts equally for this metric. <a href="https://ir-measur.es/en/latest/measures.html#r">Primary library definition</a>.</p>
+
+<h2 id="mrr">2. RR@10: how early was the first listed relevant paper?</h2>
+<p>A is the first relevant paper and appears at rank 2.</p>
+<pre><code>RR@10 = 1 ÷ first relevant rank, if that rank is at most 10
+      = 1 ÷ 2 = 0.5</code></pre>
+<p>It considers only the first relevant hit. Moving B from rank 4 to rank 3 would leave RR unchanged. If the first relevant paper were at rank 11, RR@10 would be zero. <a href="https://ir-measur.es/en/latest/measures.html#rr">Primary library definition</a>.</p>
+<p><strong>MRR means Mean Reciprocal Rank.</strong> RR is one query’s score. MRR averages those scores across queries. For three example queries with RR values 1, 0.5 and 0:</p>
+<pre><code>MRR@10 = (1 + 0.5 + 0) ÷ 3 = 0.5</code></pre>
+<p>In our final test, we averaged over all 300 queries, including zeros. MRR 0.5 does not mean that every query’s first relevant paper was at rank 2.</p>
+
+<h2 id="ndcg">3. nDCG@10: how good was the top-10 ordering compared with the ideal?</h2>
+<p>nDCG expands to normalized Discounted Cumulative Gain. With our SciFact grade-1 judgments, relevant papers earn credit that gets smaller at lower ranks.</p>
+<table><caption>Credit for a grade-1 paper in our evaluation</caption><thead><tr><th>Rank</th><th>Credit: 1 / log2(rank + 1)</th></tr></thead><tbody><tr><td>1</td><td>1.0000</td></tr><tr><td>2</td><td>0.6309</td></tr><tr><td>3</td><td>0.5000</td></tr><tr><td>4</td><td>0.4307</td></tr></tbody></table>
+<p>You do not need to memorize the logarithm. It reduces credit as the rank gets lower.</p>
+<pre><code>Our top 10: A at 2, B at 4, C missing
+DCG@10 = 0.6309 + 0.4307 ≈ 1.0616
+
+Ideal top 10: A, B, C at ranks 1, 2, 3
+Ideal DCG@10 = 1 + 0.6309 + 0.5 ≈ 2.1309
+
+nDCG@10 = our credit ÷ ideal credit
+        = 1.0616 ÷ 2.1309 ≈ 0.4982</code></pre>
+<p>Unlike RR, this rewards more than the first relevant result. Unlike Recall@100, it rewards placing relevant papers earlier. The ideal uses all supplied judgments, with the same cutoff. <a href="https://ir-measur.es/en/latest/measures.html#ndcg">Primary library definition</a> · <a href="../SciFact/evaluate.py">Our exact linear-gain convention</a>.</p>
+
+<h2 id="latency">Latency: how long did retrieval take?</h2>
+<p>Latency measures time, separately from relevance. Our final improved model averaged about <strong>4.45 milliseconds per query</strong>, or 0.00445 seconds, on this machine. The timer covered query transformation, scoring, selection and result assembly. It excluded model loading, evaluation, file writes and page display. Smaller is faster; it does not imply better relevance. <a href="../SciFact/results/final_test/protocol.json">Recorded timing rules</a>.</p>
+
+<h2 id="practice">Try without looking back</h2>
+<fieldset data-answer="thirds" data-correct="Correct: A and B found, out of A, B and C. The cutoff 100 is not the denominator." data-retry="The answer sheet has three relevant papers. We found two. Which fraction describes that?">
+<legend>For our example, Recall@100 is…</legend>
+<label><input type="radio" name="recall" value="thirds">Two thirds</label>
+<label><input type="radio" name="recall" value="hundredths">Two hundredths</label>
+<output aria-live="polite"></output></fieldset>
+<fieldset data-answer="half" data-correct="Correct: first relevant rank 2 gives 1/2. B at rank 4 does not determine RR." data-retry="Find the first relevant result: A is at rank 2. Take one divided by that rank.">
+<legend>For our example, RR@10 is…</legend>
+<label><input type="radio" name="rr" value="quarter">One quarter</label>
+<label><input type="radio" name="rr" value="half">One half</label>
+<output aria-live="polite"></output></fieldset>
+<fieldset data-answer="improve" data-correct="Correct: swapping A at rank 2 with X at rank 1 raises RR and nDCG. Recall stays 2/3 because the same relevant papers remain in the top 100." data-retry="Earlier placement raises both first-hit credit and discounted credit. The found-paper count is unchanged.">
+<legend>Swap A into rank 1 and X into rank 2. RR and nDCG…</legend>
+<label><input type="radio" name="move" value="improve">They improve</label>
+<label><input type="radio" name="move" value="match">They match</label>
+<output aria-live="polite"></output></fieldset>
+<p>Tomorrow, recall these three questions before looking at the formulas: how many found, how early the first, and how good the ordering?</p>
+<footer><strong>Primary reading:</strong> the <a href="https://ir-measur.es/en/latest/measures.html">ir-measures definitions</a> for R, RR and nDCG. Keep the <a href="../reference/evaluation-metrics.html#glossary">small glossary</a> nearby. Ask your teaching agent about any calculation that remains unclear; we can work through one at a time.</footer>
+</main>
+</html>

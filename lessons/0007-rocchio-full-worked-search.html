@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A full Rocchio search example</title><link rel="stylesheet" href="../assets/teaching.css"><script defer src="../assets/retrieval-check.js"></script><main>
+<nav>Lesson 07 · <a href="0006-rocchio-one-query-two-searches.html">Rocchio introduction</a> · <a href="../reference/rocchio.html">Reference</a> · <a href="#practice">Practice</a></nav>
+<p class="eyebrow">Scientific Search Lab · about 5 minutes</p><h1>First results → extra words → second results</h1>
+<p class="lead">Your tangible win: follow the entire automatic-feedback search, including a word we choose not to add.</p>
+<p>This is a synthetic four-paper index. Descriptions are abbreviated, and numeric feature weights are invented, not calculated from those descriptions or taken from SciFact/TREC-COVID. Each paper vector has length 1.</p>
+<p class="callout">Example rules: use the top two positive first-pass results; keep the two highest-weighted new features; retain original query features; add half the retained feedback; normalize and search again. These are teaching choices, not implemented experiment settings.</p>
+<h2>1. Enter “schools”</h2>
+<p>Feature order: schools, students, classrooms, funding. The original query vector is <code>[1,0,0,0]</code>.</p>
+<table><thead><tr><th>Paper</th><th>schools</th><th>students</th><th>classrooms</th><th>funding</th></tr></thead><tbody><tr><td>A: schools/students</td><td>0.8</td><td>0.6</td><td>0</td><td>0</td></tr><tr><td>B: schools/classrooms/funding</td><td>0.6</td><td>0</td><td>0.64</td><td>0.48</td></tr><tr><td>C: students/classrooms</td><td>0</td><td>0.6</td><td>0.8</td><td>0</td></tr><tr><td>D: funding</td><td>0</td><td>0</td><td>0</td><td>1</td></tr></tbody></table>
+<h2>2. Search once</h2>
+<p>With normalized vectors, cosine is the dot product. The query has only one nonzero entry, so the original scores are A = 0.8, B = 0.6, C = 0 and D = 0. Keeping positive scores returns <strong>A, then B</strong>. C and D do not match yet.</p>
+<h2>3. Borrow features from A and B</h2>
+<pre><code>schools:    (0.8 + 0.6)  / 2 = 0.70
+students:   (0.6 + 0)    / 2 = 0.30
+classrooms: (0 + 0.64)   / 2 = 0.32
+funding:    (0 + 0.48)   / 2 = 0.24</code></pre>
+<p>These are averaged document weights. We assume the top results are useful; no supplied relevance judgment or human label was consulted. This is <a href="https://nlp.stanford.edu/IR-book/html/htmledition/pseudo-relevance-feedback-1.html">pseudo-relevance feedback</a>.</p>
+<h2>4. Select the two extra features</h2>
+<p>Schools is already in the query. Among the new features, classrooms (0.32) and students (0.30) outrank funding (0.24). We keep the first two and omit funding for this expansion limit. The rule uses numeric weight, not an understanding that one topic is more appropriate.</p>
+<h2>5. Form the updated query</h2>
+<pre><code>Retained feedback: [0.70, 0.30, 0.32, 0]
+
+Original + half the feedback:
+[1,0,0,0] + 0.5 × [0.70,0.30,0.32,0]
+= [1.35,0.15,0.16,0]</code></pre>
+<p>Normalize this vector to length 1 for cosine dot-product scoring:</p>
+<pre><code>[0.98706, 0.10967, 0.11698, 0]</code></pre>
+<h2>6. Search again against the same four papers</h2>
+<table><thead><tr><th>Paper</th><th>First cosine</th><th>Second cosine</th></tr></thead><tbody><tr><td>A</td><td>0.8000</td><td>0.8555</td></tr><tr><td>B</td><td>0.6000</td><td>0.6671</td></tr><tr><td>C</td><td>0</td><td>0.1594</td></tr><tr><td>D</td><td>0</td><td>0</td></tr></tbody></table>
+<p>C now scores <code>0.6 × 0.10967 + 0.8 × 0.11698 ≈ 0.1594</code>. Its students/classrooms features match the expanded query. The positive-result list becomes <strong>A, B, C</strong>. D remains unmatched because funding was not retained.</p>
+<p>Paper C entering the list is a retrieval change, not proof of relevance improvement. The document vectors stayed unchanged throughout. In a real corpus, an accidentally borrowed term can introduce irrelevant results too: query drift.</p>
+<h2 id="practice">Check the two decisions</h2>
+<fieldset data-answer="weight" data-correct="Correct. Funding had the third-highest new-feature weight, below the two-feature limit. Rocchio did not judge its meaning." data-retry="The example uses a numeric ranking and a two-feature cutoff; it has no semantic understanding."><legend>What determines which extra features are retained?</legend><label><input type="radio" name="choice" value="weight">Their feedback weights</label><label><input type="radio" name="choice" value="meaning">Their understood meanings</label><output aria-live="polite"></output></fieldset>
+<fieldset data-answer="features" data-correct="Correct. Students and classrooms acquired positive query weights. Paper C and its labels were never changed." data-retry="The index and relevance labels stayed untouched. Only the query representation changed."><legend>Why can C appear after the second search?</legend><label><input type="radio" name="new" value="labels">New paper labels</label><label><input type="radio" name="new" value="features">New query features</label><output aria-live="polite"></output></fieldset>
+<p>Tomorrow, explain why funding was omitted before looking at the numbers.</p>
+<footer>Primary reading: <a href="https://www.cl.cam.ac.uk/teaching/1718/InfoRtrv/slides/lecture7-relevance-feedback.pdf">Rocchio formula</a> and <a href="https://nlp.stanford.edu/IR-book/html/htmledition/pseudo-relevance-feedback-1.html">automatic feedback and drift</a>. Ask your teaching agent about any arithmetic step. No project search code or benchmark was changed.</footer></main></html>

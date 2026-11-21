@@ -1,0 +1,21 @@
+{
+  "request": "User requested the improved model in Streamlit while keeping the baseline saved",
+  "entrypoint": "app_improved.py",
+  "url": "http://127.0.0.1:8502",
+  "default_model": "tfidf_log_stemming",
+  "baseline_selectable": true,
+  "original_app_entrypoint": "app.py",
+  "original_app_and_model_files_changed": false,
+  "tests_passed": 21,
+  "automated_checks": [
+    "Improved mode is the default",
+    "Development query 126 matches saved improved top-five IDs and scores",
+    "Expected paper 24512064 appears first in improved mode",
+    "Switching to Original baseline matches the original saved rankings",
+    "Source abstract and paper ID are displayed",
+    "Result count, blank-query and unknown-query behavior work"
+  ],
+  "browser_check": "Submitted development query 126; improved version, query and five-result list displayed successfully",
+  "screenshot": "results/improved_interface.png",
+  "final_evaluation_run": false
+}

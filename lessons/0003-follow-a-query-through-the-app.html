@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Follow a query through SciFact Search</title>
+<link rel="stylesheet" href="../assets/teaching.css"><script defer src="../assets/retrieval-check.js"></script>
+<main>
+<nav>Lesson 03 · <a href="0002-read-a-ranking-with-three-metrics.html">Previous lesson</a> · <a href="../reference/query-lifecycle.html">Detailed reference</a> · <a href="#practice">Practice</a></nav>
+<p class="eyebrow">Scientific Search Lab · about 5 minutes</p><h1>From your query to paper IDs</h1>
+<p class="lead">Your tangible win: trace one real search through the current improved TF-IDF app.</p>
+<p class="callout"><strong>Prepared earlier:</strong> papers → saved word weights and matrix.<br><strong>Each search:</strong> query → matching number vector → paper scores → ranked papers.</p>
+<p>Our example is <strong>diffusion imaging newborn brain</strong>. This lesson follows the default <em>log TF + stemming</em> version. The numbers were read from the saved model, without fitting or evaluating new configurations. <a href="../assets/query-trace.json">Exact trace</a>.</p>
+
+<h2>1. You click Search</h2>
+<p>Typing changes the form; submission sends the query, version and result count to the Python backend. Streamlit reruns the script, and our submitted-search branch handles them. The app clears the prior result and checks for blank text. A blank query gets a prompt. <a href="../SciFact/app_improved.py">App code</a> · <a href="https://docs.streamlit.io/develop/concepts/architecture/forms">Forms documentation</a>.</p>
+
+<h2>2. The app gets the selected model</h2>
+<p>On the first uncached search for this version, the loader checks the saved model/corpus hashes and loads the vectorizer, sparse paper matrix, paper IDs, titles and abstracts into memory. Streamlit reuses the cached engine for subsequent matching calls. It still scores every submitted query. <a href="../SciFact/improved_search.py">Loader</a> · <a href="https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_resource">Resource caching</a>.</p>
+<p>The improved paper matrix has <strong>5,183 rows × 26,630 columns</strong>. A row is a paper; a column is a vocabulary feature. The paper vectors were computed earlier from titles and abstracts.</p>
+
+<h2>3. Turn the query into four weighted features</h2>
+<pre><code>diffusion imaging newborn brain
+                 ↓ lowercase, tokenize, stem
+diffus    imag    newborn    brain</code></pre>
+<p>A stem is a simplified matching form, not necessarily a dictionary word. The saved vectorizer maps these forms into the same columns used by the paper matrix, applies saved IDF and logarithmic term frequency, then normalizes the query vector. <a href="../SciFact/experiment_models.py">Our preprocessing and scoring</a>.</p>
+<table><thead><tr><th>Feature</th><th>Normalized query weight</th></tr></thead><tbody><tr><td>brain</td><td>0.37045</td></tr><tr><td>diffus</td><td>0.50424</td></tr><tr><td>imag</td><td>0.42499</td></tr><tr><td>newborn</td><td>0.65414</td></tr></tbody></table>
+<p>The full query vector has 26,630 positions, with only these four nonzero values. Sparse storage keeps the useful entries efficiently. <code>transform</code> reuses the fitted vocabulary and statistics; it does not rebuild them. <a href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html">Vectorizer documentation</a>.</p>
+
+<h2>4. Score papers using the saved matrix</h2>
+<pre><code>query_vector = vectorizer.transform([query])
+scores = paper_matrix @ query_vector.T</code></pre>
+<p>This sparse matrix multiplication computes each paper’s dot product with the query. Both vectors have unit length, so the dot product is cosine similarity. For paper 4983, the matching-feature products are:</p>
+<pre><code>brain       0.37045 × 0.04652 ≈ 0.01723
+diffus      0.50424 × 0.20911 ≈ 0.10544
+imag        0.42499 × 0.09036 ≈ 0.03840
+newborn     0.65414 × 0.08214 ≈ 0.05373
+                                    +
+Total cosine similarity            ≈ 0.21480</code></pre>
+<p>Displayed inputs are rounded; the app calculates with full precision. Other vocabulary positions contribute zero directly because their query weight is zero. Those other paper words still affected the paper’s normalization when it was prepared.</p>
+
+<h2>5. Select papers and attach their records</h2>
+<p>Our code keeps positive scores, chooses the highest 5, 10 or 20 as requested, and breaks exact ties using the paper-ID string. Matrix row positions map back to original SciFact IDs; IDs are never vector column numbers.</p>
+<table><thead><tr><th>Rank</th><th>Paper ID</th><th>Cosine</th></tr></thead><tbody><tr><td>1</td><td>4983</td><td>0.21480</td></tr><tr><td>2</td><td>19685306</td><td>0.17969</td></tr><tr><td>3</td><td>39390206</td><td>0.17355</td></tr></tbody></table>
+<p>Paper 4983 is <em>Microstructural development of human newborn cerebral white matter assessed in vivo by diffusion tensor magnetic resonance imaging.</em> Its title and abstract come from the existing corpus record.</p>
+
+<h2>6. Display and retain the result</h2>
+<p>The engine returns rank, ID, title, abstract and score. The app keeps the result in session state and renders it with Streamlit. The first abstract opens automatically. Ordinary searches do not write a ranking file or calculate evaluation metrics. The displayed search time excludes model loading and browser rendering.</p>
+<p>Unknown vocabulary contributes nothing. If every feature is unknown, the app shows no matching papers. The <a href="../reference/query-lifecycle.html#boundaries">reference explains errors, caching, the baseline and BM25 branches</a>.</p>
+
+<h2 id="practice">Explain the next step from memory</h2>
+<fieldset data-answer="load" data-correct="Correct. The fitted paper vectors and vocabulary already exist. Search transforms only the query, then scores papers." data-retry="The corpus was already indexed. The request needs that saved model, not a new fit."><legend>On a first uncached query, we…</legend><label><input type="radio" name="loading" value="fit">Refit entire model</label><label><input type="radio" name="loading" value="load">Load saved model</label><output aria-live="polite"></output></fieldset>
+<fieldset data-answer="vector" data-correct="Correct. It is one vector aligned with the saved vocabulary. Four positions are nonzero for this query." data-retry="The text becomes numbers in the existing vocabulary; it is not a new collection of papers."><legend>What does query transformation produce?</legend><label><input type="radio" name="transform" value="vector">Query feature vector</label><label><input type="radio" name="transform" value="corpus">New training corpus</label><output aria-live="polite"></output></fieldset>
+<fieldset data-answer="existing" data-correct="Correct. We retrieve existing corpus records. The current app does not generate prose answers or decide whether the claim is true." data-retry="The title and abstract are taken directly from the stored paper record."><legend>What do the displayed results do?</legend><label><input type="radio" name="output" value="generate">Generate new answers</label><label><input type="radio" name="output" value="existing">Retrieve existing papers</label><output aria-live="polite"></output></fieldset>
+<p>Tomorrow, try recalling the route: submit → load/reuse → transform → score → select → display.</p>
+<footer>Primary reading: <a href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html">TfidfVectorizer</a>, especially <code>transform</code>. Keep the <a href="../reference/query-lifecycle.html#glossary">glossary</a> nearby. Ask your teaching agent about any one arrow in the route before moving on.</footer>
+</main></html>

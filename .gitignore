@@ -1,0 +1,64 @@
+# Local Python environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+
+# Machine settings, credentials and editor files
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+~$*
+*.log
+
+# Downloaded datasets and pretrained model checkpoints stay local.
+SciFact/data/raw/
+TREC-COVID/data/raw/
+TREC-COVID/data/downloads/
+TREC-COVID/data/semantic_*/
+TREC-COVID/resource_pilots/cross_encoder_tinybert/model/
+Country Search/data/raw/
+
+# Rebuildable indexes, embeddings and database snapshots
+*.joblib
+*.npy
+*.npz
+*.safetensors
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+Country Search/database_dump.sql
+Country Search/data/idf.json
+Country Search/data/term_frequencies.json
+Country Search/data/tfidf_vectors*.json
+Country Search/data/vocabulary.json
+Country Search/data/stemmed/idf.json
+Country Search/data/stemmed/term_frequencies.json
+Country Search/data/stemmed/tfidf_vectors*.json
+Country Search/data/stemmed/vocabulary.json
+
+# Large intermediate candidate lists (top-100 rankings and summaries stay tracked)
+SciFact/results/optional_extensions_dev/bm25_candidates.json
+SciFact/results/optional_extensions_dev/semantic_candidates.json
+SciFact/results/optional_extensions_dev/corpus.jsonl
+TREC-COVID/results/pipeline_check/sample_*.jsonl
+TREC-COVID/resource_pilots/cross_encoder_tinybert/candidate_pairs.json
+**/data/index/**/vocabulary.json
+**/data/index/**/document_ids.json
+**/data/index/**/ids.json
+
+# Temporary presentation builds and local assistant learning logs
+progress-presentation/.build/
+tmp/
+MISSION.md
+NOTES.md
+RESOURCES.md

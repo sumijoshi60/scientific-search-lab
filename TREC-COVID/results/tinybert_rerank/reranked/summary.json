@@ -1,0 +1,23 @@
+{
+  "metrics": {
+    "nDCG@10": 0.6841245902043354,
+    "Recall@100": 0.09960567862337834,
+    "MRR@10": 0.9566666666666666
+  },
+  "queries": 50,
+  "ranking_rows": 5000,
+  "rerank_latency_ms": {
+    "mean": 416.10856340732425,
+    "median": 412.95714548323303,
+    "p95": 535.4533417150377
+  },
+  "estimated_pipeline_latency_ms": {
+    "mean": 1248.1508342269808,
+    "median": 1222.236083005555,
+    "p95": 1632.6929475646466
+  },
+  "relevant_first": 46,
+  "no_relevant_top10": 0,
+  "truncated_candidates": 255,
+  "mean_unjudged_top10": 0.96
+}

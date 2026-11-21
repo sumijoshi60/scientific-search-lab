@@ -1,0 +1,221 @@
+{
+  "exploratory": true,
+  "results": [
+    {
+      "rank": 1,
+      "document_id": "k6j789p9",
+      "score": 0.5208373221060948,
+      "title": "Increased Risk for Family Violence During the COVID-19 Pandemic",
+      "text": ""
+    },
+    {
+      "rank": 2,
+      "document_id": "xn795tcm",
+      "score": 0.5208373221060948,
+      "title": "Increased Risk for Family Violence During the COVID-19 Pandemic.",
+      "text": ""
+    },
+    {
+      "rank": 3,
+      "document_id": "fh1rg0kc",
+      "score": 0.4521423712010082,
+      "title": "Violence against women during covid-19 pandemic restrictions",
+      "text": ""
+    },
+    {
+      "rank": 4,
+      "document_id": "c2c6y0qr",
+      "score": 0.3978096738244846,
+      "title": "COVID-19 and Domestic Violence against Women",
+      "text": ""
+    },
+    {
+      "rank": 5,
+      "document_id": "qhy84y1s",
+      "score": 0.3978096738244846,
+      "title": "COVID-19 and domestic violence against women",
+      "text": ""
+    }
+  ],
+  "trace": {
+    "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+    "original_features": 13,
+    "feedback_documents": [
+      {
+        "rank": 1,
+        "document_id": "k6j789p9",
+        "first_pass_cosine": 0.3492637030431998
+      },
+      {
+        "rank": 2,
+        "document_id": "xn795tcm",
+        "first_pass_cosine": 0.3492637030431998
+      },
+      {
+        "rank": 3,
+        "document_id": "tydil7d7",
+        "first_pass_cosine": 0.3305087320549987
+      },
+      {
+        "rank": 4,
+        "document_id": "mbr6j3vt",
+        "first_pass_cosine": 0.3145430696159111
+      },
+      {
+        "rank": 5,
+        "document_id": "fh1rg0kc",
+        "first_pass_cosine": 0.31371478832236466
+      }
+    ],
+    "added_terms": [
+      {
+        "term": "family",
+        "mean_feedback_weight": 0.16593671536304072,
+        "unnormalized_added_weight": 0.08296835768152036,
+        "normalized_query_weight": 0.06936541237795514
+      },
+      {
+        "term": "during",
+        "mean_feedback_weight": 0.13820028179100682,
+        "unnormalized_added_weight": 0.06910014089550341,
+        "normalized_query_weight": 0.05777093704795585
+      },
+      {
+        "term": "increased",
+        "mean_feedback_weight": 0.1281656550678722,
+        "unnormalized_added_weight": 0.0640828275339361,
+        "normalized_query_weight": 0.05357622932949684
+      },
+      {
+        "term": "your",
+        "mean_feedback_weight": 0.12305385939190083,
+        "unnormalized_added_weight": 0.061526929695950416,
+        "normalized_query_weight": 0.05143937966196041
+      },
+      {
+        "term": "risk",
+        "mean_feedback_weight": 0.11052772389005949,
+        "unnormalized_added_weight": 0.055263861945029746,
+        "normalized_query_weight": 0.046203163236400766
+      },
+      {
+        "term": "restrictions",
+        "mean_feedback_weight": 0.09595684445463237,
+        "unnormalized_added_weight": 0.047978422227316186,
+        "normalized_query_weight": 0.04011219621601231
+      },
+      {
+        "term": "women",
+        "mean_feedback_weight": 0.0802084571518849,
+        "unnormalized_added_weight": 0.04010422857594245,
+        "normalized_query_weight": 0.033529003478028646
+      },
+      {
+        "term": "work",
+        "mean_feedback_weight": 0.07062389016080216,
+        "unnormalized_added_weight": 0.03531194508040108,
+        "normalized_query_weight": 0.02952243121133021
+      },
+      {
+        "term": "for",
+        "mean_feedback_weight": 0.0597279871135685,
+        "unnormalized_added_weight": 0.02986399355678425,
+        "normalized_query_weight": 0.024967689926690313
+      },
+      {
+        "term": "events",
+        "mean_feedback_weight": 0.0583669966800895,
+        "unnormalized_added_weight": 0.02918349834004475,
+        "normalized_query_weight": 0.024398764222368766
+      },
+      {
+        "term": "against",
+        "mean_feedback_weight": 0.05743662282314691,
+        "unnormalized_added_weight": 0.028718311411573456,
+        "normalized_query_weight": 0.02400984627789036
+      },
+      {
+        "term": "evd",
+        "mean_feedback_weight": 0.05107001201365507,
+        "unnormalized_added_weight": 0.025535006006827534,
+        "normalized_query_weight": 0.021348454654679338
+      },
+      {
+        "term": "zones",
+        "mean_feedback_weight": 0.04625668739210757,
+        "unnormalized_added_weight": 0.023128343696053787,
+        "normalized_query_weight": 0.01933637284052423
+      },
+      {
+        "term": "outbreak",
+        "mean_feedback_weight": 0.03733080323144645,
+        "unnormalized_added_weight": 0.018665401615723224,
+        "normalized_query_weight": 0.015605145340404504
+      },
+      {
+        "term": "zone",
+        "mean_feedback_weight": 0.03519054059056834,
+        "unnormalized_added_weight": 0.01759527029528417,
+        "normalized_query_weight": 0.01471046570089955
+      },
+      {
+        "term": "transmission",
+        "mean_feedback_weight": 0.034332578561700404,
+        "unnormalized_added_weight": 0.017166289280850202,
+        "normalized_query_weight": 0.01435181758732898
+      },
+      {
+        "term": "r",
+        "mean_feedback_weight": 0.033101885879031505,
+        "unnormalized_added_weight": 0.016550942939515752,
+        "normalized_query_weight": 0.013837359378022553
+      },
+      {
+        "term": "drc",
+        "mean_feedback_weight": 0.02544831382679041,
+        "unnormalized_added_weight": 0.012724156913395205,
+        "normalized_query_weight": 0.01063798797666274
+      },
+      {
+        "term": "recent",
+        "mean_feedback_weight": 0.0249124709257387,
+        "unnormalized_added_weight": 0.01245623546286935,
+        "normalized_query_weight": 0.010413993162013477
+      },
+      {
+        "term": "estimated",
+        "mean_feedback_weight": 0.024795182850350154,
+        "unnormalized_added_weight": 0.012397591425175077,
+        "normalized_query_weight": 0.010364964014374008
+      }
+    ],
+    "status": "expanded_or_reweighted",
+    "settings": {
+      "feedback_documents": 5,
+      "expansion_terms": 20,
+      "alpha": 1.0,
+      "beta": 0.5,
+      "gamma": 0
+    },
+    "first_pass_seconds": 0.1210476248525083,
+    "expanded_features": 33,
+    "original_query_weights": {
+      "19": 0.10832723600801578,
+      "covid": 0.11154522378325567,
+      "crimes": 0.51489969105081,
+      "has": 0.12826876440895493,
+      "how": 0.20398730453885477,
+      "impacted": 0.3419478376855967,
+      "in": 0.06514974908944006,
+      "including": 0.16581085170634136,
+      "pandemic": 0.14945060665605991,
+      "society": 0.26676337509880416,
+      "the": 0.06334039216952785,
+      "violence": 0.39726364084722054,
+      "violent": 0.498640998132481
+    },
+    "feedback_seconds": 0.0030545410700142384,
+    "second_pass_seconds": 0.11634025000967085,
+    "retrieval_seconds": 0.240490083117038
+  }
+}

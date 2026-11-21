@@ -1,0 +1,28 @@
+{
+  "kind": "weighted_BM25_with_TFIDF_centroid_positive_feedback",
+  "parameters": {
+    "feedback_documents": 5,
+    "expansion_terms": 20,
+    "beta": 0.2
+  },
+  "models": {
+    "bm25": {
+      "path": "results/exploratory/bm25/model.joblib",
+      "sha256": "12f97b5b88ed7650af855fb365c66fdfbd71db865c179a552c79ce58deb3ed34"
+    },
+    "tfidf": {
+      "path": "data/index/baseline/model.joblib",
+      "sha256": "d685b907e625b8e88cffaf3aa8f030ae978dd1db99ef994e0bca6bc281caad8a"
+    }
+  },
+  "corpus_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+  "source_sha256": {
+    "TREC-COVID/bm25_rocchio.py": "e8fe8efa7b30378b38e1ef49ca8266e9873dca21537b9466967e14ac75018f42",
+    "TREC-COVID/run_bm25_rocchio.py": "ec35a2989b19a507b96cc51a95401cb5ee9b9a16b92884db987b2aaa6b4b9c43",
+    "TREC-COVID/test_bm25_rocchio.py": "cc70728cbb4bceb10aed45fe9ec8d1ae40309680c3e7633d9bd571c81d959a12",
+    "TREC-COVID/exploratory_models.py": "4e2bf36669926e5b4740335c6a7839e751d1c5ed05b493778d99e9472e6bfa64",
+    "TREC-COVID/tfidf_pipeline.py": "afc8998c72547b4b8f58c99107dedda58bea8a126cc33fcc8b1bcef3a5a1b6f2",
+    "TREC-COVID/evaluation_support.py": "15feccf43c9f7f33e64e704d19beea6fd8c5b008c15255a4c75687039742b291"
+  },
+  "stop_words_sha256": "d0a3463ad5c7e66bcb1cf9bb689293f7819d3c8d972673d8cd356c2b853f48ba"
+}

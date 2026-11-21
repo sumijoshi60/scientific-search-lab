@@ -1,0 +1,337 @@
+# Index | R=related, D=different, U=uncertain | textual reason
+1|R|Identical obesity and life-quality statement.
+2|R|Same risk comparison with male and female roles exchanged; word order matters despite Jaccard 1.
+3|R|Identical HNF4A and diabetes statement.
+4|R|Same polymerase and radiation sensitivity; fail-to qualifier changes polarity.
+5|R|Same professional input and homelessness outcome; negation differs.
+6|R|Same crossover location and organism; negation differs.
+7|R|Same B-cell migration setup; anatomical destination substituted.
+8|R|Near-identical cancer interaction mechanism with GNB1 versus GNB2 substituted.
+9|R|Same p16INK4A wound response; degradation versus accumulation.
+10|R|Same ADHD medication and cardiovascular endpoint; negation differs.
+11|R|Same screening comparison and endpoint; lower versus higher sensitivity.
+12|R|Same IL-2 responsiveness; autoimmune susceptibility versus resistance.
+13|R|Same nucleosome and methylation relationship; high versus low.
+14|R|Same varenicline comparison; treatment duration changed.
+15|R|Same Sbds deletion setup; induces versus prevents oxidative stress.
+16|R|Same sildenafil and SSRI-associated endpoint; opposite effects.
+17|R|Same anticoagulant comparison in stroke; opposite mortality effects.
+18|R|Same diabetic coronary population; opposite bleeding-risk effects.
+19|R|Same PGE2 mechanism; opposite tumor-growth effects.
+20|R|Same birth-weight and subsequent breast-cancer relation; lower versus higher weight.
+21|R|Same vessel-density and fibrosis setup; opposite chemotherapy effects.
+22|R|Same Smc5/6-Mms21 mechanism; opposite activation effects.
+23|R|Same FOXO3 allele and Crohn severity; opposite severity effects.
+24|R|Same malaria treatment comparison; modest versus dramatic effect.
+25|R|Same AMPK and lung fibrosis relation; opposite effects.
+26|R|Same ACE inhibitors and renal endpoint; opposite risk direction.
+27|R|Same cytochrome-c movement in apoptosis; origin and destination exchanged.
+28|R|Same disease burden comparison; high versus low economic settings.
+29|R|Same APOE4 and female dementia-risk relation; opposite directions.
+30|R|Same headache and cognition relation; negation differs.
+31|R|Same vitamin-D and multiple-sclerosis relation; opposite directions.
+32|R|Reworded TNFAIP3 tumor-suppression claim in glioblastoma.
+33|R|Same donation program and participation percentage; savings amount changed.
+34|R|Same ultrasound needle-insertion outcome; opposite effects.
+35|R|Same elderly colorectal-cancer treatment comparison; effects reversed.
+36|R|Same antiretroviral therapy and tuberculosis relation; opposite effects.
+37|R|Same assembly comparison; fewer versus more specific contigs.
+38|R|Same early chemokine production and lung viral control; opposite effects.
+39|R|Same molecule flexibility and tumor hindrance comparison; opposite degree.
+40|R|Same FoxO3a and ROS relation; inhibited versus mediated.
+41|R|Same LRRK2 locomotor-deficit setup; exacerbation versus repair.
+42|R|Same carnitine-metabolism comparison; vegan versus vegetarian comparator.
+43|R|Same carnitine-metabolism comparison; opposite direction.
+44|R|Same partnership and HIV progression relation; opposite speed.
+45|R|Same SHP-2 mouse model; spleen versus lymph-node enlargement outcome substituted.
+46|R|Same ITAM and TCR signaling mechanism; opposite effects.
+47|R|Same Sox2-GFP mouse setup; colocalization percentage changed.
+48|R|Same basophil and lupus-development relation; opposite effects.
+49|R|Same viral genome-size claim; base-pair count changed.
+50|R|Same specific PGAM1 hydrogen-bonding claim; compound substituted.
+51|R|Same heart-failure incidence claim; increase versus decrease.
+52|R|Same interferon-deficient mouse myocarditis setup; susceptibility versus resistance.
+53|R|Same ribosomopathy specificity claim; high versus low.
+54|R|Same DNA-data doubling claim; months versus years.
+55|R|Same tamoxifen metabolism and genetic dependence relation; opposite dependence.
+56|R|Same myosin isoform switch in differentiation; switch direction reversed.
+57|R|Same low-birth-weight mortality attribution; percentage changed.
+58|R|Same particulate-pollution anxiety relation; related versus unrelated.
+59|R|Same Ly6C monocyte inflammatory-capacity comparison; opposite direction.
+60|R|Same pediatric syndrome and lactate threshold; proportion changed.
+61|R|Same PD-1 and monocyte IL-10 relation; opposite effects.
+62|R|Same radioiodine and thyroid-volume relation; opposite effects.
+63|R|Same varenicline combination comparison rephrased with reversed superiority.
+64|R|Same HPV/cytology screening sensitivity comparison; close endpoint wording variant.
+65|R|Same B12 and homocysteine relation; opposite direction.
+66|R|Same TDP-43 interaction-blocking setup; opposite neuronal-loss outcome.
+67|R|Same bone-marrow contribution claim; negation differs.
+68|R|Same somatic sex-determination template; bird order substituted.
+69|R|Same ethanol and bacterial IBP relation; opposite effects.
+70|R|Same cytokine regulation relation; suppression versus induction.
+71|R|Same rapamycin and fly triacylglycerol relation; opposite effects.
+72|R|Same MDA5 N-terminal-domain count; twenty versus two.
+73|R|Same birth-weight breast-cancer relation; opposite association.
+74|R|Same hypothalamic neurotransmission and energy relation; crucial versus unrelated.
+75|R|Same detailed radiation-sensitivity template; DNA polymerase substituted.
+76|R|Same N-cadherin antibody and metastasis claim; opposite effects.
+77|R|Same N-cadherin antibody intervention; growth versus metastasis endpoint.
+78|R|Same pyridostatin telomeric structure claim; opposite stability effects.
+79|R|Same aPKCz glutamine mechanism; tumor suppression versus enhancement.
+80|R|Same sequence-assembly comparison; contig length versus specificity variant.
+81|R|Same SVCT2-deficient mouse ascorbate claim; opposite levels.
+82|R|Same H2A.Z substitution mechanism; activation and stability directions reversed.
+83|R|Same female APOE4 risk claim; Alzheimer-specific versus broader dementia wording.
+84|R|Same hypocretin and panic relation; opposite effects.
+85|R|Same insulin and kidney-failure risk relation; opposite direction.
+86|U|Same generic metabolic-category template but different pathways; family provenance unclear.
+87|R|Same TNFAIP3 and glioblastoma relation; enhancer versus suppressor.
+88|R|Same detailed radiation-sensitivity template; polymerase and polarity changed.
+89|R|Same troponin timing claim with abbreviations expanded.
+90|R|Same stem-cell transplantation comparison; graft function versus rejection endpoint.
+91|R|Same beverage-tax intervention and diabetes endpoint; benefit versus no effect.
+92|R|Same specific T6SS tube-tip location; alternative protein-description variants.
+93|R|Same biomaterial-property claim; lack versus show.
+94|R|Same PPM1D and p53 relation; opposite effects.
+95|R|Same visual-screening intervention; negation differs.
+96|R|Same Raptor deletion and G-CSF relation; opposite effects.
+97|R|Same dexamethasone bleeding-risk relation; opposite direction.
+98|R|Same carnitine-metabolism comparison; comparator and direction changed.
+99|R|Same cSMAC ligand-signaling relation; opposite effects.
+100|R|Same microerythrocyte and thalassemia setup; protection versus vulnerability.
+101|R|Same UK PrP prevalence claim; prevalence changed.
+102|R|Same nutrient-deficiency homocysteine template; folate versus B12 substituted.
+103|R|Same N-cadherin antibody intervention; castration resistance versus metastasis endpoint.
+104|R|Same ALDH1 breast-cancer prognosis claim; population wording narrowed.
+105|R|Same alpha-tocopheryl dose and prostate-cancer endpoint; opposite effects.
+106|R|Same iron-responsive mRNA binding template; target substituted and generalized.
+107|R|Same Ly49Q raft mechanism; polarization versus migration endpoint.
+108|R|Same prolonged-monocyte-activation claim; disease context substituted.
+109|R|Rephrased cytidine-deamination viral mutation mechanism.
+110|R|Same somatic sex-determination claim in Galliformes; negation differs.
+111|R|Same CRP and COPD exacerbation relation; opposite risk direction.
+112|R|Same immune-complex cell-death release template; released material substituted.
+113|R|Same PIN1 root-localization dependency; negation differs.
+114|R|Same interferon-deficient mouse myocarditis claim; susceptibility versus resistance.
+115|R|Same PKG knockout setup; potentiation versus hypersensitivity endpoint.
+116|R|Same Polymeal mortality relation; opposite effects.
+117|R|Same tirasemtiv no-effect template; muscle type substituted.
+118|R|Same stem-cell transplantation comparison; graft function versus infections endpoint.
+119|R|Same CRP and CABG mortality relation; association versus no predictive value.
+120|R|Same yeast aneuploidy setting; segment type and frequency changed.
+121|R|Same LDL cardiovascular-causality claim; opposite involvement.
+122|R|Same cardiac progenitor lineage origin; germ layer substituted.
+123|R|Same dendritic-cell motility and CLEC-2 cytoskeleton mechanism; upstream PDPN added.
+124|R|Same nutrient-deficiency homocysteine template; nutrient and direction changed.
+125|R|Same ethanol bacterial-expression template; target and direction changed.
+126|R|Same ethanol bacterial-expression template; target and direction changed.
+127|R|Same ethanol bacterial-expression template; target substituted.
+128|R|Same ethanol bacterial-expression template; target substituted.
+129|R|Same low-miR7a ovarian function claim; negation differs.
+130|U|Same N348I mutation but different drug-resistance endpoints; possible sibling claims.
+131|R|Same TCR/CD3 synapse-dependency claim; abbreviation and downstream detail differ.
+132|R|Same TNFAIP3 glioblastoma claim; enhancer versus suppressor.
+133|R|Same stem-cell transplantation comparison; endpoint and direction changed.
+134|R|Same combined classroom/Web learning intervention; opposite performance effects.
+135|R|Same obesity and life-quality relation; opposite direction.
+136|R|Same CCL19 location claim; presence versus absence.
+137|R|Same placental-weight breast-cancer relation; direction and subgroup detail differ.
+138|R|Same statin hip-fracture relation; opposite association.
+139|R|Same granuloma spatial immune-response template; region and inflammatory direction changed.
+140|R|Paraphrased hypothalamic glutamate and energy-balance dependency.
+141|R|Same vitamin-D and birth-weight relation; effect versus no relation.
+142|R|Same low-miR7a function template; tissue and polarity changed.
+143|U|Parallel developmental activator-inhibitor wording but different pairs and locations; provenance unclear.
+144|R|Same N-cadherin antibody intervention; endpoint and effect changed.
+145|R|Same PIN1/VPS9a dependency template; tissue and negation changed.
+146|R|Same Okazaki termination-determinant claim; alternative explanation substituted.
+147|R|Same Ly6C inflammatory-capacity comparison; opposite direction and paraphrase.
+148|R|Same testis miR7a function claim; opposing function assertions.
+149|R|Same tamoxifen-metabolism treatment-outcome relation; genetic explanation added.
+150|R|Same ALDH1 breast-cancer outcome relation; opposite prognosis.
+151|U|Same drug-treatment template but different infections; insufficient wording evidence of one family.
+152|D|Different breast-cancer factors: birth weight versus CHEK2; shared disease alone is insufficient.
+153|R|Same specific celiac plasma-cell setting; disease activity versus diet-response variant.
+154|R|Same RUNX1 and tumor relation; opposite effect.
+155|R|Same prolonged monocyte activation in inflammation; opposite effect.
+156|R|Same transplanted glial-cell maturation claim; close paraphrase.
+157|R|Same H. pylori urease structure claim; subunit count changed.
+158|R|Same IFIT1 mis-capped viral-RNA mechanism; opposite replication effects.
+159|R|Same NR5A2 endometrial-development claim; opposite involvement.
+160|U|Same MDA5 domain description but different domains; possible structural-claim family.
+161|R|Same APOE4 neuron/tau relation; reversed effect with additional outcomes.
+162|R|Same APOE4 neuron/tau relation; reversed effect with additional outcomes.
+163|R|Paraphrased HNF4A diabetes risk by age fourteen.
+164|R|Same stem-cell purification claim; purity percentage changed.
+165|U|Same DdrB protein but oligomeric structure versus function; possible source-level family.
+166|U|Same peroxynitrite T-cell context but tolerance versus receptor nitration; possible mechanistic family.
+167|U|Same IF3 translation context but codon versus tRNA recognition; family relation uncertain.
+168|D|Different drugs and infections; generic treatment wording only.
+169|U|Shared helminth/coinfection mechanism with substantial extra macrophage detail; uncertain relation.
+170|U|Parallel tissue T-cell composition claim with age and cell type substituted; possible family.
+171|D|Different genes and tissue conditions; generic expression wording only.
+172|U|Same vitamin-D pregnancy context but weight versus delivery timing; possible endpoint family.
+173|R|Same p53 upregulation context; cancer progression versus resistance with aging detail.
+174|R|Paraphrased bariatric-surgery mental-health benefit.
+175|D|Different genes and cell populations; generic importance/function wording only.
+176|R|Same varenicline combination comparison; duration and abstinence endpoint expanded.
+177|D|Different drug and infection; generic treatment wording only.
+178|U|Related RhoA/GEF signaling but different triggers and specificity; not enough evidence for one family.
+179|D|Different exposure, disease and outcome; generic risk wording only.
+180|R|Same six-month activity and cognition relation; population and follow-up detail generalized.
+181|R|Same mitochondrial apoptosis claim; involvement versus no involvement.
+182|D|Different homelessness interventions; common outcome does not establish one family.
+183|U|Same vascular comparator but different vessel-wall properties; possible family.
+184|U|Same vascular comparator but different vessel-wall properties; possible family.
+185|R|Same dispersed-anthrax disposal claim rephrased with opposite difficulty.
+186|D|Different homelessness interventions; common outcome does not establish one family.
+187|D|Different diabetes relationships: regulatory T-cell development versus hypertension.
+188|D|Same virus but different epidemiological questions: UK count versus ancestry distribution.
+189|U|Same nutrition-health context but death versus chronic disease; possible endpoint family.
+190|D|Different genes, organisms and processes; common negative phrasing only.
+191|D|Metabolic pathway classification versus TMEM27 cleavage; unrelated claims.
+192|R|Same PTENP1 transcript/PTEN regulation; mechanism elaborated.
+193|R|Same cognitive-therapy insomnia claim rephrased with reversed effectiveness.
+194|U|Environmental contribution versus exclusively genetic breast-cancer causation; possible opposing family.
+195|U|Same MDA5 but domain structure versus infection sensing; source-level relation uncertain.
+196|U|Same glial transplant context but maturation versus network integration; possible endpoint family.
+197|D|Different cell systems and diseases; generic causative-factor wording only.
+198|U|Same one-child policy but infant environment versus population effect; possible source-level family.
+199|D|Different exposures and diseases; generic rate-increase wording only.
+200|D|Different cancer sites and exposures; shared incidence vocabulary only.
+201|D|Migraine/stroke versus CR/methylation age; unrelated relations.
+202|D|Different compounds, targets and mechanisms.
+203|D|Bacteriophage classification versus podocyte motility; unrelated claims.
+204|D|Migraine medication versus febrile seizure threshold; unrelated claims.
+205|D|Migraine medication versus febrile seizure threshold; unrelated claims.
+206|D|Immune geographic segregation versus T-cell differentiation; broad topic only.
+207|D|Migraine/stroke versus genetic colorectal-cancer association; unrelated relations.
+208|D|Different genes, markers and outcomes.
+209|D|Different agents and diseases; generic protection wording only.
+210|D|Metabolic pathway classification versus histone marks in stem cells.
+211|D|Different therapies, populations and endpoints; broad immune/cancer context only.
+212|D|Different molecular systems; generic regulatory phrasing only.
+213|D|Phage classification versus causes of blindness; unrelated claims.
+214|D|Different genes and processes; generic importance wording only.
+215|D|Stem-cell replication timing versus receptor-linked histone demethylation; different mechanisms.
+216|D|Different viruses, populations and prevalence claims; UK count wording only.
+217|U|Same chenodeoxycholic treatment with spelling variation; tissue activity versus energy expenditure may be linked endpoints.
+218|D|Tumor-development cytokine levels versus cytokine-specific regulation; broad topic only.
+219|D|MDS signaling versus Cas9 DNA repair; unrelated mechanisms.
+220|D|Different stem-cell contexts and regulatory mechanisms.
+221|D|Different mouse models, genes and disease outcomes.
+222|D|T-cell population composition versus CX3CR1 survival effect; different claims.
+223|D|T-cell population composition versus CX3CR1 survival effect; different claims.
+224|D|Alcohol cancer risk versus blockade-induced autoimmunity; different claims.
+225|D|Lamins nuclear structure versus antibiotic cardiac protection; unrelated claims.
+226|U|Shared interferon-gene West Nile neuronal context; neuron type and measured outcome differ.
+227|U|Shared interferon-gene West Nile neuronal context; neuron type and measured outcome differ.
+228|D|Different signaling systems and organisms; phosphorylation vocabulary only.
+229|D|Different genes, organisms and biological processes.
+230|D|Antimicrobial selection pressure versus missing MDS model; unrelated claims.
+231|D|Different interventions regulating energy balance; endpoint vocabulary alone insufficient.
+232|D|Lymphocyte homeostasis versus retinal electrical response; unrelated claims.
+233|D|Myeloid function versus a protein interaction; different genes and mechanisms.
+234|D|Different promoters, genes and cell contexts.
+235|D|Birth-weight cancer risk versus open-access citation behavior; unrelated claims.
+236|D|Myelination gene versus dermatological treatment evidence; unrelated claims.
+237|D|Stem-cell derivation versus nanoparticle targeting; different processes.
+238|D|DdrB structure versus TET loss and cancer; different proteins and claims.
+239|D|GATA3 cycle regulation versus chromosome segregation; same broad cells but different claims.
+240|U|Same cervical screening/cytology context but sensitivity versus population incidence; possible study-level relation.
+241|U|Phosphotransfer speed and specificity versus system fidelity; plausible mechanistic paraphrase needing domain review.
+242|U|Same venule/arteriole wall comparison but different anatomical layers; possible family.
+243|D|HIV B-cell exhaustion versus zebrafish protein localization; unrelated claims.
+244|D|HIV B-cell exhaustion versus zebrafish protein localization; unrelated claims.
+245|D|Senescence modeling versus nickel-induced bacterial genes; unrelated claims.
+246|U|Same Rad53-dependent free-histone degradation; mutant-protein versus replication trigger needs domain review.
+247|D|Glial transplantation versus lysine acetylation; unrelated claims.
+248|D|p16INK4A encoding versus obesity causes; unrelated claims.
+249|D|Same virus but population count versus antibody cross-reactivity; different questions.
+250|D|APOE gene editing versus broad aging epigenome modification; different interventions.
+251|D|Diabetes mutation versus Golli T-cell differentiation; unrelated claims.
+252|U|Same teaching-hospital comparison; mortality parity may be a specific version of care-quality parity.
+253|D|Kidney lipopolysaccharide effect versus airway T-cell receptor effect; different mechanisms.
+254|D|Kidney lipopolysaccharide effect versus airway T-cell receptor effect; different mechanisms.
+255|D|CD28 exhaustion versus transplant memory phenotype; different exposures and outcomes.
+256|D|PTEN transcription versus tuberculosis drug penetration; unrelated claims.
+257|D|Obesity-attributable kidney cancer versus genomic similarity of metastases; different questions.
+258|D|Perinatal mortality versus bacterial protein-complex structure; unrelated claims.
+259|D|Apoptosis regulation versus spindle assembly; different proteins and processes.
+260|D|Bariatric cancer risk versus bypass thrombosis; different exposures and outcomes.
+261|D|Foxk2 gene regulation versus age-related autophagy decline; same broad process only.
+262|D|Different signaling systems; phosphorylation vocabulary only.
+263|D|T-cell composition versus growth-cone protein ubiquitination; unrelated claims.
+264|D|Ribosomopathy specificity versus Scribble tumorigenesis; different mechanisms.
+265|D|E2F cell death versus ML-SA1 binding orientation; unrelated claims.
+266|D|Drug-associated hypospadias versus viral gene induction; unrelated claims.
+267|D|Tonic signaling versus thiopurine metabolism; unrelated mechanisms.
+268|D|BMP4 transcription timing versus invadopodia signaling; different mechanisms.
+269|D|Medical student misconduct versus journal citation behavior; different subjects and outcomes.
+270|D|Tamoxifen metabolism versus macropinocytosis; different mechanisms.
+271|D|Emergency scoring versus stroke compression stockings; different interventions and endpoints.
+272|D|Different mutations, exposures and outcomes.
+273|D|Liver insulin resistance versus microbiome infection resistance; different processes.
+274|D|Brain spatial processing versus dietary calcium; unrelated claims.
+275|D|Developmental inhibitor pairs versus nuclear receptor ligands; unrelated mechanisms.
+276|D|Pediatric T-cell composition versus integrin-deficient regulatory-cell suppression; different questions.
+277|D|Homelessness intervention versus tumor inhibitors; unrelated claims.
+278|D|MafA coactivator recruitment versus cold-induced adipose recruitment; different processes.
+279|D|Mouse reproductive models versus receptor activation; unrelated claims.
+280|D|Child cerebral-palsy statistics versus genome-variation mapping; numbers overlap only.
+281|D|Migraine treatment versus cardiac imaging; different diseases and questions.
+282|D|HIV progression versus bacterial sporulation; unrelated claims.
+283|D|Stem-cell differentiation versus healthcare delivery; unrelated claims.
+284|D|NET protein inflammatory effects versus stimulus causing NET release; different relations despite shared NET topic.
+285|D|Different protein interactions and cellular effects.
+286|D|Endometrial gene function versus sporulation survival; unrelated claims.
+287|D|Human malaria anemia versus bacterial lupus mouse response; different populations and mechanisms.
+288|D|RNA pseudoknot conservation versus drug-administration errors; unrelated claims.
+289|D|Fracture surgery comparison versus ventilation escalation; different treatments and conditions.
+290|D|Plant root mutants versus ribosome peptide production; unrelated claims.
+291|D|Insulin-linked myeloid differentiation versus GLP-1R signaling profiles; different questions.
+292|D|Immune receptor identity versus cancer epigenetic agents; different claims.
+293|D|Egr2 homeostasis versus post-transplant receptor diversity; different exposures and outcomes.
+294|D|Chromatin-complex binding versus miRNA cleavage; different proteins and processes.
+295|D|Specific mutation drug resistance versus genome-wide recurrent mutation locations.
+296|D|AM404 immobility effect versus colchicine prevention context; different interventions.
+297|D|eRNA-related senescence versus appearance and cellular age; different relations.
+298|D|miR7a ovarian function versus expression variation across identical cells; different claims.
+299|D|Mouse antiviral antibodies versus malaria growth kinetics; different pathogens and outcomes.
+300|D|Nutrient homocysteine effect versus transfusion complications; different relations.
+301|D|Egr2 homeostasis versus post-transplant receptor diversity; different exposures and outcomes.
+302|D|MDA5 domain count versus cleavage-based start-site identification; unrelated claims.
+303|D|MDA5 domain count versus cleavage-based start-site identification; unrelated claims.
+304|D|Income-related visual impairment versus audiovisual entrainment; different questions.
+305|D|p53 regulation versus synaptic neurotrophic release; different mechanisms.
+306|D|TDP-43 interaction blockade versus YAP nuclear translocation; different mechanisms.
+307|D|Avian sex determination versus transfusion complications; unrelated claims.
+308|D|Prostaglandin metabolism versus fitness mortality; unrelated claims.
+309|D|MafA coactivator recruitment versus ribosome RNA occupancy; unrelated claims.
+310|D|Atherosclerosis IL-18 versus IRG1 antiviral action; different mechanisms.
+311|D|General miRNA homeostasis versus methionine-triggered activation; different relations.
+312|U|Same cold-exposure brown-fat context; macrophage phenotype versus tissue recruitment may share study context.
+313|D|Antidepressant migraine effect versus statin cholesterol effect; different drugs and endpoints.
+314|D|Histone eviction compensation versus transnitrosylation; different mechanisms.
+315|D|Neuronal TDP-43 interaction versus bacterial urease genes; unrelated claims.
+316|D|Shoulder exercise comparison versus aerobic endothelial physiology; different interventions and endpoints.
+317|D|Antidepressant stroke risk versus microarray concordance; unrelated claims.
+318|D|Arrhythmia death versus peroxynitrite generation; different mechanisms.
+319|D|Different lipid-lowering agents and lipid endpoints; shared direction alone insufficient.
+320|D|Pyridostatin checkpoint versus NFAT4 calcium dependency; different mechanisms.
+321|D|Histone methylation mutation versus PCNA ubiquitination; different proteins and modifications.
+322|U|Same cold-induced adipose remodeling context; macrophage phenotype versus subcutaneous browning needs domain review.
+323|D|p53 enhancer transcription versus mTORC2 cysteine regulation; different mechanisms.
+324|D|Intestinal E2F apoptosis versus PTEN lipid conversion; unrelated claims.
+325|R|Same HNF4A diabetes-by-fourteen claim; developing added.
+326|R|Same cortical-neuron interferon-gene West Nile claim; inhibit versus encourage.
+327|R|Same H4 G94P Rad53 degradation claim; opposite effects.
+328|R|Same bariatric-surgery mental-health relation; opposite effects.
+329|R|Same chenodeoxycholic treatment and brown-fat activity; opposite effects.
+330|R|Same N348I nevirapine resistance relation; opposite effects.
+331|U|Same mitochondrial-role template but energy production versus apoptosis; source-level family uncertain.
+332|R|Same yeast segmental-aneuploidy frequency claim; opposite frequency.
+333|R|Same immune-complex cell-death DNA handling; release versus sequestration and material specificity differ.
+334|R|Same PKG knockout potentiation relation; opposite functional importance.
+335|U|Same mitochondrial-role template but calcium homeostasis versus apoptosis; source-level family uncertain.
+336|R|Same PKG knockout no-effect template; pain hypersensitivity versus potentiation endpoint.

@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-20T15:39:43.929584+00:00",
+  "url": "http://127.0.0.1:8503",
+  "live_health_response": "ok",
+  "interface_tests_passed": 5,
+  "all_50_feedback_terms_and_weights_reproduced_by_small_transform": true,
+  "checks": [
+    "Original and expanded BM25 top10 query23 and top20 query42 IDs/scores match evaluated experiment to 12 decimal places",
+    "Feedback IDs and weights match saved traces",
+    "New query computed successfully",
+    "Unknown/blank input clears stale results",
+    "Switching to original BM25 clears feedback state",
+    "Existing seven options pass regression tests"
+  ],
+  "validation_method": "Streamlit AppTest and HTTP health; no browser visual inspection",
+  "existing_benchmark_artifacts_verified": 27,
+  "rocchio_artifacts_preserved": 18,
+  "filtered_rocchio_artifacts_preserved": 22,
+  "bm25_feedback_artifacts_preserved": 27,
+  "prior_protected_files_unchanged": 235,
+  "authorized_UI_docs_changes_with_verified_backups": 5,
+  "model_memory": "One full BM25 index plus 5110544-byte extracted TF-IDF vectorizer; only feedback papers transformed; no corpus refit",
+  "source_and_asset_sha256": {
+    "app.py": "9bd0ee3570673bb9ee9df997455d533b1267a91c86a0832037ecc0141be70c3d",
+    "streamlit_engine.py": "55e358d4fef8d5da645768c350371b143fa17fabd3326f49ba42cf06ad9bff2c",
+    "test_streamlit_app.py": "3f2395512cea5e3128f2c925ec77a5e35914a47ccf2b013b7f1dce26d0bc4c41",
+    "bm25_feedback_ui.py": "d19e40bf4bfe5c078452d489ec41f78b75181720071d5439b7e234a449701480",
+    "prepare_bm25_feedback_ui.py": "e56008e1ab3a635c9c2e5e397b8d8432e5a569ccee074b6e8b37cfab5ceaf890",
+    "README.md": "d010c17416c5a10b67332d80559c27f7d7290f47885693f360b6edf45890d856",
+    "REPRODUCING.md": "950fd9e8f78a203100402c9f8f3de84ca365d3e80f0c6b777250255b547d6924",
+    "results/interface_bm25_rocchio_assets/manifest.json": "5d58d8465f5a7b804ee28c236a3deabc91b1530b7f2d9c57c4949697fe46d403",
+    "results/interface_bm25_rocchio_assets/vectorizer.joblib": "4149a7d13603c612e1fd40c8c84a5488d39fd33853170887620e4ad634a3a745"
+  }
+}

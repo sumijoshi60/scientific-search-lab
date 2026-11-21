@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "full_corpus_documents": 171332,
+  "all_rows_validated": true,
+  "zero_vector_document_ids": [
+    "ivoyalxq"
+  ],
+  "bounded_transform_rows": 73,
+  "title_only_self_match": {
+    "document_id": "kw2ii44r",
+    "cosine": 1.0000000000000002
+  },
+  "matrix_IDF_and_IDs_reproduced_after_reload": true,
+  "technical_probe_results_reproduced": true,
+  "probe_latency_ms": [
+    38.72808301821351,
+    70.90037479065359,
+    12.049332959577441,
+    11.961708078160882
+  ],
+  "latency_caveat": "Four fixed technical probes, not a test-query latency benchmark",
+  "no_TREC_COVID_test_queries_or_judgments_loaded": true,
+  "no_relevance_metrics_computed": true
+}

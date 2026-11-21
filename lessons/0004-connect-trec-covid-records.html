@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Connect TREC-COVID records</title><link rel="stylesheet" href="../assets/teaching.css"><script defer src="../assets/retrieval-check.js"></script><main>
+<nav>Lesson 04 · <a href="0003-follow-a-query-through-the-app.html">Query background</a> · <a href="../reference/trec-covid-records.html">ID reference</a> · <a href="#practice">Practice</a></nav>
+<p class="eyebrow">Scientific Search Lab · about 3 minutes</p><h1>Follow the two IDs</h1>
+<p class="lead">Your tangible win: connect a real TREC-COVID question to its supplied paper label.</p>
+<h2>The query</h2><pre><code>{"_id": "2",
+ "text": "how does the coronavirus respond to changes in the weather"}</code></pre>
+<p>This is the packaged search text. Other metadata is retained separately.</p>
+<h2>The judgment</h2><pre><code>query-id    corpus-id    score
+2           01goni72     2</code></pre>
+<p>The first value identifies the query; the second identifies a paper; the third is the supplied relevance grade. Grade 2 means fully relevant, 1 partially relevant, and 0 not relevant. <a href="https://ir.nist.gov/covidSubmit/data.html">TREC-COVID definitions</a>.</p>
+<h2>The paper</h2><pre><code>{"_id": "01goni72",
+ "title": "Association between climate variables and global transmission oF SARS-CoV-2",
+ "text": "…"}</code></pre>
+<p>The text is abbreviated here. The complete paper record is in our <a href="../TREC-COVID/results/linked_examples.json">saved linked examples</a>. Its ID matches the judgment’s corpus-id. The judgment therefore labels this paper as fully relevant to query 2.</p>
+<p class="callout">Query <strong>2</strong> → qrel <strong>(2, 01goni72, 2)</strong> → paper <strong>01goni72</strong>.</p>
+<p>The two appearances of 2 in the qrel have different roles: the first is a query ID; the last is a relevance grade. This row does not place the paper at rank 2.</p>
+<h2>Other papers, same query</h2><p>For query 2, paper <strong>0oqcx0az</strong>, about climate and influenza transmission, has grade 1. Paper <strong>01yc7lzk</strong>, about citrus-canker epidemics, has grade 0. These are supplied dataset labels, not new judgments by our code.</p>
+<h2 id="practice">Check the connection</h2>
+<fieldset data-answer="corpus" data-correct="Correct. corpus-id joins to the paper record’s _id. query-id joins to the query record’s _id." data-retry="The judgment has separate query-id and corpus-id columns. Which identifies a corpus paper?"><legend>Which qrel field identifies the paper?</legend><label><input type="radio" name="join" value="query">The query-id field</label><label><input type="radio" name="join" value="corpus">The corpus-id field</label><output aria-live="polite"></output></fieldset>
+<fieldset data-answer="relevance" data-correct="Correct. The grade comes from the supplied answer sheet. The search algorithm later produces a separate matching score and rank." data-retry="No search has been run yet. The supplied qrel grade cannot be its search rank."><legend>What does score 2 mean here?</legend><label><input type="radio" name="grade" value="relevance">Fully relevant paper</label><label><input type="radio" name="grade" value="rank">Second ranked paper</label><output aria-live="polite"></output></fieldset>
+<p>Tomorrow, recall which two IDs the qrel connects before opening the reference. No model or ranking has been built in this step.</p>
+<footer>Primary reading: <a href="https://ir.nist.gov/covidSubmit/data.html">TREC-COVID data definitions</a>. Local evidence: <a href="../TREC-COVID/README.md">inspection report</a>. Ask your teaching agent about any field that remains confusing.</footer></main></html>

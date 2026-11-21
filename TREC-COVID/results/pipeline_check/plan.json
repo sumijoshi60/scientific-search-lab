@@ -1,0 +1,42 @@
+{
+  "created_at_utc": "2026-11-16T08:37:53.685126+00:00",
+  "sizes": [
+    2000,
+    10000
+  ],
+  "method": "Smallest SHA256(seed + ':' + paper ID), then force actual empty, missing-title and longest-text records; remove highest-hash unforced rows to retain exact sizes. Preserve original corpus order afterward.",
+  "seed": "trec-covid-resource-check-20261116",
+  "forced_edge_ids": {
+    "entirely_empty": "ivoyalxq",
+    "missing_title": "3palbki5",
+    "longest_combined_text": "ij3ncdb6"
+  },
+  "caveat": "Three intentional edge cases mean samples are not purely random. No quality estimates; technical/resource checks only.",
+  "full_documents": 171332,
+  "full_combined_text_characters": 191505216,
+  "source_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+  "samples": {
+    "2000": {
+      "documents": 2000,
+      "sha256": "0309ee8f1351ff8348adb1fc9b040209c55c41656eeef37ce8504834238af0b6",
+      "combined_text_characters": 2327293,
+      "missing_title": 2,
+      "missing_text": 498
+    },
+    "10000": {
+      "documents": 10000,
+      "sha256": "82ad0f36c1880855b8f4fcabf17debb688ebd49f4c93793ca06256126094f9e5",
+      "combined_text_characters": 11152657,
+      "missing_title": 2,
+      "missing_text": 2446
+    }
+  },
+  "configurations": "Fixed original raw-TF and log-TF + English Snowball stemming from SciFact; no parameter search",
+  "execution": "Four isolated worker processes, sequential; sample-only guard <=10000 papers",
+  "protected_files": 161,
+  "code_sha256": {
+    "check_resources.py": "cac60bf54b09c5ca6994501cdc6224ff56bc7642c73f5afe105ba23fe5937656",
+    "tfidf_pipeline.py": "afc8998c72547b4b8f58c99107dedda58bea8a126cc33fcc8b1bcef3a5a1b6f2",
+    "test_pipeline.py": "920cf956e457ad361f48a340011c15e9a1b74bf62806858b293de3d0a215b716"
+  }
+}

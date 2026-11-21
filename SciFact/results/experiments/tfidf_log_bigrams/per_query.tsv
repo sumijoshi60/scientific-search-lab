@@ -1,0 +1,620 @@
+query_id	query	Recall@100	nDCG@10	RR@10	delta_nDCG_at_10	delta_recall_at_100	delta_rr_at_10	first_relevant_rank	returned	top_score	latency_ms
+4	1-1% of colorectal cancer patients are diagnosed with regional or distant metastases.	1.0	0.0	0.0	0.0	0.0	0.0	12	100	0.11269427691219298	7.38054106477648
+6	10% of sudden infant death syndrome (SIDS) deaths happen in newborns aged less than 6 months.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.2603093106197529	7.36262509599328
+9	32% of liver transplantation programs required patients to discontinue methadone treatment in 2001.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1766103951354455	7.158332969993353
+10	4-PBA treatment decreases endoplasmic reticulum stress in response to general endoplasmic reticulum stress markers.	1.0	0.0	0.0	-0.3333333333333333	0.0	-0.14285714285714285	11	100	0.1101600577183497	7.0812919875606894
+11	4-PBA treatment raises endoplasmic reticulum stress in response to general endoplasmic reticulum stress markers.	1.0	0.0	0.0	-0.3333333333333333	0.0	-0.14285714285714285	11	100	0.11424811477567505	6.884709000587463
+12	40mg/day dosage of folic acid and 2mg/day dosage of vitamin B12 does not affect chronic kidney disease (CKD) progression.	1.0	0.5	0.3333333333333333	0.0	0.0	0.0	3	100	0.19995985179386336	7.250332972034812
+14	5'-nucleotidase metabolizes 6MP.	1.0	0.43067655807339306	0.25	0.04382375083885143	0.0	0.04999999999999999	4	100	0.13681358806888366	5.538875004276633
+15	50% of patients exposed to radiation have activated markers of mesenchymal stem cells.	1.0	0.0	0.0	0.0	1.0	0.0	56	100	0.09986491029765691	7.430208032019436
+18	61% of colorectal cancer patients are diagnosed with regional or distant metastases.	1.0	0.0	0.0	0.0	0.0	0.0	23	100	0.10895574929628121	7.705667056143284
+19	7-day-old adult Caenorhabditis elegans exhibit approximately 5% of the learning capacity seen in 1-day old adults.	1.0	0.0	0.0	-0.43067655807339306	0.0	-0.25	16	100	0.09323516129230497	7.418332970701158
+20	7-day-old adult Caenorhabditis elegans exhibit approximately 75% of the learning capacity seen in 1-day old adults.	1.0	0.0	0.0	-0.43067655807339306	0.0	-0.25	14	100	0.08781151109241182	7.055166992358863
+21	70% of burn patients are admitted for hospitalization and further treatment after appearing at hospital emergency wards or outpatient clinics.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.06767153889872818	7.655874942429364
+22	76-85% of people with severe mental disorder receive no treatment in low and middle income countries.	1.0	0.2890648263178879	0.1	-0.21093517368211212	0.0	-0.2333333333333333	10	100	0.14976395566331763	7.420792011544108
+24	90% of patients with melanoma and an objective response to PD-1 blockade will experience a progression in their melanoma.	1.0	0.38685280723454163	0.2	0.053519473901208314	0.0	0.05714285714285716	5	100	0.1840997543815091	7.617042050696909
+25	90% of sudden infant death syndrome (SIDS) deaths happen in newborns aged less than 6 months.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.2587068988707242	7.084875018335879
+26	A 100g dose of chloroquine chemoprophylactic regimen results in retinal toxicity after 1 year of weekly intake.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.08610063319676971	7.32554099522531
+27	A 100g dose of chloroquine chemoprophylactic regimen results in retinal toxicity after 5-6 years of weekly intake.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.08378176468001768	7.307749940082431
+28	A T helper 2 cell (Th2) environment impedes disease development in patients with systemic lupus erythematosus (SLE).	1.0	1.0	1.0	0.5693234419266069	0.0	0.75	1	100	0.19770490053753587	7.285292027518153
+32	A country's Vaccine Alliance (GAVI) eligibility is not indictivate of accelerated adoption of the Hub vaccine.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1995264307461879	7.238749996758997
+39	A diminished ovarian reserve does not solely indicate infertility in an a priori non-infertile population.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.1071482631523568	7.187542039901018
+40	A diminished ovarian reserve is a very strong indicator of infertility, even in an a priori non-infertile population.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.11245887031318505	7.307750056497753
+43	A low percentage of hematopoietic progenitor cells are susceptible to HIV-1 infection ex vivo.	1.0	0.43067655807339306	0.25	-0.5693234419266069	0.0	-0.75	4	100	0.12801961564939404	7.336709066294134
+46	A single nucleotide variant the gene DGKK is strongly associated with increased risk of hypospadias.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1882629441116088	7.935374975204468
+47	A strong bias in the phage genome locations where the spacers were derived has been observed in many CRISPR subtypes that confer the immunity to phage.	1.0	0.8772153153380493	1.0	0.04566068575442683	0.0	0.0	1	100	0.28499393464346867	7.715291925705969
+60	ART has no effect on the infectiveness of HIV-positive people.	1.0	0.21840743681816419	0.16666666666666666	-0.16844537041637744	0.0	-0.33333333333333337	6	100	0.15114481863424725	7.32541608158499
+61	ART substantially reduces infectiveness of HIV-positive people.	1.0	0.21840743681816419	0.16666666666666666	-0.16844537041637744	0.0	-0.33333333333333337	6	100	0.12852616204854703	6.725957966409624
+62	ATF4 is a general endoplasmic reticulum stress marker.	1.0	0.3010299956639812	0.1111111111111111	-0.014434881121747567	0.0	-0.013888888888888895	9	100	0.13457822646111212	7.120999973267317
+63	ATM and Rad3 related protein are critical for sensing DNA damage.	1.0	0.0	0.0	0.0	1.0	0.0	94	100	0.17757266356183574	7.2067080764099956
+64	ATM and Rad3 related protein have no role in sensing DNA damage.	1.0	0.0	0.0	0.0	0.0	0.0	77	100	0.15288200498044324	7.26854195818305
+66	AZT given with ribavirin increases anemia.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.0748922897414976	6.50441600009799
+67	Activated Cdk5 phosphorylates the ATM protein in response to DNA damage.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2758641463132976	7.198375067673624
+68	Activated Cdk5 regulates DNA damage-induced neuronal death.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.24206569818609922	5.815416108816862
+71	Activation of the Rac1 homolog CED-10 kills viable cells in SRGP-1 mutant Caenorhabditis elegans.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.25536921896198334	7.31287500821054
+76	Active Ly49Q induces neutrophil polarization.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.28546809742361057	5.1700829062610865
+77	Active Ly49Q prevents neutrophil polarization.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2809785245513411	4.852666985243559
+78	Active caspase-11 participate in regulating phagosome-lysosome fusion.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15122321253655163	7.029416970908642
+79	Active caspase-11 protein promotes pyroptosis.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.16315965533550564	5.665333941578865
+80	Acute ablation of KRAS causes severe growth impairment.	1.0	0.3010299956639812	0.1111111111111111	0.3010299956639812	0.0	0.1111111111111111	9	100	0.09089303514498716	7.0117919240146875
+81	Acute ablation of Snail in the embryonic cortex affects the proliferation and number of embryonic cortical precursors.	1.0	0.31546487678572877	0.125	-0.11521168128766429	0.0	-0.125	8	100	0.1785696520018567	7.362375035881996
+82	Addition of BMP4, activin A, CHIR99021, and SU504 to reprogramming fibroblasts generates, expands and maintains cardiovascular progenitor cells (CPCs)	1.0	0.5	0.3333333333333333	0.5	0.0	0.3333333333333333	3	100	0.10380968848190637	7.176999934017658
+85	Adult tissue-resident macrophages are seeded before birth.	1.0	0.5012658353418871	0.25	-0.1496550944652455	0.0	-0.25	4	100	0.13558013392760754	6.334166973829269
+86	Adult tissue-resident macrophages are seeded before birth.	1.0	0.5012658353418871	0.25	-0.1496550944652455	0.0	-0.25	4	100	0.13558013392760754	6.095875054597855
+88	Adult tissue-resident macrophages possess a self-renewing capacity.	1.0	0.5640920940185894	0.5	-0.041168150034116335	0.0	0.0	2	100	0.1440947417277615	7.125500007532537
+89	Adult tissue-resident macrophages stem from the embryonal yolk sac and fetal liver.	1.0	0.0	0.0	-0.21840743681816419	0.0	-0.16666666666666666	12	100	0.1275975297666603	7.242750027216971
+90	Adult tissue-resident macrophages stem from the embryonal yolk sac and fetal liver.	1.0	0.0	0.0	-0.3562071871080222	0.0	-0.16666666666666666	12	100	0.1275975297666603	6.889125099405646
+91	Aged patients are less susceptible to ischaemia/reperfusion injury.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.12548117750395402	7.228750037029386
+92	Aged patients are more susceptible to ischaemia/reperfusion injury.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.1321059828187791	6.89245795365423
+93	Aggravated inflammation is dependent on NLRP3 inflammasome activation.	1.0	0.0	0.0	-0.2890648263178879	0.0	-0.1	19	100	0.2255414694210828	7.083166972734034
+96	Algerian physicians constitue the largest component of sub-Saharan Africa-trained physicians in the United States.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.20616259704963585	7.330375025048852
+98	Alirocumab treatment reduces apo(a) fractional clearance rate.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.16567597991843164	6.985166110098362
+104	Allogeneic mechanical circulatory support is not as effective as autologous mechanical circulatory support for treating acute myocardial infarction.	1.0	0.3562071871080222	0.16666666666666666	-0.27472256646343535	0.0	-0.33333333333333337	6	100	0.1069151611419842	7.249915972352028
+105	Alteration of origin firing causes changes in termination zones of Okazaki fragments.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18058098545958662	7.1724168956279755
+106	Ambulatory blood pressure monitoring is inaccurate at diagnosing hypertension.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2102498944335522	6.626666989177465
+108	Amitriptyline is an effective treatment for chronic tension-type headaches.	1.0	0.9674679834891693	1.0	0.09638943948883238	0.0	0.0	1	100	0.2691168535748638	6.9419159553945065
+111	Androgenetic haploid mouse embryonic stem cells (ESCs) can be derived and genetically manipulated in vitro.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.14710552503789184	7.143625058233738
+116	Anthrax spores remain deadly until affected areas are decontaminated.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.0905114342622466	6.008249940350652
+119	Antidepressants increase the severity of migraines.	1.0	0.0	0.0	-0.3562071871080222	0.0	-0.16666666666666666	20	100	0.0737192443806594	6.662125000730157
+120	Antidepressants reduce the severity of migraines.	1.0	0.3010299956639812	0.1111111111111111	-0.03230333766935212	0.0	-0.031746031746031744	9	100	0.07511077293795138	6.622041924856603
+121	Antimicrobial agents are less effective due to the pressure of antimicrobial usage.	1.0	0.0	0.0	-0.2890648263178879	0.0	-0.1	11	100	0.08134788061975808	7.084832992404699
+122	Antimicrobial agents are more effective due to the pressure of antimicrobial usage.	1.0	0.0	0.0	0.0	0.0	0.0	11	100	0.10252309977752264	6.902332999743521
+126	Approximately 250,000 people are infected with human T-cell lymphotropic virus type 1 in the United Kingdom.	1.0	0.3562071871080222	0.16666666666666666	0.3562071871080222	0.0	0.16666666666666666	6	100	0.1044144074072683	7.179874926805496
+134	Assessing treatment adherence is more beneficial to clinical practice than measuring routine outcomes.	1.0	0.0	0.0	0.0	0.0	0.0	44	100	0.0802271675837761	6.890750024467707
+139	At least 85% of patients exposed to radiation have activated markers of myofibroblasts.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.06560353655535503	6.956832949072123
+149	Autophagy deficiency in the liver increases vulnerability to insulin resistance.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.23073458043281178	6.978958961553872
+152	B cells go though plasmablast differentiation and antibody production by continuous expression of EBI2.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21923337374093171	7.330458960495889
+153	B3-Galectin decreases cell resistance to tyrosine kinase inhibitors (TKIs) by engaging the alternate KRAS-RalB signaling complex downstream of EGFR.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.1395821232567537	7.0643340004608035
+154	B3-Galectin increases cell resistance to tyrosine kinase inhibitors (TKIs) by engaging the alternate KRAS-RalB signaling complex downstream of EGFR.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.1401582946204815	7.100583985447884
+155	BCL-2 activation antagonizes the apoptotic effects of c-Myc.	1.0	1.0	1.0	0.5693234419266069	0.0	0.75	1	100	0.14330271211022005	6.84649997856468
+156	BCL-2 promotes the apoptotic effects of c-Myc.	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.14330146794611592	6.897417013533413
+157	BLM gene encodes RecQ-class DNA helicase.	1.0	0.6309297535714575	0.5	0.13092975357145753	0.0	0.16666666666666669	2	100	0.14693120292473627	5.556791089475155
+159	BRCA 1 mutation carriers' risk of breast and ovarian cancer depends on where the mutation is located.	1.0	1.0	1.0	0.5693234419266069	0.0	0.75	1	100	0.16512725713391999	7.232916075736284
+160	Bacterial meningitis can be diagnosed on the basis of positive cerebrospinal fluid (CSF) cultures.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15171988975833087	7.066124933771789
+161	Bacteriophagaes MS2 and Qβ are members of the Leviviridae.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.10333025364038584	7.003417005762458
+164	Bariatric surgery increases rates of colorectal cancer.	1.0	0.3562071871080222	0.16666666666666666	-0.27472256646343535	0.0	-0.33333333333333337	6	100	0.16114705639703847	6.7067500203847885
+165	Bariatric surgery increases rates of postmenopausal breast cancer.	1.0	0.3010299956639812	0.1111111111111111	-0.32989975790747633	0.0	-0.3888888888888889	9	100	0.15040455340669295	6.5322499722242355
+168	Bariatric surgery reduces colorectal cancer.	1.0	0.38685280723454163	0.2	-0.2440769463369159	0.0	-0.3	5	100	0.18894543243188242	5.023541976697743
+169	Bariatric surgery reduces postmenopausal breast cancer.	1.0	0.31546487678572877	0.125	-0.31546487678572877	0.0	-0.375	8	100	0.16416326480969923	5.028916988521814
+173	Bcp1 is a chaperone for Rpl23.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.12445742113017975	7.034624926745892
+174	Beta-band coherence is diminished for visible stimuli over invisible stimuli.	1.0	0.2890648263178879	0.1	0.2890648263178879	0.0	0.1	10	100	0.1772753122649473	6.680749938823283
+175	Beta-band coherence is enhanced for visible stimuli over invisible stimuli.	1.0	0.2890648263178879	0.1	0.2890648263178879	0.0	0.1	10	100	0.1710533670610183	6.5597910434007645
+176	BiP is a general endoplasmic reticulum stress marker.	1.0	0.3010299956639812	0.1111111111111111	-0.03230333766935212	0.0	-0.031746031746031744	9	100	0.1355577818618397	6.892167031764984
+177	Binding of p53 to enhancer regions (p53BERs) regulates the activity of p53 transcription and cell cycle arrest through the production of p53-dependent eRNAs.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3424061652769283	7.255582953803241
+182	Bone Marrow (BM) transplantation is used to treat acute myeloid leukemia (AML)	1.0	0.0	0.0	-0.3562071871080222	0.0	-0.16666666666666666	16	100	0.16595225807399264	6.886790972203016
+186	British female students are bullied more than British male students.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.09515823294468895	6.270666955970228
+187	British male students are bullied more than British female students.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.09515823294468895	6.133584072813392
+189	Broadly HIV-1 Neutralizing Antibodies (bnAb) 10EB have no affinity for phospholipids.	1.0	0.5	0.3333333333333333	0.11314719276545837	0.0	0.1333333333333333	3	100	0.15849854360180837	6.883791065774858
+196	C2 works synergistically with A-769662 to activate dephosphorylated AMPK.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2305798452391783	7.10162497125566
+197	CCL19 is a ligand for CCR7.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.15283831076705462	7.0291250012815
+200	CD28 initiates tonic signaling in conventional T cells, which causes an exhaustion phenotype and limited efficiency.	1.0	1.0	1.0	0.6131471927654584	0.0	0.8	1	100	0.11923107843511578	7.18300009611994
+201	CD28 signals regulate trafficking of murine auto-reactive T cells into target tissues.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.17318139166936647	6.827333010733128
+203	CD44v6 is not associated with constitutive and reprogrammed cancer stem cells driving cancer metastasis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.28455722915164827	7.197958999313414
+204	CDK6 shows impaired binding to loss-of-function variants of p18 INK4C.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.2660411243781508	6.847082986496389
+205	CDK6 shows improved binding to loss-of-function variants of p18 INK4C.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2666853584478854	6.744249956682324
+209	CHOP is a general endoplasmic reticulum stress marker.	1.0	0.2890648263178879	0.1	-0.044268507015445435	0.0	-0.042857142857142844	10	100	0.13266202328031615	6.969666923396289
+210	COPI coatmer is involved in lipid homeostasis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.19252817708032774	6.832958082668483
+211	COPI coatmer is involved in viral replication.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1067380131363131	6.709124892950058
+220	Ca2+ cycling controls whole-body energy homeostasis in beige fat.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.36357447371427487	6.644417066127062
+221	Ca2+ cycling is a UCP1-dependent thermogenic mechanism.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.27059572942220694	6.8586670095101
+222	Ca2+ cycling is a UCP1-independent thermogenic mechanism.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.33770838021105015	6.7602499620988965
+223	Cancer cells can stimulate the accumulation of intra-tumoural myeloid-derived suppressor cells by promoting granulocyte colony stimulating factor production.	1.0	0.6309297535714575	0.5	0.13092975357145753	0.0	0.16666666666666669	2	100	0.14052781350424193	7.098334026522934
+224	Cancer-associated fibroblasts (CAFs) are constituents of tumor microenvironments	1.0	0.0	0.0	0.0	0.0	0.0	37	100	0.26518028693262874	6.911083008162677
+225	Cancer-associated fibroblasts (CAFs) have no known interaction with cancer cells in the formation and activation of CAFs.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.33560666312002985	7.50179192982614
+226	Cancer-associated fibroblasts (CAFs) interact with cancer cells to mediate formation and activation of CAFs.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.3162700896643274	6.943500018678606
+227	Cancers that initially benefit from epidermal growth factor receptor targeted therapies later become refractory through several mechanisms.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2127966171850212	7.08875001873821
+228	Cardiac tissue-resident macrophages directly contribute to electrical activity.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.14049416467001752	6.9069580640643835
+229	Carriers of HNF4A mutations are at reduced risk for diabetes.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1221393426507866	7.055417052470148
+241	Cellular clocks are associated with mitosis timing in NIH 3T3 cells.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.1270647960855177	6.972583010792732
+242	Cellular clocks are not predictive of mitosis timing in NIH 3T3 cells.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.11926182675562234	6.885834038257599
+243	Cellular differentiation of embryonic stem cells is accompanied by changes in replication timing, transcription and nuclear localization.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17220897110123537	7.2115829680114985
+244	Certain immunomodulator-human dialyzable leukocyte extract (hDLE) peptides are recognized by toll-like receptors (TLRs) on macrophages and dendritic cells.	1.0	0.6309297535714575	0.5	0.13092975357145753	0.0	0.16666666666666669	2	100	0.10866206555623932	7.001959020271897
+245	Charcoal is an effective treatment for acute paraquat poisoning.	1.0	0.38685280723454163	0.5	0.12278468466195075	0.0	0.25	2	100	0.21911896377419252	6.8541249493137
+246	Charcoal shows no benefit for acute paraquat poisoning.	1.0	0.38685280723454163	0.5	0.12278468466195075	0.0	0.25	2	100	0.19953276034218861	6.415541982278228
+247	Chemical injury represses transglutaminase 2 activity.	1.0	1.0	1.0	0.6666666666666667	0.0	0.8571428571428572	1	100	0.10176797108068658	6.043582921847701
+253	Chinese individuals with TT homozygosity in the MTHFR gene are less vulnerable to strokes caused by low levels of folate intake.	1.0	0.3562071871080222	0.16666666666666666	-0.07446937096537087	0.0	-0.08333333333333334	6	100	0.17158685354113848	7.453166996128857
+254	Chinese individuals with TT homozygosity in the MTHFR gene are more vulnerable to strokes caused by low levels of folate intake.	1.0	0.3562071871080222	0.16666666666666666	-0.07446937096537087	0.0	-0.08333333333333334	6	100	0.17371864764172945	7.235417026095092
+255	Chlamydia trachomatis is most prevalent in the UK among individuals in their 50s and 60s.	1.0	0.6309297535714575	0.5	0.27472256646343535	0.0	0.33333333333333337	2	100	0.07082484643452151	7.147375028580427
+256	Chlamydia trachomatis is most prevalent in the UK among sexually-experienced individuals aged 16 to 24.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.1273975615299365	7.045249920338392
+258	Cholesterol loading induces KLF4 expression in VSMCs, resulting in the expression of pro-inflammatory cytokines.	1.0	0.0	0.0	-0.38685280723454163	0.0	-0.2	11	100	0.09426207365303406	7.018791977316141
+259	Chronic HIV stimulation of B cells leads to the premature exhaustion of B cells.	1.0	0.0	0.0	0.0	0.0	0.0	68	100	0.17102972024805435	7.03362503554672
+262	Cis-acting lncRNAs control the expression of genes that are positioned in the vicinity of their transcription sites.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.07615204684083546	7.60262506082654
+263	Citrullinated proteins externalized in neutrophil extracellular traps act indirectly to disrupt the inflammatory cycle.	1.0	0.6340499455108034	0.5	-0.3334180379783659	0.0	-0.5	2	100	0.15585093933975958	6.852958002127707
+264	Citrullinated proteins externalized in neutrophil extracellular traps act indirectly to perpetuate the inflammatory cycle via induction of autoantibodies.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.14861908921500186	7.103790994733572
+265	Clathrin stabilizes the spindle fiber apparatus during mitosis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2552148056330089	6.935541983693838
+266	Cnn1 recruitment varies with cell cycle timing.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.12622389804351675	6.585625000298023
+277	Commelina yellow mottle virus (ComYMV) has three typical badnavirus ORFs, capable of encoding proteins 23, 15, and 216 kD.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2859874427425995	7.041624980047345
+280	Comparative transcriptome analysis identified new platelet proteins with structural features suggesting a role in platelet function.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.12702326129331967	7.103624986484647
+281	Concentrations of SNV and CNV in stem-cell regulatory elements and binding sites of transcription factors in iPSC-lines are distinct from their founding cells.	1.0	0.38685280723454163	0.2	0.0	0.0	0.0	5	100	0.09040248724958344	7.342500030063093
+283	Consumption of whole fruits increases the risk of type 2 diabetes.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21525659852694676	6.991666974499822
+285	Continued HHV-8 transmission among MSM in San Francisco may be explained by urogenital contact.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.14645856810968505	6.958541111089289
+286	Converting apoE4 to apoE3 by gene editing prevents the pathology associated with apoE4 in human iPSCderived neurons.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2892653043312201	7.070041028782725
+287	Converting apoE4 to apoE3 by gene editing worsens the pathology associated with apoE4 in human iPSCderived neurons.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.29045844299127577	6.986833061091602
+290	Cost effectiveness evaluations based on cRCT data accurately reflect prices for patients in actual clinical practice.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.19329733187972434	6.957458914257586
+292	Cost effectiveness evaluations based on cRCT data lack external validity.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.19463590719841983	5.960208014585078
+296	Cyclin A2 destruction is necessary to switch from unstable to stable kt-mt attachments in mitosis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1789343819066233	7.084875018335879
+304	DMS3 protein enables Pol V transcription in vivo.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.27755269660176335	6.684917025268078
+305	DRD1 proteins enable Pol V transcription in vivo.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.27669356195882766	6.525250035338104
+306	DUSP4 decreases apoptosis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15935379035678074	4.8796250484883785
+308	DUSP4 downregulation deactivates the Ras-ERK pathway	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.27064779253266485	6.645499961450696
+309	DUSP4 increases apoptosis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1677818019452069	4.963750019669533
+315	Decrease of p62 in prostate tumor stroma results in defective autophagy.	1.0	0.6309297535714575	0.5	0.27472256646343535	0.0	0.33333333333333337	2	100	0.140064751579861	7.129624951630831
+316	Decreased conversion of PGE 2 to PPARy ligand 15-ket-PGE 2 causes accumulation of PGE.	1.0	0.3333333333333333	0.14285714285714285	0.01786845654760455	0.0	0.01785714285714285	7	100	0.2164267713100116	6.858792039565742
+317	Decreased diastolic blood pressure (DBP) is associated with abdominal aortic aneurysm.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21239870628505908	6.87137502245605
+325	Deletion of ATM and Rad3 related protein is not predictive of acute tissue loss.	1.0	0.3010299956639812	0.1111111111111111	-0.055177191444040985	0.0	-0.05555555555555555	9	100	0.11842712028506391	7.090540952049196
+326	Deletion of ATM and Rad3 related protein leads to acute tissue loss.	1.0	0.43067655807339306	0.25	0.0	0.0	0.0	4	100	0.12731031024751227	6.912499899044633
+330	Deltex has no known interactions with eIF3f.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.11284266953969647	6.72333303373307
+331	Deltex interacts with eIF3. There is no known interaction between Deltex and elF3	1.0	0.0	0.0	0.0	0.0	0.0	54	100	0.061861543449906506	7.0426249876618385
+332	Depletion of T-helper 17 (Th17) cells during simian immunodeficiency virus (SIV) infection decreases dissemination of Salmonella Typhimurium from the gut.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.38799376763164484	7.095208042301238
+333	Depletion of T-helper 17 (Th17) cells during simian immunodeficiency virus (SIV) infection increases dissemination of Salmonella Typhimurium from the gut.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3783286082784381	7.002332946285605
+334	Depletion of nitric oxide is responsible for vasospasm.	1.0	0.38685280723454163	0.2	-0.6131471927654584	0.0	-0.8	5	100	0.1695643459600745	6.927041104063392
+335	Deregulation of HAND2 is a crucial step in endometrial carcinogenesis in mice.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1671424876235243	6.966250017285347
+336	Destination container port throughput(CPT) is negatively related to dengue virus (DENV-1) diffusion in air traffic shipments.	1.0	0.38685280723454163	0.2	0.0	0.0	0.0	5	100	0.12683793297746448	6.903290981426835
+337	Destination container port throughput(CPT) is positively related to dengue virus (DENV-1) diffusion in air traffic shipments.	1.0	0.3562071871080222	0.16666666666666666	-0.030645620126519446	0.0	-0.033333333333333354	6	100	0.12835046424022645	7.195458048954606
+340	Diabetes remission occurs less in people treated with conventional therapy than in people treated with laparoscopic adjustable gastric banding surgery.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.22245641073338657	7.576333009637892
+341	Diabetes remission occurs more in people treated with conventional therapy than in people treated with laparoscopic adjustable gastric banding surgery.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2165907195998259	6.882374989800155
+345	Differentiated E2f-1, -2, -3 TKO cells in the intestine do not exhibit apoptosis.	1.0	0.3333333333333333	0.14285714285714285	-0.053519473901208314	0.0	-0.05714285714285716	7	100	0.13184759867930682	7.25937495008111
+346	Differentiation of progenitor cells to myeloid cells is skewed upon activation of insulin signaling.	1.0	0.38685280723454163	0.2	-0.04382375083885143	0.0	-0.04999999999999999	5	100	0.10828334648953793	7.320416974835098
+347	Differentiation of progenitor cells to myeloid cells is skewed when insulin signaling is suppressed.	1.0	0.43067655807339306	0.25	-0.06932344192660694	0.0	-0.08333333333333331	4	100	0.10149731407912609	7.067624945193529
+349	Diminished ovarian reserve is a reliable indicator of infertility in a non-infertile population.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.14853618897810544	7.06670805811882
+351	Distant CREs are important for transcriptional regulation.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.06787457377049941	6.725667044520378
+352	Distant CREs are less conserved among species.	1.0	0.0	0.0	-0.3010299956639812	0.0	-0.1111111111111111	19	100	0.06805566530045538	6.101000006310642
+355	Drosophila supracellular actomyosin structures are found at boundaries in wing imaginal discs.	1.0	0.5706417189553201	0.3333333333333333	0.06937588361343305	0.0	0.08333333333333331	3	100	0.129632092338604	6.955375079996884
+356	Dscam1 acts as a hypervariable pattern-recognition receptor for the immune system.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1686596178428804	7.159083033911884
+357	During non-homologous end joining, the ligation step is not as tolerant of disrepairs and other distortions when joining 3' of strand breaks as compared to 5' strand breaks.	1.0	0.5	0.3333333333333333	-0.5	0.0	-0.6666666666666667	3	100	0.15429181521335633	7.417958928272128
+358	During non-homologous end joining, the ligation step is not as tolerant of disrepairs and other distortions when joining 5' of strand breaks as compared to 3' strand breaks.	1.0	0.5	0.3333333333333333	-0.5	0.0	-0.6666666666666667	3	100	0.1656413847948534	7.33941700309515
+363	EG7 tumors can be killed by systemic oxaliplatin primed CD8+ T cells from the tumor-draining lymph node cells.	1.0	0.0	0.0	0.0	0.0	0.0	49	100	0.1454574153818024	7.120458059944212
+364	EGR2 is important to myelination of the peripheral nervous system.	1.0	0.5	0.3333333333333333	-0.5	0.0	-0.6666666666666667	3	100	0.0997442121885857	7.104833028279245
+365	ER-localized phosphatase Sac1 processes PI4P through coordination with OSBP and the endosome-localized protein sorting nexin 2.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15012048246858903	7.014332921244204
+366	ERAP1 SNPs are epistatic to HLA alleles for ankylosing spondylitis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.24048928050898605	6.953916046768427
+367	Early patent ductus ateriosus (PDA) screening decreases in-hospital mortality.	1.0	0.6309297535714575	0.5	0.20025319549806447	0.0	0.25	2	100	0.2002785060245263	6.797541049309075
+368	Early patent ductus ateriosus (PDA) screening increases in-hospital mortality.	1.0	0.6309297535714575	0.5	0.20025319549806447	0.0	0.25	2	100	0.2064732844918364	6.562083959579468
+369	Ectopic expression of Sall4, Nanog, Esrrb, and Lin28 generates induced pluripotent stem cells from mouse embryonic fibroblasts more efficiently than other factor combinations.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2939275068130412	7.2583750588819385
+370	Egr2 regulates the homeostasis of B and T cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2550884600452808	6.834792089648545
+371	Egr3 regulates the homeostasis of B and T cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2550884600452808	6.884415983222425
+372	Eilat virus (EILV) produced in mosquitos elicits rapid and long-lasting neutralizing antibodies in nonhuman primates.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2415709307067693	6.900041946209967
+375	Elevated cell-free mitochondrial DNA levels are associated with mortality.	1.0	0.6309297535714575	0.5	0.6309297535714575	0.0	0.5	2	100	0.12678864553279928	7.353374967351556
+376	Eliminating the last sporadic cases of malaria requires considerable funding.	1.0	0.0	0.0	0.0	0.0	0.0	39	100	0.09351642597451344	7.309499895200133
+382	Environmentally-induced senescence is mimicked in disease modeling by adding specific molecules to the culture system.	1.0	0.0	0.0	-0.31546487678572877	0.0	-0.125	31	100	0.07520374090693022	7.537374971434474
+394	Excess gestational weight gain is associated with obesity-related pregnancy outcomes.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.19796143230920338	6.9254160625860095
+396	Exercise increases cancer mortality rates among Chinese citizens.	1.0	0.6309297535714575	0.5	0.20025319549806447	0.0	0.25	2	100	0.09784290824129556	5.60875004157424
+397	Exercise reduces cancer mortality rates among Chinese citizens.	1.0	0.6309297535714575	0.5	0.20025319549806447	0.0	0.25	2	100	0.10463524938574646	5.258082994259894
+398	Exhaustion of B cells contributes to poor Ab response in HIV-infected individuals.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.14663349457842662	7.097541005350649
+401	Expression of MSX2 is induced 3 hours after the addition of BMP4, which is earlier than T and CDX2.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.11100070557526875	7.231666008010507
+403	Expression of oncolytic virus antigens as peptides makes relapse more likely.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.09089858413585265	6.896166945807636
+404	Expression of oncolytic virus antigens as peptides permits additional protection against relapse.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.0740764470805161	6.750375032424927
+406	F4/80+ macrophages regulate mature osteoblast maintenance.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.11156593769093484	5.306040984578431
+407	FACT and other histone chaperone(s) compensate for Histone 2A (H2A)-histone 2B (H2B) dimer eviction during the histone exchange process.	1.0	0.5	0.3333333333333333	0.11314719276545837	0.0	0.1333333333333333	3	100	0.1676677707937234	7.145874900743365
+416	Female carriers of the Apolipoprotein E4 (APOE4) allele have longer lifetime exposure to estrogen due to an increased reproductive period.	1.0	0.6309297535714575	0.5	0.20025319549806447	0.0	0.25	2	100	0.14712315909859633	7.162833004258573
+417	Female carriers of the Apolipoprotein E4 (APOE4) allele have shorter lifetime exposure to estrogen due to a decreased reproductive period.	1.0	0.6309297535714575	0.5	0.27472256646343535	0.0	0.33333333333333337	2	100	0.14392782166357998	7.067166967317462
+418	Fibroblast Growth Factor is a ligand which signals through receptor tyrosine kinases.	1.0	0.0	0.0	0.0	1.0	0.0	92	100	0.1641491022517441	7.150249904952943
+420	Fibroblast growth factor 21 protects against atherosclerosis by modulating adiponectin and SREBP2 levels.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21810609058947944	7.2832920122891665
+423	Folate and vitamin B12 levels influence the association between homocysteine and preeclampsia.	1.0	0.38685280723454163	0.2	-0.2440769463369159	0.0	-0.3	5	100	0.18585349463522957	7.268749992363155
+425	For every 1,000 children with cerebral palsy, more than 300 of them are premature or underweight at birth.	1.0	0.43067655807339306	0.25	0.11521168128766429	0.0	0.125	4	100	0.08818326818978917	7.378124981187284
+426	Forkhead 0 (fox0) transcription factors are involved in apoptosis.	1.0	0.6309297535714575	0.5	0.13092975357145753	0.0	0.16666666666666669	2	100	0.09251350740508833	7.368750055320561
+428	Forkhead 0 (fox0) transcription factors are involved in cellular differentiation.	1.0	0.5	0.3333333333333333	0.16666666666666669	0.0	0.19047619047619047	3	100	0.09396554360812498	7.01041694264859
+429	Formation of N-terminal pyroglutamate by glutamine cyclase (GC) competes with NTAQ1 for Nt-Gln substrates.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17817027244574166	7.276542019098997
+432	Foxk2 regulates autophagy genes in muscle cells and fibroblast cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1593981046229508	6.917791906744242
+434	Foxp3 enables the expression of transcriptional regulators implicated in memory T cell development.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.1422343583520535	7.017500000074506
+435	Foxp3 represses the expression of transcriptional regulators implicated in memory T cell development.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.13966070360964497	6.852791062556207
+441	G-CSF increases the expansion and infiltration of MDSCs into tumors.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.13187760012065614	6.884875008836389
+444	GATA3 regulates cell cycle progression in bone marrow hematopoietic stem cells.	1.0	0.5	0.3333333333333333	0.06932344192660694	0.0	0.08333333333333331	3	100	0.19246694496684597	6.93716702517122
+445	GATA3 regulates self-renewal capacity in bone marrow hematopoietic stem cells.	1.0	0.0	0.0	0.0	0.0	0.0	19	100	0.17770596340878547	6.6094170324504375
+447	Gastric infection with Helicobacter pylori decreases risk of gastric cancer in humans.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.3098180885475211	6.915707956068218
+448	Gastric infection with Helicobacter pylori increases risk of gastric cancer in humans.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.31264589639119456	6.857916945591569
+449	Gastric lavage is an effective treatment for acute paraquat poisoning.	1.0	0.18457569677956817	0.1111111111111111	0.18457569677956817	0.0	0.1111111111111111	9	100	0.18917923863151262	6.963875028304756
+453	General exercise therapy is more effective than rotator cuff exercises in reducing pain and improving function of the shoulder.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2030352543891046	7.212958997115493
+454	General exercise therapy is more effective than scapular stabilizer exercises in reducing pain and improving function of the shoulder.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15315016876394025	7.064125034958124
+455	Genes involved in pre-mRNA splicing have a significant impact on genome stability.	1.0	0.3562071871080222	0.16666666666666666	0.022873853774688868	0.0	0.023809523809523808	6	100	0.14376932402087472	7.0976660354062915
+456	Genes regulated by Esrrb transcription factor are sensitive to Mbd3 function.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.07306808349934955	6.932917051017284
+458	Genetic deficiency of mast cells leads to decreased weight gain in a mouse model of diet-induced obesity.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.22025616944411014	7.305167033337057
+461	Genetic deletion of JAM-A increases gut permeability.	1.0	1.0	1.0	0.5693234419266069	0.0	0.75	1	100	0.15594681004584504	6.836500018835068
+463	Genomic aberrations of metastases provide information for targeted therapy.	1.0	0.0	0.0	0.0	0.0	0.0	54	100	0.07775910579888702	6.9827919360250235
+466	Genomic sequences involved in alternative splicing responsible for Hutchinson-Gilford progeria syndrome (HGPS) are abundant in the ''progerinonly'' allele of Lmna knock-in models.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.22022116562141847	7.186541915871203
+469	Glial calcium waves influence seizures.	1.0	0.0	0.0	0.0	0.0	0.0	17	100	0.10249239432308398	5.077249952591956
+470	Glioblastoma multiforme (GBM) is characterized by extensive invasion, rapid growth, necrosis, and angiogenesis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21688521502516572	6.91074994392693
+472	Glucose restriction to 0.05% reduces RLS (replicative life span) by 20-40% in S. cerevisiae.	1.0	0.49818925746641285	0.5	0.08200810191768199	0.0	0.16666666666666669	2	100	0.13282926654992688	7.694208063185215
+473	Glycan adaptation involves insertion-deletion events.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.07617508660358316	5.3001249907538295
+474	Glycan adaptation is rarely observed in the B-cell repertoire.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.11731955374044103	7.531333016231656
+479	Gpr124 increases BBB breakdown in mouse models of ischemic stroke.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.22226695386633397	7.043000077828765
+480	Gpr124 suppresses BBB breakdown in mouse models of ischemic stroke.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21988767761510947	6.773041910491884
+481	Guanine nucleotide dissociation inhibitor (Rho-GDI) interacts with the p75 NTR death domain	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.2267599942809625	7.122416980564594
+483	H.pylori-mediated gastric cancer occurs due to the accumulation of mutations in host epithelial cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2322777421413063	7.325459038838744
+484	H4 G94P proteins induce chromatin assembly, which increases free histones.	1.0	0.0	0.0	-0.3562071871080222	0.0	-0.16666666666666666	12	100	0.10969773219290047	5.9874169528484344
+486	H4 G94P proteins inhibit chromatin assembly, which decreases free histones.	1.0	0.0	0.0	-0.3562071871080222	0.0	-0.16666666666666666	12	100	0.09875174413386921	5.635958048515022
+488	HAND2 methylation is a key step in early endometrial carcinogenesis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17850730791790537	7.2341670747846365
+489	HIV trans-activator protein (TAT) effectively transports large and small molecules across cellular membranes into larger populations of neurons.	1.0	1.0	1.0	0.6845351232142712	0.0	0.875	1	100	0.07042944106236722	7.065457990393043
+490	HNF4A mutations are associated with macrosomia in infancy.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21954629290736327	6.889624986797571
+492	HOXB4 facilitates HSC expansion when co-cultured with HSCs.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.09810006828633887	6.4218329498544335
+493	HOXB4 is a highly expressed component of cellular secretome from fetal liver cell populations.	1.0	0.2890648263178879	0.1	0.2890648263178879	0.0	0.1	10	100	0.14319516576078742	7.17245799023658
+495	Having a main partner improves HIV outcomes.	1.0	0.0	0.0	0.0	0.0	0.0	55	100	0.0504349451159972	6.588457967154682
+498	Having a main partner worsens HIV outcomes.	1.0	0.0	0.0	0.0	0.0	0.0	55	100	0.04749442966273221	6.470542051829398
+499	HbA1c consistently overestimates glycemic control in black individuals with Sickle cell trait (SCT).	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18413404206599432	6.9937079679220915
+504	Healthy volunteers exhibit rapid and transient increase of cellular ATP after being bolus-injected with fructose.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.07212838652233657	6.973166950047016
+505	Helicobacter pylori-induced aberrant NF-kB-dependent expression of activation-induced cytidine deaminase contributes to the mutagenesis of host DNA.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3644676167745675	7.12570792529732
+523	Higher plasma levels of I-carnitine, when associated with trimethylamine N-oxide, are negatively correlated with cardiovascular events in humans.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.13954368777371906	7.197291939519346
+524	Higher plasma levels of I-carnitine, when associated with trimethylamine N-oxide, are positively correlated with cardiovascular events in humans.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1348727242360351	7.067500031553209
+529	Human embryonic stem cells give rise to cell types from all three embryonic germ layers.	1.0	0.6039071644781281	0.3333333333333333	0.15139901150467738	0.0	-0.16666666666666669	3	100	0.20682073523766256	7.071000058203936
+530	Human embryonic stem cells give rise to cell types from the outer embryonic germ layer, but not the other two layers.	1.0	0.3866989675979033	0.16666666666666666	0.022880474100746173	0.0	-0.33333333333333337	6	100	0.14359958774082682	7.281166967004538
+531	Human embryonic stem cells have the capacity to give rise to differentiated progeny representative of all three embryonic germ layers.	1.0	0.6978817289434457	0.5	0.40179981797758046	0.0	0.0	2	100	0.1849663484017836	7.094500004313886
+542	IFI16 impedes STING phosphorylation and translocation, resulting in reduced activation of STING.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2623200230636774	6.832459010183811
+547	IL-10 production by monocytes inhibits CD4 + T cell response.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3145094986585867	6.5824579214677215
+548	IL-6 signaling plays a major role in atherosclerotic cardiovascular disease.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.10867715861188176	7.0512499660253525
+559	Immune responses in immune cells are geographically segregated.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.11341808074874293	6.692457944154739
+562	Improvements in OER catalysts show stable activity over several hundred hours.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.11489616204304347	6.976500037126243
+563	In British Men, haplogroup I decreases risk of cardiovascular disease.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.20099324722087242	6.878832937218249
+564	In British Men, haplogroup I increases risk of cardiovascular disease by 50%.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17827847886099185	6.77395798265934
+565	In S. cerevisiae, the absence of RNA surveillance pathways causes sensitivity to high iron conditions.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2755453994987054	7.068124949000776
+566	In S. cerevisiae, the absence of RNA surveillance pathways reduces sensitivity to high iron conditions.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2747554029325896	6.848375080153346
+568	In a naive state, blocking Wingless-Int-1 secretion from mouse embryonic stem cells inhibits self-renewal of the mouse embryonic stem cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1601782078830501	7.292082998901606
+570	In breast cancer, the loss of myoepithelial cells promotes the transition of ductal carcinoma in situ to invasive carcinoma.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.4632995956159696	6.953125004656613
+571	In breast cancer, the loss of myoepithelial cells slows the transition of ductal carcinoma in situ to invasive carcinoma.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.4617307711775708	6.884041940793395
+572	In chronic viral infections or tumors, peptides that selectively inhibit PTPRS can be utilized to boost insufficient activity of pDCs.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.07558333181774685	7.225958979688585
+576	In melanoma, anti-CTLA-4 treatment reinvigorates exhausted PD-1+Eomes+CD8 T cells.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.16450866445753745	6.856290972791612
+579	In patients with congenital heart defects, β-blockers significantly improve clinical heart failure outcomes.	1.0	1.0	1.0	0.6845351232142712	0.0	0.875	1	100	0.12651480628785597	6.981291924603283
+582	In rhesus macaques, daily subcutaneous injections of emtricitabine are ineffective at protecting against rectally transmitted simian-human immunodeficiency virus.	1.0	0.38685280723454163	0.2	-0.6131471927654584	0.0	-0.8	5	100	0.11821002533469836	6.859916029497981
+584	In rhesus macaques, daily subcutaneous injections of tenofovir protects against rectally transmitted simian-human immunodeficiency virus.	1.0	0.43067655807339306	0.25	-0.5693234419266069	0.0	-0.75	4	100	0.12777143825773296	6.567667005583644
+585	In the UK, drowning affects boys and girls equally.	1.0	0.5	0.3333333333333333	-0.13092975357145753	0.0	-0.16666666666666669	3	100	0.10579503974180016	6.811792030930519
+591	Incidence of 10/66 dementia is higher than the incidence of DSM-IV dementia.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.23224926423140654	6.946541951037943
+592	Incidence of 10/66 dementia is lower than the incidence of DSM-IV dementia.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2237633276382585	6.862457958050072
+595	Incidence of sepsis has fallen substantially from 2009 to 2014.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.14704135840614743	7.123084040358663
+600	Including pharmacists in rounding teams does not alter the incidence of adverse drug events (ADEs).	1.0	0.5	0.3333333333333333	0.11314719276545837	0.0	0.1333333333333333	3	100	0.19494102810261588	7.02858401928097
+601	Including pharmacists in rounding teams reduces the incidence of adverse drug events (ADEs).	1.0	0.5	0.3333333333333333	0.06932344192660694	0.0	0.08333333333333331	3	100	0.20768595913328072	6.695874966681004
+602	Increase of p62 in prostate tumor stroma results in defective autophagy.	1.0	0.6309297535714575	0.5	0.27472256646343535	0.0	0.33333333333333337	2	100	0.1421922317286068	6.96616608183831
+603	Increased LDL receptors plays a role in the reduction of plasma Lp(a).	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.24482751965998173	7.195541984401643
+606	Increased conversion of PGE 2 to PPARy ligand 15-ket-PGE 2 causes accumulation of PGE.	1.0	0.3333333333333333	0.14285714285714285	0.01786845654760455	0.0	0.01785714285714285	7	100	0.2187216008627175	7.321125012822449
+607	Increased diastolic blood pressure (DBP) is associated with abdominal aortic aneurysm.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21508051097113515	6.833333056420088
+609	Increased flux of microbial products provokes immune responses.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.12876205738896448	6.985749932937324
+610	Increased flux of microbial products suppresses immune responses.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.13609244522704847	6.761167082004249
+611	Increased lipolysis leads to higher P38 phosphorylation in adipose tissue.	1.0	0.2890648263178879	0.1	-0.026400050467840885	0.0	-0.024999999999999994	10	100	0.1166131805991088	6.912917015142739
+614	Increased microtubule acetylation repairs interference of axonal transport caused by LRRK2 Roc-COR domain mutations.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.37483782032781887	6.8608749425038695
+615	Increased microtubule acetylation worsens interference of axonal transport caused by LRRK2 Roc-COR domain mutations.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.37483782032781887	6.711874972097576
+616	Increased mobility of retrotransposons does not lead to mutation and higher tumorigenesis rates.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.0553993580483061	7.097707944922149
+617	Increased mobility of retrotransposons is assosciated with mutation and higher tumorigenesis rates.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.06243352619680064	6.944333086721599
+618	Increased purity of cytoplasmic membranes isolated from overexpressors is indicated by stronger spots for OmpF in 2D BN-PAGE gels.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.057523820353439836	7.031249930150807
+624	Induced hepatic stem cells possess the potential to differentiate into cholangiocytic cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18801041168719895	6.930709001608193
+625	Induced hepatic stem cells possess the potential to differentiate into hepatocytic cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17554125380708838	6.966957938857377
+626	Induction of urokinase receptor signaling in podocytes causes foot process effacement and proteinuria.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.4023046913649443	6.919166073203087
+631	Inhibiting HDAC6 increases survival of mice with ARID1A mutated tumors.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3127551722217674	6.626000045798719
+632	Inhibiting focal adhesion formation enables cells to convert mechanical strain into eventual scarring.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.0985109967659328	6.668791989795864
+633	Inhibiting focal adhesion formation increases the rate at which cells convert mechanical strain into inflammation and fibrosis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.13455269300759273	6.927834008820355
+635	Inhibiting glucose-6-phospate dehydrogenase improves lipogenesis by deactivating LKB1-AMPK signaling.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.24195836105383217	6.248290999792516
+640	Inside the body, falciparum parasites reproduce asexually.	1.0	0.2890648263178879	0.1	-0.0671423607901343	0.0	-0.06666666666666665	10	100	0.12025017919088046	6.755958893336356
+643	Insulin effects appetite via ventral tegmental neurons.	1.0	0.38685280723454163	0.2	0.053519473901208314	0.0	0.05714285714285716	5	100	0.08683022012379504	5.437874933704734
+645	Intake of folic acid (FA) and vitamin B6 (VB6) increases levels of homocysteine.	1.0	0.5	0.3333333333333333	0.0	0.0	0.0	3	100	0.19927229707072724	6.904041976667941
+646	Intake of folic acid (FA) and vitamin B6 (VB6) reduces levels of homocysteine.	1.0	0.5	0.3333333333333333	0.0	0.0	0.0	3	100	0.19834733707475027	6.669417023658752
+647	Integrated care is ineffective at tackling multiple comorbidities.	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.07514951811130896	6.771957967430353
+648	Integrated care is successful at tackling multiple comorbidities.	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.07781537347209626	6.385957938618958
+653	Interleukin-18 plays an important role in the pathogenesis of atherosclerosis.	1.0	0.38685280723454163	0.2	0.08582281157056043	0.0	0.0888888888888889	5	100	0.12745093726336373	7.215374964289367
+654	Intra-cerebroventricular infusion of amyloid-β oligomers increases expression of fibronectin type-III domain-containing protein 5 mRNA in mice hippocampi.	1.0	1.0	1.0	1.0	0.0	1.0	1	100	0.1422396459992927	7.2026250418275595
+655	Intra-cerebroventricular infusion of amyloid-β oligomers reduces expression of fibronectin type-III domain-containing protein 5 mRNA in mice hippocampi.	1.0	1.0	1.0	1.0	0.0	1.0	1	100	0.14638647282825384	7.103707990609109
+657	Intramembrane cleavage by signal peptide peptidase aids in the degradation of proteins with a complex membrane orientation.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.08822148987701763	7.29700003284961
+658	It is not proven that moderate consumption of candy and chocolate reduces the risk of cardiovascular disease (CVD) specifically.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18889027991889817	7.396832923404872
+661	JMJD6 catalyzes the hydroxylation of C-terminal lysine and supresses transcriptional activity.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1808190290594116	6.895541097037494
+662	JMJD6 slows the hydroxylation of C-terminal lysine	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.16471528554449671	6.554332911036909
+663	KLF4 is necessary for VSMCs to gain genetic characteristics of other cell types within atherosclerotic lesions.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.10578600214187833	7.270708098076284
+665	KRT17 modulates the expression of the transcriptional regulator AIRE in diseased epithelia.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.19411018958947765	6.97766593657434
+666	Kir7.1 modulates channel activity by the G protein-coupled melanocortin-4 receptor (MC4R) in the paraventricular nucleus of the hypothalamus.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2733082430573891	7.704000105150044
+667	Klf2 is important for proper myeloid cell function.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.1736694621655081	7.4436659924685955
+668	Klf4 is important for proper myeloid cell differentiation.	1.0	0.6509209298071326	0.5	-0.268799859341055	0.0	-0.5	2	100	0.10909999314520875	6.772708031348884
+669	Klf4 is not required for proper myeloid cell differentiation.	1.0	0.5714285040141098	0.5	-0.42857149598589017	0.0	-0.5	2	100	0.11879719526934093	6.947166053578258
+670	Knockout proximal tubule-specific deletion of the BMP receptor Alk3 causes epithelial damage.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18304817042317229	7.330958032980561
+671	Knockout proximal tubule-specific deletion of the BMP receptor Alk3 causes fibrosis.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.19302773670278467	6.9779590703547
+672	L3MBTL2 binds to H2AK119Ub marked chromatin to form a PRC1 complex.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1725249210147729	6.907542003318667
+676	LRBA prevents CTLA - 4 recycling.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.1761011621540615	5.16520906239748
+677	LRBA promotes CTLA - 4 recycling.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.18032410833238913	5.087916972115636
+679	LSD1-positive promoters are associated with RNA polymerase II	1.0	0.0	0.0	0.0	0.0	0.0	45	100	0.10100282326211629	6.8552501033991575
+680	Lack of FGF21 in mice increases life expectancy.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.17432455407934389	7.0231250720098615
+681	Lack of FGF21 in mice leads to atherosclerotic plaque formation.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.20491270629114872	6.708208005875349
+682	Lack of FGF21 in mice leads to reduced lifespan.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.1921794152226776	6.698666024021804
+683	Lack of FGF21 in mice slows the rate of atherosclerotic plaque formation.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21090154445857848	6.732709007337689
+685	Lamins are associated with nuclear membrane structure maintenance.	1.0	0.0	0.0	0.0	0.0	0.0	18	100	0.06732498465089637	6.722665973939002
+686	Lamins are found within the inner layer of the mitochondrial membrane of all cells.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.1160706942131549	7.540749968029559
+687	Lamins are found within the inner layer of the nuclear membrane of all cells.	1.0	0.0	0.0	0.0	1.0	0.0	53	100	0.09555606794393245	7.136499974876642
+688	Lamins have no effect on nuclear membrane structure maintenance.	1.0	0.0	0.0	0.0	0.0	0.0	47	100	0.0610801494433827	6.741374963894486
+689	Less than 10% of patients exposed to radiation have activated markers of mesenchymal stem cells.	1.0	0.0	0.0	0.0	1.0	0.0	70	100	0.09234568335164081	7.122709066607058
+694	Lice attenuated SIV vaccines induce a stronger antigen-specific T cell response in lymph node cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.22870257926906631	7.160624954849482
+696	Lipopolysaccharides have an inflammation independent effect on kidney barrier function.	1.0	1.0	1.0	1.0	0.0	1.0	1	100	0.07759898274804332	6.732707959599793
+698	Lmna knock-in models are appropriate for testing therapeutic approaches against Hutchinson-Gilford progeria syndrome (HGPS).	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.22078055411106448	7.1643340634182096
+704	Long - range chromatin interactions regulate transcription.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.19517442675067295	5.44129207264632
+705	Long chain polyunsaturated fatty acids supplementation has no significant effects on wheezing or asthma at 3 and 6 years.	1.0	1.0	1.0	0.7109351736821121	0.0	0.9	1	100	0.11981502575722322	7.278375094756484
+709	Long chain polyunsaturated fatty acids supplementation is associated with lower rates of atopic eczema at 1 year.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.20006616919418221	7.213165983557701
+710	Long chain polyunsaturated fatty acids supplementation reduces wheezing and asthma.	1.0	0.6309297535714575	0.5	0.34186492725356965	0.0	0.4	2	100	0.1350501129335066	6.705917068757117
+730	Lysine histone demethylase inhibitor JIB 04 is inactive against KDM5A.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.252881462021589	6.414540926925838
+732	M. stadtmanae does not induce ASC speck formation in BlaER1 monocytes.	1.0	0.43067655807339306	0.25	0.07446937096537087	0.0	0.08333333333333334	4	100	0.0769780389032617	6.976415985263884
+733	M. stadtmanae induces ASC speck formation in BlaER1 monocytes.	1.0	0.6309297535714575	0.5	0.27472256646343535	0.0	0.33333333333333337	2	100	0.07919647639262832	6.556333974003792
+734	MEK inhibitors are effective treatments in RAS-driven mouse models of cancer.	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.10986166771485043	6.981750018894672
+736	MFGE8 regulates fat absorption by binding to av-Beta3 and av-Beta5 integrins.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1117614943273658	6.996250012889504
+737	MICAL redox enzymes regulate actin dynamics in many cell types.	1.0	0.46845052016107697	0.25	-0.1824704096460556	0.0	-0.25	4	100	0.19240835282860638	6.839332985691726
+738	MICAL redox enzymes regulate actin dynamics.	1.0	0.4776237035032179	0.5	-0.053097570474025524	0.0	0.0	2	100	0.2092511285532297	4.827208002097905
+739	MT binding domain drives amyloid structure formation.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.07852844002809745	5.322125041857362
+740	MUC1-C activates the NF-κB p65 signaling pathway by interacting with IκB kinase ß.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2694331785927634	7.10216595325619
+745	MafA phosphorylation decreases its ubiquitination.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1865900722671961	5.298167001456022
+746	MafA phosphorylation enhances its ubiquitination.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2090979060783899	5.323707940988243
+747	MafA ubiquitination decreases the recruitment of coavtivator P/CAF by MafA.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2565096575838573	7.494458928704262
+748	MafA ubiquitination increases the recruitment of coavtivator P/CAF by MafA.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.26866191093035935	7.9373749904334545
+749	Major antigen-induced signals from the T cell receptor and secondary signals from costimulatory receptors are required for T cell activation.	1.0	0.0	0.0	0.0	0.0	0.0	34	100	0.16673284693053547	9.068708983249962
+751	Major vault protein (MVP) leads to more aggressive tumors by regulating the sorting of tumor suppressive miR-193a into extracellular vesicles (EVs).	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2722801376400738	8.008125005289912
+752	Major vault protein regulates sorting of tumor suppressive miR-193a into EVs.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2676356943275706	13.368124957196414
+753	Malaria has a high vectorial capacity.	1.0	0.0	0.0	0.0	0.0	0.0	25	100	0.0725722609638257	16.32770791184157
+755	Many cytokines that are produced by cancer cells also contribute to carcinogenesis.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.08488913204290092	14.162041945382953
+757	Many transmembrane receptors transmit signals by long-range conformational changes in the association of alpha-helices across the plasma membrane.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.10765247676126757	14.674250036478043
+758	Marmosets have a brain region homologous to Broca's area.	1.0	0.0	0.0	0.0	1.0	0.0	24	100	0.12943380608591432	8.540249895304441
+761	MeCP2 influences the synaptic maturation of neurons.	1.0	0.0	0.0	0.0	0.0	0.0	43	100	0.1334727871002723	7.850791094824672
+762	Measuring routine outcomes is more beneficial to clinical practice than assessing treatment adherence.	1.0	0.0	0.0	0.0	0.0	0.0	45	100	0.07442593283630412	7.332875044085085
+764	Medications to treat obesity are highly effective.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.07275651047490009	6.8747090408578515
+765	Medications to treat obesity do not have side effects.	1.0	0.0	0.0	0.0	0.0	0.0	19	100	0.07406642399587772	7.056290982291102
+766	Medications to treat obesity have unwanted side effects.	1.0	0.0	0.0	0.0	0.0	0.0	18	100	0.07014024753721479	7.209000061266124
+767	Men are more susceptible to death due to pneumonia when compared to women.	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.08041448918865099	7.463499903678894
+772	Mice are incapable of producing neutralizing antibodies in reponse to the Chikungunya virus (CHIKV) produced in mosquitos.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2039410588538292	7.313583046197891
+778	Mice lacking Sirt1 in Sf1-expressing neurons are immune to diet-induced obesity and insulin resistance.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3757974718648087	7.279083947651088
+779	Mice lacking Sirt1 in Sf1-expressing neurons have increased susceptibility to diet-induced obesity and insulin resistance.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.38129908234294757	7.199249928817153
+787	Microcin J25 encourages nucleoside triphosphate (NTP) binding.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.23139388347291187	5.183459026739001
+788	Microcin J25 inhibits nucleoside triphosphate (NTP) binding.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.26609294560169605	5.029832944273949
+789	Microglia are an innate immune cell type of the central nervous system.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.13275236546875932	7.42762500885874
+790	Microglia are an innate immune cell type of the peripheral nervous system.	1.0	0.5	0.3333333333333333	-0.5	0.0	-0.6666666666666667	3	100	0.09529534843508737	7.063915953040123
+791	Migraine with aura is associated with ischemic stroke.	1.0	0.43067655807339306	0.25	-0.20025319549806447	0.0	-0.25	4	100	0.19920058073110647	6.853083032183349
+792	Misunderstandings between doctors and patients can lead to non-adherence.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1640470767813999	6.921416963450611
+799	Moderate consumption of candy and chocolate reduces the risk of cardiovascular disease (CVD).	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1997714230356091	7.055582944303751
+810	"Mouse models can be generated using ""artificial spermatids."""	0.0	0.0	0.0	0.0	0.0	0.0		100	0.07937574638405762	6.5025839721784
+815	Mutations in RIM1 decrease levels of IME1 RNA.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.23739485255479226	7.424707990139723
+816	Mutations in RIM1 raise levels of IME1 RNA.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.23179755589433285	6.542208953760564
+817	Myelin sheaths are lipid-rich cellular structures.	1.0	0.0	0.0	0.0	0.0	0.0	70	100	0.09650229776423332	6.43304199911654
+818	Myelin sheaths play a role in action potential propagation.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.08738639302100615	6.993583054281771
+826	NAC destabilizes NO to increase the effect of contrast agents on renal functions.	1.0	0.0	0.0	-0.3010299956639812	0.0	-0.1111111111111111	21	100	0.07652553824099267	7.088041049428284
+828	NAC inhibits the generation of angiotensin-converting enzyme.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.2124554849387611	6.6651670495048165
+838	NR5A2 is important in reverse cholesterol transport in humans.	1.0	0.3333333333333333	0.14285714285714285	0.044268507015445435	0.0	0.042857142857142844	7	100	0.09482138064156484	6.884500035084784
+840	Natriuretic peptides increase susceptibility to diabetes.	1.0	0.0	0.0	0.0	0.0	0.0	29	100	0.07216453000155276	6.681125028990209
+841	Natriuretic peptides protect against diabetes.	1.0	0.0	0.0	0.0	0.0	0.0	23	100	0.09913030293043358	5.110790953040123
+844	Neutrophil extracellular trap (NET) antigens may contain the targeted autoantigens PR3 and MPO.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.24522484783693616	6.861917092464864
+846	Neutrophils produce IL-1β in response to large particles.	1.0	1.0	1.0	0.6131471927654584	0.0	0.8	1	100	0.14190456716928804	6.892167031764984
+848	Nigerian physicians constitue the largest component of sub-Saharan Africa-trained physicians in the United States.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.19615674690834095	6.882874993607402
+853	Nonhuman primates are incapable of producing neutralizing antibodies in reponse to the Eilat virus (EILV) produced in mosquitos.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17384933653585985	6.989291054196656
+854	Nonhypertensive people who are 55 years old have a 90% chance of developing hypertension during their lifetime.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.10664145603898564	7.162958034314215
+855	Noninvasive positive pressure ventilation is not predictive of acute respiratory failure after solid organ transplantation.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2074230442718905	7.075334084220231
+856	Nonsteroidal antinflammatory drugs are ineffective as cancer treatments.	1.0	0.0	0.0	0.0	0.0	0.0	33	100	0.0815391356175549	6.453749956563115
+857	Nonsteroidal antinflammatory drugs show potential anticancer indications.	1.0	0.0	0.0	0.0	0.0	0.0	41	100	0.05789398156544745	5.584291066043079
+860	Normal granulomas form in the absence of TNF in Zebrafish.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17817999922655617	7.08558305632323
+861	Normal granulomas form in the presence of TNF in Zebrafish.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15682928502866625	6.877624895423651
+863	Notch signaling occurs between tumor cells and stromal cells.	1.0	1.0	1.0	0.1227846846619507	0.0	0.0	1	100	0.18014840353161984	6.875582970678806
+866	Nuclear transfer from adult human fibroblasts to human oocytes can give rise to blastocysts containing expandable pluripotent cells.	1.0	0.5	0.3333333333333333	0.14379281289197782	0.0	0.16666666666666666	3	100	0.16312427802128265	6.965917069464922
+867	Oat tolerant coeliac patients may have oat specific inflammatory cells in their small bowel mucosa.	1.0	1.0	1.0	0.5693234419266069	0.0	0.75	1	100	0.07701367003874623	6.991083966568112
+877	Occipital activation levels are associated with auditory spatial performance in parietal regions of the brain.	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.08878018178203788	7.205124944448471
+885	One in five surgical randomized controlled trials are discontinued early.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18590549060176004	6.900125066749752
+886	One in two surgical randomized controlled trials are discontinued early.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15722151532611375	6.813541986048222
+890	Origin gross domestic product(GDP) is negatively related to dengue virus (DENV-1) diffusion in air traffic shipments.	1.0	0.31546487678572877	0.125	-0.07138793044881286	0.0	-0.07500000000000001	8	100	0.11311324874607237	6.998582975938916
+891	Origin gross domestic product(GDP) is positively related to dengue virus (DENV-1) diffusion in air traffic shipments.	1.0	0.3010299956639812	0.1111111111111111	-0.08582281157056043	0.0	-0.0888888888888889	9	100	0.11418206822306684	6.916082929819822
+893	Osteocytes have an essential role in G-CSF induced HSPC mobilization.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1823017243791435	7.018291973508894
+894	Osteoparthritis (OA) is characterized by degeneration of articular cartilage, joint edge, and subchondral bone hyperplasia.	1.0	0.3010299956639812	0.1111111111111111	0.3010299956639812	0.0	0.1111111111111111	9	100	0.11729699099506703	6.96895900182426
+896	Overexpressing Cnp1 N-tail variants exacerbates the temperature-sensitive growth defect of scm3-139.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.10239098846173122	6.787333986721933
+897	Overexpressing Cnp1 N-tail variants rescues the temperature-sensitive growth defect of scm3-139.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.10032485248925434	6.643292028456926
+898	Oxidative DNA damage activates STING signalling.	1.0	0.20438239758848611	0.14285714285714285	-0.18247040964605551	0.0	-0.35714285714285715	7	100	0.12950683538452698	5.235457909293473
+899	Oxidative DNA damage inhibits STING signalling.	1.0	0.21840743681816419	0.16666666666666666	-0.16844537041637744	0.0	-0.33333333333333337	6	100	0.14499120063219467	4.96683397796005
+901	PCSK9 inhibitors decrease plasma Lp(a) levels.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.24449299281449946	6.927333073690534
+916	PRC1-bound plasmids sediment at a slower rate in unbound plasmids than in sucrose gradients.	1.0	0.3333333333333333	0.14285714285714285	0.0	0.0	0.0	7	100	0.06883328636165202	6.870749988593161
+917	PTEN is a regulator for the transcriptional activity of SRF	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.19409888325545782	7.18987500295043
+919	Participants who quit smoking reduce lung cancer risk by approximately 50%.	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.11947850766306006	6.68708304874599
+925	Patients in stable partnerships progress from HIV to death at the same rate as patients not in partnerships.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.06355752135636816	7.248459034599364
+926	Patients with common epithelial cancers  are more likely to have an emergency event as their first hospital admission if they live in resource-deprived areas.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.10818281652126076	7.491208030842245
+927	Patients with common epithelial cancers are less likely to have an emergency event as their first hospital admission if they live in resource-deprived areas.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1189013643204307	7.3538749711588025
+928	Patients with microcytosis and higher erythrocyte count are more vulnerable to severe malarial anaemia when infected with Plasmodium falciparum.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.23374538508088516	7.30837497394532
+929	Patients with microcytosis and higher erythrocyte count were more resistant to severe malarial anaemia when infected with Plasmodium falciparum.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2314367615314454	7.264583022333682
+930	Patients with panic anxiety show decreased CSF levels of hypocretin.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.23040150425434766	7.015625014901161
+933	Pediatric SCD patients with vaso-occlusive crisis show increased morphine use after breathing 80 ppm iNO for 4 hours.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.290144118864329	7.170208031311631
+934	Perigenital skin is not the primary site of HIV acquisition.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.13223668376470557	7.0117919240146875
+938	Persister cells provide relapse resistance in cancer patients.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.11589330683280746	7.216791971586645
+939	Persistor cells are one reason for incomplete responses to Tyrosine kinase inhibitor (TKI) therapy in cancer patients.	1.0	0.0	0.0	0.0	0.0	0.0	91	100	0.1727685223002094	7.35266599804163
+940	Pharmacist attendance at ward rounds increases adverse events in wards.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.11057803991805613	6.646290887147188
+941	Pharmacist attendance at ward rounds reduces adverse events in wards.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1251394117243829	6.958374986425042
+942	Phase information is useful for predicting donor-recipient matches in organ transplantation.	1.0	0.0	0.0	-0.5	0.0	-0.3333333333333333	12	100	0.08142083419169191	7.232708972878754
+944	Physical activity does not improve cognitive function in individuals with Alzheimers.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.11522436377074952	7.172083016484976
+945	Physical activity level has no association with the difference in maximal oxygen consumption between black and white youth.	0.75	0.2638647595767405	0.2	0.09573722330562304	0.0	-0.04999999999999999	5	100	0.21768335184385196	7.251917035318911
+946	Physical activity level is associated with the difference in maximal oxygen consumption between black and white youth.	0.75	0.15101961822780524	0.2	-0.017107918043312215	0.0	-0.04999999999999999	5	100	0.22887784783331824	7.172291981987655
+949	Physical injury represses transgultaminase activity.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.0767673368917964	5.171583034098148
+951	Piezo1 channels are sensors for cell migration in epithelial cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.11435980201481606	6.9246250204741955
+952	Pioglitazone use is not associated with an increased risk of prostate cancer.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21867173294422484	7.11366708856076
+953	Pioglitazone use is significantly associated with an increased risk of pancreatic cancer.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18624228079252347	7.082541007548571
+954	Pioglitazone use is significantly associated with an increased risk of prostate cancer.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.19680758378320934	6.984166917391121
+955	Pioneer factor OCT3/4 interacts with major chromatin remodeling factors.	0.0	0.0	0.0	0.0	-0.5	0.0		100	0.14853609107364094	6.7052909871563315
+962	Post-transcriptional handling of mitochondrial transcripts occurs in mitochondrial RNA granules.	1.0	0.8854598815714874	1.0	0.04588981910490497	0.0	0.0	1	100	0.23210697443278938	6.6692091058939695
+963	Pre-mRNAs associated with spliceosomal components are less stable than unassociated splicing substrates.	1.0	0.8175295903539445	1.0	-0.18247040964605554	0.0	0.0	1	100	0.11702300242881492	6.855958024971187
+964	Pre-mRNAs associated with spliceosomal components are more stable than unassociated splicing substrates.	1.0	0.8175295903539445	1.0	-0.18247040964605554	0.0	0.0	1	100	0.1200647015166344	6.69720908626914
+965	Prescribed exercise training improves quality of life.	1.0	0.3333333333333333	0.14285714285714285	-0.09734322474005974	0.0	-0.10714285714285715	7	100	0.15300452391594216	6.870458018966019
+969	PrimPol degrades short DNA replication intermediates on the leading strand during DNA replication.	1.0	0.3065735963827292	0.3333333333333333	-0.3065735963827292	0.0	-0.6666666666666667	3	100	0.15624019865861774	6.966708926483989
+970	PrimPol generates short DNA replication intermediates on the leading strand during DNA replication.	1.0	0.3065735963827292	0.3333333333333333	-0.3065735963827292	0.0	-0.6666666666666667	3	100	0.15840791633252085	6.915875012055039
+977	Pro-inflammatory cytokines are up regulated during tumor development.	0.0	0.0	0.0	0.0	-0.5	0.0		100	0.09722881795724446	6.697417004033923
+978	Pro-inflammatory cytokines are up repressed during tumor development.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.10348632937932482	6.266791955567896
+979	Progerin induces premature aging in stem cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1806673763424022	6.948458030819893
+980	Propriospinal interneurons that play a role in the plastic reorganization of spinal circuits are integral for recovery from spinal cord injury.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.16461049228171803	7.547167013399303
+988	Pseudoknots are not evolutionarily conserved in most eukaryotes.	1.0	0.0	0.0	0.0	0.0	0.0	58	100	0.07027796678215881	6.9448750000447035
+989	Pure neural progenitor cell (NPC) populations can only be obtained from cell cultures that undergo passaging, filtration, or other isolation and cell sorting methods.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.06738712975577453	7.323416997678578
+990	Pyridostatin decreases telomere fragility in BRCA2-deficient cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21396152134924523	6.676417076960206
+992	Pyridostatin deregulates G2/M progression.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.12131093881424683	4.914541961625218
+994	Pyridostatin encourages proliferation of homologous recombination - defective cells.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.14825038744995453	7.087958045303822
+996	Pyridostatin induces checkpoint activation.	1.0	1.0	1.0	0.5693234419266069	0.0	0.75	1	100	0.1040150485792119	5.115375039167702
+997	Pyridostatin induces double-strand breaks accumulation.	1.0	0.3333333333333333	0.14285714285714285	-0.053519473901208314	0.0	-0.05714285714285716	7	100	0.15936919417350143	4.924334003590047
+998	Pyridostatin prevents double-strand breaks accumulation.	1.0	0.3333333333333333	0.14285714285714285	-0.053519473901208314	0.0	-0.05714285714285716	7	100	0.1569334636378657	4.7238749684765935
+999	Pyridostatin reduces proliferation of homologous recombination - defective cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1770577669283613	6.884291069582105
+1001	R2D2 stops miRNA production by increasing the selectivity of Dcr2 for long dsRNA.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.14142957302828021	7.229166920296848
+1002	RA activation of DIF2 and NB4 cells induces hallmarks of transcriptionally active promoters.	1.0	0.0	0.0	0.0	0.0	0.0	66	100	0.0995681949672725	7.499250001274049
+1003	RAD52 is involved in break-induced DNA replication (BIR).	1.0	0.8854598815714874	1.0	0.057647567040597925	0.0	0.0	1	100	0.27020310920922175	7.169165997765958
+1004	RANK-RANKL pathway signalling has no known association with development of Aire-expressing medullary thymic epithelial cells.	1.0	0.9325210919548239	1.0	0.061442547954487	0.0	0.0	1	100	0.2618994663666968	7.098749978467822
+1005	RANK-RANKL pathway signalling is linked to development of Aire-expressing medullary thymic epithelial cells.	1.0	0.9325210919548239	1.0	0.061442547954487	0.0	0.0	1	100	0.3058573327756163	7.173959049396217
+1006	RTEL1 interacts with TRF2 through a C4C4 motif	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.23410719693354232	6.891041994094849
+1008	RUNX is not expressed in skin tissue.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.12785493552209046	7.130875019356608
+1009	RUNX1 is downregulated or mutated in TLX1 T-ALL.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2291284134938747	6.942249950952828
+1015	Rapamycin delays aging in fruit flies.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.10060656046410556	6.597124971449375
+1025	Reduced levels of lipolysis leads to higher P38 phosphorylation in adipose tissue.	1.0	0.6309297535714575	0.5	0.31546487678572877	0.0	0.375	2	100	0.10812638465263899	6.902041961438954
+1026	Reduced phosphorylation of PP2A increases HDAC4 dephosphorylation by enhancing PP2A-HDAC4 interaction.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1895421234443374	6.7237920593470335
+1027	Reduced phosphorylation of PP2A suppresses HDAC4 dephosphorylation.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.17529333252056223	6.4677499467507005
+1030	Reducing H3k4me3 methylation induces mouse epiblast stem cells to naive pluripotency efficiently.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2771497062066324	6.738416035659611
+1031	Reduction of Rpl38 alters the composition of the Hox gene mRNAs translation in mice without lowering overall protein synthesis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1344801203597494	7.03279091976583
+1032	Reduction of purity of cytoplasmic membranes isolated from overexpressors is indicated by stronger spots for OmpA in 2D BN-PAGE gels.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.056885343316879375	7.009207969531417
+1033	Reduction of purity of cytoplasmic membranes isolated from overexpressors is indicated by stronger spots for OmpF in 2D BN-PAGE gels.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.056885343316879375	6.947333924472332
+1034	Removal of H3K9me3 by ectopic expression of other H3K9 demethylases decreases reprogramming efficiency in SCNT experiments.	1.0	0.5	0.3333333333333333	-0.13092975357145753	0.0	-0.16666666666666669	3	100	0.19236135436180574	6.949207978323102
+1035	Removal of H3K9me3 by ectopic expression of other H3K9 demethylases improves reprogramming efficiency in SCNT experiments.	1.0	0.5	0.3333333333333333	-0.13092975357145753	0.0	-0.16666666666666669	3	100	0.23194874190771425	6.8662919802591205
+1036	Removal of H3K9me3 improves reprogramming efficiency in human somatic cell nuclear transfer experiments.	1.0	0.38685280723454163	0.2	-0.04382375083885143	0.0	-0.04999999999999999	5	100	0.23686497091416148	7.2423749370500445
+1037	Replacement of OCT4 and SOX2 genes with GATA3 has the ability to reprogram human cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1648116034548853	7.517958991229534
+1038	Replacement of OCT4 and SOX2 genes with GATA3 is not capable of reprogramming human cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18494674774400766	7.538666948676109
+1042	Repressing IL-18 has negative effects on atherosclerotic lesion composition and progression.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1293087409291	7.553417002782226
+1043	Retinoic acid receptor-related orphan receptor gamma (RORγ) is a therapeutic target for castration-resistant prostate cancer (CRPC)	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.2989083761328532	7.665249984711409
+1044	Rhythmic expression of Cry1 translates directly into a circadian regulation of cAMP signaling in gluconeogenesis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.20009906921600068	7.524499902501702
+1045	Rhythmic expression of Cry1 translates directly into a circadian regulation of cAMP signaling in hepatic glucose metabolism.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18962714264019695	7.4921660125255585
+1046	Ribosomal protein (RP) expression is controlled in part by stress-activated regulators.	0.6666666666666666	0.41618115554873086	0.3333333333333333	0.04588981910490486	0.0	0.0	3	100	0.14698606584813825	7.169792079366744
+1047	Ribosome-inactivating protein-2 (RIP-2) interacts with the p75 NTR death domain	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.26441197418476803	6.977541954256594
+1050	Risedronate increases risk of vertebral and non-vertebral fractures.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.26206850160350875	6.807166966609657
+1052	Rising temperatures caused by global warming increases risk of dengue fever transmission.	1.0	0.38685280723454163	0.2	0.030645620126519446	0.0	0.033333333333333354	5	100	0.15629541089967575	6.7117089638486505
+1053	Rising temperatures caused by global warming lowers the risk of dengue fever transmission.	1.0	0.38685280723454163	0.2	0.030645620126519446	0.0	0.033333333333333354	5	100	0.15912195426526307	6.686541019007564
+1054	Risk of cardiovascular events can be cut by a third by using antihypertensive drug therapy among hemodialysis patients.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.19977659845843826	7.205957896076143
+1056	Rotator cuff exercises are more effective than general exercise therapy in reducing pain and improving function of the shoulder.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.19963281686725248	7.24104093387723
+1058	Roughly 55% of women with chronic pelvic pain have no underlying pathology.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.20897305653760478	6.969875073991716
+1065	Satellite cell dysfunction is a key factor in sarcopenia development.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15221355786671303	7.12216692045331
+1067	ScPif1p has higher binding ability to G-rich ssDNA than to non-G-rich ssDNA.	1.0	0.0	0.0	0.0	0.0	0.0	29	100	0.10040777668389131	6.8417079746723175
+1068	ScPif1p has reduced binding ability to G-rich ssDNA compared to non-G-rich ssDNA.	1.0	0.0	0.0	0.0	0.0	0.0	35	100	0.10122788942586111	7.172708050347865
+1069	Scapular stabilizer exercises are more effective than general exercise therapy in reducing pain and improving function of the shoulder.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.14736940309567523	7.633708068169653
+1070	Self-advocacy training is effective at decreasing homelessness.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.06566980022703492	6.473249988630414
+1072	Sepsis related mortality has remained stable between 2009-2014.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.13451743019783202	6.348708062432706
+1073	Sepsis related mortality has risen from 2009 to 2014.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.12188544103308431	7.111000013537705
+1074	Sequence conservation in gene regulatory regions between species is a high-accuracy predictor of conserved functionality.	1.0	0.0	0.0	-0.3562071871080222	0.0	-0.16666666666666666	22	100	0.05626438856883684	7.355207926593721
+1075	Sequence conservation in gene regulatory regions between species is a poor predictor of conserved functionality.	1.0	0.0	0.0	-0.43067655807339306	0.0	-0.25	19	100	0.06449106768688019	7.090999977663159
+1081	Side effects associated with antidepressants do not represent a mortality risk to postmenopausal women.	1.0	0.0	0.0	-1.0	0.0	-1.0	11	100	0.07511505477771711	7.684832904487848
+1084	Side effects associated with antidepressants increases risk of stroke.	1.0	0.5	0.3333333333333333	-0.5	0.0	-0.6666666666666667	3	100	0.10470733769517594	7.459582993760705
+1085	Side effects associated with antidepressants lower risk of myocardial infarction.	1.0	0.3333333333333333	0.14285714285714285	-0.2975964202381242	0.0	-0.35714285714285715	7	100	0.12593728663232004	6.896749953739345
+1091	Sn is present on mature DCs during inflammation in vivo.	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.11760921288068772	7.191832992248237
+1096	Specialized functional cell types can be derived from human pluripotent stem cells.	1.0	0.0	0.0	0.0	1.0	0.0	27	100	0.1575537765740028	6.962207960896194
+1098	Stacking is more stable when a purine is present in the +5 position (C1698).	0.0	0.0	0.0	0.0	0.0	0.0		100	0.05525090563797808	7.207541028037667
+1101	Stiff substrates encourage mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.10027840680761245	6.857542088255286
+1102	Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.10231859378585553	6.776790949515998
+1105	Students who perform poorly in the early years of medical school are at increased risk for professional misconduct later in their careers.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17757416523616665	7.416666951030493
+1106	Students who perform poorly in the early years of medical school are less likely to commit professional misconduct later in their careers.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1733087759256541	7.224917062558234
+1111	Sudden death can occur in patients with complex ventricular arrhythmias.	1.0	0.6309297535714575	0.5	0.6309297535714575	0.0	0.5	2	100	0.0893154875617413	6.918667000718415
+1112	Sudden death can occur in patients with orthostatic hypertension without cardiac conduction abnormalities.	1.0	0.6309297535714575	0.5	0.27472256646343535	0.0	0.33333333333333337	2	100	0.09620236737408416	6.8822079338133335
+1114	"Surfactin producing cells and exopolymer producing cells cooperate to generate ""Van Gogh"" bundles that have sliding abilities on specialized media."	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2827758797427956	7.187832961790264
+1115	Surgical treatment is not superior to non-surgical in treating adults with displaced fractures of the proximal humerus.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.23549730329784344	7.2734160348773
+1118	Sweet taste receptors on the tongue are deactivated by between 1 and 10 mM glucose.	1.0	0.6309297535714575	0.5	0.13092975357145753	0.0	0.16666666666666669	2	100	0.20096392929016765	7.209334056824446
+1119	Sympathetic nerve activity is elevated throughout normal pregnancy.	1.0	0.9674679834891693	1.0	0.08200810191768193	0.0	0.0	1	100	0.16945136193583415	6.501500029116869
+1120	Sympathetic nerve activity is reduced throughout normal pregnancy.	1.0	1.0	1.0	0.11454011842851264	0.0	0.0	1	100	0.18915249374734547	6.336124963127077
+1125	Systemic immunosuppressive (IS) therapy does not enhance the chance of cancer mortality in patients with inflammatory eye disease (IED)	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.11550985597371907	7.33779207803309
+1126	Systemic immunosuppressive (IS) therapy increases the chance of cancer mortality in patients with inflammatory eye disease (IED)	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.11763036715116963	7.1287499740719795
+1127	Systemic lupus erythematosus is a risk factor for cardiovascular disease.	1.0	0.3010299956639812	0.1111111111111111	-0.03230333766935212	0.0	-0.031746031746031744	9	100	0.1763483945074177	7.206749985925853
+1133	TMEM27 is a marker for beta cells.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.24326222682078946	6.9484589621424675
+1138	TRAP+ osteoclasts regulate mature osteoblast maintenance.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.06890976447688044	5.323459045030177
+1141	Taking 400mg of α-tocopheryl acetate in combination with vitamin C reduces the risk of prostate cancer.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.16116460788796058	7.1139580104500055
+1142	Taking anti-depresents is associated with a decrease in the Aβ level in the brain of experimental animals.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.11005384284187573	7.273541996255517
+1148	Ten percent (10%) of kidney cancers in the UK are attributable to excess weight.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.09070971827980777	7.167542004026473
+1156	The DESMOND program caused substantial weight loss in most participants.	1.0	0.0	0.0	0.0	0.0	0.0	20	100	0.10177410405080073	6.977625074796379
+1157	The DESMOND program demonstrates no significant impact on biochemical outcomes.	1.0	0.5	0.3333333333333333	-0.5	0.0	-0.6666666666666667	3	100	0.05480580761981101	6.7986249923706055
+1158	The DESMOND program demonstrates no significant impact on lifestyles outcomes.	1.0	0.5	0.3333333333333333	-0.5	0.0	-0.6666666666666667	3	100	0.05684671937629464	6.654666969552636
+1159	The DESMOND program demonstrates no significant impact on weight loss.	1.0	0.0	0.0	0.0	0.0	0.0	24	100	0.0779797746923558	6.643250002525747
+1161	The DEXI promoter region is bound by multiple transcription factors in a murine haematopoietic progenitor cell line.	1.0	0.0	0.0	0.0	0.0	0.0	47	100	0.06376107405261573	7.351333042606711
+1164	The G34R/V mutation creates a hypomethylated phenotype at the H3K36 histone.	1.0	0.0	0.0	0.0	0.0	0.0	13	100	0.07053540797387471	6.968665984459221
+1165	The G34R/V mutation does not create a hypomethylated phenotype at the H3K36 histone.	1.0	0.0	0.0	0.0	0.0	0.0	17	100	0.07217656337044005	6.9601250579580665
+1166	The H2A-H2B eviction defect is compensated for by other histone chaperone(s).	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.18152614584599555	7.000541896559298
+1168	The HSV-2 infection is typically asymptomatic.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17840603526966875	6.761208060197532
+1169	The M2-phenotype in brown adipose tissue macrophages increases brown adipose tissue thermogenic activity.	1.0	1.0	1.0	0.5693234419266069	0.0	0.75	1	100	0.20938921949182904	6.999125005677342
+1170	The NF-κB essential modulator gene induces intestinal inflammation by promoting receptor-interacting protein (RIP) kinase 1 kinase activity-mediated epithelial cell death.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3188579169784717	7.111874991096556
+1171	The NF-κB essential modulator gene prevents intestinal inflammation by inhibiting receptor-interacting protein (RIP) kinase 1 kinase activity-mediated epithelial cell death.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.34824702788036016	6.93925004452467
+1173	The PDPN gene deactivates the C-type lectin receptor (CLEC-2).	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.40392939803300365	6.808375008404255
+1176	The PRDM1 gene is a key determinant of primordial germ cells.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.20000241404665925	7.063749944791198
+1177	The PRDM1 gene, when combined with the PRDM14 gene, plays an important role during primordial germ cell specification.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.14592794387153465	7.275292067788541
+1181	The RANK-RANK-Ligand (RANKL) pathway is involved in the development of Aire-expressing medullary thymic epithelial cells (mTECs).	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3129137295849173	7.1251660119742155
+1182	The Snf1 complex regulates carbon and energy metabolism in baker's yeast (Saccharomyces cerevisiae).	1.0	0.43067655807339306	0.25	-0.5693234419266069	0.0	-0.75	4	100	0.24965339797452646	6.96129200514406
+1183	The TRaF1/C5 rs10818488 allele polymorphism regulates the neighboring C5 gene.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.22930334242718511	6.662457948550582
+1186	The World Health Organization's (WHO) data collection process is biased downward by unequal selection of larger outbreaks.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.07492743776087464	7.100292015820742
+1188	The ability of activator E2Fs in preventing cell death is limited to terminally differentiated cells.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.11430816748494335	7.0950830122455955
+1193	The appearance of brown-like or beige cells primarily occurs in visceral fat, not subcutaneous fat.	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.1341405558432347	7.063791970722377
+1195	The artifactual C-terminal helix swapping in the StART domain is observed in the Ups1-Mdm35 heterodimer of the StARkin superfamily.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.219650906994788	7.1254579816013575
+1205	The combination of physical examinations with C-reactive protein values do not improve the accuracy of radiographic verified pneumonia predictions.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.07924809351397946	7.054332992993295
+1208	The cytokine receptor which regulates chemotaxis and formation of lymph nodes is involved in production of myeloperoxidase in the left atrium.	1.0	0.3010299956639812	0.1111111111111111	0.3010299956639812	1.0	0.1111111111111111	9	100	0.0722321431311754	7.226999965496361
+1210	The density of cytokine receptor bearing cells affects the distance over which cytokines act.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.173532700067433	6.9518330274149776
+1211	The density of cytokine receptor bearing cells has no effect on the distance over which cytokines act.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17511716771412827	7.083334028720856
+1215	The effect of Lipopolysaccharides on kidney barrier function is dependent on inflammation levels.	1.0	1.0	1.0	1.0	0.0	1.0	1	100	0.07832091815399164	7.0466670440509915
+1218	The first MBT repeat of the four malignant brain tumor (4MBT) domain of Drosophila's Sfmbt and of the orthologous mammalian L3MBTL2 is required for the interaction with the spacer region of Drosophila's Pleiohomeotic (Pho) or its human ortholog YY1.	1.0	0.3010299956639812	0.1111111111111111	-0.32989975790747633	0.0	-0.3888888888888889	9	100	0.13255762345174335	7.571000023745
+1219	The gene daf-16, which encodes forkhead Box O (FOXO), is required for all phenotypes associated with reduced insulin/insulin-like growth factor (Igf) signaling.	1.0	1.0	1.0	0.08027921085181244	0.0	0.0	1	100	0.1831326236351952	7.378584006801248
+1220	The generation of reactive oxygen species by activated oncogenes contributes to the increased genomic instability of leukaemia cells.	1.0	0.6309297535714575	0.5	0.6309297535714575	0.0	0.5	2	100	0.11536763708965328	7.170832948759198
+1223	The innate immune response struggles to remove small numbers of parasites.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.13647958425277182	6.826666998676956
+1224	The latent infection of myeloid cells with human cytomegalovirus induces a number of changes in gene expression.	1.0	0.38685280723454163	0.5	-0.22629438553091674	0.5	-0.5	2	100	0.18540189609667504	7.105832919478416
+1227	The mean suicide rate in women is higher after miscarriage than live birth.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17790897587644586	6.968250032514334
+1228	The mean suicide rate in women is lower after miscarriage than live birth.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1689350090848273	6.8783750757575035
+1229	The microtubule-dependent delivery and secretion of matrix metalloproteases (MMPs) is partially responsible for the disassembly of adhesion sites.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.0744266918626603	7.132790982723236
+1230	The minor G allele of FOXO3 downregulates pro-inflammatory cytokines.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.20827713139908963	6.714917020872235
+1234	The minor G allele of FOXO3 up-regulates IL-10.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1896596497202743	6.647457950748503
+1235	The morphology change from large white adipocytes to small brown adipocytes is a sign of decreased energy expenditure potential in white adipose tissue.	1.0	0.2890648263178879	0.1	0.2890648263178879	0.0	0.1	10	100	0.18519379027722457	7.311791996471584
+1236	The morphology change from large white adipocytes to small brown adipocytes is a sign of increased energy expenditure potential in white adipose tissue.	1.0	0.0	0.0	0.0	0.0	0.0	11	100	0.18756599154161405	7.194250007160008
+1237	The most prevalent adverse events to Semaglutide are cardiovascular.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.11447613898820502	7.025209022685885
+1238	The most prevalent adverse events to Semaglutide are gastrointestinal.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.12078389730923991	6.809207960031927
+1244	The number of unfertilized oocytes in mated hermaphrodites increases with age.	1.0	0.0	0.0	0.0	0.0	0.0	44	100	0.0615149085614108	6.861250032670796
+1247	The origin of the CRF01_1b2k protein occurred between 1923 and 1956.	1.0	0.0	0.0	0.0	0.0	0.0	56	100	0.12172884660902254	6.971542024984956
+1248	The peak incidence of fractures occurs during pubertal growth spurt in early adolescents.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15713130356920335	7.443791022524238
+1249	The peak incidence of fractures occurs in toddlers.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.10939576342129505	6.730500026606023
+1253	The predominant localization of Linc00173 is in mononuclear macrophage nuclei.	1.0	0.0	0.0	0.0	0.0	0.0	18	100	0.059939976922869606	7.004957995377481
+1254	The proliferative capacity of neural progenitors differs across species.	1.0	0.0	0.0	0.0	0.0	0.0	28	100	0.09448667384677717	6.970375077798963
+1255	The proliferative capacity of progenitors is regulated cell-autonomously.	1.0	1.0	1.0	0.6131471927654584	0.0	0.8	1	100	0.10689526592637687	7.091957959346473
+1257	The proportion of people with visual difficulty is two times higher in low-income countries than in high-income countries.	1.0	0.0	0.0	0.0	0.0	0.0	29	100	0.2677334644354843	7.2199159767478704
+1258	The recruitment of Wdr5 to its target loci depends on Kat8.	1.0	0.0	0.0	0.0	0.0	0.0	12	100	0.09319255537710194	6.965333013795316
+1261	The removal of reactive oxygen species by activated oncogenes contributes to the increased genomic instability of leukaemia cells.	1.0	0.6309297535714575	0.5	0.6309297535714575	0.0	0.5	2	100	0.11196643645960383	7.073667016811669
+1263	The repeat-variable diresidue (RVD) in the loop of Transcription-Activator Like (TAL) effectors specifies the nucleotides-amino acid contact at the target promoter element.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.22769167806413235	7.596249924972653
+1268	The risk of cancer rises with level of alcohol consumption.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18252514369601566	7.010416011326015
+1284	Therapeutics receiving accelerated approval encounter a lower frequency of post-marketing safety events	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.15880297821712516	6.806874996982515
+1289	There is a relation between Erythromycin use and hypertrophic pyloric stenosis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.12769334717940614	7.119207992218435
+1293	There is no increased risk of hypospadias with clomiphene.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.16218469245852163	6.932000047527254
+1294	There is no known interaction between Pioneer factor OCT3/4 and major chromatin remodeling factors.	0.5	0.0	0.0	0.0	0.0	0.0	86	100	0.1634139838421289	6.989917019382119
+1295	There is no relation between Erythromycin use and hypertrophic pyloric stenosis.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1251731045486111	6.8000409519299865
+1297	There was an estimated 30 million cases of pneumonia in young children worldwide in 2010.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.17807409939500904	7.130083977244794
+1300	Thiopurine active metabolites can be catabolized through dephosphorylation of thioguanine nucleotides.	1.0	0.0	0.0	0.0	0.0	0.0	17	100	0.09274806083938228	6.802332936786115
+1304	Tirasemtiv targets cardiac muscle.	1.0	0.0	0.0	-0.31546487678572877	0.0	-0.125	16	100	0.08362135830712145	4.98570897616446
+1305	Tirasemtiv targets fast-twitch muscle.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.09321564551346868	4.73412498831749
+1306	Toll-like receptor (TLR) signaling is involved in the pathogenesis of human MDS.	1.0	0.0	0.0	0.0	0.0	0.0	69	100	0.13754402452576858	7.1697080275043845
+1307	Tonic signaling from the scFv induces constitutive stimulation.	1.0	1.0	1.0	0.6437928128919779	0.0	0.8333333333333334	1	100	0.07832459632191024	6.793500040657818
+1308	Tonic signaling from the scFv is amplified by MyD88/CD40.	1.0	1.0	1.0	0.6989700043360187	0.0	0.8888888888888888	1	100	0.07102973144025251	6.858374923467636
+1309	Tonic signaling from the scFv prevents constitutive stimulation.	1.0	1.0	1.0	0.6131471927654584	0.0	0.8	1	100	0.08532275820954861	6.810124963521957
+1310	Traditional reviews are biased in their interpretations.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.0958418708281208	6.831999984569848
+1311	Trans-acting factors, such as lncRNAs, influence mRNA translation.	1.0	0.0	0.0	0.0	0.0	0.0	11	100	0.10494504185573658	6.526959012262523
+1312	Transcription factor EB induces transcription of pro-inflammatory cytokines in macrophages infected with Staphylococcus aureus.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.11441103185003146	7.070917054079473
+1314	Transcription rates in S. cerevisiae range between 0.7 and 2 kb/min.	0.0	0.0	0.0	0.0	-0.5	0.0		100	0.062372799459820924	6.982957944273949
+1315	Transcription rates in S. cerevisiae range between 7 and 12 kb/min.	0.0	0.0	0.0	0.0	-0.5	0.0		100	0.06301495275010795	6.827875040471554
+1323	Treatment with a protein named FN impairs regenerative abilities of aged muscles.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.10762826083322101	7.031125016510487
+1324	Treatment with a protein named FN restores regenerative abilities of aged muscles.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.12956421657391948	6.7378339590504766
+1325	Treatment with the EC uptake inhibitor AM404 resulted in a dose-dependent decrease in the expression of immobility.	1.0	0.3333333333333333	0.14285714285714285	-0.022873853774688868	0.0	-0.023809523809523808	7	100	0.08558285141980976	7.317458046600223
+1327	Tuberculosis incidence occurs at higher rates in more sparsely populated areas in the UK.	1.0	0.2640681225725909	0.25	-0.3490790701928675	0.0	-0.75	4	100	0.06088720998973359	6.962291896343231
+1328	Tuberculosis-induced granulomas express different immune system protein signatures than the surrounding tissue.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1051667160932798	7.169875083491206
+1330	Tumor development occurs in conjunction with suppression of pro-inflammatory cytokines.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.09139847873615363	7.487041992135346
+1331	Tumor development occurs in conjunction with upregulation of pro-inflammatory cytokines.	0.0	0.0	0.0	0.0	-1.0	0.0		100	0.08971333900869742	6.879875087179244
+1333	Two variants of chromosome 6q21 are associated with radiation therapy-induced second malignancies in pediatric Hodgkin lymphoma patients.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.39232658684720867	7.267333101481199
+1334	Type 1 Diabetes is associated with subtle perturbations in T reg development.	0.6666666666666666	0.23463936301137822	0.3333333333333333	0.06747890804517595	0.0	0.16666666666666666	3	100	0.16518820827803715	7.3633750434964895
+1340	Ultrasound guidance significantly reduces the number of needle insertion attempts necessary for a given procedure.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.18031010499061192	7.364792050793767
+1342	Understanding epigenetic regulation of replication is essential for the reational design of episomally replicating vectors.	1.0	0.31546487678572877	0.125	-0.6845351232142712	0.0	-0.875	8	100	0.09387037009970958	7.085417048074305
+1346	Upon developing tyrosine-kinase inhibitor resistance, new mutations in epidermal growth factor receptors emerge and cause treatment failure.	1.0	0.6309297535714575	0.5	0.6309297535714575	0.0	0.5	2	100	0.14613827739089535	7.103207986801863
+1347	Upon viral challenge, influenza-specific memory CD4+ T cells greatly diminish the early production of inflammatory chemokines in the lung.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.20047433140582563	7.157500018365681
+1348	Upon viral challenge, influenza-specific memory CD4+ T cells greatly enhance the early production of inflammatory chemokines in the lung.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.20011347962328954	6.996790994890034
+1349	Upregulation of PD1 causes the downmodulation of Satb1.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1184479800641598	6.642707972787321
+1350	Upregulation of PD1 causes the upregulation of Satb1.	1.0	0.6309297535714575	0.5	-0.36907024642854247	0.0	-0.5	2	100	0.10380512245677434	6.475582951679826
+1351	Upregulation of dynein in Drosophila neurons increases the number of microtubule plus-ends growing toward the cell body of each neuron.	1.0	0.5	0.3333333333333333	-0.13092975357145753	0.0	-0.16666666666666669	3	100	0.15123466374083824	6.905541988089681
+1353	Urbanization is an important risk factor related to the transmission of dengue fever.	1.0	0.5	0.3333333333333333	0.06932344192660694	0.0	0.08333333333333331	3	100	0.16389813240414716	7.157374988310039
+1355	V-9302 inhibits antitumor responses by decreasing cell death and oxidative stress.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.21447415774883385	6.870332988910377
+1356	Vaccinating the gastrointestinal tract induces protection of rectal and vaginal mucosa.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.2941727438276111	6.787375081330538
+1361	Varying expression levels of EBI2 affect the positioning and migration of B cells.	1.0	1.0	1.0	0.08027921085181244	0.0	0.0	1	100	0.1512223714410831	6.883416092023253
+1366	VgrG (Tssl) protein punctures membranes by forming a spike at the tip of the tube apparatus.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.1401551482250067	7.008375017903745
+1371	Vitamin D is an important factor in the relationship between calcium and parathyroid hormone.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.16872448553042946	7.178458035923541
+1372	Walking in traffic areas in London did not improve lung function in elderly adults.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.12174948738039451	6.900792010128498
+1373	Walking in traffic areas in London improves lung function in elderly adults.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.12919260908205807	6.967000081203878
+1374	Weighed food records (WFR) result in high completion since they're cheap to run and impose low participant burden.	1.0	0.5	0.3333333333333333	-0.13092975357145753	0.0	-0.16666666666666669	3	100	0.06697191201242367	7.040790980681777
+1375	Weighed food records (WFR) result in poor completion since they're costly to run and impose high participant burden.	1.0	0.5	0.3333333333333333	-0.13092975357145753	0.0	-0.16666666666666669	3	100	0.0629515832995505	6.817458081059158
+1376	Whole brain radiotherapy increases the occurrence of new brain metastases.	1.0	0.5	0.3333333333333333	0.16666666666666669	0.0	0.19047619047619047	3	100	0.15216987400395887	6.727792089805007
+1378	Women are more susceptible to death due to pneumonia when compared to men.	1.0	1.0	1.0	0.5	0.0	0.6666666666666667	1	100	0.07943531977250012	7.004500017501414
+1381	YAP/TAZ is required in intestinal regeneration in mouse models of ulcerative colitis.	1.0	1.0	1.0	0.36907024642854247	0.0	0.5	1	100	0.16627730029489948	7.041665958240628
+1387	eRNAs influence is linked to senescence, aging, and carcinogenesis.	1.0	0.2890648263178879	0.1	0.2890648263178879	0.0	0.1	10	100	0.09245720037004272	6.8217499647289515
+1390	mcm 5 s 2 U is required for proper decoding of NNR codons in eukaryotes.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3116039535434536	7.037249975837767
+1391	miR-142-5P is a known regulator of raised body temperature.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.24639040610867624	6.936333025805652
+1392	miR-142-5P is a temperature-sensitive microRNA (miRNA).	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.3103389283218697	6.689500063657761
+1393	miRNAs enforce homeostasis by suppressing low-level ''leaky'' transcription.	1.0	0.0	0.0	-0.23719771276929622	0.0	-0.2	12	100	0.08896019587855095	6.4316249918192625
+1394	miRNAs regulate a unique suite of mRNAs to maintain homeostasis in cells.	1.0	0.0	0.0	0.0	0.0	0.0	48	100	0.10640735675481065	7.023541023954749
+1398	p16INK4A degradation is encoded by CDKN2A.	1.0	0.0	0.0	0.0	0.0	0.0	45	100	0.08344152314112792	6.583750015124679
+1400	p75 NTR - associated cell death executor (NADE) interacts with the p75 NTR death domain	1.0	0.6309297535714575	0.5	0.0	0.0	0.0	2	100	0.332541832722871	6.981665967032313
+1401	qSOFA scores are associated with length of stay in emergency department patients.	1.0	0.0	0.0	-0.6309297535714575	0.0	-0.5	12	100	0.13203461535183625	7.0089580258354545
+1402	r-protein chaperones are found in complexes with their r-protein binding partners.	0.0	0.0	0.0	0.0	0.0	0.0		100	0.0689282927757212	7.102499948814511
+1403	siRNA knockdown of A20 accelerates tumor progression in an in vivo murine xenograft model.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.11374774476060229	7.140833069570363
+1404	siRNA knockdown of A20 slows tumor progression in an in vivo murine xenograft model.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.10748693568532325	6.723874947056174
+1405	taa1 tar1 tar2 triple mutants in Arabidopsis do not make root meristem during embryogenesis.	1.0	0.5	0.3333333333333333	-0.5	0.0	-0.6666666666666667	3	100	0.0798466439774915	7.034666952677071
+1406	β-sheet opening occurs during pleurotolysin pore formation.	1.0	1.0	1.0	0.0	0.0	0.0	1	100	0.16546683692305172	5.436416016891599
+1407	β1/Ketel is able to bind microtubules.	0.5	0.38685280723454163	0.5	0.38685280723454163	0.0	0.5	2	100	0.09822326309064386	7.072292035445571

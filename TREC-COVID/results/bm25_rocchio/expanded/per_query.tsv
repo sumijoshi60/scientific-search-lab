@@ -1,0 +1,51 @@
+query_id	query	Recall@100	nDCG@10	RR@10	latency_ms	first_relevant_rank	relevant_found_top10	unjudged_top10
+1	what is the origin of COVID-19	0.05023547880690738	0.1921556763022041	1.0	2182.1993738412857	1	3	2
+2	how does the coronavirus respond to changes in the weather	0.13694267515923567	0.45905151130289024	0.3333333333333333	2581.043125130236	3	6	2
+3	will SARS-CoV2 infected people develop immunity? Is cross protection possible?	0.07484076433121019	0.6703087900411178	1.0	2695.4330399166793	1	7	0
+4	what causes death from Covid-19?	0.02835538752362949	0.15139734109601002	0.2	2005.2196248434484	5	2	4
+5	what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?	0.09771986970684039	0.7462302986163589	1.0	3046.5041247662157	1	9	0
+6	what types of rapid testing for Covid-19 have been developed?	0.05943691345151199	0.8263333286520083	1.0	2651.663334108889	1	8	1
+7	are there serological tests that detect antibodies to coronavirus?	0.15176715176715178	0.84860265890399	1.0	2404.0997510310262	1	8	1
+8	how has lack of testing availability led to underreporting of true incidence of Covid-19?	0.09018987341772151	0.7916177176836197	1.0	3106.350041925907	1	8	1
+9	how has COVID-19 affected Canada	0.12041884816753927	0.11845265435982817	0.2	2017.8059588652104	5	3	0
+10	has social distancing had an impact on slowing the spread of COVID-19?	0.15789473684210525	0.9118499466982855	1.0	2858.2986248657107	1	10	0
+11	what are the guidelines for triaging patients infected with coronavirus?	0.01927710843373494	0.06362078819895171	0.1	2495.1666658744216	10	1	3
+12	what are best practices in hospitals and at home in maintaining quarantine?	0.040584415584415584	0.20497545742326723	0.5	2799.936582800001	2	4	4
+13	what are the transmission routes of coronavirus?	0.06459054209919261	0.7286397474135448	1.0	2112.1718757785857	1	8	0
+14	what evidence is there related to COVID-19 super spreaders	0.16862745098039217	0.8468317346717831	1.0	2487.146249739453	1	10	0
+15	how long can the coronavirus live outside the body	0.014184397163120567	0.1735780548419432	0.5	2375.593749806285	2	2	0
+16	how long does coronavirus remain stable  on surfaces?	0.14470284237726097	0.7077644124764004	1.0	2407.706000143662	1	8	0
+17	are there any clinical trials available for the coronavirus	0.08682634730538923	0.7571421257151137	1.0	2521.282501053065	1	9	0
+18	what are the best masks for preventing infection by Covid-19?	0.1321656050955414	0.9032521000738538	1.0	2911.4949158392847	1	9	0
+19	what type of hand sanitizer is needed to destroy Covid-19?	0.26126126126126126	0.51778070469373	1.0	2580.9450829401612	1	8	0
+20	are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?	0.10541310541310542	1.0	1.0	3219.580624019727	1	10	0
+21	what are the mortality rates overall and in specific populations	0.05238095238095238	0.6612645039284482	0.5	2491.1012498196214	2	8	0
+22	are cardiac complications likely in patients with COVID-19?	0.1391941391941392	0.9363792118010483	1.0	2499.849875224754	1	9	1
+23	what kinds of complications related to COVID-19 are associated with hypertension?	0.14016172506738545	0.9668728882728055	1.0	2836.3055831287056	1	10	0
+24	what kinds of complications related to COVID-19 are associated with diabetes	0.1905940594059406	0.8205228949141826	1.0	2767.611999064684	1	8	1
+25	which biomarkers predict the severe clinical course of 2019-nCOV infection?	0.05103969754253308	0.6489315753318465	1.0	2941.6027911938727	1	5	0
+26	what are the initial symptoms of Covid-19?	0.05912596401028278	0.41388361500911724	0.3333333333333333	2244.560959050432	3	5	3
+27	what is known about those infected with Covid-19 but are asymptomatic?	0.0636042402826855	0.4458567890377042	0.25	2668.413125909865	4	6	3
+28	what evidence is there for the value of hydroxychloroquine in treating Covid-19?	0.1542649727767695	0.94497705842548	1.0	2860.3639157954603	1	10	0
+29	which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?	0.10099337748344371	0.8864189125903761	1.0	4367.691333871335	1	10	0
+30	is remdesivir an effective treatment for COVID-19	0.24324324324324326	1.0	1.0	2336.722415871918	1	10	0
+31	How does the coronavirus differ from seasonal flu?	0.059490084985835696	0.1025583336639718	0.125	2219.2090421449393	8	2	1
+32	Does SARS-CoV-2 have any subtypes, and if so what are they?	0.037037037037037035	0.13886244387355454	0.5	2729.961499804631	2	1	5
+33	What vaccine candidates are being tested for Covid-19?	0.1103202846975089	0.5071615519271845	1.0	2403.7543742451817	1	5	2
+34	What are the longer-term complications of those who recover from COVID-19?	0.06976744186046512	0.5668564544882495	1.0	2851.5810831449926	1	5	1
+35	What new public datasets are available related to COVID-19?	0.06880733944954129	0.4570188277254996	1.0	2598.682625219226	1	4	0
+36	What is the protein structure of the SARS-CoV-2 spike?	0.13911620294599017	1.0	1.0	2568.906292086467	1	10	0
+37	What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?	0.09333333333333334	0.2632046960045132	0.5	2870.8723741583526	2	3	0
+38	What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?	0.05608214849921011	0.7852666531765855	1.0	2882.019082084298	1	9	0
+39	What is the mechanism of cytokine storm syndrome on the COVID-19?	0.11395348837209303	0.9057779239361422	1.0	2748.778917826712	1	10	0
+40	What are the observed mutations in the SARS-CoV-2 genome and how often do the mutations occur?	0.16906474820143885	1.0	1.0	3275.660791900009	1	10	0
+41	What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?	0.13183279742765272	0.7300654667256277	1.0	3563.668624032289	1	7	0
+42	Does Vitamin D impact COVID-19 prevention and treatment?	0.2757201646090535	0.6758704024811183	1.0	2514.08866699785	1	7	0
+43	How has the COVID-19 pandemic impacted violence in society, including violent crimes?	0.233201581027668	0.526049175695816	0.5	2962.1704171877354	2	7	0
+44	How much impact do masks have on preventing the spread of the COVID-19?	0.16149068322981366	0.9608008655106622	1.0	2895.4741668421775	1	10	0
+45	How has the COVID-19 pandemic impacted mental health?	0.09057071960297766	0.7875369930916644	1.0	2452.972915954888	1	10	0
+46	what evidence is there for dexamethasone as a treatment for COVID-19?	0.09340659340659341	0.2518825153356544	0.2	2721.5914158150554	5	5	2
+47	what are the health outcomes for children who contract COVID-19?	0.05476190476190476	0.12987501165334076	0.1111111111111111	2683.442583074793	9	2	1
+48	what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?	0.11936936936936937	0.933745776545611	1.0	3375.880875159055	1	9	0
+49	do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?	0.08502024291497975	0.14465249243306436	0.16666666666666666	4065.1359169278294	6	2	0
+50	what is known about an mRNA vaccine for the SARS-CoV-2 virus?	0.10218978102189781	0.20341872079566573	0.25	2870.8465008530766	4	3	4

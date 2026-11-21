@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "device": "cpu",
+  "batch_size": 16,
+  "precision": "float32",
+  "query_ids": [
+    "1",
+    "25",
+    "50"
+  ],
+  "measured_pairs": 1200,
+  "repeats": 3,
+  "max_pair_tokens": 512,
+  "model_load_seconds": 0.1296575830783695,
+  "model_parameters": 4386049,
+  "mean_seconds_per100": 0.3095340743505706,
+  "median_seconds_per100": 0.3373685840051621,
+  "p95_seconds_per100": 0.3838056083768606,
+  "stress_mean_seconds_per100": 0.4416438890621066,
+  "peak_RSS_MiB": 651.484375,
+  "input_stats": {
+    "all_pairs": 5000,
+    "truncated_pairs": 255,
+    "truncation_fraction": 0.051,
+    "max_raw_pair_tokens": 1582,
+    "selected_pairs": 300,
+    "selected_truncated_pairs": 22,
+    "raw_pair_token_p50": 246.0,
+    "raw_pair_token_p95": 514.0
+  },
+  "all_outputs_finite": true,
+  "no_scores_or_rankings_saved": true,
+  "records": [
+    {
+      "group": "1",
+      "repeat": 1,
+      "pairs": 100,
+      "seconds": 0.23360100015997887
+    },
+    {
+      "group": "25",
+      "repeat": 1,
+      "pairs": 100,
+      "seconds": 0.3904827078804374
+    },
+    {
+      "group": "50",
+      "repeat": 1,
+      "pairs": 100,
+      "seconds": 0.35170466685667634
+    },
+    {
+      "group": "longest100",
+      "repeat": 1,
+      "pairs": 100,
+      "seconds": 0.439347832929343
+    },
+    {
+      "group": "25",
+      "repeat": 2,
+      "pairs": 100,
+      "seconds": 0.35957200010307133
+    },
+    {
+      "group": "50",
+      "repeat": 2,
+      "pairs": 100,
+      "seconds": 0.3373685840051621
+    },
+    {
+      "group": "longest100",
+      "repeat": 2,
+      "pairs": 100,
+      "seconds": 0.444002625066787
+    },
+    {
+      "group": "1",
+      "repeat": 2,
+      "pairs": 100,
+      "seconds": 0.20528004202060401
+    },
+    {
+      "group": "50",
+      "repeat": 3,
+      "pairs": 100,
+      "seconds": 0.3287509169895202
+    },
+    {
+      "group": "longest100",
+      "repeat": 3,
+      "pairs": 100,
+      "seconds": 0.44158120919018984
+    },
+    {
+      "group": "1",
+      "repeat": 3,
+      "pairs": 100,
+      "seconds": 0.20525679201819003
+    },
+    {
+      "group": "25",
+      "repeat": 3,
+      "pairs": 100,
+      "seconds": 0.3737899591214955
+    }
+  ]
+}

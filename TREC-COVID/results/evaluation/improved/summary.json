@@ -1,0 +1,67 @@
+{
+  "name": "improved",
+  "phase": "evaluation",
+  "metrics": {
+    "nDCG@10": 0.3116802631426798,
+    "Recall@100": 0.06138530002847443,
+    "MRR@10": 0.508547619047619
+  },
+  "queries": 50,
+  "corpus_documents": 171332,
+  "ranking_rows": 5000,
+  "latency_ms": {
+    "mean": 64.96439333539456,
+    "median": 65.66131254658103,
+    "p95": 68.92440184019506
+  },
+  "queries_relevant_at_rank1": 19,
+  "queries_without_relevant_top10": 9,
+  "queries_without_relevant_top100": 1,
+  "queries_returning_under_100": 0,
+  "build_or_derive_seconds": null,
+  "load_or_build_and_save_seconds": 1.5354625000618398,
+  "evaluation_seconds": 0.11216958309523761,
+  "total_worker_seconds": 9.427666750038043,
+  "peak_RSS_bytes": 943177728,
+  "sparse_array_bytes": 185993328,
+  "serialized_model_bytes": 387603286,
+  "matrix_shape": [
+    171332,
+    174618
+  ],
+  "matrix_nnz": 15442333,
+  "bm25_settings": null,
+  "removed_stems": null,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "rank-bm25": "0.2.2",
+    "snowballstemmer": "3.1.1",
+    "ir-measures": "0.4.3",
+    "pytrec-eval-terrier": "0.5.11"
+  },
+  "model_sha256": "34831bbf5a2cc7dd4818b9689394ed9bf9a081fc5360c9953cdf154099ffdb85",
+  "ignored_unjudged_sentinel_rows": [
+    {
+      "query-id": "38",
+      "corpus-id": "9hbib8b3",
+      "score": "-1"
+    },
+    {
+      "query-id": "50",
+      "corpus-id": "svo94kuo",
+      "score": "-1"
+    }
+  ],
+  "all_50_rankings_reproduced_after_reload": true,
+  "library_direct_arithmetic_agreement": true,
+  "score_kind": "L2 TF-IDF cosine",
+  "timing": "One identical nonfinal warmup; one measured retrieval per query, including transform/scoring/top-100/record assembly; excludes load/build/save, evaluation and reproducibility replay. Sequential one-model-at-a-time runs; machine/order effects possible.",
+  "exploratory": false,
+  "completed_at_utc": "2026-11-16T09:29:36.123931+00:00",
+  "output_sha256": {
+    "per_query.tsv": "2396965b7c72771796eb9b6a9dd806a31c8d3a20e2d8efb94529d2589f04881e",
+    "rankings.tsv": "da154e86b1ed6efedbb208c5d417f77d2679d27bcf66186e67c7e7831ec7f1dd"
+  }
+}

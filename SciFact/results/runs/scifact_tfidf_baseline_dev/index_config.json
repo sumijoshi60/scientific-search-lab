@@ -1,0 +1,64 @@
+{
+  "name": "SciFact full-corpus TF-IDF baseline",
+  "document_fields": "title + newline + abstract; no title boosting",
+  "row_order": "Original corpus Parquet order; document_ids.json maps each matrix row to SciFact ID",
+  "parameters": {
+    "analyzer": "word",
+    "lowercase": true,
+    "strip_accents": null,
+    "token_pattern": "(?u)[^\\W_]+",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "stop_words": null,
+    "min_df": 1,
+    "max_df": 1.0,
+    "max_features": null,
+    "binary": false,
+    "sublinear_tf": false,
+    "use_idf": true,
+    "smooth_idf": true,
+    "norm": "l2",
+    "dtype": "float64"
+  },
+  "stemming": false,
+  "tf_formula": "raw occurrence count",
+  "idf_formula": "ln((1 + N) / (1 + document_frequency)) + 1",
+  "normalization": "L2: divide each TF-IDF row by its Euclidean length",
+  "matrix": {
+    "format": "CSR",
+    "rows": 5183,
+    "columns": 35948,
+    "nonzero_values": 633949,
+    "zero_rows": 0,
+    "density": 0.0034025019224608976,
+    "csr_array_bytes": 7628124,
+    "equivalent_dense_bytes": 1490547872
+  },
+  "fit_seconds": 0.6502367919310927,
+  "versions": {
+    "python": "3.11.17",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "pyarrow": "26.0.1",
+    "joblib": "1.6.0"
+  },
+  "source": {
+    "path": "data/raw/corpus.parquet",
+    "sha256": "243324b35f03d82bd6d98a5f575966876e86cad7ce16e5333a35b1b793dc4f45"
+  },
+  "artifact_sha256": {
+    "document_matrix.npz": "f5b93832a0e8c996aa42703886e4beda010b93c2d4d7266441c14e8399c75cd3",
+    "document_ids.json": "7753eefeb10f6ea8a63650d0f5240e16a1640f27df69f81cbeb2ea558d3108f3",
+    "vocabulary.json": "75792aff1b30096cc259e07b77455611cb8e8cc078a90a3ba1844479c3944898",
+    "idf.npy": "74d69d94f9606e7e6506a73ad250e29485a19495377d578ed21645f58a9da75f",
+    "vectorizer.joblib": "d79b04d135c73cf806c05663cd21f5da2f7aec5a3df83aaf00e9c4b191223b20",
+    "preview.json": "9291113caba8487ff4f628f3f210df8e704ccdc618598e106356847a4b2e963e"
+  },
+  "checks": "All corpus rows nonzero and L2-normalized; saved matrix/IDs/vocabulary/IDF round-trip; restored transform reproduces all document vectors",
+  "queries_used_to_fit": false,
+  "judgments_used_to_fit": false,
+  "retrieval_or_evaluation_run": false
+}

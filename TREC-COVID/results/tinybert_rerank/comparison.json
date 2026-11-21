@@ -1,0 +1,243 @@
+{
+  "status": "COMPLETE",
+  "exploratory": true,
+  "models": {
+    "hybrid": {
+      "metrics": {
+        "nDCG@10": 0.6254947636470951,
+        "Recall@100": 0.09960567862337834,
+        "MRR@10": 0.8640000000000001
+      },
+      "queries": 50,
+      "documents": 171332,
+      "ranking_rows": 5000,
+      "latency_ms": {
+        "mean": 832.0422708196566,
+        "median": 814.1609157901257,
+        "p95": 1172.6353978272525
+      },
+      "no_relevant_top10": 0,
+      "relevant_first": 40,
+      "mean_unjudged_top10": 1.44
+    },
+    "bm25": {
+      "metrics": {
+        "nDCG@10": 0.5755442346549012,
+        "Recall@100": 0.09371444233134371,
+        "MRR@10": 0.758
+      },
+      "queries": 50,
+      "documents": 171332,
+      "ranking_rows": 5000,
+      "latency_ms": {
+        "mean": 628.3567692432553,
+        "median": 607.4849789729342,
+        "p95": 959.5938003272747
+      },
+      "no_relevant_top10": 1,
+      "relevant_first": 31,
+      "mean_unjudged_top10": 1.12
+    },
+    "bm25_rocchio": {
+      "metrics": {
+        "nDCG@10": 0.6083059360707965,
+        "Recall@100": 0.10929146186058013,
+        "MRR@10": 0.7653888888888889
+      },
+      "queries": 50,
+      "documents": 171332,
+      "ranking_rows": 5000,
+      "latency_ms": {
+        "mean": 2734.5712532335892,
+        "median": 2689.4378114957362,
+        "p95": 3479.164137039333
+      },
+      "no_relevant_top10": 0,
+      "relevant_first": 33
+    },
+    "tinybert": {
+      "metrics": {
+        "nDCG@10": 0.6841245902043354,
+        "Recall@100": 0.09960567862337834,
+        "MRR@10": 0.9566666666666666
+      },
+      "queries": 50,
+      "ranking_rows": 5000,
+      "rerank_latency_ms": {
+        "mean": 416.10856340732425,
+        "median": 412.95714548323303,
+        "p95": 535.4533417150377
+      },
+      "estimated_pipeline_latency_ms": {
+        "mean": 1248.1508342269808,
+        "median": 1222.236083005555,
+        "p95": 1632.6929475646466
+      },
+      "relevant_first": 46,
+      "no_relevant_top10": 0,
+      "truncated_candidates": 255,
+      "mean_unjudged_top10": 0.96
+    }
+  },
+  "comparisons": {
+    "hybrid": {
+      "nDCG@10": {
+        "mean_delta": 0.058629826557240194,
+        "query_paired_percentile_95": [
+          0.012250999344742589,
+          0.10581556201968453
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 31,
+        "ties": 3,
+        "regressions": 16,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "Recall@100": {
+        "mean_delta": 0.0,
+        "query_paired_percentile_95": [
+          0.0,
+          0.0
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 0,
+        "ties": 50,
+        "regressions": 0,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "MRR@10": {
+        "mean_delta": 0.09266666666666667,
+        "query_paired_percentile_95": [
+          0.01333333333333333,
+          0.17800000000000002
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 9,
+        "ties": 39,
+        "regressions": 2,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    },
+    "bm25": {
+      "nDCG@10": {
+        "mean_delta": 0.10858035554943432,
+        "query_paired_percentile_95": [
+          0.059609745201680116,
+          0.15871661026429448
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 34,
+        "ties": 2,
+        "regressions": 14,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "Recall@100": {
+        "mean_delta": 0.005891236292034614,
+        "query_paired_percentile_95": [
+          -0.0013368803224127822,
+          0.012945450944544848
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 27,
+        "ties": 3,
+        "regressions": 20,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "MRR@10": {
+        "mean_delta": 0.19866666666666666,
+        "query_paired_percentile_95": [
+          0.11533333333333333,
+          0.28733333333333333
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 16,
+        "ties": 33,
+        "regressions": 1,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    },
+    "bm25_rocchio": {
+      "nDCG@10": {
+        "mean_delta": 0.07581865413353867,
+        "query_paired_percentile_95": [
+          0.01748830867649116,
+          0.13316480974212044
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 29,
+        "ties": 2,
+        "regressions": 19,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "Recall@100": {
+        "mean_delta": -0.009685783237201795,
+        "query_paired_percentile_95": [
+          -0.01858901296129245,
+          -0.0011709725699780207
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 19,
+        "ties": 1,
+        "regressions": 30,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "MRR@10": {
+        "mean_delta": 0.1912777777777778,
+        "query_paired_percentile_95": [
+          0.0921111111111111,
+          0.2898374999999999
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 16,
+        "ties": 32,
+        "regressions": 2,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    }
+  },
+  "all50_candidate_sets_identical_to_hybrid": true,
+  "all50_Recall100_identical_to_hybrid": true,
+  "all50_neural_rankings_reproduced_after_reload": true,
+  "library_direct_arithmetic_agreement": true,
+  "protected_files_unchanged": 330,
+  "shared_paper_clusters": 1,
+  "ignored_unjudged_sentinel_rows": 2,
+  "targeted_tests_passed": 2,
+  "worker": {
+    "status": "PASS",
+    "queries": 50,
+    "ranking_rows": 5000,
+    "all_candidate_sets_preserved": true,
+    "all_rankings_reproduced_after_reload": true,
+    "peak_RSS_MiB": 670.75,
+    "no_qrels_used": true
+  },
+  "completed_at_utc": "2026-11-21T05:27:26.745990+00:00"
+}
