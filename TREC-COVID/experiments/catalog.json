@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "current_method": "minilm_haiku_unique",
+  "entries": [
+    {
+      "id": "tfidf-baseline",
+      "label": "TF-IDF baseline and lexical variants",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "reference",
+      "scripts": [
+        "build_full_indexes.py"
+      ],
+      "reports": [
+        "results/evaluation/REPORT.md",
+        "results/exploratory/REPORT.md"
+      ]
+    },
+    {
+      "id": "rocchio",
+      "label": "TF-IDF Rocchio, filtered feedback and BM25 feedback",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "preserved experiments",
+      "scripts": [
+        "run_rocchio.py",
+        "run_rocchio_filtered.py",
+        "run_bm25_rocchio.py"
+      ],
+      "reports": [
+        "results/rocchio/REPORT.md",
+        "results/rocchio_filtered/REPORT.md",
+        "results/bm25_rocchio/REPORT.md"
+      ]
+    },
+    {
+      "id": "semantic-hybrid",
+      "label": "Semantic search and BM25/semantic fusion",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "preserved experiments",
+      "scripts": [
+        "run_semantic_hybrid.py"
+      ],
+      "reports": [
+        "results/semantic_hybrid/REPORT.md"
+      ]
+    },
+    {
+      "id": "tinybert",
+      "label": "Hybrid top-100 TinyBERT reranking",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "earlier reference",
+      "scripts": [
+        "run_tinybert_rerank.py"
+      ],
+      "reports": [
+        "results/tinybert_rerank/REPORT.md"
+      ]
+    },
+    {
+      "id": "postgres",
+      "label": "PostgreSQL text search, storage and database-built indexes",
+      "evaluation_scope": "system/resource and original-topic comparisons",
+      "decision": "storage/index source adopted",
+      "scripts": [
+        "postgres_pilot.py",
+        "build_postgres_full.py",
+        "build_postgres_indexes.py",
+        "finalize_postgres_indexes.py"
+      ],
+      "reports": [
+        "results/postgres_full/REPORT.md",
+        "results/postgres_storage/REPORT.md",
+        "results/postgres_index_build/REPORT.md"
+      ]
+    },
+    {
+      "id": "bm25-minilm",
+      "label": "Title/abstract BM25 variants and MiniLM",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "selected components used by current app",
+      "scripts": [
+        "run_quality_lexical.py",
+        "run_quality_minilm.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/REPORT.md"
+      ]
+    },
+    {
+      "id": "fusion-weights",
+      "label": "Global MiniLM/BM25 fusion weights",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "preserved comparison",
+      "scripts": [
+        "benchmark_quality_fusion_weights.py",
+        "compare_quality_fusion_weights.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/fusion_weights_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "ettin32",
+      "label": "Ettin-32M and Ettin/BM25 fusion",
+      "evaluation_scope": "50 reused official topics after resource pilot",
+      "decision": "preserved reference",
+      "scripts": [
+        "run_ettin_full.py",
+        "benchmark_ettin_fusion.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/ettin32_full_v1/REPORT.md",
+        "results/ndcg_improvement/ettin_fusion_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "ettin-context",
+      "label": "Longer context and passage scoring",
+      "evaluation_scope": "50 reused official topics after resource pilot",
+      "decision": "not selected for default",
+      "scripts": [
+        "run_ettin_context_full.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/ettin_context_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "ettin68",
+      "label": "Ettin-68M and BM25 fusion",
+      "evaluation_scope": "50 reused official topics after resource pilot",
+      "decision": "preserved local reference",
+      "scripts": [
+        "run_ettin68_full.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/ettin68_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "ettin-ensemble",
+      "label": "Saved Ettin-68M/32M/BM25 ensemble",
+      "evaluation_scope": "saved 50-topic rankings; no new inference",
+      "decision": "not promoted",
+      "scripts": [
+        "compare_saved_ettin_ensemble.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/ettin_ensemble_saved_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "llm-validation",
+      "label": "Nemotron validation, retry/fallback and two-order consensus",
+      "evaluation_scope": "five-query pilots",
+      "decision": "validation policy retained; consensus preserved",
+      "scripts": [
+        "run_nemotron_top20_pilot.py",
+        "run_llm_consensus_pilot.py"
+      ],
+      "reports": [
+        "resource_pilots/llm_nemotron_top20_v1/REPORT.md",
+        "resource_pilots/llm_consensus_top20_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "nemotron50",
+      "label": "Ettin/BM25 cascade plus single-call Nemotron",
+      "evaluation_scope": "50 reused official topics; resumable free-quota run",
+      "decision": "preserved quality reference",
+      "scripts": [
+        "run_nemotron_single_full.py",
+        "finalize_nemotron_single_full.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/nemotron_single_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "haiku20",
+      "label": "BM25 \u2192 MiniLM \u2192 Haiku20 original prompt",
+      "evaluation_scope": "50 reused official topics after pilot",
+      "decision": "preserved original prompt comparison",
+      "scripts": [
+        "run_minilm_haiku_full.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/minilm_haiku_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "sonnet",
+      "label": "MiniLM plus Sonnet",
+      "evaluation_scope": "five-query pilot only",
+      "decision": "not promoted; not a 50-query result",
+      "scripts": [
+        "run_minilm_sonnet_pilot.py"
+      ],
+      "reports": [
+        "resource_pilots/minilm_sonnet_pilot_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "hybrid-haiku",
+      "label": "Hybrid \u2192 Haiku100 and hybrid \u2192 MiniLM \u2192 Haiku20",
+      "evaluation_scope": "five-query pilots only",
+      "decision": "not promoted; not 50-query results",
+      "scripts": [
+        "run_hybrid_haiku_pilot.py",
+        "run_hybrid_minilm_haiku_pilot.py"
+      ],
+      "reports": [
+        "resource_pilots/hybrid_haiku100_pilot_v1/REPORT.md",
+        "resource_pilots/hybrid_minilm_haiku20_pilot_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "fusion-haiku",
+      "label": "60% MiniLM /40% BM25 fusion plus Haiku",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "preserved comparison",
+      "scripts": [
+        "run_minilm_fusion_haiku_full.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/minilm60_bm25_haiku_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "haiku-clearer",
+      "label": "Clearer Haiku relevance prompt, top20",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "prompt adopted; original retained",
+      "scripts": [
+        "run_haiku_relevance_prompt_full.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/minilm_haiku_relevance_prompt_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "haiku30",
+      "label": "Clearer prompt with top30",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "top20 retained",
+      "scripts": [
+        "run_haiku_top30_full.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/minilm_haiku_clearer_top30_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "ettin-haiku",
+      "label": "Ettin-32M plus clearer-prompt Haiku20",
+      "evaluation_scope": "50 reused official topics",
+      "decision": "MiniLM route retained",
+      "scripts": [
+        "run_ettin32_haiku_full.py"
+      ],
+      "reports": [
+        "results/ndcg_improvement/ettin32_haiku_clearer_top20_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "connections-cache",
+      "label": "Connection reuse and complete-result caching",
+      "evaluation_scope": "system/performance checks",
+      "decision": "adopted",
+      "scripts": [
+        "benchmark_haiku_connections.py",
+        "verify_complete_cache_live.py"
+      ],
+      "reports": [
+        "results/haiku_connection_reuse_v1/REPORT.md",
+        "results/complete_result_cache_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "batch-size",
+      "label": "MiniLM batches8/16/32 and complete-search timing",
+      "evaluation_scope": "50-query local comparison plus live pilots",
+      "decision": "FP32 batch8 adopted",
+      "scripts": [
+        "benchmark_minilm_batches.py",
+        "confirm_minilm_batches.py",
+        "benchmark_batch8_live.py"
+      ],
+      "reports": [
+        "results/minilm_batch_sizes_v1/REPORT.md",
+        "results/minilm_batch8_live_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "fp16",
+      "label": "MiniLM FP16 versus FP32",
+      "evaluation_scope": "five-query pilot then50 original topics",
+      "decision": "FP32 retained",
+      "scripts": [
+        "resource_pilots/minilm_fp16_full_v1/run.py"
+      ],
+      "reports": [
+        "results/minilm_fp16_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "input-packing",
+      "label": "GPU score transfers and packed input batches",
+      "evaluation_scope": "transfer pilot; packed-input pilot and50-topic comparison",
+      "decision": "existing implementation retained",
+      "scripts": [
+        "resource_pilots/minilm_score_transfers_v1/pilot.py",
+        "resource_pilots/minilm_packed_inputs_full_v1/pilot.py"
+      ],
+      "reports": [
+        "results/minilm_score_transfers_v1/REPORT.md",
+        "results/minilm_packed_inputs_full_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "new-questions",
+      "label": "New questions, AI judging and three-stage evaluation",
+      "evaluation_scope": "50 new questions; incomplete AI judgments; later inspected",
+      "decision": "exploratory follow-up, not untouched blind test",
+      "scripts": [
+        "results/new_questions_stage_eval_v1/run_stages.py",
+        "results/new_questions_stage_eval_v1/evaluate_stages.py"
+      ],
+      "reports": [
+        "results/new_questions_stage_eval_v1/REPORT.md",
+        "results/fulltext_judging_v1/REPORT.md"
+      ]
+    },
+    {
+      "id": "unique-papers",
+      "label": "Early unique-publication candidates versus original and late filtering",
+      "evaluation_scope": "50 official topics and separate50 AI-judged questions",
+      "decision": "early unique-papers route is current default",
+      "scripts": [
+        "build_publication_groups.py",
+        "run_publication_dedup_official50.py",
+        "run_publication_dedup_full50.py",
+        "evaluate_publication_dedup.py"
+      ],
+      "reports": [
+        "results/publication_dedup_v1/official50_eval_v1/final/REPORT.md",
+        "results/publication_dedup_v1/official50_publication_v1/final/REPORT.md",
+        "results/publication_dedup_v1/full50_eval_v1/final/REPORT.md"
+      ]
+    },
+    {
+      "id": "haiku-context",
+      "label": "Haiku evidence-context prompt on weak unique-paper queries",
+      "evaluation_scope": "five-query pilot then50 reused official topics",
+      "decision": "current clearer prompt retained",
+      "scripts": [
+        "results/publication_dedup_v1/haiku_context_full50_v1/run.py"
+      ],
+      "reports": [
+        "results/publication_dedup_v1/haiku_context_pilot_v1/final/REPORT.md",
+        "results/publication_dedup_v1/haiku_context_full50_v1/final/REPORT.md"
+      ]
+    }
+  ]
+}

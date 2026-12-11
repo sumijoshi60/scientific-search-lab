@@ -1,5 +1,8 @@
 # SciFact Scientific Search Lab
 
+See the [experiment index](experiments/README.md) for a short guide to baselines,
+development experiments and the held-out comparison.
+
 ## Current result: final evaluation completed
 
 The fixed **log TF + stemming** model and original baseline have now been evaluated
@@ -13,7 +16,8 @@ set-aside train queries remain excluded. Both model versions and Country Search
 are preserved. `final_evaluation.py` saves separate results and refuses to overwrite
 an existing final-test directory. Older stage descriptions below retain their
 historical statements about final queries not yet being run; this section and the
-final report record the current state. TREC-COVID has not been started.
+final report record the current state. Later TREC-COVID work is documented
+separately in the [repository overview](../README.md).
 
 This folder is separate from the existing `Country Search` project. It currently
 contains the full corpus, query records, supplied qrels, query-overlap screening,
@@ -43,9 +47,16 @@ The extensions reuse the separate development experiment in
 evaluation outputs are unchanged. Semantic and neural workers use the existing
 `TREC-COVID/.venv-semantic` environment and local checkpoints, offline.
 The screen labels cosine, BM25, RRF and raw TinyBERT scores separately. Feedback
-shows its added words; TinyBERT shows each result's earlier hybrid rank. Extension
-search times include worker startup and loading, as labeled, so they should not
-be compared directly with the evaluation's warm query timings.
+shows its added words; TinyBERT shows each result's earlier hybrid rank.
+The app retains the lexical models and one persistent neural worker in a
+Streamlit resource cache. The encoder, semantic index and TinyBERT load on first
+use, then serve different queries without reloading. Browser refreshes or closing
+and reopening a tab reuse these resources while the server process stays alive.
+Stopping or restarting Streamlit clears them. Unexpected worker exits are
+recovered on the next search. Local artifacts are validated before reuse, with
+full checksum validation on initial load or detected file changes.
+The main request timer includes first-use loading and worker startup but excludes
+browser rendering. It differs from the saved evaluation's warm scoring timings.
 All five Streamlit tests pass, including live searches checked against saved
 rankings, method switching, negative TinyBERT scores, and clearing failed results.
 The prior two-version screen is saved at `results/ui_extensions/app_improved_before.py`.

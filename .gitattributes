@@ -1,3 +1,8 @@
 # Historical experiment manifests hash exact file bytes. Preserve line endings.
 * -text
 *.pptx binary
+
+# Keep saved evaluation evidence visible without overwhelming code reviews.
+SciFact/results/** linguist-generated=true
+TREC-COVID/results/** linguist-generated=true
+TREC-COVID/resource_pilots/**/*.json linguist-generated=true
