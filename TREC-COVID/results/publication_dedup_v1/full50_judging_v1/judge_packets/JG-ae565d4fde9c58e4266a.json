@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-ae565d4fde9c58e4266a",
+  "title": "Negative Nasopharyngeal and Oropharyngeal Swabs Do Not Rule Out COVID-19",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 13,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Coronavirus Disease 19 (COVID-19), has become the Public Health Emergency of International Concern.…."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-01",
+      "question": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+      "guide": {
+        "query_id": "DRAFT-01",
+        "question": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+        "information_need": "How often a swab-based COVID diagnostic test misses an infected person.",
+        "grade_2_fully_relevant": "False-negative frequency or sensitivity in infected people, including repeat-swab studies that establish missed infections. Swab-based tests qualify; PCR need not be the only assay.",
+        "grade_1_partly_relevant": "Relevant explanations of sampling/timing errors without estimating missed infections, or related non-swab accuracy evidence.",
+        "grade_0_not_relevant": "Only faster test development, antibody-test availability, or population undercounting without test false-negative evidence."
+      }
+    }
+  ]
+}

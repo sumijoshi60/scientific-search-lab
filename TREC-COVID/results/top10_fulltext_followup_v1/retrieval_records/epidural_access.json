@@ -1,0 +1,130 @@
+{
+  "paper_ids": [
+    "rxr07ivt"
+  ],
+  "publication_title": "COVID-19 and access to labour epidural analgesia in UK hospitals",
+  "doi": "10.1111/anae.15122",
+  "authors": [
+    "J H Bamber",
+    "D N Lucas"
+  ],
+  "source_status": "accessible",
+  "selected": {
+    "parsed_source_path": "sources/epidural_access/pmc_parsed.json",
+    "parsed_source_sha256": "aa6bccedfc5ca8c86504d2576ead031f48d7e4f629b85b223277afb263122b05",
+    "raw_source_path": "sources/epidural_access/pmc_raw_3b1b56a4d7c22d3970b440bc19dd2d227aeac3314e22748246ff2cb71cccb49a.json",
+    "raw_source_sha256": "3b1b56a4d7c22d3970b440bc19dd2d227aeac3314e22748246ff2cb71cccb49a",
+    "source_url": "https://ai2-semanticscholar-cord-19.s3-us-west-2.amazonaws.com/2020-07-16/document_parses/pmc_json/PMC7272840.xml.json",
+    "body_words": 538
+  },
+  "attempts": [
+    {
+      "snapshot_row": {
+        "cord_uid": "bihg3dtz",
+        "title": "COVID‐19 and access to labour epidural analgesia in UK hospitals",
+        "authors": "Bamber, J. H.; Lucas, D. N.",
+        "identifiers": {
+          "pmcids": [
+            "PMC7272840"
+          ],
+          "pmids": [
+            "32406526"
+          ],
+          "dois": [
+            "10.1111/anae.15122"
+          ]
+        },
+        "csv_row_number": 179607,
+        "row_sha256": "23ee157cff63051b8f3757809ef3ca5e313575ca3b7c301ffd36471905b5d627",
+        "publish_time": "2020-05-26",
+        "source_x": "Medline; PMC",
+        "pdf_json_files": "document_parses/pdf_json/7941679002e3d1e52c054fafafdb65e9e56ba9ac.json",
+        "pmc_json_files": "document_parses/pmc_json/PMC7272840.xml.json"
+      },
+      "fetch": {
+        "requested_url": "https://ai2-semanticscholar-cord-19.s3-us-west-2.amazonaws.com/2020-07-16/document_parses/pmc_json/PMC7272840.xml.json",
+        "fetched_utc": "2026-12-01T16:51:05.882000+00:00",
+        "http_status": 200,
+        "final_url": "https://ai2-semanticscholar-cord-19.s3-us-west-2.amazonaws.com/2020-07-16/document_parses/pmc_json/PMC7272840.xml.json",
+        "content_type": "application/json",
+        "raw_path": "sources/epidural_access/pmc_raw_3b1b56a4d7c22d3970b440bc19dd2d227aeac3314e22748246ff2cb71cccb49a.json",
+        "raw_sha256": "3b1b56a4d7c22d3970b440bc19dd2d227aeac3314e22748246ff2cb71cccb49a",
+        "response_bytes": 6106
+      },
+      "identity_proof": {
+        "release": "2020-07-16",
+        "exact_cord_uid": "bihg3dtz",
+        "snapshot_row_cord_uid": "bihg3dtz",
+        "snapshot_row_title": "COVID‐19 and access to labour epidural analgesia in UK hospitals",
+        "snapshot_title_verified": true,
+        "original_title_matches_snapshot": true,
+        "original_title_matches_parse_metadata": true,
+        "parse_metadata_title": "COVID‐19 and access to labour epidural analgesia in UK hospitals",
+        "exact_recorded_snapshot_path": "document_parses/pmc_json/PMC7272840.xml.json",
+        "internal_paper_id": "PMC7272840",
+        "snapshot_identifiers": {
+          "pmcids": [
+            "PMC7272840"
+          ],
+          "pmids": [
+            "32406526"
+          ],
+          "dois": [
+            "10.1111/anae.15122"
+          ]
+        },
+        "conflicting_original_identifier_types": [],
+        "author_check": {
+          "status": "consistent",
+          "verified": true,
+          "snapshot_family_names": [
+            "bamber",
+            "lucas"
+          ],
+          "parse_family_names": [
+            "bamber",
+            "lucas"
+          ],
+          "matching_family_names": [
+            "bamber",
+            "lucas"
+          ]
+        },
+        "identifier_path_binding": true,
+        "path_identifier": "PMC7272840",
+        "parse_type": "PMC_XML_parse",
+        "identity_verified": true,
+        "failure_reasons": []
+      },
+      "completeness": {
+        "substantive_body": true,
+        "has_body": true,
+        "body_word_count": 538,
+        "body_character_count": 3411,
+        "abstract_only": false,
+        "placeholder_only": false,
+        "table_count": 1,
+        "missing_table_ids": [
+          "TABREF0"
+        ],
+        "table_caption_only_ids": [
+          "TABREF0"
+        ],
+        "missing_referenced_object_ids": [],
+        "figures": [],
+        "figure_graphics_fetched": false,
+        "supplementary_files_fetched": false,
+        "excluded_body_sections": [],
+        "bib_entry_count": 2,
+        "back_matter_paragraph_count": 0,
+        "evidence_excludes_bib_entries_and_back_matter": true,
+        "source_is_machine_extracted_PMC_or_PDF_text": true
+      }
+    }
+  ],
+  "network_requests_this_run": 1,
+  "judgments_written": 0,
+  "version_verified": true,
+  "identity_verified": true,
+  "evidence_scope": "original_recorded_2020_snapshot_via_verified_title_author_UID_alias"
+}

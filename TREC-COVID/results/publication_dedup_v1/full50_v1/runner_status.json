@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "queries": 50,
+  "searches": 100,
+  "generations": 100,
+  "budget": {
+    "known_usage_cost_USD": "0.1240987",
+    "unresolved_reservation_USD": "0",
+    "cost_upper_bound_USD": "0.1240987",
+    "generations_issued": 100,
+    "cumulative_issued_reservations_USD": "0.5512000",
+    "unresolved_tokens": []
+  },
+  "native_sessions_predefined": 3,
+  "native_batches": [
+    20,
+    20,
+    10
+  ],
+  "native_limits_unchanged": true,
+  "one_shared_MiniLM_worker_per_invocation": true,
+  "worker_pids": [
+    65320
+  ],
+  "settings_fixed": true,
+  "Compare_used": false,
+  "complete_result_cache_used": false,
+  "no_paid_warmup": true,
+  "no_generation_replayed": true,
+  "all100_candidate_evidence_saved_before_generation": true,
+  "initial_judgments_unchanged": true,
+  "completed_utc": "2026-12-01T18:11:07.693224+00:00"
+}

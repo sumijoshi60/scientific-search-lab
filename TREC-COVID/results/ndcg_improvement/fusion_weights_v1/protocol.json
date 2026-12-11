@@ -1,0 +1,26 @@
+{
+  "experiment": "Global weighted rank fusion v1",
+  "candidate_set": "Fixed new positive_multifield BM25 top100",
+  "reranker": "Unchanged pinned ms-marco-MiniLM-L6-v2 MPS float32, existing saved ranks for quality",
+  "constant_rrf_k": 60,
+  "minilm_percentages": [
+    50,
+    60,
+    75,
+    90
+  ],
+  "bm25_percentages": [
+    50,
+    40,
+    25,
+    10
+  ],
+  "formula": "((100-p)/50)/(60+BM25_rank) + (p/50)/(60+MiniLM_rank); common factor 2 retains original 50/50 scores",
+  "controls": "Existing equal fusion unchanged; lexical and MiniLM-only saved rankings reported for context",
+  "query_policy": "Same packaged text only; same percentage for all 50 queries, no query-specific choices",
+  "evaluation": "Existing supplied qrels; ir_measures and direct metric cross-check; repeated topics exploratory, no independent final test",
+  "latency_plan": "Fresh warmed inference once per query, then apply each fusion to the same upstream result. Measure fusion separately and common retrieval/PG/neural duration. These are shared-stage critical-path estimates, not four independent request runs. Also benchmark cached fusion alone with repeated interleaved passes.",
+  "latency_goal_seconds": 1.5,
+  "deployment": "Separate experimental module and artifacts only; no Streamlit/default change",
+  "stop_rule": "Compare these three new weights once; no adaptive extra weight sweep"
+}

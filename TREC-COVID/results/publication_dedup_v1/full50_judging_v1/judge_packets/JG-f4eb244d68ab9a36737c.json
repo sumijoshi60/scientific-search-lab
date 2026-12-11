@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-f4eb244d68ab9a36737c",
+  "title": "Is Working From Home The New Norm? An Observational Study Based on a Large Geo-tagged COVID-19 Twitter Dataset",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 177,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "As the COVID-19 pandemic swept over the world, people discussed facts, expressed opinions, and shared sentiments on social media. Since the reaction to COVID-19 in different locations may be tied to local cases, government regulations, healthcare resources and socioeconomic factors, we curated a large geo-tagged Twitter dataset and performed exploratory analysis by location. Specifically, we collected 650,563 unique geo-tagged tweets across the United States (50 states and Washington, D.C.) covering the date range from January 25 to May 10, 2020. Tweet locations enabled us to conduct region-specific studies such as tweeting volumes and sentiment, sometimes in response to local regulations and reported COVID-19 cases. During this period, many people started working from home. The gap between workdays and weekends in hourly tweet volumes inspired us to propose algorithms to estimate work engagement during the COVID-19 crisis. This paper also summarizes themes and topics of tweets in our dataset using both social media exclusive tools (i.e., #hashtags, @mentions) and the latent Dirichlet allocation model. We welcome requests for data sharing and conversations for more insights. Dataset link: http://covid19research.site/geo-tagged_twitter_datasets/"
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-43",
+      "question": "Did working from home change how much people moved or exercised?",
+      "guide": {
+        "query_id": "DRAFT-43",
+        "question": "Did working from home change how much people moved or exercised?",
+        "information_need": "Whether working from home changed physical activity or sitting time.",
+        "grade_2_fully_relevant": "Activity, exercise, movement or sedentary behaviour explicitly linked to home-working populations during the pandemic.",
+        "grade_1_partly_relevant": "General lockdown activity changes without separating home working, or home-working studies with limited activity outcomes.",
+        "grade_0_not_relevant": "Mental-health effects or infection outcomes without physical-activity information."
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-fe4931202bb96064eec0",
+  "title": "A systematic scoping review of COVID-19 during pregnancy and childbirth",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 198,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "BACKGROUND: Clinical presentation and outcomes of COVID-19 infection during pregnancy remain limited and fragmented. OBJECTIVES: To summarize the existing literature on COVID-19 infection during pregnancy and childbirth, particularly concerning clinical presentation and outcomes. SEARCH STRATEGY: A systematic search of LitCovid, EBSCO MEDLINE, CENTRAL, CINAHL, Web of Science, and Scopus electronic databases. The references of relevant studies were also searched. SELECTION CRITERIA: Identified titles and abstracts were screened to select original reports and cross-checked for overlap of cases. DATA COLLECTION AND ANALYSIS: A descriptive summary organized by aspects of clinical presentations (symptoms, imaging, and laboratory) and outcomes (maternal and perinatal). MAIN RESULTS: We identified 33 studies reporting 385 pregnant women with COVID-19 infection: 368 (95.6%) mild; 14 (3.6%) severe; and 3 (0.8%) critical. Seventeen women were admitted to intensive care, including six who were mechanically ventilated and one maternal mortality. A total of 252 women gave birth, comprising 175 (69.4%) cesarean and 77 (30.6%) vaginal births. Outcomes for 256 newborns included four RT-PCR positive neonates, two stillbirths, and one neonatal death. CONCLUSION: COVID-19 infection during pregnancy probably has a clinical presentation and severity resembling that in non-pregnant adults. It is probably not associated with poor maternal or perinatal outcomes."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-23",
+      "question": "Does COVID in pregnancy mean the baby needs extra monitoring before birth?",
+      "guide": {
+        "query_id": "DRAFT-23",
+        "question": "Does COVID in pregnancy mean the baby needs extra monitoring before birth?",
+        "information_need": "Whether maternal COVID calls for additional fetal monitoring before birth.",
+        "grade_2_fully_relevant": "Antenatal surveillance/monitoring recommendations, serial assessment evidence or data directly evaluating extra fetal monitoring.",
+        "grade_1_partly_relevant": "Pregnancy or fetal outcomes that motivate concern but do not address monitoring; related non-COVID surveillance evidence.",
+        "grade_0_not_relevant": "Only postnatal infection/outcomes or delivery-mode discussion without prenatal monitoring relevance."
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-0c1352caf77adf59e8ed",
+  "title": "COVID-19 pneumonia: CT findings of 122 patients and differentiation from influenza pneumonia",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 320,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "OBJECTIVES: To investigate the clinical and chest CT characteristics of COVID-19 pneumonia and explore the radiological differences between COVID-19 and influenza. MATERIALS AND METHODS: A total of 122 patients (61 men and 61 women, 48 ± 15 years) confirmed with COVID-19 and 48 patients (23 men and 25 women, 47 ± 19 years) confirmed with influenza were enrolled in the study. Thin-section CT was performed. The clinical data and the chest CT findings were recorded. RESULTS: The most common symptoms of COVID-19 were fever (74%) and cough (63%), and 102 patients (83%) had Wuhan contact. Pneumonia in 50 patients with COVID-19 (45%) distributed in the peripheral regions of the lung, while it showed mixed distribution in 26 patients (74%) with influenza (p = 0.022). The most common CT features of the COVID-19 group were pure ground-glass opacities (GGO, 36%), GGO with consolidation (51%), rounded opacities (35%), linear opacities (64%), bronchiolar wall thickening (49%), and interlobular septal thickening (66%). Compared with the influenza group, the COVID-19 group was more likely to have rounded opacities (35% vs. 17%, p = 0.048) and interlobular septal thickening (66% vs. 43%, p = 0.014), but less likely to have nodules (28% vs. 71%, p < 0.001), tree-in-bud sign (9% vs. 40%, p < 0.001), and pleural effusion (6% vs. 31%, p < 0.001). CONCLUSIONS: There are significant differences in the CT manifestations of patients with COVID-19 and influenza. Presence of rounded opacities and interlobular septal thickening, with the absence of nodules and tree-in-bud sign, and with the typical peripheral distribution, may help us differentiate COVID-19 from influenza. KEY POINTS: â¢ Typical CT features of COVID-19 include pure ground-glass opacities (GGO), GGO with consolidation, rounded opacities, bronchiolar wall thickening, interlobular septal thickening, and a peripheral distribution. â¢ Presence of rounded opacities and interlobular septal thickening, with the absence of nodules and tree-in-bud sign, and with the typical peripheral distribution, may help us differentiate COVID-19 from influenza."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-06",
+      "question": "Can a chest CT tell COVID apart from other kinds of pneumonia?",
+      "guide": {
+        "query_id": "DRAFT-06",
+        "question": "Can a chest CT tell COVID apart from other kinds of pneumonia?",
+        "information_need": "Whether CT distinguishes COVID from other pneumonias.",
+        "grade_2_fully_relevant": "Diagnostic discrimination using non-COVID pneumonia controls, specificity/accuracy results, or a direct synthesis of distinguishing imaging evidence.",
+        "grade_1_partly_relevant": "COVID CT appearances without adequate differential comparison, or related differential-imaging context.",
+        "grade_0_not_relevant": "Only severity scoring, transmission or non-lung imaging with no diagnostic discrimination evidence."
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "repeats": 3,
+  "batch_size": 8,
+  "max_pair_tokens": 512,
+  "candidates": 100,
+  "device": "mps",
+  "only_variable": "FP32 vs FP16 floating-point model dtype",
+  "run_order": [
+    "fp32",
+    "fp16"
+  ],
+  "warmup_queries": [
+    "1",
+    "25"
+  ],
+  "resource_guard": {
+    "process_rss_bytes": 2147483648,
+    "mps_driver_bytes": 3221225472
+  },
+  "streamlit_cache_revision_before": "39010833abc09c1a458a67dd84f3260e869ca6c7edcaab63bc718c6b5cd7d5c0",
+  "API_calls": 0
+}

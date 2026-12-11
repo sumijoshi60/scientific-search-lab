@@ -1,0 +1,16 @@
+{
+  "status": "waiting_for_free_quota",
+  "checked_at_utc": "2026-11-26T16:58:46.843879+00:00",
+  "target_queries": 50,
+  "completed_queries": 19,
+  "remaining_queries": 31,
+  "next_query_id": "20",
+  "free_requests_remaining_at_latest_check": 1,
+  "requires_two_free_requests_before_starting_query": true,
+  "live_version_changed": false,
+  "full50_evaluation_complete": false,
+  "checkpoint_resume_verified_no_duplicate_requests": true,
+  "existing_files_preserved": true,
+  "reported_cost": 0,
+  "resume_command": "SciFact/.venv/bin/python TREC-COVID/run_nemotron_single_full.py --resume"
+}

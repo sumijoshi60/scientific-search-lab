@@ -1,0 +1,56 @@
+{
+  "bm25": {
+    "offsets.npy": {
+      "new_sha256": "2833a4645bb7709629b266f15ba0dda9d927ad8b9aa1c722f971373c67c539a7",
+      "original_sha256": "2833a4645bb7709629b266f15ba0dda9d927ad8b9aa1c722f971373c67c539a7",
+      "byte_identical": true
+    },
+    "rows.npy": {
+      "new_sha256": "0e978c6f31690289f3e3cf1bd534c7a3b411fffc94c846d4717f5e7c9fecad32",
+      "original_sha256": "0e978c6f31690289f3e3cf1bd534c7a3b411fffc94c846d4717f5e7c9fecad32",
+      "byte_identical": true
+    },
+    "frequencies.npy": {
+      "new_sha256": "e6efd426aea507886bff14c2d0d511b3cc9bfe0dcd8eca5ab28c8dab73233f20",
+      "original_sha256": "e6efd426aea507886bff14c2d0d511b3cc9bfe0dcd8eca5ab28c8dab73233f20",
+      "byte_identical": true
+    },
+    "impacts.npy": {
+      "new_sha256": "0a99f9b6dcb23c7126b63758deb70c78c186a2e89ded541f5036bcb5d938b060",
+      "original_sha256": "0a99f9b6dcb23c7126b63758deb70c78c186a2e89ded541f5036bcb5d938b060",
+      "byte_identical": true
+    },
+    "document_lengths.npy": {
+      "new_sha256": "fe23641736883dbcf77733add59503f39d71564a64bc8a705e71b58ad6099e3e",
+      "original_sha256": "fe23641736883dbcf77733add59503f39d71564a64bc8a705e71b58ad6099e3e",
+      "byte_identical": true
+    },
+    "vocabulary.json": {
+      "new_sha256": "70c7816ef8cbe9108a91b3769491fb09e1584dbf0722009e5b8d1e6c8474c90a",
+      "original_sha256": "70c7816ef8cbe9108a91b3769491fb09e1584dbf0722009e5b8d1e6c8474c90a",
+      "byte_identical": true
+    },
+    "document_ids.json": {
+      "new_sha256": "db324e37559a5bd959608544ed4223db86a1333cc63bf43a84294198c307098a",
+      "original_sha256": "db324e37559a5bd959608544ed4223db86a1333cc63bf43a84294198c307098a",
+      "byte_identical": true
+    }
+  },
+  "semantic": {
+    "embeddings.npy": {
+      "new_sha256": "78cb990666c09df99a21baad23e5d95f03972a41934b77e5f926dd032f61449c",
+      "original_sha256": "78cb990666c09df99a21baad23e5d95f03972a41934b77e5f926dd032f61449c",
+      "byte_identical": true
+    },
+    "token_lengths.npy": {
+      "new_sha256": "3786dcf0abc204abd9413d977632cf096f9fccf059419a851558522a5ea43792",
+      "original_sha256": "3786dcf0abc204abd9413d977632cf096f9fccf059419a851558522a5ea43792",
+      "byte_identical": true
+    },
+    "ids.json": {
+      "new_sha256": "69603d254fb0191a1b830f2cf83fd8ac61d514911a2625afafefc3c69299bdba",
+      "original_sha256": "69603d254fb0191a1b830f2cf83fd8ac61d514911a2625afafefc3c69299bdba",
+      "byte_identical": true
+    }
+  }
+}

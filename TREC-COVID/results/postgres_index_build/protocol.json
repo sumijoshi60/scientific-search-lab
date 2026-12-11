@@ -1,0 +1,36 @@
+{
+  "database": "search_bench_eng31_full",
+  "paper_table": "lab.papers",
+  "dataset": {
+    "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+    "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+    "documents": 171332,
+    "revision": 1
+  },
+  "build_input": "Database repeatable-read source_row-ordered batches; no original corpus/index/model input",
+  "canonical_fingerprint": "SHA-256 over UTF-8 JSON [source_row, paper_id, title, abstract, metadata], sorted object keys, compact separators, one record per newline",
+  "semantic_batch_size": 256,
+  "hybrid_candidates_per_component": 1000,
+  "rrf_k": 60,
+  "tinybert_candidates": 100,
+  "evaluation_queries": 50,
+  "queries_previously_reused": true,
+  "latency": "Warmed normal top-10 engine requests; preparation and browser rendering excluded",
+  "source_sha256": {
+    "TREC-COVID/postgres_dataset.py": "3359d330c72e40268846a2e2ef37281db9afa4bcade34261a6e5fb61d49a34d1",
+    "TREC-COVID/prepare_postgres_index_source.py": "00ef6d522488931e7e4a356f1de8ddc3df9f16dab60f06fad9bd010afa1c3698",
+    "TREC-COVID/postgres_corpus_worker.py": "fd9f1c337487e35fdb10bd0d85802e829a700d1f240d0c75eec299ec82fc8295",
+    "TREC-COVID/postgres_corpus_client.py": "742b60ccb7a3fa4e013a7cd78bac54b0aa7e921e801d64cc808ab63815deb95b",
+    "TREC-COVID/build_postgres_indexes.py": "f6c3057dbaa9c6ed7d4e845de1e0f2e448521b99ced38674fa65a41eaf786ac0",
+    "TREC-COVID/finalize_postgres_indexes.py": "ef2a6a72d6c8f1199ae8a23148add84a9574e10c43542bcfb4d4e7c5c0ec54c9",
+    "TREC-COVID/postgres_index_assets.py": "0c7dbc75820b54bf605469e90e352f8c8c84cbbba1139518d650ebb9dfa585f2",
+    "TREC-COVID/postgres_index_core.py": "ae8f343304becd5eb752a41fe23f4cbf29fb44d4b624ee833425adbde3431e1d",
+    "TREC-COVID/postgres_neural_worker.py": "71871785ab94796f3c869246a23c7ba3fd4b6d0768a358b2b5cf5958c6193323",
+    "TREC-COVID/postgres_neural_client.py": "e664cf9519ba77309b74b69bce6838c8bee54bd13c01456367835fa4e495e634",
+    "TREC-COVID/streamlit_database_index_engine.py": "1b3da0565a2a98f4e44ca0fa237f1c3f4e97f454e89c0049f88e9c10c46fdb06",
+    "TREC-COVID/verify_database_indexes.py": "06e3922c02bc5b746f814400c639b5638f12b970dac30992b5b6c35cd44fe65e",
+    "TREC-COVID/verify_database_source_independence.py": "a211961dfd915c8f04110efdcac457d7b28a86a587212af49587a6a9e3e0d36f",
+    "TREC-COVID/test_database_indexes.py": "80a151a8ef38b27303bea50e5d781f6a25a7c7b9d86928b0b09ad2d755727257",
+    "TREC-COVID/app.py": "f4ec292319f9acf058c5a65010d7a8f2b8c909cc2d68b8800fa571f127712199"
+  }
+}

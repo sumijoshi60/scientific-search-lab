@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-f64235cb9371a1ff2f81",
+  "title": "Coronavirus Disease of 2019: a Mimicker of Dengue Infection?",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 154,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "At the beginning of 2020, the national health system and medical communities are faced with unprecedented public health challenges. A novel strain of coronavirus, later identified as severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), has spread globally, marking another pandemic of coronaviruses. This viral disease is responsible for devastating pneumonia, named coronavirus disease of 2019 (COVID-19), and projected to persist until the end of the year. In tropical countries, however, concerns arise regarding the similarities of COVID-19 with other infectious diseases due to the same chief complaint, which is fever. One of the infectious disease of a primary concern is dengue infection, which its peak season is approaching. Others report that there are cases of serological cross-reaction of COVID-19 and dengue infection. In this comprehensive review, we underscore the importance of knowing similar clinical presentations of both diseases and emphasize why excluding COVID-19 in the differentials in the setting of a pandemic is imprudent."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-39",
+      "question": "How do doctors tell dengue apart from COVID when the symptoms look alike?",
+      "guide": {
+        "query_id": "DRAFT-39",
+        "question": "How do doctors tell dengue apart from COVID when the symptoms look alike?",
+        "information_need": "How to distinguish dengue from COVID when presentations overlap.",
+        "grade_2_fully_relevant": "Differential diagnostic reasoning, comparative tests/features, or misleading/cross-reactive results explicitly addressing both diseases.",
+        "grade_1_partly_relevant": "Co-infection reports or descriptions of only one disease with limited differential information.",
+        "grade_0_not_relevant": "Seasonal-flu comparisons alone or unrelated infection/symptom inventories."
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-645e4a053d91461d33d3",
+  "title": "Severe COVID-19 during Pregnancy and Possible Vertical Transmission",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 246,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "There are few cases of pregnant women with novel corona virus 2019 (COVID-19) in the literature, most of them with a mild illness course. There is limited evidence about in utero infection and early positive neonatal testing. A 41-year-old G3P2 with a history of previous cesarean deliveries and diabetes mellitus presented with a 4-day history of malaise, low-grade fever, and progressive shortness of breath. A nasopharyngeal swab was positive for COVID-19, COVID-19 serology was negative. The patient developed respiratory failure requiring mechanical ventilation on day 5 of disease onset. The patient underwent a cesarean delivery, and neonatal isolation was implemented immediately after birth, without delayed cord clamping or skin-to-skin contact. The neonatal nasopharyngeal swab, 16 hours after delivery, was positive for severe acute respiratory syndrome-coronavirus 2 (SARS-CoV-2) real-time polymerase chain reaction (RT-PCR), and immunoglobulin (Ig)-M and IgG for SARS-CoV-2 were negative. Maternal IgM and IgG were positive on postpartum day 4 (day 9 after symptom onset). We report a severe presentation of COVID-19 during pregnancy. To our knowledge, this is the earliest reported positive PCR in the neonate, raising the concern for vertical transmission. We suggest pregnant women should be considered as a high-risk group and minimize exposures for these reasons. KEY POINTS: · We report a severe presentation of COVID-19 in pregnancy requiring invasive ventilatory support.. · This is a case of positive RT-PCR in first day of life, suggesting possible vertical transmission.. · There were no detectable maternal antibodies for COVID-19 until after delivery.."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-23",
+      "question": "Does COVID in pregnancy mean the baby needs extra monitoring before birth?",
+      "guide": {
+        "query_id": "DRAFT-23",
+        "question": "Does COVID in pregnancy mean the baby needs extra monitoring before birth?",
+        "information_need": "Whether maternal COVID calls for additional fetal monitoring before birth.",
+        "grade_2_fully_relevant": "Antenatal surveillance/monitoring recommendations, serial assessment evidence or data directly evaluating extra fetal monitoring.",
+        "grade_1_partly_relevant": "Pregnancy or fetal outcomes that motivate concern but do not address monitoring; related non-COVID surveillance evidence.",
+        "grade_0_not_relevant": "Only postnatal infection/outcomes or delivery-mode discussion without prenatal monitoring relevance."
+      }
+    }
+  ]
+}

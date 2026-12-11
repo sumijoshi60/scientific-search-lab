@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-01T07:35:16.993811+00:00",
+  "inventory_papers": 424,
+  "attempted_papers": 424,
+  "remaining_papers": 0,
+  "status_counts": {
+    "unavailable": 287,
+    "accessible": 96,
+    "ambiguous": 37,
+    "insufficientbody": 4
+  },
+  "reason_counts": {
+    "official_fulltext_unavailable_or_request_failed": 56,
+    "not_retrieved_via_attempted_official_PMC_routes": 165,
+    "generic_title_without_original_identifiers": 17,
+    "exact_title_not_unique": 2,
+    "exact_title_discovery_request_failed": 63,
+    "no_substantive_original_body_beyond_abstract": 4,
+    "known_or_suspected_later_version": 13,
+    "no_normalized_exact_title_match": 3,
+    "final_JATS_identifier_or_original_title_mismatch": 5
+  },
+  "unique_accessible_parsed_sources": 82,
+  "inventory_sha256": "e15c007aa8aaaf60f7fd22542b00ae2bcbb55594297769ad6f8b7ec7538e2a91",
+  "protocol_sha256": "0a98bcef461ee2a3c0414755f39d73066edd97311b5ec1bd583c26ee9c2c9392",
+  "paid_API_calls": 0,
+  "grading_performed": false
+}

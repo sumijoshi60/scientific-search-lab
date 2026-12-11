@@ -1,0 +1,1198 @@
+{
+  "note": "Post-hoc illustrations of wins, losses and familiar queries, not independent evidence; rankings were not changed based on these examples.",
+  "examples": [
+    {
+      "query_id": "47",
+      "query": "what are the health outcomes for children who contract COVID-19?",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.10238095238095238,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "minilm": {
+          "Recall@100": 0.10238095238095238,
+          "nDCG@10": 0.510235289451865,
+          "RR@10": 1.0
+        },
+        "best_fusion": {
+          "Recall@100": 0.10238095238095238,
+          "nDCG@10": 0.5176489472617973,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "n0r2imd4",
+          "title": "Clinical characteristics of children with COVID-19: a rapid review and meta-analysis.",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 1,
+            "minilm": 21,
+            "best_fusion": 31
+          }
+        },
+        {
+          "document_id": "t4tg0o8o",
+          "title": "Coronavirus disease 2019 in children: Characteristics, antimicrobial treatment, and outcomes",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 17,
+            "best_fusion": 16
+          }
+        },
+        {
+          "document_id": "jsjxdmi2",
+          "title": "Clinical Characteristics of Children with COVID-19: A Rapid Review and Meta-Analysis",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 25,
+            "best_fusion": 35
+          }
+        },
+        {
+          "document_id": "r3cqvf0c",
+          "title": "Clinical Manifestations of Children with COVID-19: a Systematic Review",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 5,
+            "best_fusion": 13
+          }
+        },
+        {
+          "document_id": "fg0lcl64",
+          "title": "Clinical Characteristics of Children with COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 36,
+            "best_fusion": 56
+          }
+        },
+        {
+          "document_id": "wjbh1z8y",
+          "title": "COVID-19 in Children with Brain-Based Developmental Disabilities: A Rapid Review",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 45,
+            "minilm": 8,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "ts2ryyzj",
+          "title": "The Unexpected Risks of COVID-19 on Asthma Control in Children",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 46,
+            "minilm": 3,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "t9f080f5",
+          "title": "Reduced Physical Activity During COVID-19 Pandemic in Children with Congenital Heart Disease",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 27,
+            "minilm": 1,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "6oaks0kl",
+          "title": "Characteristics and Outcomes of Children With Coronavirus Disease 2019 (COVID-19) Infection Admitted to US and Canadian Pediatric Intensive Care Units",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 29,
+            "minilm": 10,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "t67l14e6",
+          "title": "Reduced Physical Activity During COVID-19 Pandemic in Children With Congenital Heart Disease",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 25,
+            "minilm": 2,
+            "best_fusion": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "25",
+      "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.05671077504725898,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "minilm": {
+          "Recall@100": 0.05671077504725898,
+          "nDCG@10": 0.830266028814591,
+          "RR@10": 1.0
+        },
+        "best_fusion": {
+          "Recall@100": 0.05671077504725898,
+          "nDCG@10": 0.6640912069388573,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "2bjn0fmr",
+          "title": "Prediction of the severity of Corona Virus Disease 2019 and its adverse clinical outcomes",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 1,
+            "minilm": 12,
+            "best_fusion": 28
+          }
+        },
+        {
+          "document_id": "dmbc8kb4",
+          "title": "Prediction of the severity of Corona Virus Disease 2019 and its adverse clinical outcomes.",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 9,
+            "best_fusion": 25
+          }
+        },
+        {
+          "document_id": "pd70i3d8",
+          "title": "Neutrophil-to-Lymphocyte Ratio Predicts Severe Illness Patients with 2019 Novel Coronavirus in the Early Stage",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 3,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "9k8r18x7",
+          "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 1,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "t996fbad",
+          "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 2,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "eiofivki",
+          "title": "Detectable 2019-nCoV viral RNA in blood is a strong indicator for the further clinical severity",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 14,
+            "minilm": 6,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "60qmiwjm",
+          "title": "Analysis of meteorological conditions and prediction of epidemic trend of 2019-nCoV infection in 2020",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 54,
+            "minilm": 20,
+            "best_fusion": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "46",
+      "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.17032967032967034,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "minilm": {
+          "Recall@100": 0.17032967032967034,
+          "nDCG@10": 0.30920225641185084,
+          "RR@10": 0.3333333333333333
+        },
+        "best_fusion": {
+          "Recall@100": 0.17032967032967034,
+          "nDCG@10": 0.7789391464672328,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "6q0y3ewu",
+          "title": "Dexamethasone for COVID-19? Not so fast",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 1,
+            "minilm": 22,
+            "best_fusion": 7
+          }
+        },
+        {
+          "document_id": "br3ahtf7",
+          "title": "Dexamethasone for COVID-19? Not so fast.",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 29,
+            "best_fusion": 9
+          }
+        },
+        {
+          "document_id": "ocguwlam",
+          "title": "Effect of Dexamethasone in Hospitalized Patients with COVID-19: Preliminary Report",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 18,
+            "best_fusion": 5
+          }
+        },
+        {
+          "document_id": "fqh77aaa",
+          "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 7,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "m2b836k8",
+          "title": "A critical evaluation of glucocorticoids in the treatment of severe COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 6,
+            "best_fusion": 6
+          }
+        },
+        {
+          "document_id": "ztd7awzv",
+          "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients.",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 7,
+            "minilm": 3,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "9eo0leey",
+          "title": "Hydroxychloroquine as prophylaxis or treatment for COVID-19: What does the evidence say?",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 23,
+            "minilm": 1,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "iymmf4k6",
+          "title": "Treatment Considerations for COVID-19: A Critical Review of the Evidence (or Lack Thereof)",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 21,
+            "minilm": 4,
+            "best_fusion": 4
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "8",
+      "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.0759493670886076,
+          "nDCG@10": 0.40308443058257987,
+          "RR@10": 0.2
+        },
+        "minilm": {
+          "Recall@100": 0.0759493670886076,
+          "nDCG@10": 0.5092138805664769,
+          "RR@10": 1.0
+        },
+        "best_fusion": {
+          "Recall@100": 0.0759493670886076,
+          "nDCG@10": 0.7605591431973849,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "17pav1bg",
+          "title": "Covid-19: Lack of testing led to patients being discharged to care homes with virus, say auditors.",
+          "judgment": "unjudged",
+          "ranks": {
+            "ettin": 1,
+            "minilm": 2,
+            "best_fusion": 9
+          }
+        },
+        {
+          "document_id": "42efk4s5",
+          "title": "Covid-19: Lack of testing led to patients being discharged to care homes with virus, say auditors",
+          "judgment": "unjudged",
+          "ranks": {
+            "ettin": 2,
+            "minilm": 3,
+            "best_fusion": 11
+          }
+        },
+        {
+          "document_id": "w0sb4qnl",
+          "title": "Covid-19: Lack of capacity led to halting of community testing in March, admits deputy chief medical officer.",
+          "judgment": "unjudged",
+          "ranks": {
+            "ettin": 3,
+            "minilm": 9,
+            "best_fusion": 18
+          }
+        },
+        {
+          "document_id": "srpgfh3h",
+          "title": "Covid-19: Lack of capacity led to halting of community testing in March, admits deputy chief medical officer",
+          "judgment": "unjudged",
+          "ranks": {
+            "ettin": 4,
+            "minilm": 10,
+            "best_fusion": 19
+          }
+        },
+        {
+          "document_id": "l7jme343",
+          "title": "Disentangling Increased Testing From Covid-19 Epidemic Spread",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 14,
+            "best_fusion": 24
+          }
+        },
+        {
+          "document_id": "hnbatlj0",
+          "title": "Evaluating the massive underreporting and undertesting of COVID-19 cases in multiple global epicenters",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 20,
+            "minilm": 4,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "ckecol7i",
+          "title": "Evaluating the massive underreporting and undertesting of COVID-19 cases in multiple global epicenters",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 21,
+            "minilm": 7,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "kusqyumn",
+          "title": "Underreporting of death by COVID-19 in Brazil's second most populous state",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 13,
+            "minilm": 6,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "upwsdgso",
+          "title": "Identifying a Kidney Transplant Recipient COVID Phenotype to Aid Test Utilization in the Setting of Limited Testing Availability - Does One Exist?",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 17,
+            "minilm": 8,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "4i0gici7",
+          "title": "Estimating the Early Outbreak Cumulative Incidence of COVID-19 in the United States: Three Complementary Approaches",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 8,
+            "minilm": 1,
+            "best_fusion": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "4",
+      "query": "what causes death from Covid-19?",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.07183364839319471,
+          "nDCG@10": 0.5789275223126068,
+          "RR@10": 1.0
+        },
+        "minilm": {
+          "Recall@100": 0.07183364839319471,
+          "nDCG@10": 0.9194787060880302,
+          "RR@10": 1.0
+        },
+        "best_fusion": {
+          "Recall@100": 0.07183364839319471,
+          "nDCG@10": 0.8293373546161275,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "zl2url8z",
+          "title": "Is death from Covid-19 a multistep process?",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 1,
+            "minilm": 9,
+            "best_fusion": 6
+          }
+        },
+        {
+          "document_id": "9yb9a9vz",
+          "title": "Causes of Death and Comorbidities in Patients with COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 1,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "pn516wom",
+          "title": "Deaths from Covid-19: Who are the forgotten victims?",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 21,
+            "best_fusion": 10
+          }
+        },
+        {
+          "document_id": "o72xreym",
+          "title": "[Covid-19 - deaths and analysis].",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 69,
+            "best_fusion": 75
+          }
+        },
+        {
+          "document_id": "joigb8qm",
+          "title": "From causes of aging to death from COVID-19",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 4,
+            "best_fusion": 8
+          }
+        },
+        {
+          "document_id": "cd2mgrc7",
+          "title": "Endogenous Deficiency of Glutathione as the Most Likely Cause of Serious Manifestations and Death in COVID-19 Patients",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 47,
+            "minilm": 10,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "bmvdwa68",
+          "title": "COVID-19 Pandemic: Is Chronic Inflammation a Major Cause of Death?",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 16,
+            "minilm": 8,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "6t3jrmr7",
+          "title": "COVID\u201019: what if the brain had a role in causing the deaths?",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 12,
+            "minilm": 7,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "378cfb23",
+          "title": "Sudden cardiac death in COVID-19 patients, a report of three cases",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 6,
+            "minilm": 2,
+            "best_fusion": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "35",
+      "query": "What new public datasets are available related to COVID-19?",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.22018348623853212,
+          "nDCG@10": 0.7763057112117954,
+          "RR@10": 1.0
+        },
+        "minilm": {
+          "Recall@100": 0.22018348623853212,
+          "nDCG@10": 0.9305687780632227,
+          "RR@10": 1.0
+        },
+        "best_fusion": {
+          "Recall@100": 0.22018348623853212,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "fu373osb",
+          "title": "Lest We Forget: A Dataset of Coronavirus-Related News Headlines in Swiss Media",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 1,
+            "minilm": 10,
+            "best_fusion": 7
+          }
+        },
+        {
+          "document_id": "5o12mbut",
+          "title": "Open access institutional and news media tweet dataset for COVID-19 social science research",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 13,
+            "best_fusion": 18
+          }
+        },
+        {
+          "document_id": "cb57lo3o",
+          "title": "An Evaluation of Publicly Available Deep Learning Based Commercial Information Retrieval Systems to search Biomedical Articles related to COVID-19",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 8,
+            "best_fusion": 12
+          }
+        },
+        {
+          "document_id": "3wfnnrvo",
+          "title": "A review of mathematical modeling, artificial intelligence and datasets used in the study, prediction and management of COVID-19",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 31,
+            "best_fusion": 26
+          }
+        },
+        {
+          "document_id": "yfuq8na6",
+          "title": "Comparing and Integrating US COVID-19 Daily Data from Multiple Sources: A County-Level Dataset with Local Characteristics",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 26,
+            "best_fusion": 30
+          }
+        },
+        {
+          "document_id": "vaeyoxv7",
+          "title": "Rapidly Bootstrapping a Question Answering Dataset for COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 18,
+            "minilm": 1,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "55nifoqu",
+          "title": "COVID-CT-Dataset: A CT Scan Dataset about COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 33,
+            "minilm": 2,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "onipxf2z",
+          "title": "Public Opinions towards COVID-19 in California and New York on Twitter",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 19,
+            "minilm": 6,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "0b8250y7",
+          "title": "MosMedData: Chest CT Scans With COVID-19 Related Findings Dataset",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 6,
+            "minilm": 7,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "vw6kpuz4",
+          "title": "POCOVID-Net: Automatic Detection of COVID-19 From a New Lung Ultrasound Imaging Dataset (POCUS)",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 59,
+            "minilm": 9,
+            "best_fusion": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "3",
+      "query": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.05732484076433121,
+          "nDCG@10": 0.8967920338824555,
+          "RR@10": 1.0
+        },
+        "minilm": {
+          "Recall@100": 0.05732484076433121,
+          "nDCG@10": 0.8704960246620607,
+          "RR@10": 1.0
+        },
+        "best_fusion": {
+          "Recall@100": 0.05732484076433121,
+          "nDCG@10": 0.7520399922377704,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "wfftfkam",
+          "title": "COVID\u201019 is milder in children possibly due to cross immunity",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 1,
+            "minilm": 1,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "01q4pu9k",
+          "title": "Cross-immunity between respiratory coronaviruses may limit COVID-19 fatalities",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 2,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "yigj0u3n",
+          "title": "Serologic cross-reactivity of SARS-CoV-2 with endemic and seasonal Betacoronaviruses",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 3,
+            "best_fusion": 6
+          }
+        },
+        {
+          "document_id": "8i1u1a9t",
+          "title": "Lack of cross-neutralization by SARS patient sera towards SARS-CoV-2",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 5,
+            "best_fusion": 13
+          }
+        },
+        {
+          "document_id": "buwz6lu3",
+          "title": "Lack of cross-neutralization by SARS patient sera towards SARS-CoV-2",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 6,
+            "best_fusion": 19
+          }
+        },
+        {
+          "document_id": "2c4jk2ms",
+          "title": "SARS Cov2 infection in a renal transplanted patients. A case report.",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 27,
+            "minilm": 18,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "rsz7ch2a",
+          "title": "Protective immunity after COVID-19 has been questioned: what can we do without SARS-CoV-2-IgG detection?",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 6,
+            "minilm": 10,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "ygwdldae",
+          "title": "Immunization with the receptor\u2013binding domain of SARS-CoV-2 elicits antibodies cross-neutralizing SARS-CoV-2 and SARS-CoV without antibody-dependent enhancement",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 30,
+            "minilm": 22,
+            "best_fusion": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "9",
+      "query": "how has COVID-19 affected Canada",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.20418848167539266,
+          "nDCG@10": 0.5100691314582919,
+          "RR@10": 1.0
+        },
+        "minilm": {
+          "Recall@100": 0.20418848167539266,
+          "nDCG@10": 0.15457433957839825,
+          "RR@10": 0.2
+        },
+        "best_fusion": {
+          "Recall@100": 0.20418848167539266,
+          "nDCG@10": 0.3887982541898191,
+          "RR@10": 0.5
+        }
+      },
+      "papers": [
+        {
+          "document_id": "54obt430",
+          "title": "Assessing the burden of COVID-19 in Canada",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 1,
+            "minilm": 8,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "lz0chxab",
+          "title": "The impact of COVID\u201019 on food retail and food service in Canada: Preliminary assessment",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 1,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "xzoleks8",
+          "title": "Laboratory-confirmed COVID-19 in children and youth in Canada, January 15-April 27, 2020.",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 43,
+            "best_fusion": 44
+          }
+        },
+        {
+          "document_id": "ieobv7q8",
+          "title": "COVID-19 in Canada: Predictions for the future and control lessons from Asia",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 5,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "bvujapf5",
+          "title": "Laboratory-confirmed COVID-19 in children and youth in Canada, January 15-April 27, 2020",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 45,
+            "best_fusion": 46
+          }
+        },
+        {
+          "document_id": "u8hogdyf",
+          "title": "Has the COVID-19 Pandemic Affected MPs\u2019 Representational Activities?",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 6,
+            "minilm": 4,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "rzwcfv3b",
+          "title": "COVID-19, extractive industries, and indigenous communities in Canada: Notes towards a political economy research agenda",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 18,
+            "minilm": 10,
+            "best_fusion": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "12",
+      "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.05194805194805195,
+          "nDCG@10": 0.4433498081872044,
+          "RR@10": 0.5
+        },
+        "minilm": {
+          "Recall@100": 0.05194805194805195,
+          "nDCG@10": 0.20679114512713856,
+          "RR@10": 0.25
+        },
+        "best_fusion": {
+          "Recall@100": 0.05194805194805195,
+          "nDCG@10": 0.2984805828040118,
+          "RR@10": 0.5
+        }
+      },
+      "papers": [
+        {
+          "document_id": "e4sshkgk",
+          "title": "Best Practices for Healthcare Facility and Regional Stockpile Maintenance and Sustainment: A Literature Review.",
+          "judgment": "unjudged",
+          "ranks": {
+            "ettin": 1,
+            "minilm": 2,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "tg02icy0",
+          "title": "Home-based exercise note in Covid-19 quarantine situation for office workers: A commentary.",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 14,
+            "best_fusion": 19
+          }
+        },
+        {
+          "document_id": "sj4ohk38",
+          "title": "Home-based exercise note in Covid-19 quarantine situation for office workers: A commentary",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 18,
+            "best_fusion": 27
+          }
+        },
+        {
+          "document_id": "hdbbgee2",
+          "title": "Addressing the Gaps in Preparation for Quarantine",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 8,
+            "best_fusion": 7
+          }
+        },
+        {
+          "document_id": "bmnq9b41",
+          "title": "Hospital affiliated long term care facility COVID-19 containment strategy by using prevalence testing and infection control best practices",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 13,
+            "best_fusion": 9
+          }
+        },
+        {
+          "document_id": "0ojan1ey",
+          "title": "Impact of Home Quarantine on Physical Activity Among Older Adults Living at Home During the COVID-19 Pandemic: Qualitative Interview Study",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 34,
+            "minilm": 1,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "k6qbxrg6",
+          "title": "Monitoring and Management of Home-Quarantined Patients With COVID-19 Using a WeChat-Based Telemedicine System: Retrospective Cohort Study",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 64,
+            "minilm": 5,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "zmfcfbo8",
+          "title": "Psychological impact of the 2015 MERS outbreak on hospital workers and quarantined hemodialysis patients",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 71,
+            "minilm": 9,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "iphuh7wp",
+          "title": "Achieving Safe, Effective, and Compassionate Quarantine or Isolation of Older Adults With Dementia in Nursing Homes",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 43,
+            "minilm": 15,
+            "best_fusion": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "15",
+      "query": "how long can the coronavirus live outside the body",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.01182033096926714,
+          "nDCG@10": 0.22317522804343087,
+          "RR@10": 0.3333333333333333
+        },
+        "minilm": {
+          "Recall@100": 0.01182033096926714,
+          "nDCG@10": 0.11004588314904008,
+          "RR@10": 0.3333333333333333
+        },
+        "best_fusion": {
+          "Recall@100": 0.01182033096926714,
+          "nDCG@10": 0.2210608535327672,
+          "RR@10": 0.3333333333333333
+        }
+      },
+      "papers": [
+        {
+          "document_id": "jghzjqb6",
+          "title": "Epidemiological characteristics and incubation period of 7,015 confirmed cases with Coronavirus Disease 2019 outside Hubei Province in China",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 1,
+            "minilm": 10,
+            "best_fusion": 16
+          }
+        },
+        {
+          "document_id": "7reqkx3h",
+          "title": "COVID-19 Epidemic Outside China: 34 Founders and Exponential Growth",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 17,
+            "best_fusion": 15
+          }
+        },
+        {
+          "document_id": "up5jpq45",
+          "title": "Shell disorder analysis predicts greater resilience of the SARS-CoV-2 (COVID-19) outside the body and in body fluids",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 12,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "959w9sln",
+          "title": "Viral survival",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 3,
+            "best_fusion": 10
+          }
+        },
+        {
+          "document_id": "4jg5sxyf",
+          "title": "Epidemiological Characteristics and Incubation Period of 7015 Confirmed Cases With Coronavirus Disease 2019 Outside Hubei Province in China",
+          "judgment": "unjudged",
+          "ranks": {
+            "ettin": 5,
+            "minilm": 8,
+            "best_fusion": 12
+          }
+        },
+        {
+          "document_id": "65kw5eof",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside-Wuhan patients, China",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 12,
+            "minilm": 1,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "wfnlp15o",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside\u2010Wuhan patients, China",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 11,
+            "minilm": 4,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "75u57fw1",
+          "title": "Shell disorder analysis predicts greater resilience of the SARS-CoV-2 (COVID-19) outside the body and in body fluids",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 7,
+            "minilm": 11,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "ti9b1etu",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside-Wuhan patients, China",
+          "judgment": 0,
+          "ranks": {
+            "ettin": 10,
+            "minilm": 5,
+            "best_fusion": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "18",
+      "query": "what are the best masks for preventing infection by Covid-19?",
+      "per_query_metrics": {
+        "ettin": {
+          "Recall@100": 0.10987261146496816,
+          "nDCG@10": 0.840603037057637,
+          "RR@10": 1.0
+        },
+        "minilm": {
+          "Recall@100": 0.10987261146496816,
+          "nDCG@10": 0.9159238567655447,
+          "RR@10": 1.0
+        },
+        "best_fusion": {
+          "Recall@100": 0.10987261146496816,
+          "nDCG@10": 0.833962088041753,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "f4sd7vbi",
+          "title": "Use of N95, Surgical, and Cloth Masks to Prevent COVID-19 in Health Care and Community Settings: Living Practice Points From the American College of Physicians (Version 1)",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 1,
+            "minilm": 1,
+            "best_fusion": 1
+          }
+        },
+        {
+          "document_id": "yx9oa2ra",
+          "title": "Face Masks Considerably Reduce Covid-19 Cases in Germany",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 2,
+            "minilm": 61,
+            "best_fusion": 80
+          }
+        },
+        {
+          "document_id": "j0lpy07l",
+          "title": "Masks for Prevention of Respiratory Virus Infections, Including SARS-CoV-2, in Health Care and Community Settings: A Living Rapid Review",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 3,
+            "minilm": 6,
+            "best_fusion": 2
+          }
+        },
+        {
+          "document_id": "kshjqsdj",
+          "title": "Masks for Prevention of Respiratory Virus Infections, Including SARS-CoV-2, in Health Care and Community Settings: A Living Rapid Review",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 4,
+            "minilm": 7,
+            "best_fusion": 3
+          }
+        },
+        {
+          "document_id": "fdkqs3rg",
+          "title": "Universal Masking during Covid-19 Pandemic - Current Evidence and Controversies",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 5,
+            "minilm": 17,
+            "best_fusion": 34
+          }
+        },
+        {
+          "document_id": "q0ey3wib",
+          "title": "Coronavirus infection prevention by wearing masks",
+          "judgment": 1,
+          "ranks": {
+            "ettin": 29,
+            "minilm": 11,
+            "best_fusion": 4
+          }
+        },
+        {
+          "document_id": "8khrecrf",
+          "title": "Medical masks vs N95 respirators for preventing COVID-19 in healthcare workers: A systematic review and meta-analysis of randomized trials",
+          "judgment": 2,
+          "ranks": {
+            "ettin": 22,
+            "minilm": 5,
+            "best_fusion": 5
+          }
+        }
+      ]
+    }
+  ]
+}

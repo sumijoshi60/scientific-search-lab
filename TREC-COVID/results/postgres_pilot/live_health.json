@@ -1,0 +1,12 @@
+{
+  "postgres_ready": "/private/tmp/search-bench-eng31-pg-501:55431 - accepting connections",
+  "rows": 1000,
+  "SciFact": {
+    "status": "unreachable",
+    "error": "<urlopen error [Errno 61] Connection refused>"
+  },
+  "TREC-COVID": {
+    "status": "unreachable",
+    "error": "<urlopen error [Errno 61] Connection refused>"
+  }
+}

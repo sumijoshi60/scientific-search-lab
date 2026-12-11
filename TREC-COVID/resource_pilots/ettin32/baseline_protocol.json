@@ -1,0 +1,21 @@
+{
+  "purpose": "Matched resource reference; no quality evaluation",
+  "model": "Existing unmodified MiniLM-L6-v2",
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "candidate_pairs": "Exact same saved five inputs",
+  "timed_passes": 2,
+  "warmup": "Same two synthetic-query full100 warmups",
+  "devices": [
+    "cpu",
+    "mps"
+  ],
+  "batch_size": 16,
+  "batch_note": "Keep current optimized production configuration; Ettin uses separate declared batch1/4/8 sweep",
+  "sequence": "Only after all Ettin measurements finish; original environment, separate fresh process per device"
+}

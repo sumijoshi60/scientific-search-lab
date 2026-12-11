@@ -25,9 +25,31 @@ TREC-COVID/data/raw/
 TREC-COVID/data/downloads/
 TREC-COVID/data/semantic_*/
 TREC-COVID/resource_pilots/cross_encoder_tinybert/model/
+TREC-COVID/resource_pilots/cross_encoder_minilm/model/
+TREC-COVID/resource_pilots/cross_encoder_minilm/download_cache/
+TREC-COVID/resource_pilots/ettin32/model/
+TREC-COVID/resource_pilots/ettin32/download_cache/
+TREC-COVID/resource_pilots/ettin32/candidate_pairs.json
+TREC-COVID/resource_pilots/ettin_context/candidate_pairs.json
+TREC-COVID/resource_pilots/ettin68/model/
+TREC-COVID/resource_pilots/ettin68/download_cache/
+TREC-COVID/resource_pilots/ettin68/candidate_pairs.json
+TREC-COVID/resource_pilots/ettin68/ettin32_control/model
+TREC-COVID/resource_pilots/ettin68/ettin32_control/candidate_pairs.json
+TREC-COVID/resource_pilots/llm_gemma_top20_v1/inputs.json
+TREC-COVID/resource_pilots/llm_gemma_top20_v1/payloads/
+TREC-COVID/resource_pilots/llm_nemotron_top20_v1/inputs.json
+TREC-COVID/resource_pilots/llm_nemotron_top20_v1/payloads/
+TREC-COVID/resource_pilots/llm_consensus_top20_v1/inputs.json
+TREC-COVID/resource_pilots/llm_consensus_top20_v1/payloads/
+TREC-COVID/resource_pilots/minilm_haiku_pilot_v1/payloads/
+TREC-COVID/resource_pilots/minilm_haiku_pilot_v1/candidates.json
+TREC-COVID/results/ndcg_improvement/nemotron_single_full_v1/payloads/
 Country Search/data/raw/
 
 # Rebuildable indexes, embeddings and database snapshots
+TREC-COVID/data/postgres-eng31/
+TREC-COVID/data/index/bm25_inverted/
 *.joblib
 *.npy
 *.npz
@@ -36,6 +58,8 @@ Country Search/data/raw/
 *.db
 *.sqlite
 *.sqlite3
+TREC-COVID/.cache/
+TREC-COVID/.feedback/
 Country Search/database_dump.sql
 Country Search/data/idf.json
 Country Search/data/term_frequencies.json
@@ -52,6 +76,8 @@ SciFact/results/optional_extensions_dev/semantic_candidates.json
 SciFact/results/optional_extensions_dev/corpus.jsonl
 TREC-COVID/results/pipeline_check/sample_*.jsonl
 TREC-COVID/resource_pilots/cross_encoder_tinybert/candidate_pairs.json
+TREC-COVID/results/ndcg_improvement/candidate_pools.json
+TREC-COVID/results/ndcg_improvement/*/candidates.json
 **/data/index/**/vocabulary.json
 **/data/index/**/document_ids.json
 **/data/index/**/ids.json
@@ -62,3 +88,76 @@ tmp/
 MISSION.md
 NOTES.md
 RESOURCES.md
+
+# Full Haiku experiment request bodies and paper fixtures stay local.
+TREC-COVID/results/ndcg_improvement/minilm_haiku_full_v1/payloads/
+TREC-COVID/results/ndcg_improvement/minilm_haiku_full_v1/fixtures/
+
+# Sonnet pilot request bodies and paper fixtures stay local.
+TREC-COVID/resource_pilots/minilm_sonnet_pilot_v1/payloads/
+TREC-COVID/resource_pilots/minilm_sonnet_pilot_v1/fixtures/
+TREC-COVID/resource_pilots/hybrid_haiku100_pilot_v1/payloads/
+TREC-COVID/resource_pilots/hybrid_haiku100_pilot_v1/fixtures/
+TREC-COVID/resource_pilots/hybrid_minilm_haiku20_pilot_v1/payloads/
+TREC-COVID/resource_pilots/hybrid_minilm_haiku20_pilot_v1/fixtures/
+TREC-COVID/results/ndcg_improvement/minilm60_bm25_haiku_full_v1/payloads/
+TREC-COVID/results/ndcg_improvement/minilm60_bm25_haiku_full_v1/fixtures/
+TREC-COVID/results/ndcg_improvement/minilm_haiku_relevance_prompt_full_v1/payloads/
+TREC-COVID/results/ndcg_improvement/minilm_haiku_relevance_prompt_full_v1/fixtures/
+TREC-COVID/results/ndcg_improvement/minilm_haiku_clearer_top30_full_v1/payloads/
+TREC-COVID/results/ndcg_improvement/minilm_haiku_clearer_top30_full_v1/fixtures/
+TREC-COVID/results/ndcg_improvement/ettin32_haiku_clearer_top20_full_v1/payloads/
+TREC-COVID/results/ndcg_improvement/ettin32_haiku_clearer_top20_full_v1/fixtures/
+
+# Public repository boundary: keep machine-local and private material on disk.
+/.agents/
+/.impeccable/
+**/.impeccable/
+/output/
+/diagnostics/
+**/.env
+**/.env.*
+!**/.env.example
+
+# Downloaded full-text/metadata and judging packets are not source code.
+TREC-COVID/results/fulltext_judging_v1/metadata/
+TREC-COVID/results/fulltext_judging_v1/sources/
+TREC-COVID/results/fulltext_judging_v1/retrieval_records/
+TREC-COVID/results/fulltext_judging_v1/judge_packets/
+TREC-COVID/results/top10_fulltext_followup_v1/sources/
+TREC-COVID/results/publication_dedup_v1/full50_judging_v1/metadata/
+TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/
+TREC-COVID/results/ai_judging_full_v1/judge_packets/
+TREC-COVID/results/ai_judging_pilot_v1/judge_packets/
+TREC-COVID/results/**/private_*.json
+
+# Regenerable publication maps, paper fixtures and request payloads.
+TREC-COVID/results/publication_dedup_v1/grouping*/groups.json
+TREC-COVID/results/publication_dedup_v1/grouping*/member_evidence.json
+TREC-COVID/results/**/payloads/
+TREC-COVID/results/**/fixtures/
+TREC-COVID/resource_pilots/**/payloads/
+TREC-COVID/resource_pilots/**/fixtures/
+TREC-COVID/results/new_questions_stage_eval_v1/local/
+
+# Redundant local interface snapshots; active/research apps and Git history remain.
+TREC-COVID/results/**/previous/
+TREC-COVID/results/**/streamlit_saved/
+TREC-COVID/results/interface_before*/
+TREC-COVID/results/nemotron_streamlit/README.md.before_nemotron
+TREC-COVID/results/nemotron_streamlit/app_before_nemotron.py
+TREC-COVID/results/haiku_clearer_prompt_streamlit_v1/app.py
+TREC-COVID/results/haiku_clearer_prompt_streamlit_v1/haiku_live_client.py
+TREC-COVID/results/haiku_clearer_prompt_streamlit_v1/README.md
+
+# Keep completed ID/rank/metric tables; bulky per-query captures stay local.
+TREC-COVID/results/publication_dedup_v1/full50_v1/queries/
+TREC-COVID/results/publication_dedup_v1/official50_v1/queries/*_reference.json
+TREC-COVID/results/**/responses/
+TREC-COVID/resource_pilots/**/responses/
+TREC-COVID/results/publication_dedup_v1/default_error_review_v1/corpus_evidence.json
+TREC-COVID/results/ndcg_improvement/error_inspection/selected_papers.json
+**/*.before_*
+
+# The interactive presentation has its own local Git workspace; do not embed it.
+/presentations/

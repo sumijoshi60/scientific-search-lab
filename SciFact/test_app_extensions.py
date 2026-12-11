@@ -37,7 +37,7 @@ class ExtensionScreenChecks(unittest.TestCase):
                     self.assertTrue(any('hybrid rank 12 → current rank 1' in c.value for c in app.caption))
         # A failed new search must not leave the preceding successful results visible.
         app.selectbox(key='search_version').select('Hybrid — BM25 + semantic')
-        with patch('search_extensions.search',side_effect=subprocess.CalledProcessError(1,['worker'])):
+        with patch('streamlit_extensions.PersistentExtensions.search',side_effect=subprocess.CalledProcessError(1,['worker'])):
             app.button[0].click().run()
         self.assertFalse(app.exception)
         self.assertTrue(app.error)

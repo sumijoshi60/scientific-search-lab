@@ -1,0 +1,458 @@
+{
+  "all_50_and_candidate_sets_contained_in_or": true,
+  "checks": [
+    {
+      "query_id": "1",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "2",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "3",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "4",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "5",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "6",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "7",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "8",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "9",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "10",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "11",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "12",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "13",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "14",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "15",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "16",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "17",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "18",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "19",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "20",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "21",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "22",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "23",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "24",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "25",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "26",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "27",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "28",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "29",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "30",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "31",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "32",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "33",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "34",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "35",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "36",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "37",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "38",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "39",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "40",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "41",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "42",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "43",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "44",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "45",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "46",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "47",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "48",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "49",
+      "and_matches_excluded_by_or": 0
+    },
+    {
+      "query_id": "50",
+      "and_matches_excluded_by_or": 0
+    }
+  ],
+  "query_forms": {
+    "1": {
+      "text": "what is the origin of COVID-19",
+      "or_query": "'-19' | 'covid' | 'origin'",
+      "and_query": "'origin' & 'covid' & '-19'"
+    },
+    "2": {
+      "text": "how does the coronavirus respond to changes in the weather",
+      "or_query": "'chang' | 'coronavirus' | 'respond' | 'weather'",
+      "and_query": "'coronavirus' & 'respond' & 'chang' & 'weather'"
+    },
+    "3": {
+      "text": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+      "or_query": "'cov2' | 'cross' | 'develop' | 'immun' | 'infect' | 'peopl' | 'possibl' | 'protect' | 'sar' | 'sars-cov2'",
+      "and_query": "'sars-cov2' & 'sar' & 'cov2' & 'infect' & 'peopl' & 'develop' & 'immun' & 'cross' & 'protect' & 'possibl'"
+    },
+    "4": {
+      "text": "what causes death from Covid-19?",
+      "or_query": "'-19' | 'caus' | 'covid' | 'death'",
+      "and_query": "'caus' & 'death' & 'covid' & '-19'"
+    },
+    "5": {
+      "text": "what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?",
+      "or_query": "'2' | 'activ' | 'anim' | 'cov' | 'drug' | 'sar' | 'sars-cov' | 'studi'",
+      "and_query": "'drug' & 'activ' & 'sars-cov' & 'sar' & 'cov' & 'sars-cov' & 'sar' & 'cov' & '2' & 'anim' & 'studi'"
+    },
+    "6": {
+      "text": "what types of rapid testing for Covid-19 have been developed?",
+      "or_query": "'-19' | 'covid' | 'develop' | 'rapid' | 'test' | 'type'",
+      "and_query": "'type' & 'rapid' & 'test' & 'covid' & '-19' & 'develop'"
+    },
+    "7": {
+      "text": "are there serological tests that detect antibodies to coronavirus?",
+      "or_query": "'antibodi' | 'coronavirus' | 'detect' | 'serolog' | 'test'",
+      "and_query": "'serolog' & 'test' & 'detect' & 'antibodi' & 'coronavirus'"
+    },
+    "8": {
+      "text": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+      "or_query": "'-19' | 'avail' | 'covid' | 'incid' | 'lack' | 'led' | 'test' | 'true' | 'underreport'",
+      "and_query": "'lack' & 'test' & 'avail' & 'led' & 'underreport' & 'true' & 'incid' & 'covid' & '-19'"
+    },
+    "9": {
+      "text": "how has COVID-19 affected Canada",
+      "or_query": "'-19' | 'affect' | 'canada' | 'covid'",
+      "and_query": "'covid' & '-19' & 'affect' & 'canada'"
+    },
+    "10": {
+      "text": "has social distancing had an impact on slowing the spread of COVID-19?",
+      "or_query": "'-19' | 'covid' | 'distanc' | 'impact' | 'slow' | 'social' | 'spread'",
+      "and_query": "'social' & 'distanc' & 'impact' & 'slow' & 'spread' & 'covid' & '-19'"
+    },
+    "11": {
+      "text": "what are the guidelines for triaging patients infected with coronavirus?",
+      "or_query": "'coronavirus' | 'guidelin' | 'infect' | 'patient' | 'triag'",
+      "and_query": "'guidelin' & 'triag' & 'patient' & 'infect' & 'coronavirus'"
+    },
+    "12": {
+      "text": "what are best practices in hospitals and at home in maintaining quarantine?",
+      "or_query": "'best' | 'home' | 'hospit' | 'maintain' | 'practic' | 'quarantin'",
+      "and_query": "'best' & 'practic' & 'hospit' & 'home' & 'maintain' & 'quarantin'"
+    },
+    "13": {
+      "text": "what are the transmission routes of coronavirus?",
+      "or_query": "'coronavirus' | 'rout' | 'transmiss'",
+      "and_query": "'transmiss' & 'rout' & 'coronavirus'"
+    },
+    "14": {
+      "text": "what evidence is there related to COVID-19 super spreaders",
+      "or_query": "'-19' | 'covid' | 'evid' | 'relat' | 'spreader' | 'super'",
+      "and_query": "'evid' & 'relat' & 'covid' & '-19' & 'super' & 'spreader'"
+    },
+    "15": {
+      "text": "how long can the coronavirus live outside the body",
+      "or_query": "'bodi' | 'coronavirus' | 'live' | 'long' | 'outsid'",
+      "and_query": "'long' & 'coronavirus' & 'live' & 'outsid' & 'bodi'"
+    },
+    "16": {
+      "text": "how long does coronavirus remain stable  on surfaces?",
+      "or_query": "'coronavirus' | 'long' | 'remain' | 'stabl' | 'surfac'",
+      "and_query": "'long' & 'coronavirus' & 'remain' & 'stabl' & 'surfac'"
+    },
+    "17": {
+      "text": "are there any clinical trials available for the coronavirus",
+      "or_query": "'avail' | 'clinic' | 'coronavirus' | 'trial'",
+      "and_query": "'clinic' & 'trial' & 'avail' & 'coronavirus'"
+    },
+    "18": {
+      "text": "what are the best masks for preventing infection by Covid-19?",
+      "or_query": "'-19' | 'best' | 'covid' | 'infect' | 'mask' | 'prevent'",
+      "and_query": "'best' & 'mask' & 'prevent' & 'infect' & 'covid' & '-19'"
+    },
+    "19": {
+      "text": "what type of hand sanitizer is needed to destroy Covid-19?",
+      "or_query": "'-19' | 'covid' | 'destroy' | 'hand' | 'need' | 'sanit' | 'type'",
+      "and_query": "'type' & 'hand' & 'sanit' & 'need' & 'destroy' & 'covid' & '-19'"
+    },
+    "20": {
+      "text": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+      "or_query": "'-19' | 'ace' | 'angiotensin' | 'angiotensin-convert' | 'convert' | 'covid' | 'enzym' | 'increas' | 'inhibitor' | 'patient' | 'risk' | 'take'",
+      "and_query": "'patient' & 'take' & 'angiotensin-convert' & 'angiotensin' & 'convert' & 'enzym' & 'inhibitor' & 'ace' & 'increas' & 'risk' & 'covid' & '-19'"
+    },
+    "21": {
+      "text": "what are the mortality rates overall and in specific populations",
+      "or_query": "'mortal' | 'overal' | 'popul' | 'rate' | 'specif'",
+      "and_query": "'mortal' & 'rate' & 'overal' & 'specif' & 'popul'"
+    },
+    "22": {
+      "text": "are cardiac complications likely in patients with COVID-19?",
+      "or_query": "'-19' | 'cardiac' | 'complic' | 'covid' | 'like' | 'patient'",
+      "and_query": "'cardiac' & 'complic' & 'like' & 'patient' & 'covid' & '-19'"
+    },
+    "23": {
+      "text": "what kinds of complications related to COVID-19 are associated with hypertension?",
+      "or_query": "'-19' | 'associ' | 'complic' | 'covid' | 'hypertens' | 'kind' | 'relat'",
+      "and_query": "'kind' & 'complic' & 'relat' & 'covid' & '-19' & 'associ' & 'hypertens'"
+    },
+    "24": {
+      "text": "what kinds of complications related to COVID-19 are associated with diabetes",
+      "or_query": "'-19' | 'associ' | 'complic' | 'covid' | 'diabet' | 'kind' | 'relat'",
+      "and_query": "'kind' & 'complic' & 'relat' & 'covid' & '-19' & 'associ' & 'diabet'"
+    },
+    "25": {
+      "text": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+      "or_query": "'2019' | 'biomark' | 'clinic' | 'cours' | 'infect' | 'ncov' | 'predict' | 'sever'",
+      "and_query": "'biomark' & 'predict' & 'sever' & 'clinic' & 'cours' & '2019' & 'ncov' & 'infect'"
+    },
+    "26": {
+      "text": "what are the initial symptoms of Covid-19?",
+      "or_query": "'-19' | 'covid' | 'initi' | 'symptom'",
+      "and_query": "'initi' & 'symptom' & 'covid' & '-19'"
+    },
+    "27": {
+      "text": "what is known about those infected with Covid-19 but are asymptomatic?",
+      "or_query": "'-19' | 'asymptomat' | 'covid' | 'infect' | 'known'",
+      "and_query": "'known' & 'infect' & 'covid' & '-19' & 'asymptomat'"
+    },
+    "28": {
+      "text": "what evidence is there for the value of hydroxychloroquine in treating Covid-19?",
+      "or_query": "'-19' | 'covid' | 'evid' | 'hydroxychloroquin' | 'treat' | 'valu'",
+      "and_query": "'evid' & 'valu' & 'hydroxychloroquin' & 'treat' & 'covid' & '-19'"
+    },
+    "29": {
+      "text": "which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?",
+      "or_query": "'2' | 'approv' | 'base' | 'cov' | 'drug' | 'human' | 'indic' | 'inform' | 'interact' | 'potenti' | 'protein' | 'proteins-human' | 'repurpos' | 'sar' | 'sars-cov' | 'target'",
+      "and_query": "'sars-cov' & 'sar' & 'cov' & '2' & 'proteins-human' & 'protein' & 'human' & 'protein' & 'interact' & 'indic' & 'potenti' & 'drug' & 'target' & 'approv' & 'drug' & 'repurpos' & 'base' & 'inform'"
+    },
+    "30": {
+      "text": "is remdesivir an effective treatment for COVID-19",
+      "or_query": "'-19' | 'covid' | 'effect' | 'remdesivir' | 'treatment'",
+      "and_query": "'remdesivir' & 'effect' & 'treatment' & 'covid' & '-19'"
+    },
+    "31": {
+      "text": "How does the coronavirus differ from seasonal flu?",
+      "or_query": "'coronavirus' | 'differ' | 'flu' | 'season'",
+      "and_query": "'coronavirus' & 'differ' & 'season' & 'flu'"
+    },
+    "32": {
+      "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+      "or_query": "'2' | 'cov' | 'sar' | 'sars-cov' | 'subtyp'",
+      "and_query": "'sars-cov' & 'sar' & 'cov' & '2' & 'subtyp'"
+    },
+    "33": {
+      "text": "What vaccine candidates are being tested for Covid-19?",
+      "or_query": "'-19' | 'candid' | 'covid' | 'test' | 'vaccin'",
+      "and_query": "'vaccin' & 'candid' & 'test' & 'covid' & '-19'"
+    },
+    "34": {
+      "text": "What are the longer-term complications of those who recover from COVID-19?",
+      "or_query": "'-19' | 'complic' | 'covid' | 'longer' | 'longer-term' | 'recov' | 'term'",
+      "and_query": "'longer-term' & 'longer' & 'term' & 'complic' & 'recov' & 'covid' & '-19'"
+    },
+    "35": {
+      "text": "What new public datasets are available related to COVID-19?",
+      "or_query": "'-19' | 'avail' | 'covid' | 'dataset' | 'new' | 'public' | 'relat'",
+      "and_query": "'new' & 'public' & 'dataset' & 'avail' & 'relat' & 'covid' & '-19'"
+    },
+    "36": {
+      "text": "What is the protein structure of the SARS-CoV-2 spike?",
+      "or_query": "'2' | 'cov' | 'protein' | 'sar' | 'sars-cov' | 'spike' | 'structur'",
+      "and_query": "'protein' & 'structur' & 'sars-cov' & 'sar' & 'cov' & '2' & 'spike'"
+    },
+    "37": {
+      "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+      "or_query": "'2' | 'analysi' | 'cov' | 'genom' | 'phylogenet' | 'result' | 'sar' | 'sars-cov' | 'sequenc'",
+      "and_query": "'result' & 'phylogenet' & 'analysi' & 'sars-cov' & 'sar' & 'cov' & '2' & 'genom' & 'sequenc'"
+    },
+    "38": {
+      "text": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+      "or_query": "'-19' | 'case' | 'covid' | 'inflammatori' | 'mechan' | 'pathogenesi' | 'respons'",
+      "and_query": "'mechan' & 'inflammatori' & 'respons' & 'pathogenesi' & 'covid' & '-19' & 'case'"
+    },
+    "39": {
+      "text": "What is the mechanism of cytokine storm syndrome on the COVID-19?",
+      "or_query": "'-19' | 'covid' | 'cytokin' | 'mechan' | 'storm' | 'syndrom'",
+      "and_query": "'mechan' & 'cytokin' & 'storm' & 'syndrom' & 'covid' & '-19'"
+    },
+    "40": {
+      "text": "What are the observed mutations in the SARS-CoV-2 genome and how often do the mutations occur?",
+      "or_query": "'2' | 'cov' | 'genom' | 'mutat' | 'observ' | 'occur' | 'often' | 'sar' | 'sars-cov'",
+      "and_query": "'observ' & 'mutat' & 'sars-cov' & 'sar' & 'cov' & '2' & 'genom' & 'often' & 'mutat' & 'occur'"
+    },
+    "41": {
+      "text": "What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?",
+      "or_query": "'-19' | 'african' | 'african-american' | 'american' | 'among' | 'covid' | 'differ' | 'impact' | 'popul' | 'rest' | 'u.s'",
+      "and_query": "'impact' & 'covid' & '-19' & 'among' & 'african-american' & 'african' & 'american' & 'differ' & 'rest' & 'u.s' & 'popul'"
+    },
+    "42": {
+      "text": "Does Vitamin D impact COVID-19 prevention and treatment?",
+      "or_query": "'-19' | 'covid' | 'd' | 'impact' | 'prevent' | 'treatment' | 'vitamin'",
+      "and_query": "'vitamin' & 'd' & 'impact' & 'covid' & '-19' & 'prevent' & 'treatment'"
+    },
+    "43": {
+      "text": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+      "or_query": "'-19' | 'covid' | 'crime' | 'impact' | 'includ' | 'pandem' | 'societi' | 'violenc' | 'violent'",
+      "and_query": "'covid' & '-19' & 'pandem' & 'impact' & 'violenc' & 'societi' & 'includ' & 'violent' & 'crime'"
+    },
+    "44": {
+      "text": "How much impact do masks have on preventing the spread of the COVID-19?",
+      "or_query": "'-19' | 'covid' | 'impact' | 'mask' | 'much' | 'prevent' | 'spread'",
+      "and_query": "'much' & 'impact' & 'mask' & 'prevent' & 'spread' & 'covid' & '-19'"
+    },
+    "45": {
+      "text": "How has the COVID-19 pandemic impacted mental health?",
+      "or_query": "'-19' | 'covid' | 'health' | 'impact' | 'mental' | 'pandem'",
+      "and_query": "'covid' & '-19' & 'pandem' & 'impact' & 'mental' & 'health'"
+    },
+    "46": {
+      "text": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+      "or_query": "'-19' | 'covid' | 'dexamethason' | 'evid' | 'treatment'",
+      "and_query": "'evid' & 'dexamethason' & 'treatment' & 'covid' & '-19'"
+    },
+    "47": {
+      "text": "what are the health outcomes for children who contract COVID-19?",
+      "or_query": "'-19' | 'children' | 'contract' | 'covid' | 'health' | 'outcom'",
+      "and_query": "'health' & 'outcom' & 'children' & 'contract' & 'covid' & '-19'"
+    },
+    "48": {
+      "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+      "or_query": "'-19' | 'benefit' | 'covid' | 'midst' | 'open' | 'pandem' | 're' | 're-open' | 'risk' | 'school'",
+      "and_query": "'benefit' & 'risk' & 're-open' & 're' & 'open' & 'school' & 'midst' & 'covid' & '-19' & 'pandem'"
+    },
+    "49": {
+      "text": "do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?",
+      "or_query": "'-19' | 'antibodi' | 'cell' | 'covid' | 'immun' | 'includ' | 'individu' | 'infect' | 'level' | 'mediat' | 'prevent' | 're' | 're-infect' | 'recov' | 'respons' | 'show' | 'suffici' | 't-cell'",
+      "and_query": "'individu' & 'recov' & 'covid' & '-19' & 'show' & 'suffici' & 'immun' & 'respons' & 'includ' & 'antibodi' & 'level' & 't-cell' & 'cell' & 'mediat' & 'immun' & 'prevent' & 're-infect' & 're' & 'infect'"
+    },
+    "50": {
+      "text": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+      "or_query": "'2' | 'cov' | 'known' | 'mrna' | 'sar' | 'sars-cov' | 'vaccin' | 'virus'",
+      "and_query": "'known' & 'mrna' & 'vaccin' & 'sars-cov' & 'sar' & 'cov' & '2' & 'virus'"
+    }
+  },
+  "pilot_database_preserved_rows": 1000
+}

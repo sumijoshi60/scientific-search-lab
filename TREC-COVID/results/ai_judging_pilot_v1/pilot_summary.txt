@@ -1,0 +1,35 @@
+AI-JUDGED TREC-COVID PILOT — NOT HUMAN-VALIDATED
+
+Five accepted questions; 246 query/paper pairs; 176 graded; 70 ungraded.
+Grades: 2 directly relevant; 1 partly relevant; 0 not relevant. Missing/unclear evidence remains ungraded.
+Judges saw shuffled title/abstract packets without method, rank, score or official judgments.
+Short exact evidence excerpts were checked mechanically against the supplied text.
+This check establishes traceability, not correctness of the AI interpretation.
+No paid API calls, final search evaluation, app changes or official-qrel changes.
+
+Question and grading summaries:
+DRAFT-03: Are saliva samples as reliable as nose swabs for PCR testing?
+  Fully relevant: 14; partly: 23; not relevant: 1; ungraded: 2.
+DRAFT-11: Does lying on your stomach help if you're awake and struggling to breathe with COVID?
+  Fully relevant: 11; partly: 1; not relevant: 24; ungraded: 20.
+DRAFT-25: Were people without COVID waiting longer to get help for a heart attack?
+  Fully relevant: 0; partly: 3; not relevant: 28; ungraded: 22.
+DRAFT-35: Should someone with asthma keep using their regular inhaler if they get COVID?
+  Fully relevant: 10; partly: 10; not relevant: 12; ungraded: 15.
+DRAFT-45: Could families still afford enough food during lockdown?
+  Fully relevant: 15; partly: 8; not relevant: 16; ungraded: 11.
+
+Interpretation limits:
+- AI judges can be wrong and share systematic biases.
+- Questions and labels are AI-authored; not an independently human-validated blind test.
+- Only title and abstract reviewed; insufficient evidence remains ungraded.
+- Contributing-system pool is incomplete and may favor contributors.
+- No corpus-wide recall or final system-quality conclusions from this pilot.
+
+Files:
+ai_relevance_judgments.csv / .json: labels, paper IDs, evidence and reasons.
+ai_qrels_pilot.tsv: graded records only; ungraded records are absent, never converted to zero.
+protocol.json: prospective AI-only process and limitations.
+report.json: validation results and counts.
+
+The other 45 questions have not yet been collected or judged in this pilot.

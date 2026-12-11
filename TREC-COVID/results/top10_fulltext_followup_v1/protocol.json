@@ -1,0 +1,39 @@
+{
+  "status": "prospective_targeted_null_only_fulltext_followup",
+  "baseline_labels": "TREC-COVID/results/fulltext_judging_v1/ai_relevance_judgments_v2.json",
+  "baseline_labels_sha256": "a606f7e868cfbefc68d0f17b0a6fe6999d65c1fcedfce89f8c2363f8a5e13202",
+  "baseline_comparison": "TREC-COVID/results/fulltext_judging_v1/comparison_v2.json",
+  "eligible_pairs": [
+    {
+      "query_id": "DRAFT-22",
+      "paper_id": "02890iye",
+      "selected_haiku_rank": 5
+    },
+    {
+      "query_id": "DRAFT-22",
+      "paper_id": "1ldgkkkb",
+      "selected_haiku_rank": 6
+    },
+    {
+      "query_id": "DRAFT-22",
+      "paper_id": "rxr07ivt",
+      "selected_haiku_rank": 10
+    },
+    {
+      "query_id": "DRAFT-25",
+      "paper_id": "72fu0keb",
+      "selected_haiku_rank": 5
+    },
+    {
+      "query_id": "DRAFT-25",
+      "paper_id": "p0f5lrpb",
+      "selected_haiku_rank": 6
+    }
+  ],
+  "unique_publications": 3,
+  "guides": "TREC-COVID/results/ai_judging_full_v1/effective_guides.json",
+  "policy": "Retrieve exact publication via primary publishers or verified lawful public author repositories; no access-control bypass, paywalls, credentials or paid APIs. Complete substantive full-text evidence required. Preserve all previous grades and saved rankings. Source/rank masked AI judging against frozen guides; unavailable or unclear remains null. Record source hashes and <=25 word exact supporting excerpts. Offline recomputation only; no search/reranking calls. Distinct corpus IDs remain separate even for duplicate publications.",
+  "human_validated": false,
+  "paid_API_calls": 0,
+  "search_settings_changed": false
+}

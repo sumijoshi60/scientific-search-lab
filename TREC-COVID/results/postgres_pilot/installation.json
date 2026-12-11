@@ -1,0 +1,96 @@
+{
+  "version": "18.6_1",
+  "prefix": "/opt/homebrew/Cellar/postgresql@18/18.6_1",
+  "installed_as_dependency": null,
+  "built_as_bottle": true,
+  "runtime_dependencies": [
+    {
+      "full_name": "icu4c@78",
+      "version": "78.3",
+      "revision": 0,
+      "bottle_rebuild": 0,
+      "pkg_version": "78.3",
+      "declared_directly": true
+    },
+    {
+      "full_name": "ca-certificates",
+      "version": "2026-09-25",
+      "revision": 0,
+      "bottle_rebuild": 0,
+      "pkg_version": "2026-09-25",
+      "declared_directly": false
+    },
+    {
+      "full_name": "openssl@4",
+      "version": "4.0.3",
+      "revision": 0,
+      "bottle_rebuild": 0,
+      "pkg_version": "4.0.3",
+      "declared_directly": true
+    },
+    {
+      "full_name": "krb5",
+      "version": "1.22.2",
+      "revision": 2,
+      "bottle_rebuild": 0,
+      "pkg_version": "1.22.2_2",
+      "declared_directly": true
+    },
+    {
+      "full_name": "lz4",
+      "version": "1.10.0",
+      "revision": 0,
+      "bottle_rebuild": 3,
+      "pkg_version": "1.10.0",
+      "declared_directly": true
+    },
+    {
+      "full_name": "readline",
+      "version": "8.3.6",
+      "revision": 0,
+      "bottle_rebuild": 0,
+      "pkg_version": "8.3.6",
+      "declared_directly": true
+    },
+    {
+      "full_name": "xz",
+      "version": "5.8.4",
+      "revision": 0,
+      "bottle_rebuild": 0,
+      "pkg_version": "5.8.4",
+      "declared_directly": false
+    },
+    {
+      "full_name": "zstd",
+      "version": "1.5.7",
+      "revision": 1,
+      "bottle_rebuild": 0,
+      "pkg_version": "1.5.7_1",
+      "declared_directly": true
+    },
+    {
+      "full_name": "json-c",
+      "version": "0.19",
+      "revision": 0,
+      "bottle_rebuild": 1,
+      "pkg_version": "0.19",
+      "declared_directly": false
+    },
+    {
+      "full_name": "libunistring",
+      "version": "1.4.2",
+      "revision": 0,
+      "bottle_rebuild": 1,
+      "pkg_version": "1.4.2",
+      "declared_directly": false
+    },
+    {
+      "full_name": "gettext",
+      "version": "1.0",
+      "revision": 0,
+      "bottle_rebuild": 2,
+      "pkg_version": "1.0",
+      "declared_directly": true
+    }
+  ]
+}

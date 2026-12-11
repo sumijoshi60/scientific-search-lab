@@ -1,0 +1,235 @@
+{
+  "bodyBackground": "rgba(0, 0, 0, 0)",
+  "elements": {
+    ".cp-brand": {
+      "columns": "none",
+      "display": "flex",
+      "font": "500 25px / 30px \"Source Serif 4\", Georgia, serif",
+      "gap": "10px",
+      "margin": "0px",
+      "padding": "0px",
+      "rect": [
+        34,
+        22,
+        207.171875,
+        36
+      ]
+    },
+    ".cp-example": {
+      "columns": "none",
+      "display": "block",
+      "font": "16px / 25.6px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "normal",
+      "margin": "28px 0px 57px",
+      "padding": "0px",
+      "rect": [
+        678.1953125,
+        290.9921875,
+        591.8046875,
+        205.1953125
+      ]
+    },
+    ".cp-example > p": {
+      "columns": "none",
+      "display": "block",
+      "font": "12px / 19.2px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "normal",
+      "margin": "0px 0px 7px",
+      "padding": "0px",
+      "rect": [
+        678.1953125,
+        290.9921875,
+        591.8046875,
+        19.1953125
+      ]
+    },
+    ".cp-example-list": {
+      "columns": "591.805px",
+      "display": "grid",
+      "font": "16px / 25.6px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "0px",
+      "margin": "0px",
+      "padding": "0px",
+      "rect": [
+        678.1953125,
+        317.1875,
+        591.8046875,
+        179
+      ]
+    },
+    ".cp-footer": {
+      "columns": "none",
+      "display": "flex",
+      "font": "12px / 19.2px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "20px",
+      "margin": "0px",
+      "padding": "19px 0px 24px",
+      "rect": [
+        138,
+        553.1875,
+        1132,
+        63.1953125
+      ]
+    },
+    ".cp-form > label": {
+      "columns": "none",
+      "display": "block",
+      "font": "500 13px / 20.8px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "normal",
+      "margin": "0px 0px 9px",
+      "padding": "0px",
+      "rect": [
+        678.1953125,
+        147,
+        591.8046875,
+        20.796875
+      ]
+    },
+    ".cp-header": {
+      "columns": "none",
+      "display": "flex",
+      "font": "16px / 25.6px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "22px",
+      "margin": "0px",
+      "padding": "22px 34px",
+      "rect": [
+        0,
+        0,
+        1408,
+        81
+      ]
+    },
+    ".cp-input-wrap": {
+      "columns": "none",
+      "display": "flex",
+      "font": "16px / 25.6px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "11px",
+      "margin": "0px",
+      "padding": "0px 0px 0px 16px",
+      "rect": [
+        678.1953125,
+        176.796875,
+        466.921875,
+        56
+      ]
+    },
+    ".cp-intro": {
+      "columns": "none",
+      "display": "block",
+      "font": "16px / 25.6px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "rect": [
+        138,
+        145,
+        484.1953125,
+        408.1875
+      ]
+    },
+    ".cp-intro h1": {
+      "columns": "none",
+      "display": "block",
+      "font": "48px / 54.24px \"Source Serif 4\", Georgia, serif",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "rect": [
+        138,
+        145,
+        484.1953125,
+        108.46875
+      ]
+    },
+    ".cp-intro p": {
+      "columns": "none",
+      "display": "block",
+      "font": "16px / 26.4px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "normal",
+      "margin": "23px 0px 0px",
+      "padding": "0px",
+      "rect": [
+        138,
+        276.46875,
+        393.046875,
+        52.796875
+      ]
+    },
+    ".cp-main": {
+      "columns": "484.195px 591.805px",
+      "display": "grid",
+      "font": "16px / 25.6px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "56px",
+      "margin": "0px 104px",
+      "padding": "64px 34px 0px",
+      "rect": [
+        104,
+        81,
+        1200,
+        535.3828125
+      ]
+    },
+    ".cp-privacy": {
+      "columns": "none",
+      "display": "block",
+      "font": "12px / 19.2px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "normal",
+      "margin": "11px 0px 0px",
+      "padding": "0px",
+      "rect": [
+        678.1953125,
+        243.796875,
+        574.453125,
+        19.1953125
+      ]
+    },
+    ".cp-query-area": {
+      "columns": "none",
+      "display": "block",
+      "font": "16px / 25.6px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "normal",
+      "margin": "2px 0px 0px",
+      "padding": "0px",
+      "rect": [
+        678.1953125,
+        147,
+        591.8046875,
+        115.9921875
+      ]
+    },
+    ".cp-search": {
+      "columns": "none",
+      "display": "flex",
+      "font": "500 15px / 24px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "9px",
+      "margin": "0px",
+      "padding": "13px 20px",
+      "rect": [
+        1154.1171875,
+        176.796875,
+        115.8828125,
+        56
+      ]
+    },
+    ".cp-search-row": {
+      "columns": "466.922px 115.883px",
+      "display": "grid",
+      "font": "16px / 25.6px -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "gap": "9px",
+      "margin": "0px",
+      "padding": "0px",
+      "rect": [
+        678.1953125,
+        176.796875,
+        591.8046875,
+        56
+      ]
+    }
+  },
+  "rootBackground": "rgb(247, 245, 239)",
+  "scrollWidth": 1408,
+  "viewport": [
+    1408,
+    622
+  ]
+}

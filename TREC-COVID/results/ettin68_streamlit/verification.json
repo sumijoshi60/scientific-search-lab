@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "changed_existing_paths": [
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/app.py",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/README.md"
+  ],
+  "only_expected_app_and_readme_changed": true,
+  "prior_experiment_protected_files_checked": 697,
+  "existing_models_indexes_and_evaluations_preserved": true,
+  "ui_tests_passed": 2,
+  "default": "Original TF-IDF",
+  "new_options": [
+    "Ettin-68M",
+    "Ettin-68M + BM25 fusion (75% / 25%)"
+  ]
+}

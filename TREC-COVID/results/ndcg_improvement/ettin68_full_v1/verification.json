@@ -1,0 +1,19 @@
+{
+  "queries": 50,
+  "methods": 4,
+  "ranking_rows_checked": 20000,
+  "candidate_identity_finite_scores_and_order_valid": true,
+  "library_metrics_agree_with_direct_arithmetic": true,
+  "sentinel_judgments_omitted": 2,
+  "fixed_fusion_agrees_with_independent_arithmetic": true,
+  "old_controls_ids_order_scores_exact": true,
+  "pilot68_max_score_difference": 0.0,
+  "pilot68_changed_top100_observations": 0,
+  "protected_files_checked": 697,
+  "changed_protected_paths": [],
+  "model_manifests_valid": {
+    "ettin32": true,
+    "ettin68": true
+  },
+  "streamlit_unchanged": true
+}

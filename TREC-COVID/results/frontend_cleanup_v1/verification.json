@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-12-03T06:03:33.105340+00:00",
+  "fixed_default": {
+    "method": "minilm_haiku_unique",
+    "result_count": 5,
+    "compare_versions": false,
+    "use_inverted": true,
+    "use_postgres": true,
+    "minilm_precision": "FP32",
+    "minilm_batch_size": 8,
+    "haiku_prompt": "clearer_relevance_v1",
+    "haiku_depth": 20
+  },
+  "backend_and_historical_protected_files_unchanged": 753,
+  "changed_protected_files": [],
+  "original_interface_sha256": "cb8f35564e2b8238b27458daa8938439b6481d33c96323d20240b9cb21730655",
+  "lab_copy_byte_identical": true,
+  "main_app_sha256": "a6e16fcf5e5237b8c5ed371ebf1c5022ca6cfddff053766fba8daecca9da6629",
+  "targeted_regression_tests_passed": 34,
+  "final_frontend_tests_passed": 8,
+  "recorded_original_query_replays": 50,
+  "recorded_paper_records_scores_orders_and_stage_traces_unchanged": true,
+  "paid_inference_calls": 0,
+  "fresh_quality_or_latency_evaluation": false,
+  "live_form_and_ready_verified": true,
+  "phone_viewport": {
+    "height": 844,
+    "width": 390
+  },
+  "phone_query_y": 224.9921875,
+  "phone_search_y": 430.3671875,
+  "phone_horizontal_overflow": false,
+  "recorded_preview_first_paper_y": 670.5546875,
+  "recorded_preview_only": true,
+  "detector": {
+    "1280x800": {
+      "primary_findings": 0,
+      "advisories": []
+    },
+    "390x844": {
+      "primary_findings": 0,
+      "advisories": [
+        "straggler"
+      ]
+    }
+  },
+  "original_user_tabs_retained": true,
+  "temporary_tabs_closed": true,
+  "viewport_reset": true,
+  "main_app_left_running": "http://127.0.0.1:8503/",
+  "preview_server_stopped": true,
+  "deployment_performed": false
+}

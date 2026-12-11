@@ -1,0 +1,1444 @@
+{
+  "scope": "Post-hoc diagnosis only; qrels never used to modify search",
+  "weakest_queries": [
+    "15",
+    "12",
+    "11",
+    "31",
+    "9",
+    "3",
+    "19",
+    "1"
+  ],
+  "biggest_regressions": [
+    "3",
+    "12",
+    "18",
+    "24",
+    "43"
+  ],
+  "selected_queries": [
+    "15",
+    "12",
+    "11",
+    "31",
+    "9",
+    "3",
+    "19",
+    "1",
+    "18",
+    "24",
+    "43"
+  ],
+  "queries": {
+    "1": {
+      "query": "what is the origin of COVID-19",
+      "ndcg": {
+        "lexical": 0.3673609813824228,
+        "minilm": 0.6572128768711382,
+        "fusion": 0.5439870855437356,
+        "previous": 0.3343803519180736
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.45601291445626435,
+      "delta_vs_previous": 0.20960673362566207,
+      "grade2_in_corpus": 305,
+      "grade2_in_candidates": 22,
+      "grade2_at10": 2,
+      "top10_grades": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "2": {
+      "query": "how does the coronavirus respond to changes in the weather",
+      "ndcg": {
+        "lexical": 0.34695119186869644,
+        "minilm": 0.9207954237157486,
+        "fusion": 0.9159238567655444,
+        "previous": 0.6363762929310753
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.08407614323445556,
+      "delta_vs_previous": 0.2795475638344691,
+      "grade2_in_corpus": 243,
+      "grade2_in_candidates": 30,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "3": {
+      "query": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+      "ndcg": {
+        "lexical": 0.35156209171731095,
+        "minilm": 0.8704960246620606,
+        "fusion": 0.5423496427163023,
+        "previous": 0.8958633596839918
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.45765035728369774,
+      "delta_vs_previous": -0.3535137169676895,
+      "grade2_in_corpus": 198,
+      "grade2_in_candidates": 21,
+      "grade2_at10": 4,
+      "top10_grades": [
+        2,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "4": {
+      "query": "what causes death from Covid-19?",
+      "ndcg": {
+        "lexical": 0.5423640154200348,
+        "minilm": 0.9194787060880301,
+        "fusion": 0.7738558560016783,
+        "previous": 0.3230279508021492
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.22614414399832172,
+      "delta_vs_previous": 0.4508279051995291,
+      "grade2_in_corpus": 218,
+      "grade2_in_candidates": 24,
+      "grade2_at10": 6,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        2,
+        2,
+        1
+      ]
+    },
+    "5": {
+      "query": "what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?",
+      "ndcg": {
+        "lexical": 0.6978568366077388,
+        "minilm": 0.569757219494661,
+        "fusion": 0.6709686150838484,
+        "previous": 0.6267310462031456
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.3290313849161516,
+      "delta_vs_previous": 0.04423756888070285,
+      "grade2_in_corpus": 294,
+      "grade2_in_candidates": 21,
+      "grade2_at10": 5,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        "unjudged",
+        "unjudged",
+        2,
+        "unjudged",
+        "unjudged"
+      ]
+    },
+    "6": {
+      "query": "what types of rapid testing for Covid-19 have been developed?",
+      "ndcg": {
+        "lexical": 0.9305687780632227,
+        "minilm": 1.0,
+        "fusion": 1.0,
+        "previous": 0.7917063341896681
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0,
+      "delta_vs_previous": 0.20829366581033193,
+      "grade2_in_corpus": 638,
+      "grade2_in_candidates": 58,
+      "grade2_at10": 10,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "7": {
+      "query": "are there serological tests that detect antibodies to coronavirus?",
+      "ndcg": {
+        "lexical": 0.8135221979535759,
+        "minilm": 0.7257345305446318,
+        "fusion": 0.8473825580301493,
+        "previous": 0.905211635630449
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.15261744196985072,
+      "delta_vs_previous": -0.05782907760029976,
+      "grade2_in_corpus": 433,
+      "grade2_in_candidates": 57,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "8": {
+      "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+      "ndcg": {
+        "lexical": 0.7811772781619996,
+        "minilm": 0.5092138805664769,
+        "fusion": 0.8268133666517739,
+        "previous": 0.4416493975656717
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.17318663334822615,
+      "delta_vs_previous": 0.3851639690861022,
+      "grade2_in_corpus": 247,
+      "grade2_in_candidates": 35,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "9": {
+      "query": "how has COVID-19 affected Canada",
+      "ndcg": {
+        "lexical": 0.643121141594021,
+        "minilm": 0.15457433957839825,
+        "fusion": 0.508954929490207,
+        "previous": 0.2753324438625337
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.49104507050979296,
+      "delta_vs_previous": 0.23362248562767335,
+      "grade2_in_corpus": 92,
+      "grade2_in_candidates": 26,
+      "grade2_at10": 4,
+      "top10_grades": [
+        2,
+        0,
+        2,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0
+      ]
+    },
+    "10": {
+      "query": "has social distancing had an impact on slowing the spread of COVID-19?",
+      "ndcg": {
+        "lexical": 0.8484589849100586,
+        "minilm": 0.831863178478416,
+        "fusion": 0.9182293066898518,
+        "previous": 0.8119250482897509
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.08177069331014819,
+      "delta_vs_previous": 0.10630425840010094,
+      "grade2_in_corpus": 278,
+      "grade2_in_candidates": 47,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "11": {
+      "query": "what are the guidelines for triaging patients infected with coronavirus?",
+      "ndcg": {
+        "lexical": 0.32558553727803036,
+        "minilm": 0.449789489200287,
+        "fusion": 0.43229510914463126,
+        "previous": 0.46758456659774966
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.5677048908553688,
+      "delta_vs_previous": -0.0352894574531184,
+      "grade2_in_corpus": 203,
+      "grade2_in_candidates": 27,
+      "grade2_at10": 4,
+      "top10_grades": [
+        0,
+        0,
+        2,
+        2,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    "12": {
+      "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+      "ndcg": {
+        "lexical": 0.38388209408881674,
+        "minilm": 0.20679114512713853,
+        "fusion": 0.29651423272272037,
+        "previous": 0.49594327090538753
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.7034857672772796,
+      "delta_vs_previous": -0.19942903818266716,
+      "grade2_in_corpus": 347,
+      "grade2_in_candidates": 12,
+      "grade2_at10": 2,
+      "top10_grades": [
+        0,
+        1,
+        "unjudged",
+        0,
+        1,
+        2,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    "13": {
+      "query": "what are the transmission routes of coronavirus?",
+      "ndcg": {
+        "lexical": 0.7138690811585169,
+        "minilm": 0.8552385058825712,
+        "fusion": 0.8221113941553767,
+        "previous": 0.6172839611614818
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.1778886058446233,
+      "delta_vs_previous": 0.20482743299389494,
+      "grade2_in_corpus": 235,
+      "grade2_in_candidates": 29,
+      "grade2_at10": 7,
+      "top10_grades": [
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    "14": {
+      "query": "what evidence is there related to COVID-19 super spreaders",
+      "ndcg": {
+        "lexical": 0.8967920338824553,
+        "minilm": 0.7034066032439746,
+        "fusion": 0.933745776545611,
+        "previous": 0.8354093773782706
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.06625422345438903,
+      "delta_vs_previous": 0.09833639916734038,
+      "grade2_in_corpus": 92,
+      "grade2_in_candidates": 33,
+      "grade2_at10": 9,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    "15": {
+      "query": "how long can the coronavirus live outside the body",
+      "ndcg": {
+        "lexical": 0.30393126859711467,
+        "minilm": 0.11004588314904008,
+        "fusion": 0.218676239575155,
+        "previous": 0.22009176629808017
+      },
+      "candidate_ceiling": 0.5039428927517406,
+      "candidate_missing_gap": 0.49605710724825935,
+      "ordering_gap": 0.2852666531765856,
+      "delta_vs_previous": -0.0014155267229251645,
+      "grade2_in_corpus": 165,
+      "grade2_in_candidates": 2,
+      "grade2_at10": 1,
+      "top10_grades": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        "unjudged",
+        0,
+        0,
+        0
+      ]
+    },
+    "16": {
+      "query": "how long does coronavirus remain stable  on surfaces?",
+      "ndcg": {
+        "lexical": 0.2914798858434051,
+        "minilm": 0.749513366325369,
+        "fusion": 0.6152858484665977,
+        "previous": 0.7040365906356457
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.38471415153340227,
+      "delta_vs_previous": -0.08875074216904799,
+      "grade2_in_corpus": 156,
+      "grade2_in_candidates": 16,
+      "grade2_at10": 4,
+      "top10_grades": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        0,
+        2,
+        0
+      ]
+    },
+    "17": {
+      "query": "are there any clinical trials available for the coronavirus",
+      "ndcg": {
+        "lexical": 0.8169203724240582,
+        "minilm": 0.9321572773044168,
+        "fusion": 0.9526058178152246,
+        "previous": 0.7572756071198872
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.047394182184775424,
+      "delta_vs_previous": 0.1953302106953374,
+      "grade2_in_corpus": 311,
+      "grade2_in_candidates": 29,
+      "grade2_at10": 9,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "18": {
+      "query": "what are the best masks for preventing infection by Covid-19?",
+      "ndcg": {
+        "lexical": 0.5850983541699564,
+        "minilm": 0.9159238567655444,
+        "fusion": 0.7532995842251066,
+        "previous": 0.94497705842548
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.24670041577489343,
+      "delta_vs_previous": -0.1916774742003734,
+      "grade2_in_corpus": 325,
+      "grade2_in_candidates": 41,
+      "grade2_at10": 6,
+      "top10_grades": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    "19": {
+      "query": "what type of hand sanitizer is needed to destroy Covid-19?",
+      "ndcg": {
+        "lexical": 0.5109435897123473,
+        "minilm": 0.3957543579996276,
+        "fusion": 0.5429596022500656,
+        "previous": 0.4174384643316027
+      },
+      "candidate_ceiling": 0.968189605900524,
+      "candidate_missing_gap": 0.03181039409947595,
+      "ordering_gap": 0.4252300036504585,
+      "delta_vs_previous": 0.12552113791846287,
+      "grade2_in_corpus": 45,
+      "grade2_in_candidates": 9,
+      "grade2_at10": 3,
+      "top10_grades": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    "20": {
+      "query": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+      "ndcg": {
+        "lexical": 0.914856882358379,
+        "minilm": 1.0,
+        "fusion": 1.0,
+        "previous": 0.901935382446135
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0,
+      "delta_vs_previous": 0.09806461755386497,
+      "grade2_in_corpus": 419,
+      "grade2_in_candidates": 70,
+      "grade2_at10": 10,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "21": {
+      "query": "what are the mortality rates overall and in specific populations",
+      "ndcg": {
+        "lexical": 0.6274092458891772,
+        "minilm": 0.6028078051365984,
+        "fusion": 0.7467045958894681,
+        "previous": 0.7085201141565949
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.25329540411053186,
+      "delta_vs_previous": 0.038184481732873254,
+      "grade2_in_corpus": 554,
+      "grade2_in_candidates": 54,
+      "grade2_at10": 7,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2,
+        2
+      ]
+    },
+    "22": {
+      "query": "are cardiac complications likely in patients with COVID-19?",
+      "ndcg": {
+        "lexical": 1.0,
+        "minilm": 1.0,
+        "fusion": 0.9350624941733295,
+        "previous": 0.9082950973757998
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.06493750582667046,
+      "delta_vs_previous": 0.026767396797529708,
+      "grade2_in_corpus": 340,
+      "grade2_in_candidates": 57,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "23": {
+      "query": "what kinds of complications related to COVID-19 are associated with hypertension?",
+      "ndcg": {
+        "lexical": 0.6952519685847603,
+        "minilm": 0.677349900037948,
+        "fusion": 0.6857763163106376,
+        "previous": 0.642314834288445
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.3142236836893624,
+      "delta_vs_previous": 0.04346148202219258,
+      "grade2_in_corpus": 190,
+      "grade2_in_candidates": 58,
+      "grade2_at10": 5,
+      "top10_grades": [
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    "24": {
+      "query": "what kinds of complications related to COVID-19 are associated with diabetes",
+      "ndcg": {
+        "lexical": 0.6747339175030839,
+        "minilm": 0.7042095631539147,
+        "fusion": 0.7681290381596588,
+        "previous": 0.931507644850844
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.23187096184034117,
+      "delta_vs_previous": -0.1633786066911852,
+      "grade2_in_corpus": 264,
+      "grade2_in_candidates": 70,
+      "grade2_at10": 7,
+      "top10_grades": [
+        1,
+        2,
+        2,
+        2,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "25": {
+      "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+      "ndcg": {
+        "lexical": 0.43231813227099475,
+        "minilm": 0.830266028814591,
+        "fusion": 0.6004704187399056,
+        "previous": 0.565747993246821
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.3995295812600944,
+      "delta_vs_previous": 0.034722425493084574,
+      "grade2_in_corpus": 375,
+      "grade2_in_candidates": 23,
+      "grade2_at10": 4,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        "unjudged"
+      ]
+    },
+    "26": {
+      "query": "what are the initial symptoms of Covid-19?",
+      "ndcg": {
+        "lexical": 0.8251154201194959,
+        "minilm": 1.0,
+        "fusion": 0.9016636008326595,
+        "previous": 0.72891152902702
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0983363991673405,
+      "delta_vs_previous": 0.17275207180563945,
+      "grade2_in_corpus": 635,
+      "grade2_in_candidates": 43,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        "unjudged"
+      ]
+    },
+    "27": {
+      "query": "what is known about those infected with Covid-19 but are asymptomatic?",
+      "ndcg": {
+        "lexical": 0.9668728882728055,
+        "minilm": 1.0,
+        "fusion": 1.0,
+        "previous": 0.8253944618643868
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0,
+      "delta_vs_previous": 0.1746055381356132,
+      "grade2_in_corpus": 289,
+      "grade2_in_candidates": 76,
+      "grade2_at10": 10,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "28": {
+      "query": "what evidence is there for the value of hydroxychloroquine in treating Covid-19?",
+      "ndcg": {
+        "lexical": 1.0,
+        "minilm": 1.0,
+        "fusion": 1.0,
+        "previous": 0.9305687780632227
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0,
+      "delta_vs_previous": 0.06943122193677731,
+      "grade2_in_corpus": 481,
+      "grade2_in_candidates": 85,
+      "grade2_at10": 10,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "29": {
+      "query": "which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?",
+      "ndcg": {
+        "lexical": 0.7116265990283089,
+        "minilm": 0.8889850296162729,
+        "fusion": 0.7932148673474445,
+        "previous": 0.9082950973757998
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.2067851326525555,
+      "delta_vs_previous": -0.11508023002835532,
+      "grade2_in_corpus": 342,
+      "grade2_in_candidates": 41,
+      "grade2_at10": 7,
+      "top10_grades": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        2
+      ]
+    },
+    "30": {
+      "query": "is remdesivir an effective treatment for COVID-19",
+      "ndcg": {
+        "lexical": 1.0,
+        "minilm": 1.0,
+        "fusion": 1.0,
+        "previous": 1.0
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0,
+      "delta_vs_previous": 0.0,
+      "grade2_in_corpus": 171,
+      "grade2_in_candidates": 74,
+      "grade2_at10": 10,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "31": {
+      "query": "How does the coronavirus differ from seasonal flu?",
+      "ndcg": {
+        "lexical": 0.5189588503648201,
+        "minilm": 0.3913499985119835,
+        "fusion": 0.45109802477386235,
+        "previous": 0.3455150170440645
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.5489019752261377,
+      "delta_vs_previous": 0.10558300772979784,
+      "grade2_in_corpus": 148,
+      "grade2_in_candidates": 11,
+      "grade2_at10": 3,
+      "top10_grades": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0
+      ]
+    },
+    "32": {
+      "query": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+      "ndcg": {
+        "lexical": 0.6086182388744239,
+        "minilm": 0.7523023213785022,
+        "fusion": 0.7125523635307982,
+        "previous": 0.21726071285222986
+      },
+      "candidate_ceiling": 0.968189605900524,
+      "candidate_missing_gap": 0.03181039409947595,
+      "ordering_gap": 0.25563724236972585,
+      "delta_vs_previous": 0.49529165067856834,
+      "grade2_in_corpus": 144,
+      "grade2_in_candidates": 9,
+      "grade2_at10": 6,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        "unjudged",
+        2
+      ]
+    },
+    "33": {
+      "query": "What vaccine candidates are being tested for Covid-19?",
+      "ndcg": {
+        "lexical": 0.88847461929413,
+        "minilm": 0.933745776545611,
+        "fusion": 0.9668728882728055,
+        "previous": 0.6975867170334054
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.033127111727194514,
+      "delta_vs_previous": 0.26928617123940013,
+      "grade2_in_corpus": 168,
+      "grade2_in_candidates": 31,
+      "grade2_at10": 9,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    "34": {
+      "query": "What are the longer-term complications of those who recover from COVID-19?",
+      "ndcg": {
+        "lexical": 0.5085084900019688,
+        "minilm": 0.42566281055137817,
+        "fusion": 0.6095071773423648,
+        "previous": 0.35262906612447653
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.3904928226576352,
+      "delta_vs_previous": 0.2568781112178883,
+      "grade2_in_corpus": 104,
+      "grade2_in_candidates": 12,
+      "grade2_at10": 6,
+      "top10_grades": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        2
+      ]
+    },
+    "35": {
+      "query": "What new public datasets are available related to COVID-19?",
+      "ndcg": {
+        "lexical": 0.8643145546088337,
+        "minilm": 0.9305687780632227,
+        "fusion": 1.0,
+        "previous": 0.6468562235661908
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0,
+      "delta_vs_previous": 0.35314377643380923,
+      "grade2_in_corpus": 188,
+      "grade2_in_candidates": 45,
+      "grade2_at10": 10,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "36": {
+      "query": "What is the protein structure of the SARS-CoV-2 spike?",
+      "ndcg": {
+        "lexical": 0.905211635630449,
+        "minilm": 0.94497705842548,
+        "fusion": 0.9016636008326595,
+        "previous": 0.8325041605093577
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0983363991673405,
+      "delta_vs_previous": 0.06915944032330179,
+      "grade2_in_corpus": 508,
+      "grade2_in_candidates": 88,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        0
+      ]
+    },
+    "37": {
+      "query": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+      "ndcg": {
+        "lexical": 0.62510379596487,
+        "minilm": 0.9668728882728055,
+        "fusion": 0.9321572773044168,
+        "previous": 0.8345627769090862
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.06784272269558322,
+      "delta_vs_previous": 0.09759450039533057,
+      "grade2_in_corpus": 317,
+      "grade2_in_candidates": 43,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    "38": {
+      "query": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+      "ndcg": {
+        "lexical": 0.7601677217036678,
+        "minilm": 1.0,
+        "fusion": 1.0,
+        "previous": 0.924301329451995
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0,
+      "delta_vs_previous": 0.07569867054800505,
+      "grade2_in_corpus": 689,
+      "grade2_in_candidates": 51,
+      "grade2_at10": 10,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "39": {
+      "query": "What is the mechanism of cytokine storm syndrome on the COVID-19?",
+      "ndcg": {
+        "lexical": 0.9256180470797136,
+        "minilm": 0.9102614474570914,
+        "fusion": 0.9608008655106622,
+        "previous": 0.8987583839637467
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.03919913448933776,
+      "delta_vs_previous": 0.062042481546915496,
+      "grade2_in_corpus": 460,
+      "grade2_in_candidates": 77,
+      "grade2_at10": 9,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "40": {
+      "query": "What are the observed mutations in the SARS-CoV-2 genome and how often do the mutations occur?",
+      "ndcg": {
+        "lexical": 1.0,
+        "minilm": 1.0,
+        "fusion": 1.0,
+        "previous": 1.0
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.0,
+      "delta_vs_previous": 0.0,
+      "grade2_in_corpus": 348,
+      "grade2_in_candidates": 95,
+      "grade2_at10": 10,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "41": {
+      "query": "What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?",
+      "ndcg": {
+        "lexical": 0.7631925784528222,
+        "minilm": 0.9363792118010481,
+        "fusion": 0.8572048559638626,
+        "previous": 0.8268133666517739
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.14279514403613736,
+      "delta_vs_previous": 0.030391489312088793,
+      "grade2_in_corpus": 230,
+      "grade2_in_candidates": 32,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "42": {
+      "query": "Does Vitamin D impact COVID-19 prevention and treatment?",
+      "ndcg": {
+        "lexical": 0.94497705842548,
+        "minilm": 0.8899541168509599,
+        "fusion": 0.8899541168509599,
+        "previous": 0.9574284411791895
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.11004588314904007,
+      "delta_vs_previous": -0.06747432432822953,
+      "grade2_in_corpus": 222,
+      "grade2_in_candidates": 60,
+      "grade2_at10": 9,
+      "top10_grades": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "43": {
+      "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+      "ndcg": {
+        "lexical": 0.5850983541699564,
+        "minilm": 0.8136152663221258,
+        "fusion": 0.7353797772725617,
+        "previous": 0.8568270051237653
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.26462022272743835,
+      "delta_vs_previous": -0.12144722785120365,
+      "grade2_in_corpus": 166,
+      "grade2_in_candidates": 50,
+      "grade2_at10": 7,
+      "top10_grades": [
+        2,
+        2,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    "44": {
+      "query": "How much impact do masks have on preventing the spread of the COVID-19?",
+      "ndcg": {
+        "lexical": 0.7141004497357689,
+        "minilm": 1.0,
+        "fusion": 0.9227128302108009,
+        "previous": 0.9574284411791895
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.07728716978919914,
+      "delta_vs_previous": -0.0347156109683886,
+      "grade2_in_corpus": 318,
+      "grade2_in_candidates": 52,
+      "grade2_at10": 8,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    "45": {
+      "query": "How has the COVID-19 pandemic impacted mental health?",
+      "ndcg": {
+        "lexical": 0.6359959780017231,
+        "minilm": 0.7883346499746094,
+        "fusion": 0.7887125008147067,
+        "previous": 0.7151213902526694
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.21128749918529333,
+      "delta_vs_previous": 0.07359111056203727,
+      "grade2_in_corpus": 490,
+      "grade2_in_candidates": 58,
+      "grade2_at10": 7,
+      "top10_grades": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    "46": {
+      "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+      "ndcg": {
+        "lexical": 0.8468317346717832,
+        "minilm": 0.30920225641185084,
+        "fusion": 0.8438473537695654,
+        "previous": 0.7883542950365111
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.15615264623043457,
+      "delta_vs_previous": 0.05549305873305432,
+      "grade2_in_corpus": 85,
+      "grade2_in_candidates": 18,
+      "grade2_at10": 7,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    "47": {
+      "query": "what are the health outcomes for children who contract COVID-19?",
+      "ndcg": {
+        "lexical": 0.5168014248698851,
+        "minilm": 0.510235289451865,
+        "fusion": 0.5887609347582059,
+        "previous": 0.28596813891237194
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.4112390652417941,
+      "delta_vs_previous": 0.30279279584583396,
+      "grade2_in_corpus": 317,
+      "grade2_in_candidates": 36,
+      "grade2_at10": 4,
+      "top10_grades": [
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    "48": {
+      "query": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+      "ndcg": {
+        "lexical": 0.94497705842548,
+        "minilm": 1.0,
+        "fusion": 0.968189605900524,
+        "previous": 0.4658230948382866
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.03181039409947595,
+      "delta_vs_previous": 0.5023665110622375,
+      "grade2_in_corpus": 257,
+      "grade2_in_candidates": 35,
+      "grade2_at10": 9,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    "49": {
+      "query": "do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?",
+      "ndcg": {
+        "lexical": 0.541963141453574,
+        "minilm": 0.6836403717755392,
+        "fusion": 0.7042781518020556,
+        "previous": 0.4240544959274162
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.29572184819794445,
+      "delta_vs_previous": 0.2802236558746394,
+      "grade2_in_corpus": 126,
+      "grade2_in_candidates": 11,
+      "grade2_at10": 4,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    "50": {
+      "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+      "ndcg": {
+        "lexical": 0.6573511770798403,
+        "minilm": 0.5956477953759407,
+        "fusion": 0.5981649688155983,
+        "previous": 0.624700997035876
+      },
+      "candidate_ceiling": 1.0,
+      "candidate_missing_gap": 0.0,
+      "ordering_gap": 0.40183503118440167,
+      "delta_vs_previous": -0.026536028220277674,
+      "grade2_in_corpus": 47,
+      "grade2_in_candidates": 11,
+      "grade2_at10": 3,
+      "top10_grades": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "aggregate": {
+    "queries": 50,
+    "actual_ndcg": 0.7795767489410619,
+    "candidate_ceiling": 0.9888064420910558,
+    "candidate_missing_gap": 0.011193557908944225,
+    "ordering_gap": 0.20922969314999387,
+    "queries_with_perfect_candidate_ceiling": 47
+  },
+  "diagnostic_note": "Ceilings use qrels and are NOT achievable model measurements. Gap decomposition is relative to the supplied judgments."
+}

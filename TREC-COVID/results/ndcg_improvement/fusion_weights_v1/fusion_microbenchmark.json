@@ -1,0 +1,29 @@
+{
+  "scope": "Cached fusion only, including result construction. 20 rotated/interleaved passes over 50 saved 100-candidate lists, no neural or database work. Not full request latency.",
+  "by_minilm_percent": {
+    "50": {
+      "samples": 1000,
+      "median_ms": 0.05766702815890312,
+      "p95_ms": 0.06841681897640228,
+      "maximum_ms": 0.1434579025954008
+    },
+    "60": {
+      "samples": 1000,
+      "median_ms": 0.0577080063521862,
+      "p95_ms": 0.0685462262481451,
+      "maximum_ms": 0.1296249683946371
+    },
+    "75": {
+      "samples": 1000,
+      "median_ms": 0.057854573242366314,
+      "p95_ms": 0.06887712515890598,
+      "maximum_ms": 0.15170895494520664
+    },
+    "90": {
+      "samples": 1000,
+      "median_ms": 0.05818740464746952,
+      "p95_ms": 0.06916611455380917,
+      "maximum_ms": 0.12225005775690079
+    }
+  }
+}

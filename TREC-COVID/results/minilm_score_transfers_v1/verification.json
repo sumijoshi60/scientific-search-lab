@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "five_queries": true,
+  "score_comparisons": 30,
+  "exact_scores_and_all100_ranks": true,
+  "score_readbacks_before": 13,
+  "score_readbacks_after": 1,
+  "model_passes_both": 13,
+  "identical_offline_Haiku_request_hashes": {
+    "per_batch": {
+      "1": "7a805fb3da6efa93e3b30e630966ff835a0dd7501dc6acd1075158e0d55ea0de",
+      "12": "860df8380fb124c5c8fce87df17b36479ae9521d985d8291e579d1a9e5cbdeab",
+      "25": "ccf2222331b9862cd12f0fcea502be3d64c7c83c0830cc495ec6bd8d9aa3672c",
+      "38": "d1b845be86f933601b535f134f21edc234a12363703efd55410f96a0b2bdfe48",
+      "50": "09f8c6fc3943d2a1a41379fcfe9c6cc1398a4747cfc7bf7126e5c261001f3091"
+    },
+    "deferred": {
+      "1": "7a805fb3da6efa93e3b30e630966ff835a0dd7501dc6acd1075158e0d55ea0de",
+      "12": "860df8380fb124c5c8fce87df17b36479ae9521d985d8291e579d1a9e5cbdeab",
+      "25": "ccf2222331b9862cd12f0fcea502be3d64c7c83c0830cc495ec6bd8d9aa3672c",
+      "38": "d1b845be86f933601b535f134f21edc234a12363703efd55410f96a0b2bdfe48",
+      "50": "09f8c6fc3943d2a1a41379fcfe9c6cc1398a4747cfc7bf7126e5c261001f3091"
+    }
+  },
+  "API_calls": 0,
+  "credential_reads": 0,
+  "production_and_saved_results_preserved": true,
+  "streamlit_cache_revision_preserved": true,
+  "protected_files": 73
+}

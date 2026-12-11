@@ -1,0 +1,65 @@
+{
+  "scope": "Targeted masked consistency check, not a complete second assessment or human validation",
+  "records_rechecked": 6,
+  "initial_agreements": 4,
+  "initial_disagreements": 2,
+  "resolutions": [
+    {
+      "query_id": "DRAFT-48",
+      "packet_id": "DRAFT-48-P012",
+      "initial_grade": 2,
+      "second_AI_grade": 1,
+      "final_grade": null,
+      "resolution": "Unresolved boundary left ungraded"
+    },
+    {
+      "query_id": "DRAFT-49",
+      "packet_id": "DRAFT-49-P002",
+      "initial_grade": 0,
+      "second_AI_grade": 0,
+      "final_grade": 0,
+      "resolution": "Agreement; original grade retained"
+    },
+    {
+      "query_id": "DRAFT-49",
+      "packet_id": "DRAFT-49-P033",
+      "initial_grade": 1,
+      "second_AI_grade": 1,
+      "final_grade": 1,
+      "resolution": "Agreement; original grade retained"
+    },
+    {
+      "query_id": "DRAFT-50",
+      "packet_id": "DRAFT-50-P022",
+      "initial_grade": 1,
+      "second_AI_grade": 0,
+      "final_grade": null,
+      "resolution": "Unresolved boundary left ungraded"
+    },
+    {
+      "query_id": "DRAFT-42",
+      "packet_id": "DRAFT-42-P013",
+      "initial_grade": 1,
+      "second_AI_grade": 1,
+      "final_grade": 1,
+      "resolution": "Agreement; original grade retained"
+    },
+    {
+      "query_id": "DRAFT-41",
+      "packet_id": "DRAFT-41-P013",
+      "initial_grade": 2,
+      "second_AI_grade": 2,
+      "final_grade": 2,
+      "resolution": "Agreement; original grade retained"
+    }
+  ],
+  "related_duplicate_also_ungraded": {
+    "query_id": "DRAFT-50",
+    "packet_id": "DRAFT-50-P041",
+    "initial_grade": 1,
+    "final_grade": null,
+    "reason": "Same substantive title/abstract evidence as P022; consistent abstention"
+  },
+  "guide_changed": false,
+  "search_metrics_consulted": false
+}

@@ -1,0 +1,33 @@
+{
+  "documents": 171332,
+  "terms": 214752,
+  "postings": 16251994,
+  "parameters": {
+    "k1": 1.5,
+    "b": 0.75,
+    "epsilon": 0.25,
+    "average_document_length": 169.42885742301496
+  },
+  "scoring": "Original float64 per-term BM25 contributions, accumulated in original query-token order; duplicates retained",
+  "artifact_sha256": {
+    "offsets.npy": "2833a4645bb7709629b266f15ba0dda9d927ad8b9aa1c722f971373c67c539a7",
+    "rows.npy": "0e978c6f31690289f3e3cf1bd534c7a3b411fffc94c846d4717f5e7c9fecad32",
+    "frequencies.npy": "e6efd426aea507886bff14c2d0d511b3cc9bfe0dcd8eca5ab28c8dab73233f20",
+    "impacts.npy": "0a99f9b6dcb23c7126b63758deb70c78c186a2e89ded541f5036bcb5d938b060",
+    "document_lengths.npy": "fe23641736883dbcf77733add59503f39d71564a64bc8a705e71b58ad6099e3e",
+    "vocabulary.json": "70c7816ef8cbe9108a91b3769491fb09e1584dbf0722009e5b8d1e6c8474c90a",
+    "document_ids.json": "db324e37559a5bd959608544ed4223db86a1333cc63bf43a84294198c307098a"
+  },
+  "dataset": {
+    "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+    "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+    "documents": 171332,
+    "revision": 1
+  },
+  "source": "PostgreSQL repeatable-read snapshot",
+  "recipe_source_sha256": {
+    "exploratory_models.py": "4e2bf36669926e5b4740335c6a7839e751d1c5ed05b493778d99e9472e6bfa64",
+    "inverted_bm25.py": "9a85bc9aefa60dd80bf5b2a43a4ebc77fdbd08198da15e73bfa63ea85d02b43f",
+    "tfidf_pipeline.py": "afc8998c72547b4b8f58c99107dedda58bea8a126cc33fcc8b1bcef3a5a1b6f2"
+  }
+}

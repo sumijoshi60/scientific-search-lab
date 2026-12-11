@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "tests_run": 48,
+  "failures": 0,
+  "errors": 0,
+  "modules": [
+    "test_publication_identity",
+    "test_publication_dedup_search",
+    "test_publication_dedup_evaluation",
+    "test_haiku_streamlit",
+    "test_result_cache",
+    "test_usefulness_feedback"
+  ],
+  "no_paid_API_calls": true,
+  "legacy_model_heavy_suite": "Not completed; interrupted after inadvertently selecting unrelated semantic integration tests. Focused regression suite completed instead."
+}

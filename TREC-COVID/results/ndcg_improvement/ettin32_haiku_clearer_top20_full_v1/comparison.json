@@ -1,0 +1,182 @@
+{
+  "status": "complete",
+  "completed_queries": 50,
+  "metrics": {
+    "Ettin32 + Haiku20: clearer prompt": {
+      "nDCG@10": 0.8804636528971005,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9766666666666666
+    },
+    "MiniLM + Haiku20: clearer prompt": {
+      "nDCG@10": 0.873032222143791,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    },
+    "Ettin32 alone": {
+      "nDCG@10": 0.8150929897352066,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9373333333333334
+    },
+    "MiniLM alone": {
+      "nDCG@10": 0.7592823005785373,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.8723333333333333
+    },
+    "Ettin68/BM25 + Nemotron20": {
+      "nDCG@10": 0.8901969914386576,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    }
+  },
+  "latency": {
+    "Ettin32 + Haiku20: clearer prompt": {
+      "mean_seconds": 3.9818835733877496,
+      "median_seconds": 3.8192579789320007,
+      "p95_seconds": 5.142524670623243,
+      "max_seconds": 5.634321666089818,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "MiniLM + Haiku20: clearer prompt": {
+      "mean_seconds": 4.887326514935121,
+      "median_seconds": 4.6680646039312705,
+      "p95_seconds": 5.967581214639358,
+      "max_seconds": 6.866981917060912,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "Ettin32 alone": {
+      "mean_seconds": 1.7929798233229668,
+      "median_seconds": 1.7547367910156026,
+      "p95_seconds": 2.062374058342539,
+      "max_seconds": 2.102667166851461,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "MiniLM alone": {
+      "mean_seconds": 1.468788717566058,
+      "median_seconds": 1.4693790210876614,
+      "p95_seconds": 1.651436694082804,
+      "max_seconds": 1.6906354578677565,
+      "over_1_5_seconds": 18,
+      "queries": 50
+    },
+    "Ettin68/BM25 + Nemotron20": {
+      "mean_seconds": 7.351304191690869,
+      "median_seconds": 7.28574441652745,
+      "p95_seconds": 9.456185352278407,
+      "max_seconds": 11.371698500122875,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    }
+  },
+  "comparisons": {
+    "MiniLM + Haiku20: clearer prompt": {
+      "mean_delta": 0.007431430753309813,
+      "query_paired_percentile_95": [
+        -0.013650320482710568,
+        0.02920804370894899
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 24,
+      "ties": 9,
+      "regressions": 17,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "Ettin32 alone": {
+      "mean_delta": 0.06537066316189391,
+      "query_paired_percentile_95": [
+        0.03136001893293629,
+        0.10397410864610367
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 29,
+      "ties": 12,
+      "regressions": 9,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "MiniLM alone": {
+      "mean_delta": 0.12118135231856308,
+      "query_paired_percentile_95": [
+        0.07094907162699833,
+        0.17363102438259156
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 32,
+      "ties": 8,
+      "regressions": 10,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "Ettin68/BM25 + Nemotron20": {
+      "mean_delta": -0.009733338541557203,
+      "query_paired_percentile_95": [
+        -0.026519926710678536,
+        0.006774839791481396
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 12,
+      "ties": 16,
+      "regressions": 22,
+      "draws": 5000,
+      "seed": 20261116
+    }
+  },
+  "reliability": {
+    "Ettin32 + Haiku20: clearer prompt": {
+      "generation_calls": 50,
+      "initial_invalid_queries": 0,
+      "total_invalid_outputs": 0,
+      "retries": 0,
+      "recovered_queries": 0,
+      "fallbacks": 0
+    },
+    "MiniLM + Haiku20: clearer prompt": {
+      "generation_calls": 50,
+      "initial_invalid_queries": 0,
+      "total_invalid_outputs": 0,
+      "retries": 0,
+      "recovered_queries": 0,
+      "fallbacks": 0
+    }
+  },
+  "estimated_api_cost_usd": {
+    "Ettin32 + Haiku20: clearer prompt": "0.0547299",
+    "MiniLM + Haiku20: clearer prompt": "0.0549442",
+    "Ettin32 alone": "0",
+    "MiniLM alone": "0",
+    "Ettin68/BM25 + Nemotron20": "0"
+  },
+  "usage": {
+    "input_tokens": 529799,
+    "output_tokens": 3500
+  },
+  "llm_stage": {
+    "mean_seconds": 2.183913613348268,
+    "median_seconds": 2.0331996249733493,
+    "p95_seconds": 3.10324337312486,
+    "max_seconds": 4.00349129200913,
+    "over_1_5_seconds": 50,
+    "queries": 50
+  },
+  "counter": {
+    "mean_seconds": 0.40939309997018425,
+    "median_seconds": 0.3992275415221229,
+    "p95_seconds": 0.48922909182729196,
+    "max_seconds": 0.6143552921712399,
+    "over_1_5_seconds": 0,
+    "queries": 50
+  },
+  "top20_membership_changed_queries": 50,
+  "scope": "All50 reused exploratory topics. Only local reranker changes MiniLM→Ettin32; no fusion, unchanged clearer Haiku prompt/top20/settings. Same BM25 candidate100, different top20 paper exposure/order. Ettin complete and separate50 local MiniLM control timings fresh; full MiniLM+Haiku and Nemotron timings historical. Include counter,retry,fallback; exclude preparation/browser. Generative/provider/machine variability remains. Token-priced estimates, invoice authoritative."
+}

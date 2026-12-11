@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-311013a2479e0bb29b86",
+  "title": "Intubation and mechanical ventilation of patients with COVID-19: what should we tell them?",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 132,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Severe COVID-19 illness is characterised by the development of Acute Respiratory Distress Syndrome (ARDS), for which the mainstay of treatment is represented by mechanical ventilation. Mortality associated with ARDS due to other causes is in the range of 40-60%, but currently available data are not yet sufficient to draw safe conclusions on the prognosis of COVID-19 patients who require mechanical ventilation. Based on data from cohorts of the related coronavirus-associated illnesses, that is to say Severe Acute Respiratory Syndrome (SARS) and Middle East Respiratory Syndrome (MERS), prognosis would seem to be worse than ARDS due to other causes such as trauma and other infections. Discussion of prognosis is central to obtaining informed consent for intubation, but in the absence of definitive data it is not clear exactly what this discussion should entail."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-14",
+      "question": "How do doctors know when a COVID patient is ready to come off a ventilator?",
+      "guide": {
+        "query_id": "DRAFT-14",
+        "question": "How do doctors know when a COVID patient is ready to come off a ventilator?",
+        "information_need": "How to assess readiness to stop invasive ventilation in COVID patients.",
+        "grade_2_fully_relevant": "Weaning, spontaneous-breathing assessment, extubation criteria, liberation outcomes or practical COVID-specific guidance.",
+        "grade_1_partly_relevant": "Related ventilator management without readiness criteria, or applicable non-COVID weaning evidence.",
+        "grade_0_not_relevant": "Hospital admission/triage decisions or long-term recovery studies with no ventilator-liberation information."
+      }
+    }
+  ]
+}

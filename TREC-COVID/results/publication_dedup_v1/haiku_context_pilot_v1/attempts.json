@@ -1,0 +1,332 @@
+[
+  {
+    "token": "21_baseline_1",
+    "query_id": "21",
+    "mode": "baseline",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:03.033563+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "8ae0ab17c5b6d8d9e72322a4e7e5568867a53846eceacb0a23089344291eb8be",
+    "response_sha256": "39f2b084559761c0c7acf606f78cfba611f49c08e0b1c6a76cf82da2a2ece1ba",
+    "usage": {
+      "input_tokens": 15745,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 4.747063084039837,
+    "ended_utc": "2026-12-02T16:35:07.783460+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0016095"
+  },
+  {
+    "token": "21_context_1",
+    "query_id": "21",
+    "mode": "context",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:08.211251+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "0d17d9ac127130474ff185f2106294bbc460fe519d255ff6e9badac694ed2ae4",
+    "response_sha256": "dbfebf7810a551d9f189d2112de38f1a6b7013fc01dd12aa0107ff9269cd3981",
+    "usage": {
+      "input_tokens": 16186,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 1.1242879999335855,
+    "ended_utc": "2026-12-02T16:35:09.338295+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0016536"
+  },
+  {
+    "token": "50_context_1",
+    "query_id": "50",
+    "mode": "context",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:09.723681+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "a0321af5aa980a7f3be5247ee0288fd8bdcde5545ac6eadda465c69262e8425f",
+    "response_sha256": "1ca04740624f6c07870f59e4dd73b95c33b2d0c2e0814b88635b0bfc9190606d",
+    "usage": {
+      "input_tokens": 11571,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 1.4008750000502914,
+    "ended_utc": "2026-12-02T16:35:11.128469+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0011921"
+  },
+  {
+    "token": "50_baseline_1",
+    "query_id": "50",
+    "mode": "baseline",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:11.497955+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "1bad5c82eeeb80ff954d1a0a93b6481ecddcbcaf532681ef8ca7d034b88f8974",
+    "response_sha256": "71a5e049c58c376bebf1e057de61e131fb421f14adef4b49e90d70372dff4ce5",
+    "usage": {
+      "input_tokens": 11130,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 1.1878970828838646,
+    "ended_utc": "2026-12-02T16:35:12.689402+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0011480"
+  },
+  {
+    "token": "11_baseline_1",
+    "query_id": "11",
+    "mode": "baseline",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:13.090440+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "d7347f24364cea1ee72d6b212639671d2f91ae6068726ed73bc237ba5792f26e",
+    "response_sha256": "d955865dd391a9e37616d7889cd86b5ff915dcc7c65c480173b92105d40312da",
+    "usage": {
+      "input_tokens": 9437,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 1.2150243339128792,
+    "ended_utc": "2026-12-02T16:35:14.307958+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0009787"
+  },
+  {
+    "token": "11_context_1",
+    "query_id": "11",
+    "mode": "context",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:14.740161+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "eb82646e84efed182e209c68a4bec3928d918aa4670b84a8073fc9624086d785",
+    "response_sha256": "252604488cd6d0822c4b0f92e0f9452a6dfd91014dd078a681a499dbb4528e9e",
+    "usage": {
+      "input_tokens": 9878,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 1.4026619580108672,
+    "ended_utc": "2026-12-02T16:35:16.145820+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0010228"
+  },
+  {
+    "token": "31_context_1",
+    "query_id": "31",
+    "mode": "context",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:16.533973+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "61b95eaae31895f9bf8aa62ec4ca285fdecca129022c7c8f799f1d688afe79b8",
+    "response_sha256": "207631c9c444b4318364277d37e7eb386605dfe10a3c5cb6c84a584e3e63c06d",
+    "usage": {
+      "input_tokens": 10738,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 1.7216751670930535,
+    "ended_utc": "2026-12-02T16:35:18.259985+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0011088"
+  },
+  {
+    "token": "31_baseline_1",
+    "query_id": "31",
+    "mode": "baseline",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:18.613236+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "2ddcadb75c82592c55db83b56137c9205340f06390ad3bfc5e97b655e85b3be3",
+    "response_sha256": "bf6edddbff3729446f60fa891a6e177af640e0aaee61ad7c08f15f5a6c52bf1a",
+    "usage": {
+      "input_tokens": 10297,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 1.0834665419533849,
+    "ended_utc": "2026-12-02T16:35:19.700026+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0010647"
+  },
+  {
+    "token": "1_baseline_1",
+    "query_id": "1",
+    "mode": "baseline",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:20.061021+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "420682913d89726e60d4d916195ffab1d4cc4cfe193e2217e60926b3d449c8f8",
+    "response_sha256": "038af08c53ecf9aaf6e47c4f05be5b50f028f8b910fa0b92e9cd27bc1fae1f3e",
+    "usage": {
+      "input_tokens": 9357,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 1.1852062079124153,
+    "ended_utc": "2026-12-02T16:35:21.249319+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0009707"
+  },
+  {
+    "token": "1_context_1",
+    "query_id": "1",
+    "mode": "context",
+    "attempt": 1,
+    "status": "response",
+    "usage_verified": true,
+    "started_utc": "2026-12-02T16:35:21.652052+00:00",
+    "reservation_USD": "0.0055120",
+    "payload_sha256": "d01e1055efe4093fba3d50fb6f79b6151935af6084a0d8ad2a339c3f36390bf1",
+    "response_sha256": "8bbdbc52fee46ae1349e9275dc932f8a88326371912dc3d956a7f6d2f298f00f",
+    "usage": {
+      "input_tokens": 9798,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "returned_model": "claude-haiku-5-5",
+    "native_seconds": 1.8507442080881447,
+    "ended_utc": "2026-12-02T16:35:23.506532+00:00",
+    "billing_unknown": false,
+    "verified_cost_USD": "0.0010148"
+  }
+]

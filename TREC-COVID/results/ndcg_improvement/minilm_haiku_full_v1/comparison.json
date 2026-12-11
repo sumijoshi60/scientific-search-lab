@@ -1,0 +1,141 @@
+{
+  "status": "complete",
+  "completed_queries": 50,
+  "pilot_queries_reused": 5,
+  "new_queries": 45,
+  "metrics": {
+    "MiniLM": {
+      "nDCG@10": 0.7592823005785373,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.8723333333333333
+    },
+    "MiniLM + Haiku": {
+      "nDCG@10": 0.8763187228671143,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.98
+    },
+    "Ettin-68M / BM25": {
+      "nDCG@10": 0.8336490230336396,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9516666666666667
+    },
+    "Ettin fusion + Nemotron": {
+      "nDCG@10": 0.8901969914386576,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    }
+  },
+  "latency": {
+    "MiniLM": {
+      "mean_seconds": 2.393071973249316,
+      "median_seconds": 2.354918103897944,
+      "p95_seconds": 3.039915968989953,
+      "max_seconds": 3.2655700829345733,
+      "over_1_5_seconds": 50,
+      "observations": 50
+    },
+    "MiniLM + Haiku": {
+      "mean_seconds": 4.677063580788672,
+      "median_seconds": 4.559144791564904,
+      "p95_seconds": 5.9877633150201275,
+      "max_seconds": 6.656149166869,
+      "over_1_5_seconds": 50,
+      "observations": 50
+    },
+    "Ettin-68M / BM25": {
+      "mean_seconds": 6.347728824177757,
+      "median_seconds": 6.452055916539393,
+      "p95_seconds": 7.043715581484139,
+      "max_seconds": 8.159700707998127,
+      "over_1_5_seconds": 50,
+      "observations": 50
+    },
+    "Ettin fusion + Nemotron": {
+      "mean_seconds": 7.351304191690869,
+      "median_seconds": 7.28574441652745,
+      "p95_seconds": 9.456185352278407,
+      "max_seconds": 11.371698500122875,
+      "over_1_5_seconds": 50,
+      "observations": 50
+    }
+  },
+  "comparisons": {
+    "MiniLM": {
+      "mean_delta": 0.11703642228857658,
+      "query_paired_percentile_95": [
+        0.0744739221024935,
+        0.16112595204399682
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 32,
+      "ties": 8,
+      "regressions": 10,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "Ettin-68M / BM25": {
+      "mean_delta": 0.04266969983347455,
+      "query_paired_percentile_95": [
+        0.018334786635009526,
+        0.0682394140989302
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 29,
+      "ties": 7,
+      "regressions": 14,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "Ettin fusion + Nemotron": {
+      "mean_delta": -0.01387826857154371,
+      "query_paired_percentile_95": [
+        -0.032924772376425236,
+        0.005179069554501317
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 14,
+      "ties": 11,
+      "regressions": 25,
+      "draws": 5000,
+      "seed": 20261116
+    }
+  },
+  "generation_calls": {
+    "total": 50,
+    "new": 45,
+    "reused_pilot": 5
+  },
+  "retries": 0,
+  "fallbacks": 0,
+  "estimated_cost_usd": "0.0537142",
+  "new_estimated_cost_usd": "0.0480285",
+  "usage": {
+    "input_tokens": 519142,
+    "output_tokens": 3600
+  },
+  "application_cap_usd": "0.60",
+  "conservative_reserved_usd": "0.2537257",
+  "haiku_stage": {
+    "mean_seconds": 2.278290451732464,
+    "median_seconds": 2.1141014584572986,
+    "p95_seconds": 3.333393831178545,
+    "max_seconds": 4.000586375128478,
+    "over_1_5_seconds": 50,
+    "observations": 50
+  },
+  "token_counter": {
+    "mean_seconds": 0.3962111883284524,
+    "median_seconds": 0.3862447284627706,
+    "p95_seconds": 0.4599081776803359,
+    "max_seconds": 0.5161412081215531,
+    "over_1_5_seconds": 0,
+    "observations": 50
+  },
+  "scope": "All50 reused exploratory topics, not held-out. MiniLM/Haiku timing combines pilot5 and new45 actual elapsed requests including free token counting and retry/fallback. Ettin/BM25 freshly timed50; Nemotron timing historical across quota sessions. Loading, warmup and browser excluded. Different cascades, not isolated LLM comparison. Token-priced estimates, Console billing authoritative."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "old_files_checked": 367,
+  "changed_existing_paths": [
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/app.py",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/README.md"
+  ],
+  "old_versions_and_full_evaluation_preserved": true,
+  "offline_tests_passed": 9,
+  "existing_ui_regression_passed": true,
+  "live_UI_one_free_API_request_passed": true,
+  "reported_live_cost": 0,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "compare_shared_base_search_verified": true,
+  "quota_price_retry_fallback_guards_checked": true,
+  "key_private_and_not_in_outputs": true,
+  "default_preserved": "Original TF-IDF",
+  "server_url": "http://127.0.0.1:8503"
+}

@@ -1,0 +1,15 @@
+{
+  "exit_code": 0,
+  "command": [
+    "sh",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/.agents/skills/impeccable/scripts/impeccable",
+    "detect",
+    "--json",
+    "--no-consent-hiding",
+    "--no-overlay-hiding",
+    "--viewport",
+    "390x844",
+    "http://127.0.0.1:8503/"
+  ],
+  "app_sha256": "a6e16fcf5e5237b8c5ed371ebf1c5022ca6cfddff053766fba8daecca9da6629"
+}

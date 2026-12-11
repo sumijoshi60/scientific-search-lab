@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-11-26T08:45:30.228373+00:00",
+  "scope": "saved-ranking combination only",
+  "live_version_built": false,
+  "recommendation": "Keep existing68M/BM25 fusion; new ensemble has no observed quality gain over it",
+  "output_sha256": {
+    "protected_before.json": "ae13dc48666c358208ca52e3bfab28ddd017e86ab3d8a20e670e21b0b9cc930d",
+    "source_manifest.json": "070615e2396fc731d9a37c05d49a5cc5fbc3b1ff509559c73b6bc41a04e1a8af",
+    "REPORT.md": "e51bd993d92d9bedc7d2e786ff4e0f10f16123c7d2795f1b1b14e1d6a57e91e2",
+    "run.log": "46a51c7294d96ef82aa47cdfcb3d8c68de3fa6ede69fb99a317bee342d14124f",
+    "examples.json": "8e8848a7382f0e112ed0c2e339ac0eeb1d5ac1a7dcda229f8f412e09176a1310",
+    "fusion_timings.json": "0d0f3059a0a40881024dacb1c8913dfbbd4c7573b2212a9ccf54247d85d43214",
+    "comparison.json": "46a51c7294d96ef82aa47cdfcb3d8c68de3fa6ede69fb99a317bee342d14124f",
+    "rankings.tsv": "b9f043bf01a6ab11ee773bca9be92fe2f350e792c849d5d85c09e68566bef12c",
+    "protocol.json": "9931d6d0e2374e40b8acf001968178119dfff85f0f9580d978cbf90da9877be0",
+    "verification.json": "5582af5e85d1548832bc072f5a971d40684a7d1e30627af639a5570009b3e63b",
+    "per_query_comparison.tsv": "231078c0ee39ad8c7d30c3ad8c856d2443df3c596109f953d8089d1b46f79043",
+    "evaluation.json": "720056d2188ff39f610023eb5d60e0f92b20ad2d9e993562d5febf54a5b38196"
+  }
+}

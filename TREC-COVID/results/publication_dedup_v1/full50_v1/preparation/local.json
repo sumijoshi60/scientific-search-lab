@@ -1,0 +1,21 @@
+{
+  "report": {
+    "method": "minilm_haiku_unique",
+    "status": "ready",
+    "preparation_seconds": 12.542882875073701,
+    "extra_warmup_seconds": 2.353769333101809,
+    "load_and_first_pass_seconds": 10.189113541971892,
+    "internal_requests": 2,
+    "index_source": "postgres",
+    "group_map_revision": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+    "performed": true
+  },
+  "paid_generations": 0,
+  "local_worker": {
+    "pid": 65320,
+    "loaded": true,
+    "kind": "minilm",
+    "device": "mps",
+    "batch_size": 8
+  }
+}

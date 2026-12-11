@@ -1,0 +1,33 @@
+{
+  "method": "pg_and",
+  "metrics": {
+    "nDCG@10": 0.2700758169615287,
+    "Recall@100": 0.02774715235765849,
+    "MRR@10": 0.4818571428571428
+  },
+  "queries": 50,
+  "corpus_documents": 171332,
+  "ranking_rows": 1588,
+  "queries_with_no_results": 16,
+  "queries_returning_under_100": 39,
+  "queries_without_relevant_top10": 19,
+  "client_latency": {
+    "n": 150,
+    "mean_ms": 4.044126152681808,
+    "median_ms": 2.6918540243059397,
+    "p95_ms": 11.860040947794914,
+    "max_ms": 36.238000029698014,
+    "under_1500_ms": 150
+  },
+  "server_execution_latency": {
+    "n": 50,
+    "mean_ms": 3.2843,
+    "median_ms": 2.12,
+    "p95_ms": 10.091,
+    "max_ms": 17.445,
+    "under_1500_ms": 50
+  },
+  "evaluator": "Existing ir_measures pytrec_eval nDCG/Recall and msmarco RR; library/direct arithmetic checks passed",
+  "ignored_minus1_assessments": 2,
+  "ranking_stable_all_rounds": true
+}

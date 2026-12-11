@@ -1,0 +1,18 @@
+{
+  "status": "full50_evaluation_complete",
+  "routes": [
+    "ettin",
+    "minilm",
+    "best_fusion"
+  ],
+  "query_count": 50,
+  "ettin_ndcg": 0.8150929897352066,
+  "new_best_observed_ndcg": true,
+  "above_0_90": false,
+  "ettin_complete_request_median_seconds": 1.742859999416396,
+  "ettin_over_1_5_seconds": 48,
+  "controls_reproduced_exactly": true,
+  "all_preexisting_files_unchanged": true,
+  "apps_changed": false,
+  "evaluation": "Exploratory reused topics"
+}

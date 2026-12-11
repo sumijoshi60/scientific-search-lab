@@ -1,0 +1,28 @@
+{
+  "sources_sha256": {
+    "TREC-COVID/weighted_quality_fusion.py": "fc51112ee94aa99e367bfd8d2f329eac2c165556495e232cfddb46ed0eb04cc8",
+    "TREC-COVID/compare_quality_fusion_weights.py": "4e027b6fab8e2aecb88bed430701c6c8fe050997f2db8f04a44f07880f344a48",
+    "TREC-COVID/benchmark_quality_fusion_weights.py": "bcc81c4ce58f2556a7513022e98e14e5d1b41bf0edbe74e9fe125a466018aaf7",
+    "TREC-COVID/test_weighted_quality_fusion.py": "025b09e206d78305bb9d79e6ab4345a87f2d88d241c07596143cd5a5906e46cf",
+    "TREC-COVID/search_weighted_quality.py": "8a80be9c6112e4d0821fbd7bc085e41a7e09593b67f84fdde901a0eba96623d8"
+  },
+  "protocol_sha256": "f7337b9a747bf3233b1e41a907b206c0081d5f6f43000a3af5954f36046c750d",
+  "results_sha256": {
+    "protected_before.json": "b295bb16692f055d907b0b6fd6f007faf13b23e2432ef2fbdf0c9b0e5bb76061",
+    "REPORT.md": "be2dd7be9704231f1529a3060c636b6f7133e1a3fff75655acb4caff411638f2",
+    "examples.json": "3caca98a26bd09ee19f8b77f6fa06e09ad5e1570a8aa9d6737cdbb300a59774c",
+    "preservation.json": "20645082dfa3a2a403cf45978f9742257ad16ba478d31d96b713aa2d623836d0",
+    "comparison.json": "497f5fa62e18ffeeb644a0f51a9c8433d3ad40b8972594330907329e0a01ce8e",
+    "protocol.json": "f7337b9a747bf3233b1e41a907b206c0081d5f6f43000a3af5954f36046c750d",
+    "fusion_microbenchmark.json": "d27fc619de52533a63b75b3d2a51b90665ca6a9198c62365873629fe6ed44587",
+    "latency.json": "7e3d1beddef074f69bb053646f19c92285bb2ae4d20768d398cc97cea3412d47",
+    "minilm_90/rankings.tsv": "81fe8291d370c33b1825bd3bcb7491cccb090d0fbcb6262ee80af82976a5b19f",
+    "minilm_90/evaluation.json": "661ae00e731fd2b87461e719b761593cadf73c606048e4d6b1bff46fc44ca522",
+    "minilm_75/rankings.tsv": "53225ee1dec4e3b2dbfcd64749deed60047067a620625c7a75188cdaf8cea3f0",
+    "minilm_75/evaluation.json": "f534204e417e56d9a8bde6219a5070967ce0526c914147a52243f11903820029",
+    "minilm_50/rankings.tsv": "9d7604ea100187256291fe9a2dd5c5081bac037ecf8c415f6c8aef6913188c60",
+    "minilm_50/evaluation.json": "b706c9e8afe300b0e54d0655f11c892e2fb6f4182084b9cfd76a64f91c171f09",
+    "minilm_60/rankings.tsv": "65eb329f5779e949f17efa8b7656d72a1cb2aa7eab94c973143b7d9b1ea09a87",
+    "minilm_60/evaluation.json": "249ef6e204d5ffa2dbd4ac40ec79bcd8643f0f85dd859999e5824e591d0a7e70"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "status": "complete",
+  "completed_queries": 50,
+  "depth": 30,
+  "metrics": {
+    "MiniLM + Haiku: clearer top30": {
+      "nDCG@10": 0.8680892531706668,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.99
+    },
+    "MiniLM + Haiku: clearer top20": {
+      "nDCG@10": 0.873032222143791,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    },
+    "MiniLM alone": {
+      "nDCG@10": 0.7592823005785373,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.8723333333333333
+    },
+    "Ettin fusion + Nemotron20": {
+      "nDCG@10": 0.8901969914386576,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    }
+  },
+  "latency": {
+    "MiniLM + Haiku: clearer top30": {
+      "mean_seconds": 4.636722665801645,
+      "median_seconds": 4.444895812426694,
+      "p95_seconds": 6.224863585876299,
+      "max_seconds": 7.885809417115524,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "MiniLM + Haiku: clearer top20": {
+      "mean_seconds": 4.887326514935121,
+      "median_seconds": 4.6680646039312705,
+      "p95_seconds": 5.967581214639358,
+      "max_seconds": 6.866981917060912,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "MiniLM alone": {
+      "mean_seconds": 1.9662307100230827,
+      "median_seconds": 1.8131501249736175,
+      "p95_seconds": 2.692714531265665,
+      "max_seconds": 3.2389644170179963,
+      "over_1_5_seconds": 47,
+      "queries": 50
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_seconds": 7.351304191690869,
+      "median_seconds": 7.28574441652745,
+      "p95_seconds": 9.456185352278407,
+      "max_seconds": 11.371698500122875,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    }
+  },
+  "comparisons": {
+    "MiniLM + Haiku: clearer top20": {
+      "mean_delta": -0.0049429689731239354,
+      "query_paired_percentile_95": [
+        -0.033861512650209244,
+        0.02228313484966386
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 22,
+      "ties": 14,
+      "regressions": 14,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "MiniLM alone": {
+      "mean_delta": 0.10880695259212934,
+      "query_paired_percentile_95": [
+        0.05934204166015636,
+        0.1622325051240576
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 31,
+      "ties": 8,
+      "regressions": 11,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_delta": -0.022107738267990954,
+      "query_paired_percentile_95": [
+        -0.05371142627617698,
+        0.00821082414266668
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 15,
+      "ties": 12,
+      "regressions": 23,
+      "draws": 5000,
+      "seed": 20261116
+    }
+  },
+  "reliability": {
+    "MiniLM + Haiku: clearer top30": {
+      "generation_calls": 51,
+      "initial_invalid_queries": 1,
+      "total_invalid_outputs": 1,
+      "retries": 1,
+      "recovered_queries": 1,
+      "fallbacks": 0
+    },
+    "MiniLM + Haiku: clearer top20": {
+      "generation_calls": 50,
+      "initial_invalid_queries": 0,
+      "total_invalid_outputs": 0,
+      "retries": 0,
+      "recovered_queries": 0,
+      "fallbacks": 0
+    }
+  },
+  "estimated_api_cost_usd": {
+    "MiniLM + Haiku: clearer top30": "0.0863431",
+    "MiniLM + Haiku: clearer top20": "0.0549442",
+    "MiniLM alone": "0",
+    "Ettin fusion + Nemotron20": "0"
+  },
+  "usage": {
+    "input_tokens": 837931,
+    "output_tokens": 5100
+  },
+  "llm_stage": {
+    "mean_seconds": 2.66394398173783,
+    "median_seconds": 2.550054708495736,
+    "p95_seconds": 4.020432374766096,
+    "max_seconds": 5.6800312080886215,
+    "over_1_5_seconds": 50,
+    "queries": 50
+  },
+  "counter": {
+    "mean_seconds": 0.4316591199301183,
+    "median_seconds": 0.4107618744019419,
+    "p95_seconds": 0.49515164992772037,
+    "max_seconds": 0.9156147909816355,
+    "over_1_5_seconds": 0,
+    "queries": 50
+  },
+  "scope": "All50 reused exploratory topics. Same clearer rubric except20→30 instruction; first20 paper texts/order/opaque IDs identical, add MiniLM ranks21–30. Unchanged model/API/output cap/retry/fallback policy, strict depth-specific permutation check. Top20 complete timing historical, top30 fresh; include token counter/retry/fallback, exclude loading/warmup/browser. Generative/provider variation remains. Token-priced estimates, invoice authoritative."
+}

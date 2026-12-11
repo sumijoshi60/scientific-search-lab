@@ -1,0 +1,3687 @@
+{
+  "query_ids": [
+    "DRAFT-01",
+    "DRAFT-12",
+    "DRAFT-22",
+    "DRAFT-25",
+    "DRAFT-50"
+  ],
+  "query_count": 5,
+  "stages": {
+    "bm25": {
+      "reference": {
+        "ndcg_min": 0.4021214273283829,
+        "ndcg_max": 0.5113393744606315,
+        "mrr_min": 0.8,
+        "mrr_max": 0.8
+      },
+      "deduplicated": {
+        "ndcg_min": 0.4021214273283829,
+        "ndcg_max": 0.5113393744606315,
+        "mrr_min": 0.8,
+        "mrr_max": 0.8
+      },
+      "paired_delta": {
+        "available": true,
+        "ndcg_min": 0.0,
+        "ndcg_max": 0.0,
+        "mrr_min": 0.0,
+        "mrr_max": 0.0
+      },
+      "reference_duplicate_slots_in_raw_top10": 4,
+      "deduplicated_duplicate_slots_in_raw_top10": 0,
+      "reference_unique_publications_in_raw_top10": 46,
+      "deduplicated_unique_publications_in_raw_top10": 50,
+      "identifier_sensitivity_reference": {
+        "ndcg_min": 0.38941310249525357,
+        "ndcg_max": 0.49502046182982207,
+        "mrr_min": 0.8,
+        "mrr_max": 0.8
+      },
+      "identifier_sensitivity_deduplicated": {
+        "ndcg_min": 0.4021214273283829,
+        "ndcg_max": 0.5113393744606315,
+        "mrr_min": 0.8,
+        "mrr_max": 0.8
+      }
+    },
+    "minilm": {
+      "reference": {
+        "ndcg_min": 0.49659196530976646,
+        "ndcg_max": 0.6982900506009851,
+        "mrr_min": 1.0,
+        "mrr_max": 1.0
+      },
+      "deduplicated": {
+        "ndcg_min": 0.4739315561768198,
+        "ndcg_max": 0.7380624797608188,
+        "mrr_min": 1.0,
+        "mrr_max": 1.0
+      },
+      "paired_delta": {
+        "available": true,
+        "ndcg_min": -0.04212796700998551,
+        "ndcg_max": 0.1149609456162203,
+        "mrr_min": 0.0,
+        "mrr_max": 0.0
+      },
+      "reference_duplicate_slots_in_raw_top10": 12,
+      "deduplicated_duplicate_slots_in_raw_top10": 0,
+      "reference_unique_publications_in_raw_top10": 38,
+      "deduplicated_unique_publications_in_raw_top10": 50,
+      "identifier_sensitivity_reference": {
+        "ndcg_min": 0.5453346794664506,
+        "ndcg_max": 0.7726866004162888,
+        "mrr_min": 1.0,
+        "mrr_max": 1.0
+      },
+      "identifier_sensitivity_deduplicated": {
+        "ndcg_min": 0.4739315561768198,
+        "ndcg_max": 0.7380624797608188,
+        "mrr_min": 1.0,
+        "mrr_max": 1.0
+      }
+    },
+    "haiku": {
+      "reference": {
+        "ndcg_min": 0.5474651655496037,
+        "ndcg_max": 0.8144361574144813,
+        "mrr_min": 1.0,
+        "mrr_max": 1.0
+      },
+      "deduplicated": {
+        "ndcg_min": 0.4840829326359354,
+        "ndcg_max": 0.8600742348975388,
+        "mrr_min": 0.9,
+        "mrr_max": 1.0
+      },
+      "paired_delta": {
+        "available": true,
+        "ndcg_min": -0.0790436264267154,
+        "ndcg_max": 0.07544236093643218,
+        "mrr_min": -0.1,
+        "mrr_max": 0.0
+      },
+      "reference_duplicate_slots_in_raw_top10": 13,
+      "deduplicated_duplicate_slots_in_raw_top10": 0,
+      "reference_unique_publications_in_raw_top10": 37,
+      "deduplicated_unique_publications_in_raw_top10": 50,
+      "identifier_sensitivity_reference": {
+        "ndcg_min": 0.5598451657943314,
+        "ndcg_max": 0.8350116334972465,
+        "mrr_min": 1.0,
+        "mrr_max": 1.0
+      },
+      "identifier_sensitivity_deduplicated": {
+        "ndcg_min": 0.4840829326359354,
+        "ndcg_max": 0.8600742348975388,
+        "mrr_min": 0.9,
+        "mrr_max": 1.0
+      }
+    }
+  },
+  "queries": [
+    {
+      "query_id": "DRAFT-01",
+      "query": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+      "pool_size": 114,
+      "pool_unknown": 84,
+      "frozen_labeled_publications": 36,
+      "returned_groups_added_as_unknown": [
+        "id:0pyzxwqu",
+        "id:12peh5yu",
+        "id:2veit5ol",
+        "id:4ecik6xw",
+        "id:5k55lmfm",
+        "id:66r1k03d",
+        "id:6lxebhxw",
+        "id:7e8shify",
+        "id:7l7kw7f9",
+        "id:7r2uo4ty",
+        "id:82a69drc",
+        "id:918wd3ez",
+        "id:9edp04ud",
+        "id:9pn2reoh",
+        "id:ba7wq52t",
+        "id:bnwe5iwx",
+        "id:c4r277bi",
+        "id:cc332omp",
+        "id:cdlcv1c9",
+        "id:d8l3zkqy",
+        "id:dai0gt1g",
+        "id:db67d88e",
+        "id:dm80bxnd",
+        "id:eh094o0x",
+        "id:eh611rx5",
+        "id:f18a8zs5",
+        "id:g1hczx54",
+        "id:gcrbcoj5",
+        "id:h3t7dr70",
+        "id:hjmprklx",
+        "id:ivu632j2",
+        "id:jszh0gda",
+        "id:kfa8ev3b",
+        "id:ksmctk1q",
+        "id:lt7qsxxh",
+        "id:luifhy6g",
+        "id:msmc0yd2",
+        "id:n6811ens",
+        "id:nlmtf9mx",
+        "id:qusjlntc",
+        "id:qz3vii3n",
+        "id:remrzrq1",
+        "id:rgc0o2ws",
+        "id:rgwe2pkx",
+        "id:ruba65p5",
+        "id:sn1kzhaj",
+        "id:tssxfo21",
+        "id:uuvwd3eo",
+        "id:v95fzp8n",
+        "id:vw9kqzzz",
+        "id:w1k1yo37",
+        "id:xpog0gpa",
+        "id:yn64woet",
+        "id:z4u017sa",
+        "id:zje86xrt",
+        "id:zxo7qtq3",
+        "id:zyn8p6w9",
+        "pub:06c65515b9cd5ec4df66094d",
+        "pub:2d37efb17fb9d0995ac8c772",
+        "pub:2f61e51b4d069d05b4259ff1",
+        "pub:3eeda93d6341f0794083195f",
+        "pub:54bf7b0c296f2e434a73afe0",
+        "pub:587b27727ef1e104f26c7324",
+        "pub:6b63d5675c3dddb17d2a5444",
+        "pub:6ea2f80d2f7e15e37e24b9a6",
+        "pub:6f54462a57bbaa38afb57997",
+        "pub:79c4c57248483279eed51472",
+        "pub:859b04855958af81c3e4bf16",
+        "pub:89cb66dd1893f49b7e305efe",
+        "pub:90eafe9347735c33c5ea1885",
+        "pub:9d2118792f15a3bd9dcdf243",
+        "pub:9e9f486a52dc684af3f1604f",
+        "pub:b19049dc670df272bf6cc64d",
+        "pub:ba5b510fb7aa957a52bf75bc",
+        "pub:bcf0254d8a4b0636aed71e76",
+        "pub:d65b794738aea6b1be3002e9",
+        "pub:e19810c667f2e78a47e12816",
+        "pub:e37b6fb2515abfcc859ded2e"
+      ],
+      "conflicting_alias_labels": [],
+      "agreeing_known_alias_propagations": [],
+      "stages": {
+        "bm25": {
+          "reference": {
+            "ndcg_min": 0.8815473456401717,
+            "ndcg_max": 0.8815473456401717,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 114,
+            "pool_unknown": 84,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.8815473456401717,
+            "ndcg_max": 0.8815473456401717,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 114,
+            "pool_unknown": 84,
+            "ndcg_assignment_groups": 1
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": 0.0,
+            "ndcg_max": 0.0,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 0,
+            "outside_unknown": 84,
+            "ndcg_assignments": 1,
+            "mrr_assignments": 1,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 79,
+            "removed_duplicate_records": 21,
+            "duplicate_records": [
+              {
+                "document_id": "wprf0pxm",
+                "publication_group": "pub:8f42a9769c54f49b639ea931",
+                "rank": 2,
+                "first_document_id": "a5d53x95",
+                "first_rank": 1
+              },
+              {
+                "document_id": "sa22ejde",
+                "publication_group": "pub:c6dbf1eb10e38f68ab2d3d2d",
+                "rank": 7,
+                "first_document_id": "41fsmwzj",
+                "first_rank": 6
+              },
+              {
+                "document_id": "uthbkxjs",
+                "publication_group": "pub:81b9506ac78d0e4e6a29c46c",
+                "rank": 11,
+                "first_document_id": "prpd52bi",
+                "first_rank": 10
+              },
+              {
+                "document_id": "rpjehijd",
+                "publication_group": "pub:c1f26d09d4d6712c33ac4b5f",
+                "rank": 15,
+                "first_document_id": "1b14xiou",
+                "first_rank": 14
+              },
+              {
+                "document_id": "4nyfts1z",
+                "publication_group": "pub:aa722793f242bf75f69d1089",
+                "rank": 18,
+                "first_document_id": "eltcz9ei",
+                "first_rank": 17
+              },
+              {
+                "document_id": "mn6kbbwg",
+                "publication_group": "pub:b19049dc670df272bf6cc64d",
+                "rank": 22,
+                "first_document_id": "egb4g9dz",
+                "first_rank": 21
+              },
+              {
+                "document_id": "g2e6msw8",
+                "publication_group": "pub:6b63d5675c3dddb17d2a5444",
+                "rank": 24,
+                "first_document_id": "fiuygosq",
+                "first_rank": 23
+              },
+              {
+                "document_id": "neg9qow6",
+                "publication_group": "pub:39bc08e04db154c8566c6c04",
+                "rank": 27,
+                "first_document_id": "knwpkyg6",
+                "first_rank": 26
+              },
+              {
+                "document_id": "ma6ir8jn",
+                "publication_group": "pub:9d2118792f15a3bd9dcdf243",
+                "rank": 30,
+                "first_document_id": "d9bwlx4a",
+                "first_rank": 29
+              },
+              {
+                "document_id": "mu47vvma",
+                "publication_group": "pub:ba5b510fb7aa957a52bf75bc",
+                "rank": 32,
+                "first_document_id": "d64v057m",
+                "first_rank": 31
+              },
+              {
+                "document_id": "gak0pvw0",
+                "publication_group": "pub:bb6a72ac1917772a32e79968",
+                "rank": 36,
+                "first_document_id": "wkc8j0oi",
+                "first_rank": 35
+              },
+              {
+                "document_id": "mpfjuusc",
+                "publication_group": "pub:d65b794738aea6b1be3002e9",
+                "rank": 43,
+                "first_document_id": "ejh1r8h4",
+                "first_rank": 42
+              },
+              {
+                "document_id": "ek4pjypn",
+                "publication_group": "pub:e19810c667f2e78a47e12816",
+                "rank": 44,
+                "first_document_id": "2em89byp",
+                "first_rank": 41
+              },
+              {
+                "document_id": "3nxp0j41",
+                "publication_group": "pub:bcf0254d8a4b0636aed71e76",
+                "rank": 46,
+                "first_document_id": "1r60beaa",
+                "first_rank": 45
+              },
+              {
+                "document_id": "9pz3phtd",
+                "publication_group": "pub:89cb66dd1893f49b7e305efe",
+                "rank": 49,
+                "first_document_id": "o2i8f4rt",
+                "first_rank": 48
+              },
+              {
+                "document_id": "dfnc9g2c",
+                "publication_group": "pub:79c4c57248483279eed51472",
+                "rank": 53,
+                "first_document_id": "7l9154ep",
+                "first_rank": 52
+              },
+              {
+                "document_id": "mi551kyi",
+                "publication_group": "pub:6ea2f80d2f7e15e37e24b9a6",
+                "rank": 59,
+                "first_document_id": "0nkddhue",
+                "first_rank": 58
+              },
+              {
+                "document_id": "bpmqa1g5",
+                "publication_group": "pub:2d37efb17fb9d0995ac8c772",
+                "rank": 75,
+                "first_document_id": "drjyttyc",
+                "first_rank": 73
+              },
+              {
+                "document_id": "3p5cxv4k",
+                "publication_group": "pub:54bf7b0c296f2e434a73afe0",
+                "rank": 79,
+                "first_document_id": "23f96fwj",
+                "first_rank": 78
+              },
+              {
+                "document_id": "qljguu98",
+                "publication_group": "pub:9e9f486a52dc684af3f1604f",
+                "rank": 83,
+                "first_document_id": "icfjecxw",
+                "first_rank": 82
+              },
+              {
+                "document_id": "yy6bjpbx",
+                "publication_group": "pub:3eeda93d6341f0794083195f",
+                "rank": 87,
+                "first_document_id": "vq8wiz9u",
+                "first_rank": 86
+              }
+            ],
+            "unique_publications_in_raw_top10": 8,
+            "duplicate_slots_in_raw_top10": 2
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.8562761817653991,
+            "ndcg_max": 0.8562761817653991,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 136,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.8815473456401717,
+            "ndcg_max": 0.8815473456401717,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 136,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 1
+          }
+        },
+        "minilm": {
+          "reference": {
+            "ndcg_min": 0.8970638154959308,
+            "ndcg_max": 0.8970638154959308,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 114,
+            "pool_unknown": 84,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.7916177176836195,
+            "ndcg_max": 0.9016636008326597,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 9,
+            "unknown_at10": 1,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 114,
+            "pool_unknown": 84,
+            "ndcg_assignment_groups": 3
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": -0.10544609781231137,
+            "ndcg_max": 0.004599785336728708,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 1,
+            "outside_unknown": 83,
+            "ndcg_assignments": 3,
+            "mrr_assignments": 2,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 79,
+            "removed_duplicate_records": 21,
+            "duplicate_records": [
+              {
+                "document_id": "a5d53x95",
+                "publication_group": "pub:8f42a9769c54f49b639ea931",
+                "rank": 4,
+                "first_document_id": "wprf0pxm",
+                "first_rank": 3
+              },
+              {
+                "document_id": "gak0pvw0",
+                "publication_group": "pub:bb6a72ac1917772a32e79968",
+                "rank": 10,
+                "first_document_id": "wkc8j0oi",
+                "first_rank": 5
+              },
+              {
+                "document_id": "rpjehijd",
+                "publication_group": "pub:c1f26d09d4d6712c33ac4b5f",
+                "rank": 12,
+                "first_document_id": "1b14xiou",
+                "first_rank": 6
+              },
+              {
+                "document_id": "uthbkxjs",
+                "publication_group": "pub:81b9506ac78d0e4e6a29c46c",
+                "rank": 14,
+                "first_document_id": "prpd52bi",
+                "first_rank": 13
+              },
+              {
+                "document_id": "41fsmwzj",
+                "publication_group": "pub:c6dbf1eb10e38f68ab2d3d2d",
+                "rank": 20,
+                "first_document_id": "sa22ejde",
+                "first_rank": 17
+              },
+              {
+                "document_id": "dfnc9g2c",
+                "publication_group": "pub:79c4c57248483279eed51472",
+                "rank": 22,
+                "first_document_id": "7l9154ep",
+                "first_rank": 21
+              },
+              {
+                "document_id": "knwpkyg6",
+                "publication_group": "pub:39bc08e04db154c8566c6c04",
+                "rank": 24,
+                "first_document_id": "neg9qow6",
+                "first_rank": 23
+              },
+              {
+                "document_id": "3p5cxv4k",
+                "publication_group": "pub:54bf7b0c296f2e434a73afe0",
+                "rank": 26,
+                "first_document_id": "23f96fwj",
+                "first_rank": 25
+              },
+              {
+                "document_id": "ma6ir8jn",
+                "publication_group": "pub:9d2118792f15a3bd9dcdf243",
+                "rank": 33,
+                "first_document_id": "d9bwlx4a",
+                "first_rank": 32
+              },
+              {
+                "document_id": "9pz3phtd",
+                "publication_group": "pub:89cb66dd1893f49b7e305efe",
+                "rank": 34,
+                "first_document_id": "o2i8f4rt",
+                "first_rank": 30
+              },
+              {
+                "document_id": "mu47vvma",
+                "publication_group": "pub:ba5b510fb7aa957a52bf75bc",
+                "rank": 36,
+                "first_document_id": "d64v057m",
+                "first_rank": 28
+              },
+              {
+                "document_id": "ek4pjypn",
+                "publication_group": "pub:e19810c667f2e78a47e12816",
+                "rank": 38,
+                "first_document_id": "2em89byp",
+                "first_rank": 35
+              },
+              {
+                "document_id": "eltcz9ei",
+                "publication_group": "pub:aa722793f242bf75f69d1089",
+                "rank": 45,
+                "first_document_id": "4nyfts1z",
+                "first_rank": 43
+              },
+              {
+                "document_id": "egb4g9dz",
+                "publication_group": "pub:b19049dc670df272bf6cc64d",
+                "rank": 47,
+                "first_document_id": "mn6kbbwg",
+                "first_rank": 46
+              },
+              {
+                "document_id": "bpmqa1g5",
+                "publication_group": "pub:2d37efb17fb9d0995ac8c772",
+                "rank": 54,
+                "first_document_id": "drjyttyc",
+                "first_rank": 53
+              },
+              {
+                "document_id": "mpfjuusc",
+                "publication_group": "pub:d65b794738aea6b1be3002e9",
+                "rank": 64,
+                "first_document_id": "ejh1r8h4",
+                "first_rank": 63
+              },
+              {
+                "document_id": "fiuygosq",
+                "publication_group": "pub:6b63d5675c3dddb17d2a5444",
+                "rank": 68,
+                "first_document_id": "g2e6msw8",
+                "first_rank": 66
+              },
+              {
+                "document_id": "mi551kyi",
+                "publication_group": "pub:6ea2f80d2f7e15e37e24b9a6",
+                "rank": 71,
+                "first_document_id": "0nkddhue",
+                "first_rank": 70
+              },
+              {
+                "document_id": "vq8wiz9u",
+                "publication_group": "pub:3eeda93d6341f0794083195f",
+                "rank": 81,
+                "first_document_id": "yy6bjpbx",
+                "first_rank": 80
+              },
+              {
+                "document_id": "3nxp0j41",
+                "publication_group": "pub:bcf0254d8a4b0636aed71e76",
+                "rank": 90,
+                "first_document_id": "1r60beaa",
+                "first_rank": 88
+              },
+              {
+                "document_id": "icfjecxw",
+                "publication_group": "pub:9e9f486a52dc684af3f1604f",
+                "rank": 94,
+                "first_document_id": "qljguu98",
+                "first_rank": 93
+              }
+            ],
+            "unique_publications_in_raw_top10": 8,
+            "duplicate_slots_in_raw_top10": 2
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.9652843890316114,
+            "ndcg_max": 0.9652843890316114,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 136,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.7916177176836195,
+            "ndcg_max": 0.9016636008326597,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 9,
+            "unknown_at10": 1,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 136,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 3
+          }
+        },
+        "haiku": {
+          "reference": {
+            "ndcg_min": 0.7559666179920714,
+            "ndcg_max": 0.7559666179920714,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 114,
+            "pool_unknown": 84,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.6336672420276613,
+            "ndcg_max": 0.9321572773044168,
+            "mrr_min": 0.5,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 114,
+            "pool_unknown": 84,
+            "ndcg_assignment_groups": 6
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": -0.12229937596441012,
+            "ndcg_max": 0.17619065931234537,
+            "mrr_min": -0.5,
+            "mrr_max": 0.0,
+            "unknown_union": 2,
+            "outside_unknown": 82,
+            "ndcg_assignments": 9,
+            "mrr_assignments": 4,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 79,
+            "removed_duplicate_records": 21,
+            "duplicate_records": [
+              {
+                "document_id": "41fsmwzj",
+                "publication_group": "pub:c6dbf1eb10e38f68ab2d3d2d",
+                "rank": 7,
+                "first_document_id": "sa22ejde",
+                "first_rank": 6
+              },
+              {
+                "document_id": "a5d53x95",
+                "publication_group": "pub:8f42a9769c54f49b639ea931",
+                "rank": 10,
+                "first_document_id": "wprf0pxm",
+                "first_rank": 9
+              },
+              {
+                "document_id": "uthbkxjs",
+                "publication_group": "pub:81b9506ac78d0e4e6a29c46c",
+                "rank": 15,
+                "first_document_id": "prpd52bi",
+                "first_rank": 14
+              },
+              {
+                "document_id": "rpjehijd",
+                "publication_group": "pub:c1f26d09d4d6712c33ac4b5f",
+                "rank": 17,
+                "first_document_id": "1b14xiou",
+                "first_rank": 16
+              },
+              {
+                "document_id": "gak0pvw0",
+                "publication_group": "pub:bb6a72ac1917772a32e79968",
+                "rank": 20,
+                "first_document_id": "wkc8j0oi",
+                "first_rank": 19
+              },
+              {
+                "document_id": "dfnc9g2c",
+                "publication_group": "pub:79c4c57248483279eed51472",
+                "rank": 22,
+                "first_document_id": "7l9154ep",
+                "first_rank": 21
+              },
+              {
+                "document_id": "knwpkyg6",
+                "publication_group": "pub:39bc08e04db154c8566c6c04",
+                "rank": 24,
+                "first_document_id": "neg9qow6",
+                "first_rank": 23
+              },
+              {
+                "document_id": "3p5cxv4k",
+                "publication_group": "pub:54bf7b0c296f2e434a73afe0",
+                "rank": 26,
+                "first_document_id": "23f96fwj",
+                "first_rank": 25
+              },
+              {
+                "document_id": "ma6ir8jn",
+                "publication_group": "pub:9d2118792f15a3bd9dcdf243",
+                "rank": 33,
+                "first_document_id": "d9bwlx4a",
+                "first_rank": 32
+              },
+              {
+                "document_id": "9pz3phtd",
+                "publication_group": "pub:89cb66dd1893f49b7e305efe",
+                "rank": 34,
+                "first_document_id": "o2i8f4rt",
+                "first_rank": 30
+              },
+              {
+                "document_id": "mu47vvma",
+                "publication_group": "pub:ba5b510fb7aa957a52bf75bc",
+                "rank": 36,
+                "first_document_id": "d64v057m",
+                "first_rank": 28
+              },
+              {
+                "document_id": "ek4pjypn",
+                "publication_group": "pub:e19810c667f2e78a47e12816",
+                "rank": 38,
+                "first_document_id": "2em89byp",
+                "first_rank": 35
+              },
+              {
+                "document_id": "eltcz9ei",
+                "publication_group": "pub:aa722793f242bf75f69d1089",
+                "rank": 45,
+                "first_document_id": "4nyfts1z",
+                "first_rank": 43
+              },
+              {
+                "document_id": "egb4g9dz",
+                "publication_group": "pub:b19049dc670df272bf6cc64d",
+                "rank": 47,
+                "first_document_id": "mn6kbbwg",
+                "first_rank": 46
+              },
+              {
+                "document_id": "bpmqa1g5",
+                "publication_group": "pub:2d37efb17fb9d0995ac8c772",
+                "rank": 54,
+                "first_document_id": "drjyttyc",
+                "first_rank": 53
+              },
+              {
+                "document_id": "mpfjuusc",
+                "publication_group": "pub:d65b794738aea6b1be3002e9",
+                "rank": 64,
+                "first_document_id": "ejh1r8h4",
+                "first_rank": 63
+              },
+              {
+                "document_id": "fiuygosq",
+                "publication_group": "pub:6b63d5675c3dddb17d2a5444",
+                "rank": 68,
+                "first_document_id": "g2e6msw8",
+                "first_rank": 66
+              },
+              {
+                "document_id": "mi551kyi",
+                "publication_group": "pub:6ea2f80d2f7e15e37e24b9a6",
+                "rank": 71,
+                "first_document_id": "0nkddhue",
+                "first_rank": 70
+              },
+              {
+                "document_id": "vq8wiz9u",
+                "publication_group": "pub:3eeda93d6341f0794083195f",
+                "rank": 81,
+                "first_document_id": "yy6bjpbx",
+                "first_rank": 80
+              },
+              {
+                "document_id": "3nxp0j41",
+                "publication_group": "pub:bcf0254d8a4b0636aed71e76",
+                "rank": 90,
+                "first_document_id": "1r60beaa",
+                "first_rank": 88
+              },
+              {
+                "document_id": "icfjecxw",
+                "publication_group": "pub:9e9f486a52dc684af3f1604f",
+                "rank": 94,
+                "first_document_id": "qljguu98",
+                "first_rank": 93
+              }
+            ],
+            "unique_publications_in_raw_top10": 8,
+            "duplicate_slots_in_raw_top10": 2
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.7192846569423914,
+            "ndcg_max": 0.7192846569423914,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 136,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.6336672420276613,
+            "ndcg_max": 0.9321572773044168,
+            "mrr_min": 0.5,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 136,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 6
+          }
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-12",
+      "query": "When is high-flow oxygen useful instead of a breathing machine for COVID?",
+      "pool_size": 113,
+      "pool_unknown": 79,
+      "frozen_labeled_publications": 41,
+      "returned_groups_added_as_unknown": [
+        "id:0yf03jvo",
+        "id:15dwk3ou",
+        "id:1gl1aris",
+        "id:2hdyo2fp",
+        "id:52oa2fma",
+        "id:694e1hpa",
+        "id:6ckx2d27",
+        "id:6hzyxg9x",
+        "id:7541qmfd",
+        "id:77ecclld",
+        "id:7drzzn4t",
+        "id:7j4cvcsn",
+        "id:8424oq4x",
+        "id:9a5oimsh",
+        "id:9hy9eohf",
+        "id:9jisjwu7",
+        "id:9uiymvp2",
+        "id:apxd1wru",
+        "id:az1q7ain",
+        "id:bw0wrdxd",
+        "id:cetdqgff",
+        "id:ciinwpa7",
+        "id:d3faekjp",
+        "id:dw4h69tp",
+        "id:eodk39za",
+        "id:evmod183",
+        "id:fw9mwb9k",
+        "id:g7y7md6f",
+        "id:gmu5lx2x",
+        "id:h2ncyfa5",
+        "id:hkii3atu",
+        "id:i5pf0pcs",
+        "id:jsuuckg6",
+        "id:k3allc0g",
+        "id:kjlboizg",
+        "id:ko5s3eyn",
+        "id:kznbv3dg",
+        "id:lftfvui5",
+        "id:m7ywq9mc",
+        "id:mbiak56f",
+        "id:msuks2jn",
+        "id:mza4x7h1",
+        "id:n5fobgxb",
+        "id:n6rndu8m",
+        "id:nfdt3u4x",
+        "id:nn0td6xk",
+        "id:os8vwhej",
+        "id:p8qmc3g5",
+        "id:pk4awfdc",
+        "id:q0cy9dej",
+        "id:qovbwixf",
+        "id:qq6f4scy",
+        "id:r2fkckdx",
+        "id:rche0vhy",
+        "id:rno3llq6",
+        "id:rv1b5k3t",
+        "id:sj84atb0",
+        "id:sk5o6ixs",
+        "id:sudi4mdx",
+        "id:t2cmscxr",
+        "id:ud09d5bg",
+        "id:v39rnicr",
+        "id:vu4qdub4",
+        "id:w0ke1tqz",
+        "id:w625pegv",
+        "id:wq9p8a33",
+        "id:xi3vtaah",
+        "id:z1cbwovm",
+        "id:z6u7su7v",
+        "id:z8wlr3l7",
+        "id:zggj3rfj",
+        "pub:e56f28fefd44900b203fda2d"
+      ],
+      "conflicting_alias_labels": [],
+      "agreeing_known_alias_propagations": [
+        {
+          "publication_group": "pub:03327f1f0cc18200be2fb6d3",
+          "grade": 1,
+          "known_ids": [
+            "q13bcn3z"
+          ],
+          "unknown_alias_ids": [
+            "opw8wmqx"
+          ]
+        }
+      ],
+      "stages": {
+        "bm25": {
+          "reference": {
+            "ndcg_min": 0.49646479573941604,
+            "ndcg_max": 0.49646479573941604,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 113,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.49646479573941604,
+            "ndcg_max": 0.49646479573941604,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 113,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 1
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": 0.0,
+            "ndcg_max": 0.0,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 0,
+            "outside_unknown": 79,
+            "ndcg_assignments": 1,
+            "mrr_assignments": 1,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 94,
+            "removed_duplicate_records": 6,
+            "duplicate_records": [
+              {
+                "document_id": "zzuce33t",
+                "publication_group": "pub:aa09ae8d5f421c60a5546fc7",
+                "rank": 11,
+                "first_document_id": "4uvsav53",
+                "first_rank": 10
+              },
+              {
+                "document_id": "f4wzl0ue",
+                "publication_group": "pub:70ef86cea4ec88525faa08de",
+                "rank": 18,
+                "first_document_id": "9dry0syi",
+                "first_rank": 17
+              },
+              {
+                "document_id": "v1a53nje",
+                "publication_group": "pub:11b291486063706eae99ef78",
+                "rank": 37,
+                "first_document_id": "6hl4f601",
+                "first_rank": 36
+              },
+              {
+                "document_id": "vi9v80xh",
+                "publication_group": "pub:83fd5babc7c24f9f52b1be54",
+                "rank": 39,
+                "first_document_id": "kp9y48dk",
+                "first_rank": 38
+              },
+              {
+                "document_id": "rjrx6saw",
+                "publication_group": "pub:e56f28fefd44900b203fda2d",
+                "rank": 79,
+                "first_document_id": "r24lvhvs",
+                "first_rank": 78
+              },
+              {
+                "document_id": "nd5ozoso",
+                "publication_group": "pub:fe621a588ee859cacda3a528",
+                "rank": 95,
+                "first_document_id": "7g69amr1",
+                "first_rank": 94
+              }
+            ],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.49646479573941604,
+            "ndcg_max": 0.49646479573941604,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 121,
+            "pool_unknown": 82,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.49646479573941604,
+            "ndcg_max": 0.49646479573941604,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 121,
+            "pool_unknown": 82,
+            "ndcg_assignment_groups": 1
+          }
+        },
+        "minilm": {
+          "reference": {
+            "ndcg_min": 0.8568270051237653,
+            "ndcg_max": 0.8568270051237653,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 113,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.8568270051237653,
+            "ndcg_max": 0.8568270051237653,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 113,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 1
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": 0.0,
+            "ndcg_max": 0.0,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 0,
+            "outside_unknown": 79,
+            "ndcg_assignments": 1,
+            "mrr_assignments": 1,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 94,
+            "removed_duplicate_records": 6,
+            "duplicate_records": [
+              {
+                "document_id": "v1a53nje",
+                "publication_group": "pub:11b291486063706eae99ef78",
+                "rank": 3,
+                "first_document_id": "6hl4f601",
+                "first_rank": 2
+              },
+              {
+                "document_id": "9dry0syi",
+                "publication_group": "pub:70ef86cea4ec88525faa08de",
+                "rank": 5,
+                "first_document_id": "f4wzl0ue",
+                "first_rank": 4
+              },
+              {
+                "document_id": "kp9y48dk",
+                "publication_group": "pub:83fd5babc7c24f9f52b1be54",
+                "rank": 7,
+                "first_document_id": "vi9v80xh",
+                "first_rank": 6
+              },
+              {
+                "document_id": "nd5ozoso",
+                "publication_group": "pub:fe621a588ee859cacda3a528",
+                "rank": 15,
+                "first_document_id": "7g69amr1",
+                "first_rank": 14
+              },
+              {
+                "document_id": "zzuce33t",
+                "publication_group": "pub:aa09ae8d5f421c60a5546fc7",
+                "rank": 18,
+                "first_document_id": "4uvsav53",
+                "first_rank": 17
+              },
+              {
+                "document_id": "rjrx6saw",
+                "publication_group": "pub:e56f28fefd44900b203fda2d",
+                "rank": 22,
+                "first_document_id": "r24lvhvs",
+                "first_rank": 21
+              }
+            ],
+            "unique_publications_in_raw_top10": 7,
+            "duplicate_slots_in_raw_top10": 3
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.8899541168509599,
+            "ndcg_max": 0.8899541168509599,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 121,
+            "pool_unknown": 82,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.8568270051237653,
+            "ndcg_max": 0.8568270051237653,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 121,
+            "pool_unknown": 82,
+            "ndcg_assignment_groups": 1
+          }
+        },
+        "haiku": {
+          "reference": {
+            "ndcg_min": 0.8987583839637467,
+            "ndcg_max": 0.8987583839637467,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 113,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.8568270051237653,
+            "ndcg_max": 0.8568270051237653,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 113,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 1
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": -0.04193137883998147,
+            "ndcg_max": -0.04193137883998147,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 0,
+            "outside_unknown": 79,
+            "ndcg_assignments": 1,
+            "mrr_assignments": 1,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 94,
+            "removed_duplicate_records": 6,
+            "duplicate_records": [
+              {
+                "document_id": "v1a53nje",
+                "publication_group": "pub:11b291486063706eae99ef78",
+                "rank": 6,
+                "first_document_id": "6hl4f601",
+                "first_rank": 5
+              },
+              {
+                "document_id": "kp9y48dk",
+                "publication_group": "pub:83fd5babc7c24f9f52b1be54",
+                "rank": 8,
+                "first_document_id": "vi9v80xh",
+                "first_rank": 7
+              },
+              {
+                "document_id": "9dry0syi",
+                "publication_group": "pub:70ef86cea4ec88525faa08de",
+                "rank": 10,
+                "first_document_id": "f4wzl0ue",
+                "first_rank": 9
+              },
+              {
+                "document_id": "nd5ozoso",
+                "publication_group": "pub:fe621a588ee859cacda3a528",
+                "rank": 12,
+                "first_document_id": "7g69amr1",
+                "first_rank": 11
+              },
+              {
+                "document_id": "4uvsav53",
+                "publication_group": "pub:aa09ae8d5f421c60a5546fc7",
+                "rank": 20,
+                "first_document_id": "zzuce33t",
+                "first_rank": 19
+              },
+              {
+                "document_id": "rjrx6saw",
+                "publication_group": "pub:e56f28fefd44900b203fda2d",
+                "rank": 22,
+                "first_document_id": "r24lvhvs",
+                "first_rank": 21
+              }
+            ],
+            "unique_publications_in_raw_top10": 7,
+            "duplicate_slots_in_raw_top10": 3
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.9305687780632227,
+            "ndcg_max": 0.9305687780632227,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 121,
+            "pool_unknown": 82,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.8568270051237653,
+            "ndcg_max": 0.8568270051237653,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 121,
+            "pool_unknown": 82,
+            "ndcg_assignment_groups": 1
+          }
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-22",
+      "query": "Can someone with COVID still have an epidural during labour?",
+      "pool_size": 117,
+      "pool_unknown": 81,
+      "frozen_labeled_publications": 50,
+      "returned_groups_added_as_unknown": [
+        "id:15ih6au9",
+        "id:1ctuzul3",
+        "id:26l8qocp",
+        "id:2izcwjkb",
+        "id:33m30c7g",
+        "id:345nawlb",
+        "id:3rz3vniy",
+        "id:45etvu9n",
+        "id:4l467nxw",
+        "id:53g5w8bw",
+        "id:6cd5sqab",
+        "id:6rl0cygt",
+        "id:7begc9nz",
+        "id:7l021dar",
+        "id:7pd5k07g",
+        "id:8fam8ibo",
+        "id:8noklbuv",
+        "id:ab5ownvt",
+        "id:apu50gty",
+        "id:b7ip1xs5",
+        "id:bextmrp7",
+        "id:blll3vlu",
+        "id:cc28wixb",
+        "id:cory93wu",
+        "id:csdfmfnp",
+        "id:ctvwm0kq",
+        "id:dw15n4f4",
+        "id:h1lvhbjz",
+        "id:hvgbg0gu",
+        "id:ijc33p3t",
+        "id:j1h6bf0i",
+        "id:j5souh82",
+        "id:k6rbw60e",
+        "id:kw4aqvbp",
+        "id:l9xibe6i",
+        "id:lpao307t",
+        "id:lxzbvse3",
+        "id:mjgx31n9",
+        "id:mr0c1b20",
+        "id:o9dm5h5h",
+        "id:oafq8148",
+        "id:owl5qy0x",
+        "id:py8lbg97",
+        "id:qb9k75u8",
+        "id:u0bygcv2",
+        "id:vhcf97jt",
+        "id:vif03pcz",
+        "id:wnvmo2j9",
+        "id:wuhn43x7",
+        "id:wv5wh76o",
+        "id:xjlp3eca",
+        "id:y0uum6er",
+        "id:y12pw6c8",
+        "id:y9lnc45j",
+        "id:yv5wcjvh",
+        "id:zktijkrn",
+        "pub:2033bf5a43341e6af5313cbf",
+        "pub:59dd11bcac63e784c7028859",
+        "pub:65cdf10af5382360751e5495",
+        "pub:678f0d3b3a01489e801aad1b",
+        "pub:84561cdc6a9f08485c62b81f",
+        "pub:9f29c676ddc6c22126d61d57",
+        "pub:abcd374a437f6de9689c86f6",
+        "pub:bcc9674689560a9fc7d058d7",
+        "pub:bd2bf4ffd15275acfed0d3b0",
+        "pub:cfa310ca4708ef6ebd9ca019",
+        "pub:d13f59af9fdf144c741d57ce"
+      ],
+      "conflicting_alias_labels": [],
+      "agreeing_known_alias_propagations": [],
+      "stages": {
+        "bm25": {
+          "reference": {
+            "ndcg_min": 0.32109336333445043,
+            "ndcg_max": 0.5263429722318186,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 81,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.32109336333445043,
+            "ndcg_max": 0.5263429722318186,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 81,
+            "ndcg_assignment_groups": 1
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": 0.0,
+            "ndcg_max": 0.0,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 0,
+            "outside_unknown": 81,
+            "ndcg_assignments": 1,
+            "mrr_assignments": 1,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 89,
+            "removed_duplicate_records": 11,
+            "duplicate_records": [
+              {
+                "document_id": "rxr07ivt",
+                "publication_group": "pub:8426d3c498419f2fbbcf056b",
+                "rank": 25,
+                "first_document_id": "bihg3dtz",
+                "first_rank": 1
+              },
+              {
+                "document_id": "bgj3rx0h",
+                "publication_group": "pub:cfa310ca4708ef6ebd9ca019",
+                "rank": 39,
+                "first_document_id": "8o2xlzui",
+                "first_rank": 38
+              },
+              {
+                "document_id": "24p1exg4",
+                "publication_group": "pub:72e7b1dcc9f0d00aefe7cae5",
+                "rank": 47,
+                "first_document_id": "2vf0nv94",
+                "first_rank": 46
+              },
+              {
+                "document_id": "uoalmijw",
+                "publication_group": "pub:9e3c7b3ca48c2c065eed8ee3",
+                "rank": 58,
+                "first_document_id": "cstbyt5w",
+                "first_rank": 57
+              },
+              {
+                "document_id": "xgjd961x",
+                "publication_group": "pub:db9405560df593d3ef5b5d5f",
+                "rank": 60,
+                "first_document_id": "517s290b",
+                "first_rank": 59
+              },
+              {
+                "document_id": "aaxt0qtk",
+                "publication_group": "pub:d13f59af9fdf144c741d57ce",
+                "rank": 74,
+                "first_document_id": "gouz6tth",
+                "first_rank": 68
+              },
+              {
+                "document_id": "ym1y4d7m",
+                "publication_group": "pub:59dd11bcac63e784c7028859",
+                "rank": 76,
+                "first_document_id": "jqano9zg",
+                "first_rank": 75
+              },
+              {
+                "document_id": "r4c7nldn",
+                "publication_group": "pub:65cdf10af5382360751e5495",
+                "rank": 84,
+                "first_document_id": "lqfzte7w",
+                "first_rank": 83
+              },
+              {
+                "document_id": "y1sgq3vt",
+                "publication_group": "pub:abcd374a437f6de9689c86f6",
+                "rank": 88,
+                "first_document_id": "lm2rpwup",
+                "first_rank": 87
+              },
+              {
+                "document_id": "lf5xg8p3",
+                "publication_group": "pub:9f29c676ddc6c22126d61d57",
+                "rank": 95,
+                "first_document_id": "90t0jmwf",
+                "first_rank": 94
+              },
+              {
+                "document_id": "1ldgkkkb",
+                "publication_group": "pub:0ae559a26348e4d45eaed560",
+                "rank": 98,
+                "first_document_id": "02890iye",
+                "first_rank": 97
+              }
+            ],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.32109336333445043,
+            "ndcg_max": 0.5263429722318186,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 128,
+            "pool_unknown": 88,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.32109336333445043,
+            "ndcg_max": 0.5263429722318186,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 128,
+            "pool_unknown": 88,
+            "ndcg_assignment_groups": 1
+          }
+        },
+        "minilm": {
+          "reference": {
+            "ndcg_min": 0.20426795921289778,
+            "ndcg_max": 0.5537796670467773,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 81,
+            "ndcg_assignment_groups": 6
+          },
+          "deduplicated": {
+            "ndcg_min": 0.20426795921289778,
+            "ndcg_max": 0.5537796670467773,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 81,
+            "ndcg_assignment_groups": 6
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": -0.09363198218564915,
+            "ndcg_max": 0.09363198218564915,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 3,
+            "outside_unknown": 78,
+            "ndcg_assignments": 27,
+            "mrr_assignments": 8,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 89,
+            "removed_duplicate_records": 11,
+            "duplicate_records": [
+              {
+                "document_id": "rxr07ivt",
+                "publication_group": "pub:8426d3c498419f2fbbcf056b",
+                "rank": 2,
+                "first_document_id": "bihg3dtz",
+                "first_rank": 1
+              },
+              {
+                "document_id": "1ldgkkkb",
+                "publication_group": "pub:0ae559a26348e4d45eaed560",
+                "rank": 4,
+                "first_document_id": "02890iye",
+                "first_rank": 3
+              },
+              {
+                "document_id": "24p1exg4",
+                "publication_group": "pub:72e7b1dcc9f0d00aefe7cae5",
+                "rank": 6,
+                "first_document_id": "2vf0nv94",
+                "first_rank": 5
+              },
+              {
+                "document_id": "cstbyt5w",
+                "publication_group": "pub:9e3c7b3ca48c2c065eed8ee3",
+                "rank": 18,
+                "first_document_id": "uoalmijw",
+                "first_rank": 16
+              },
+              {
+                "document_id": "517s290b",
+                "publication_group": "pub:db9405560df593d3ef5b5d5f",
+                "rank": 20,
+                "first_document_id": "xgjd961x",
+                "first_rank": 19
+              },
+              {
+                "document_id": "jqano9zg",
+                "publication_group": "pub:59dd11bcac63e784c7028859",
+                "rank": 25,
+                "first_document_id": "ym1y4d7m",
+                "first_rank": 24
+              },
+              {
+                "document_id": "lqfzte7w",
+                "publication_group": "pub:65cdf10af5382360751e5495",
+                "rank": 28,
+                "first_document_id": "r4c7nldn",
+                "first_rank": 22
+              },
+              {
+                "document_id": "gouz6tth",
+                "publication_group": "pub:d13f59af9fdf144c741d57ce",
+                "rank": 29,
+                "first_document_id": "aaxt0qtk",
+                "first_rank": 21
+              },
+              {
+                "document_id": "y1sgq3vt",
+                "publication_group": "pub:abcd374a437f6de9689c86f6",
+                "rank": 31,
+                "first_document_id": "lm2rpwup",
+                "first_rank": 30
+              },
+              {
+                "document_id": "lf5xg8p3",
+                "publication_group": "pub:9f29c676ddc6c22126d61d57",
+                "rank": 42,
+                "first_document_id": "90t0jmwf",
+                "first_rank": 39
+              },
+              {
+                "document_id": "bgj3rx0h",
+                "publication_group": "pub:cfa310ca4708ef6ebd9ca019",
+                "rank": 74,
+                "first_document_id": "8o2xlzui",
+                "first_rank": 73
+              }
+            ],
+            "unique_publications_in_raw_top10": 7,
+            "duplicate_slots_in_raw_top10": 3
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.29437491012316,
+            "ndcg_max": 0.6796584423807469,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 128,
+            "pool_unknown": 88,
+            "ndcg_assignment_groups": 6
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.20426795921289778,
+            "ndcg_max": 0.5537796670467773,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 128,
+            "pool_unknown": 88,
+            "ndcg_assignment_groups": 6
+          }
+        },
+        "haiku": {
+          "reference": {
+            "ndcg_min": 0.36092056025292607,
+            "ndcg_max": 0.6706759082999878,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 9,
+            "unknown_at10": 1,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 81,
+            "ndcg_assignment_groups": 3
+          },
+          "deduplicated": {
+            "ndcg_min": 0.35884229879129603,
+            "ndcg_max": 0.7202140115023531,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 81,
+            "ndcg_assignment_groups": 6
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": -0.003406729754329486,
+            "ndcg_max": 0.09444904252462431,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 2,
+            "outside_unknown": 79,
+            "ndcg_assignments": 9,
+            "mrr_assignments": 4,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 89,
+            "removed_duplicate_records": 11,
+            "duplicate_records": [
+              {
+                "document_id": "24p1exg4",
+                "publication_group": "pub:72e7b1dcc9f0d00aefe7cae5",
+                "rank": 2,
+                "first_document_id": "2vf0nv94",
+                "first_rank": 1
+              },
+              {
+                "document_id": "1ldgkkkb",
+                "publication_group": "pub:0ae559a26348e4d45eaed560",
+                "rank": 6,
+                "first_document_id": "02890iye",
+                "first_rank": 5
+              },
+              {
+                "document_id": "rxr07ivt",
+                "publication_group": "pub:8426d3c498419f2fbbcf056b",
+                "rank": 10,
+                "first_document_id": "bihg3dtz",
+                "first_rank": 9
+              },
+              {
+                "document_id": "cstbyt5w",
+                "publication_group": "pub:9e3c7b3ca48c2c065eed8ee3",
+                "rank": 17,
+                "first_document_id": "uoalmijw",
+                "first_rank": 16
+              },
+              {
+                "document_id": "517s290b",
+                "publication_group": "pub:db9405560df593d3ef5b5d5f",
+                "rank": 19,
+                "first_document_id": "xgjd961x",
+                "first_rank": 18
+              },
+              {
+                "document_id": "jqano9zg",
+                "publication_group": "pub:59dd11bcac63e784c7028859",
+                "rank": 25,
+                "first_document_id": "ym1y4d7m",
+                "first_rank": 24
+              },
+              {
+                "document_id": "lqfzte7w",
+                "publication_group": "pub:65cdf10af5382360751e5495",
+                "rank": 28,
+                "first_document_id": "r4c7nldn",
+                "first_rank": 22
+              },
+              {
+                "document_id": "gouz6tth",
+                "publication_group": "pub:d13f59af9fdf144c741d57ce",
+                "rank": 29,
+                "first_document_id": "aaxt0qtk",
+                "first_rank": 21
+              },
+              {
+                "document_id": "y1sgq3vt",
+                "publication_group": "pub:abcd374a437f6de9689c86f6",
+                "rank": 31,
+                "first_document_id": "lm2rpwup",
+                "first_rank": 30
+              },
+              {
+                "document_id": "lf5xg8p3",
+                "publication_group": "pub:9f29c676ddc6c22126d61d57",
+                "rank": 42,
+                "first_document_id": "90t0jmwf",
+                "first_rank": 39
+              },
+              {
+                "document_id": "bgj3rx0h",
+                "publication_group": "pub:cfa310ca4708ef6ebd9ca019",
+                "rank": 74,
+                "first_document_id": "8o2xlzui",
+                "first_rank": 73
+              }
+            ],
+            "unique_publications_in_raw_top10": 7,
+            "duplicate_slots_in_raw_top10": 3
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.39422591685655856,
+            "ndcg_max": 0.7802636216633826,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 128,
+            "pool_unknown": 88,
+            "ndcg_assignment_groups": 6
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.35884229879129603,
+            "ndcg_max": 0.7202140115023531,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 128,
+            "pool_unknown": 88,
+            "ndcg_assignment_groups": 6
+          }
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-25",
+      "query": "Were people without COVID waiting longer to get help for a heart attack?",
+      "pool_size": 117,
+      "pool_unknown": 85,
+      "frozen_labeled_publications": 45,
+      "returned_groups_added_as_unknown": [
+        "id:0t6fse01",
+        "id:1gdir1rh",
+        "id:2cwvga0k",
+        "id:2o2m2tfj",
+        "id:30eayhax",
+        "id:3qof92dn",
+        "id:3vpoxfnv",
+        "id:4ny0ktyt",
+        "id:4qyrtzhu",
+        "id:4yncdcqb",
+        "id:5b3pw1tb",
+        "id:5ttz48he",
+        "id:5xklsfnx",
+        "id:6r4qf63o",
+        "id:6vxc7wv0",
+        "id:78cwoc52",
+        "id:8drovvb3",
+        "id:8ebjlb9o",
+        "id:96p0ktoz",
+        "id:9j8lr4vx",
+        "id:a0ufivdn",
+        "id:awl38fut",
+        "id:byd74i6a",
+        "id:cra6e5w7",
+        "id:d6gmemhg",
+        "id:djmmt7gd",
+        "id:e86wqbuy",
+        "id:f3eogz0n",
+        "id:fzof7y3m",
+        "id:gl9cjmno",
+        "id:gzjnb6yg",
+        "id:hy27h1nd",
+        "id:iilujjvc",
+        "id:in3b1nzv",
+        "id:j0qperwz",
+        "id:j62xt68x",
+        "id:jgwqqer5",
+        "id:jhbe760p",
+        "id:m4xba78g",
+        "id:mmgc2p33",
+        "id:n5qaaqxn",
+        "id:n8uj163d",
+        "id:nsp2t0i6",
+        "id:nwhcbhw4",
+        "id:o44pag2p",
+        "id:oni2zdrg",
+        "id:p3ml92r0",
+        "id:qfzh86l4",
+        "id:s65x7xvq",
+        "id:vhx8evkk",
+        "id:vyeca6cq",
+        "id:yt3eixm5",
+        "id:zc1mojf2",
+        "pub:0897a3c201df99c39772fc28",
+        "pub:09b781381d5adf7818d85ea3",
+        "pub:22d4cff634bab8b3c9040809",
+        "pub:2bebbfb8c95a21c80fa40098",
+        "pub:340748131f0e254caa891fcc",
+        "pub:4e8e75ad475867d1a3ea3699",
+        "pub:6f4613f17c7a0d905f102b87",
+        "pub:77f31bbc9f262f6a83bf0c19",
+        "pub:813d3e14c5584a1367ec3689",
+        "pub:81e052731f9e41a782a53d57",
+        "pub:98c3dc6ec2646453ca76f8f1",
+        "pub:9e0a93a03864d3c15ee5903c",
+        "pub:a464ef9fa2848e878f325282",
+        "pub:b8a164d716799d0f002bce15",
+        "pub:be40dc9e602b42ee4fac996d",
+        "pub:c7499b8408eee9424309d7f9",
+        "pub:cb32cadaf13b324884c24547",
+        "pub:d779062c1cebed6146cba81d",
+        "pub:d85c2da02e571ba1344cc14f"
+      ],
+      "conflicting_alias_labels": [],
+      "agreeing_known_alias_propagations": [],
+      "stages": {
+        "bm25": {
+          "reference": {
+            "ndcg_min": 0.06943122193677727,
+            "ndcg_max": 0.2960819109658652,
+            "mrr_min": 0.5,
+            "mrr_max": 0.5,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 85,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.06943122193677727,
+            "ndcg_max": 0.2960819109658652,
+            "mrr_min": 0.5,
+            "mrr_max": 0.5,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 85,
+            "ndcg_assignment_groups": 1
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": 0.0,
+            "ndcg_max": 0.0,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 0,
+            "outside_unknown": 85,
+            "ndcg_assignments": 1,
+            "mrr_assignments": 1,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 83,
+            "removed_duplicate_records": 17,
+            "duplicate_records": [
+              {
+                "document_id": "hgdyxk98",
+                "publication_group": "pub:4b028da6c614bd5fa3005e17",
+                "rank": 14,
+                "first_document_id": "5ylkawjg",
+                "first_rank": 13
+              },
+              {
+                "document_id": "aeia9lmm",
+                "publication_group": "pub:801714eef6257bad3e2a98fd",
+                "rank": 16,
+                "first_document_id": "008gkf40",
+                "first_rank": 15
+              },
+              {
+                "document_id": "tpkl3x02",
+                "publication_group": "pub:26732ff44deade6491bf5775",
+                "rank": 23,
+                "first_document_id": "34qqxkby",
+                "first_rank": 22
+              },
+              {
+                "document_id": "e6qbi08l",
+                "publication_group": "pub:9e0a93a03864d3c15ee5903c",
+                "rank": 27,
+                "first_document_id": "3t1tvlye",
+                "first_rank": 26
+              },
+              {
+                "document_id": "tri2r1um",
+                "publication_group": "pub:0897a3c201df99c39772fc28",
+                "rank": 36,
+                "first_document_id": "4mn733x6",
+                "first_rank": 35
+              },
+              {
+                "document_id": "25k0nz3k",
+                "publication_group": "pub:ccae18615bc5a1d15151d8c2",
+                "rank": 37,
+                "first_document_id": "purbi7cc",
+                "first_rank": 18
+              },
+              {
+                "document_id": "bft5rnk7",
+                "publication_group": "pub:6f4613f17c7a0d905f102b87",
+                "rank": 42,
+                "first_document_id": "4lto4imr",
+                "first_rank": 41
+              },
+              {
+                "document_id": "6cipl2v3",
+                "publication_group": "pub:be40dc9e602b42ee4fac996d",
+                "rank": 46,
+                "first_document_id": "483t4low",
+                "first_rank": 45
+              },
+              {
+                "document_id": "jx80f5lg",
+                "publication_group": "pub:c7499b8408eee9424309d7f9",
+                "rank": 50,
+                "first_document_id": "1q4mbeo3",
+                "first_rank": 49
+              },
+              {
+                "document_id": "il6hysqk",
+                "publication_group": "pub:a464ef9fa2848e878f325282",
+                "rank": 54,
+                "first_document_id": "cach485y",
+                "first_rank": 53
+              },
+              {
+                "document_id": "8bq5h1so",
+                "publication_group": "pub:a464ef9fa2848e878f325282",
+                "rank": 55,
+                "first_document_id": "cach485y",
+                "first_rank": 53
+              },
+              {
+                "document_id": "kby4dzpg",
+                "publication_group": "pub:cb32cadaf13b324884c24547",
+                "rank": 59,
+                "first_document_id": "i7ujxfgz",
+                "first_rank": 58
+              },
+              {
+                "document_id": "p0f5lrpb",
+                "publication_group": "pub:58db3fd71a0063dea1f72eb2",
+                "rank": 78,
+                "first_document_id": "72fu0keb",
+                "first_rank": 77
+              },
+              {
+                "document_id": "r55l32dr",
+                "publication_group": "pub:77f31bbc9f262f6a83bf0c19",
+                "rank": 80,
+                "first_document_id": "c9bdigm6",
+                "first_rank": 79
+              },
+              {
+                "document_id": "rfsituum",
+                "publication_group": "pub:22d4cff634bab8b3c9040809",
+                "rank": 83,
+                "first_document_id": "6d832az2",
+                "first_rank": 82
+              },
+              {
+                "document_id": "snlukr6c",
+                "publication_group": "pub:d779062c1cebed6146cba81d",
+                "rank": 88,
+                "first_document_id": "958qw1yb",
+                "first_rank": 87
+              },
+              {
+                "document_id": "ku4vupis",
+                "publication_group": "pub:c421f6d9eca0662955f61025",
+                "rank": 93,
+                "first_document_id": "djpcwgc9",
+                "first_rank": 92
+              }
+            ],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.06943122193677727,
+            "ndcg_max": 0.2960819109658652,
+            "mrr_min": 0.5,
+            "mrr_max": 0.5,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 137,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.06943122193677727,
+            "ndcg_max": 0.2960819109658652,
+            "mrr_min": 0.5,
+            "mrr_max": 0.5,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 137,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 1
+          }
+        },
+        "minilm": {
+          "reference": {
+            "ndcg_min": 0.11004588314904008,
+            "ndcg_max": 0.46927872602275644,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 85,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.11004588314904008,
+            "ndcg_max": 0.6080041919044563,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 7,
+            "unknown_at10": 3,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 85,
+            "ndcg_assignment_groups": 10
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": 0.0,
+            "ndcg_max": 0.3713487742014696,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 3,
+            "outside_unknown": 82,
+            "ndcg_assignments": 27,
+            "mrr_assignments": 8,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 83,
+            "removed_duplicate_records": 17,
+            "duplicate_records": [
+              {
+                "document_id": "72fu0keb",
+                "publication_group": "pub:58db3fd71a0063dea1f72eb2",
+                "rank": 3,
+                "first_document_id": "p0f5lrpb",
+                "first_rank": 2
+              },
+              {
+                "document_id": "34qqxkby",
+                "publication_group": "pub:26732ff44deade6491bf5775",
+                "rank": 14,
+                "first_document_id": "tpkl3x02",
+                "first_rank": 10
+              },
+              {
+                "document_id": "djpcwgc9",
+                "publication_group": "pub:c421f6d9eca0662955f61025",
+                "rank": 16,
+                "first_document_id": "ku4vupis",
+                "first_rank": 15
+              },
+              {
+                "document_id": "5ylkawjg",
+                "publication_group": "pub:4b028da6c614bd5fa3005e17",
+                "rank": 17,
+                "first_document_id": "hgdyxk98",
+                "first_rank": 11
+              },
+              {
+                "document_id": "kby4dzpg",
+                "publication_group": "pub:cb32cadaf13b324884c24547",
+                "rank": 27,
+                "first_document_id": "i7ujxfgz",
+                "first_rank": 22
+              },
+              {
+                "document_id": "jx80f5lg",
+                "publication_group": "pub:c7499b8408eee9424309d7f9",
+                "rank": 28,
+                "first_document_id": "1q4mbeo3",
+                "first_rank": 26
+              },
+              {
+                "document_id": "aeia9lmm",
+                "publication_group": "pub:801714eef6257bad3e2a98fd",
+                "rank": 32,
+                "first_document_id": "008gkf40",
+                "first_rank": 24
+              },
+              {
+                "document_id": "tri2r1um",
+                "publication_group": "pub:0897a3c201df99c39772fc28",
+                "rank": 33,
+                "first_document_id": "4mn733x6",
+                "first_rank": 29
+              },
+              {
+                "document_id": "purbi7cc",
+                "publication_group": "pub:ccae18615bc5a1d15151d8c2",
+                "rank": 42,
+                "first_document_id": "25k0nz3k",
+                "first_rank": 31
+              },
+              {
+                "document_id": "cach485y",
+                "publication_group": "pub:a464ef9fa2848e878f325282",
+                "rank": 47,
+                "first_document_id": "8bq5h1so",
+                "first_rank": 46
+              },
+              {
+                "document_id": "e6qbi08l",
+                "publication_group": "pub:9e0a93a03864d3c15ee5903c",
+                "rank": 49,
+                "first_document_id": "3t1tvlye",
+                "first_rank": 44
+              },
+              {
+                "document_id": "il6hysqk",
+                "publication_group": "pub:a464ef9fa2848e878f325282",
+                "rank": 52,
+                "first_document_id": "8bq5h1so",
+                "first_rank": 46
+              },
+              {
+                "document_id": "rfsituum",
+                "publication_group": "pub:22d4cff634bab8b3c9040809",
+                "rank": 53,
+                "first_document_id": "6d832az2",
+                "first_rank": 51
+              },
+              {
+                "document_id": "bft5rnk7",
+                "publication_group": "pub:6f4613f17c7a0d905f102b87",
+                "rank": 55,
+                "first_document_id": "4lto4imr",
+                "first_rank": 54
+              },
+              {
+                "document_id": "snlukr6c",
+                "publication_group": "pub:d779062c1cebed6146cba81d",
+                "rank": 60,
+                "first_document_id": "958qw1yb",
+                "first_rank": 59
+              },
+              {
+                "document_id": "6cipl2v3",
+                "publication_group": "pub:be40dc9e602b42ee4fac996d",
+                "rank": 62,
+                "first_document_id": "483t4low",
+                "first_rank": 61
+              },
+              {
+                "document_id": "c9bdigm6",
+                "publication_group": "pub:77f31bbc9f262f6a83bf0c19",
+                "rank": 68,
+                "first_document_id": "r55l32dr",
+                "first_rank": 67
+              }
+            ],
+            "unique_publications_in_raw_top10": 9,
+            "duplicate_slots_in_raw_top10": 1
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.11004588314904008,
+            "ndcg_max": 0.46927872602275644,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 137,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.11004588314904008,
+            "ndcg_max": 0.6080041919044563,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 7,
+            "unknown_at10": 3,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 137,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 10
+          }
+        },
+        "haiku": {
+          "reference": {
+            "ndcg_min": 0.22687128727059275,
+            "ndcg_max": 0.9674679834891693,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 85,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.2345000466603374,
+            "ndcg_max": 1.0,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 117,
+            "pool_unknown": 85,
+            "ndcg_assignment_groups": 1
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": 0.007628759389744654,
+            "ndcg_max": 0.032532016510830646,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 0,
+            "outside_unknown": 85,
+            "ndcg_assignments": 1,
+            "mrr_assignments": 1,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 83,
+            "removed_duplicate_records": 17,
+            "duplicate_records": [
+              {
+                "document_id": "p0f5lrpb",
+                "publication_group": "pub:58db3fd71a0063dea1f72eb2",
+                "rank": 6,
+                "first_document_id": "72fu0keb",
+                "first_rank": 5
+              },
+              {
+                "document_id": "34qqxkby",
+                "publication_group": "pub:26732ff44deade6491bf5775",
+                "rank": 8,
+                "first_document_id": "tpkl3x02",
+                "first_rank": 7
+              },
+              {
+                "document_id": "5ylkawjg",
+                "publication_group": "pub:4b028da6c614bd5fa3005e17",
+                "rank": 16,
+                "first_document_id": "hgdyxk98",
+                "first_rank": 15
+              },
+              {
+                "document_id": "djpcwgc9",
+                "publication_group": "pub:c421f6d9eca0662955f61025",
+                "rank": 19,
+                "first_document_id": "ku4vupis",
+                "first_rank": 18
+              },
+              {
+                "document_id": "kby4dzpg",
+                "publication_group": "pub:cb32cadaf13b324884c24547",
+                "rank": 27,
+                "first_document_id": "i7ujxfgz",
+                "first_rank": 22
+              },
+              {
+                "document_id": "jx80f5lg",
+                "publication_group": "pub:c7499b8408eee9424309d7f9",
+                "rank": 28,
+                "first_document_id": "1q4mbeo3",
+                "first_rank": 26
+              },
+              {
+                "document_id": "aeia9lmm",
+                "publication_group": "pub:801714eef6257bad3e2a98fd",
+                "rank": 32,
+                "first_document_id": "008gkf40",
+                "first_rank": 24
+              },
+              {
+                "document_id": "tri2r1um",
+                "publication_group": "pub:0897a3c201df99c39772fc28",
+                "rank": 33,
+                "first_document_id": "4mn733x6",
+                "first_rank": 29
+              },
+              {
+                "document_id": "purbi7cc",
+                "publication_group": "pub:ccae18615bc5a1d15151d8c2",
+                "rank": 42,
+                "first_document_id": "25k0nz3k",
+                "first_rank": 31
+              },
+              {
+                "document_id": "cach485y",
+                "publication_group": "pub:a464ef9fa2848e878f325282",
+                "rank": 47,
+                "first_document_id": "8bq5h1so",
+                "first_rank": 46
+              },
+              {
+                "document_id": "e6qbi08l",
+                "publication_group": "pub:9e0a93a03864d3c15ee5903c",
+                "rank": 49,
+                "first_document_id": "3t1tvlye",
+                "first_rank": 44
+              },
+              {
+                "document_id": "il6hysqk",
+                "publication_group": "pub:a464ef9fa2848e878f325282",
+                "rank": 52,
+                "first_document_id": "8bq5h1so",
+                "first_rank": 46
+              },
+              {
+                "document_id": "rfsituum",
+                "publication_group": "pub:22d4cff634bab8b3c9040809",
+                "rank": 53,
+                "first_document_id": "6d832az2",
+                "first_rank": 51
+              },
+              {
+                "document_id": "bft5rnk7",
+                "publication_group": "pub:6f4613f17c7a0d905f102b87",
+                "rank": 55,
+                "first_document_id": "4lto4imr",
+                "first_rank": 54
+              },
+              {
+                "document_id": "snlukr6c",
+                "publication_group": "pub:d779062c1cebed6146cba81d",
+                "rank": 60,
+                "first_document_id": "958qw1yb",
+                "first_rank": 59
+              },
+              {
+                "document_id": "6cipl2v3",
+                "publication_group": "pub:be40dc9e602b42ee4fac996d",
+                "rank": 62,
+                "first_document_id": "483t4low",
+                "first_rank": 61
+              },
+              {
+                "document_id": "c9bdigm6",
+                "publication_group": "pub:77f31bbc9f262f6a83bf0c19",
+                "rank": 68,
+                "first_document_id": "r55l32dr",
+                "first_rank": 67
+              }
+            ],
+            "unique_publications_in_raw_top10": 8,
+            "duplicate_slots_in_raw_top10": 2
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.22687128727059275,
+            "ndcg_max": 0.9674679834891693,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 137,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.2345000466603374,
+            "ndcg_max": 1.0,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 137,
+            "pool_unknown": 99,
+            "ndcg_assignment_groups": 1
+          }
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-50",
+      "query": "Did changing staff rotas help hospitals keep COVID wards running?",
+      "pool_size": 111,
+      "pool_unknown": 79,
+      "frozen_labeled_publications": 39,
+      "returned_groups_added_as_unknown": [
+        "id:04zj3ich",
+        "id:1qw1mnkb",
+        "id:2b8u1u44",
+        "id:387htidy",
+        "id:3rxra47y",
+        "id:56p8ou3l",
+        "id:5vmjgsps",
+        "id:65khjxcc",
+        "id:8ajpb0vj",
+        "id:8nhe8pon",
+        "id:9j8lr4vx",
+        "id:9lc89qgh",
+        "id:9lissxsy",
+        "id:9o0sjnml",
+        "id:aaf4ns12",
+        "id:abo9wht2",
+        "id:c0vhrm9f",
+        "id:d85ftjrx",
+        "id:d94pvh1q",
+        "id:dr3g521b",
+        "id:e93nu56p",
+        "id:f1b2olzt",
+        "id:f4v1o40f",
+        "id:gk42nxrj",
+        "id:glg84ar4",
+        "id:hnm54k4r",
+        "id:ilnc1n90",
+        "id:in2sunsy",
+        "id:j1fcatmb",
+        "id:j72jbohi",
+        "id:jg43tcfh",
+        "id:ktgwl55p",
+        "id:l1gitdmz",
+        "id:lad31adx",
+        "id:lxkddu7u",
+        "id:nvx4w29i",
+        "id:nyr5b7up",
+        "id:pz2us1xx",
+        "id:pznetjz2",
+        "id:qr4ndx3p",
+        "id:rz13cfq2",
+        "id:s5wt4kz9",
+        "id:tham2lqm",
+        "id:u53emjw1",
+        "id:vm3fayex",
+        "id:x5ny45oq",
+        "id:xrn6jv4z",
+        "id:xu46bduc",
+        "id:z40j06sy",
+        "id:ztosc5wg",
+        "id:zu7i1et3",
+        "pub:072d283063734496610f7644",
+        "pub:074f6f593ae2121713fb6f2d",
+        "pub:37da8fd61a264dfcc7dcc2a2",
+        "pub:3d53738bc38d667fe51051e3",
+        "pub:400e43074ff657281664780f",
+        "pub:410d3a5462314ef72ce4c781",
+        "pub:4b7c7ef09c1c0a9e9ae3dbbb",
+        "pub:54e57ccd64cf39ab1bfd53f5",
+        "pub:59e1a840c449a6a0c2cbba4f",
+        "pub:79fbc33802e2f86e3ed60ea0",
+        "pub:803dfa403ee7f4e109d54a51",
+        "pub:902b1d7a2e977ab303a1fd5f",
+        "pub:98507293e653ba58b7a4e8e5",
+        "pub:a48fb1ee909ee043cc7d33cc",
+        "pub:ae5eb5b04468485b892b757b",
+        "pub:ba52a3d01a2d1a0a7f334e85",
+        "pub:c7e3af415a38a17a52410d23",
+        "pub:dc88384fac3185d31e710fe4",
+        "pub:e1631a33301b5b86e42442f6",
+        "pub:f3859d35c57a3f882306c405",
+        "pub:fd40568105796c5f7a43565c"
+      ],
+      "conflicting_alias_labels": [],
+      "agreeing_known_alias_propagations": [],
+      "stages": {
+        "bm25": {
+          "reference": {
+            "ndcg_min": 0.24207040999109905,
+            "ndcg_max": 0.35625984772588587,
+            "mrr_min": 0.5,
+            "mrr_max": 0.5,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 111,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 1
+          },
+          "deduplicated": {
+            "ndcg_min": 0.24207040999109905,
+            "ndcg_max": 0.35625984772588587,
+            "mrr_min": 0.5,
+            "mrr_max": 0.5,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 111,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 1
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": 0.0,
+            "ndcg_max": 0.0,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 0,
+            "outside_unknown": 79,
+            "ndcg_assignments": 1,
+            "mrr_assignments": 1,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 79,
+            "removed_duplicate_records": 21,
+            "duplicate_records": [
+              {
+                "document_id": "40ktyt5q",
+                "publication_group": "pub:783db26eea39ca53759cc15a",
+                "rank": 5,
+                "first_document_id": "yvhnick3",
+                "first_rank": 4
+              },
+              {
+                "document_id": "wio3ipyh",
+                "publication_group": "pub:89c9d6cc3706bc476f4cc2da",
+                "rank": 8,
+                "first_document_id": "0i4uheip",
+                "first_rank": 7
+              },
+              {
+                "document_id": "spae84j3",
+                "publication_group": "pub:b784c6568128632debdfeec1",
+                "rank": 32,
+                "first_document_id": "9xzl9qdw",
+                "first_rank": 31
+              },
+              {
+                "document_id": "l11epnl4",
+                "publication_group": "pub:074f6f593ae2121713fb6f2d",
+                "rank": 35,
+                "first_document_id": "gcil6lem",
+                "first_rank": 34
+              },
+              {
+                "document_id": "znloacap",
+                "publication_group": "pub:92807a4406ab931863c3ed66",
+                "rank": 37,
+                "first_document_id": "co5g4gls",
+                "first_rank": 36
+              },
+              {
+                "document_id": "v0mub8a9",
+                "publication_group": "pub:f3859d35c57a3f882306c405",
+                "rank": 43,
+                "first_document_id": "sp3oxp6y",
+                "first_rank": 42
+              },
+              {
+                "document_id": "ne41q53b",
+                "publication_group": "pub:072d283063734496610f7644",
+                "rank": 47,
+                "first_document_id": "49rm7pmw",
+                "first_rank": 46
+              },
+              {
+                "document_id": "547q3vf6",
+                "publication_group": "pub:ba52a3d01a2d1a0a7f334e85",
+                "rank": 53,
+                "first_document_id": "2rldos9q",
+                "first_rank": 52
+              },
+              {
+                "document_id": "wr6hh0jo",
+                "publication_group": "pub:ae5eb5b04468485b892b757b",
+                "rank": 60,
+                "first_document_id": "f4cpgkuq",
+                "first_rank": 59
+              },
+              {
+                "document_id": "cugoy7vo",
+                "publication_group": "pub:607cd55f3b9af3b2758e207f",
+                "rank": 63,
+                "first_document_id": "4roe74s9",
+                "first_rank": 62
+              },
+              {
+                "document_id": "4mxf5bp2",
+                "publication_group": "pub:400e43074ff657281664780f",
+                "rank": 65,
+                "first_document_id": "1t94ll58",
+                "first_rank": 64
+              },
+              {
+                "document_id": "4uslmbmw",
+                "publication_group": "pub:59e1a840c449a6a0c2cbba4f",
+                "rank": 68,
+                "first_document_id": "4lz45ywi",
+                "first_rank": 66
+              },
+              {
+                "document_id": "w465nsgc",
+                "publication_group": "pub:41ddf0599b1a5c38d9717d50",
+                "rank": 71,
+                "first_document_id": "9xesz6u4",
+                "first_rank": 70
+              },
+              {
+                "document_id": "vuh12cog",
+                "publication_group": "pub:803dfa403ee7f4e109d54a51",
+                "rank": 75,
+                "first_document_id": "ovowpb9q",
+                "first_rank": 74
+              },
+              {
+                "document_id": "tzy6zvot",
+                "publication_group": "pub:fd40568105796c5f7a43565c",
+                "rank": 77,
+                "first_document_id": "bijtwbro",
+                "first_rank": 76
+              },
+              {
+                "document_id": "bpqr1s85",
+                "publication_group": "pub:5303a6f6ec0a2bd8004f63fd",
+                "rank": 81,
+                "first_document_id": "3izqneca",
+                "first_rank": 80
+              },
+              {
+                "document_id": "q6z33s7s",
+                "publication_group": "pub:8c58389c8a4fc4831128f2cf",
+                "rank": 85,
+                "first_document_id": "c7lsuc2b",
+                "first_rank": 84
+              },
+              {
+                "document_id": "gm233euc",
+                "publication_group": "pub:98507293e653ba58b7a4e8e5",
+                "rank": 92,
+                "first_document_id": "1nolilvi",
+                "first_rank": 91
+              },
+              {
+                "document_id": "z48x1wlz",
+                "publication_group": "pub:611b8d4013c00ee99f3d1e91",
+                "rank": 96,
+                "first_document_id": "wtmcixsz",
+                "first_rank": 95
+              },
+              {
+                "document_id": "ee0d8f94",
+                "publication_group": "pub:3d53738bc38d667fe51051e3",
+                "rank": 98,
+                "first_document_id": "6hiutrct",
+                "first_rank": 97
+              },
+              {
+                "document_id": "r5nk7ne7",
+                "publication_group": "pub:37da8fd61a264dfcc7dcc2a2",
+                "rank": 100,
+                "first_document_id": "n8q17oqw",
+                "first_rank": 99
+              }
+            ],
+            "unique_publications_in_raw_top10": 8,
+            "duplicate_slots_in_raw_top10": 2
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.2037999497002249,
+            "ndcg_max": 0.29993644844661127,
+            "mrr_min": 0.5,
+            "mrr_max": 0.5,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 138,
+            "pool_unknown": 97,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.24207040999109905,
+            "ndcg_max": 0.35625984772588587,
+            "mrr_min": 0.5,
+            "mrr_max": 0.5,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 138,
+            "pool_unknown": 97,
+            "ndcg_assignment_groups": 1
+          }
+        },
+        "minilm": {
+          "reference": {
+            "ndcg_min": 0.4147551635671982,
+            "ndcg_max": 0.7145010393156961,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 9,
+            "unknown_at10": 1,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 111,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 3
+          },
+          "deduplicated": {
+            "ndcg_min": 0.40689921571477633,
+            "ndcg_max": 0.7700379338964355,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 111,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 6
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": -0.011561755051967,
+            "ndcg_max": 0.10522418635725403,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 2,
+            "outside_unknown": 77,
+            "ndcg_assignments": 9,
+            "mrr_assignments": 4,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 79,
+            "removed_duplicate_records": 21,
+            "duplicate_records": [
+              {
+                "document_id": "znloacap",
+                "publication_group": "pub:92807a4406ab931863c3ed66",
+                "rank": 4,
+                "first_document_id": "co5g4gls",
+                "first_rank": 3
+              },
+              {
+                "document_id": "w465nsgc",
+                "publication_group": "pub:41ddf0599b1a5c38d9717d50",
+                "rank": 7,
+                "first_document_id": "9xesz6u4",
+                "first_rank": 6
+              },
+              {
+                "document_id": "3izqneca",
+                "publication_group": "pub:5303a6f6ec0a2bd8004f63fd",
+                "rank": 9,
+                "first_document_id": "bpqr1s85",
+                "first_rank": 8
+              },
+              {
+                "document_id": "cugoy7vo",
+                "publication_group": "pub:607cd55f3b9af3b2758e207f",
+                "rank": 14,
+                "first_document_id": "4roe74s9",
+                "first_rank": 11
+              },
+              {
+                "document_id": "c7lsuc2b",
+                "publication_group": "pub:8c58389c8a4fc4831128f2cf",
+                "rank": 19,
+                "first_document_id": "q6z33s7s",
+                "first_rank": 17
+              },
+              {
+                "document_id": "z48x1wlz",
+                "publication_group": "pub:611b8d4013c00ee99f3d1e91",
+                "rank": 23,
+                "first_document_id": "wtmcixsz",
+                "first_rank": 16
+              },
+              {
+                "document_id": "spae84j3",
+                "publication_group": "pub:b784c6568128632debdfeec1",
+                "rank": 24,
+                "first_document_id": "9xzl9qdw",
+                "first_rank": 18
+              },
+              {
+                "document_id": "547q3vf6",
+                "publication_group": "pub:ba52a3d01a2d1a0a7f334e85",
+                "rank": 29,
+                "first_document_id": "2rldos9q",
+                "first_rank": 28
+              },
+              {
+                "document_id": "wio3ipyh",
+                "publication_group": "pub:89c9d6cc3706bc476f4cc2da",
+                "rank": 32,
+                "first_document_id": "0i4uheip",
+                "first_rank": 31
+              },
+              {
+                "document_id": "gm233euc",
+                "publication_group": "pub:98507293e653ba58b7a4e8e5",
+                "rank": 34,
+                "first_document_id": "1nolilvi",
+                "first_rank": 33
+              },
+              {
+                "document_id": "bijtwbro",
+                "publication_group": "pub:fd40568105796c5f7a43565c",
+                "rank": 36,
+                "first_document_id": "tzy6zvot",
+                "first_rank": 35
+              },
+              {
+                "document_id": "ne41q53b",
+                "publication_group": "pub:072d283063734496610f7644",
+                "rank": 42,
+                "first_document_id": "49rm7pmw",
+                "first_rank": 40
+              },
+              {
+                "document_id": "vuh12cog",
+                "publication_group": "pub:803dfa403ee7f4e109d54a51",
+                "rank": 43,
+                "first_document_id": "ovowpb9q",
+                "first_rank": 30
+              },
+              {
+                "document_id": "4uslmbmw",
+                "publication_group": "pub:59e1a840c449a6a0c2cbba4f",
+                "rank": 48,
+                "first_document_id": "4lz45ywi",
+                "first_rank": 41
+              },
+              {
+                "document_id": "wr6hh0jo",
+                "publication_group": "pub:ae5eb5b04468485b892b757b",
+                "rank": 49,
+                "first_document_id": "f4cpgkuq",
+                "first_rank": 45
+              },
+              {
+                "document_id": "4mxf5bp2",
+                "publication_group": "pub:400e43074ff657281664780f",
+                "rank": 51,
+                "first_document_id": "1t94ll58",
+                "first_rank": 50
+              },
+              {
+                "document_id": "yvhnick3",
+                "publication_group": "pub:783db26eea39ca53759cc15a",
+                "rank": 55,
+                "first_document_id": "40ktyt5q",
+                "first_rank": 53
+              },
+              {
+                "document_id": "sp3oxp6y",
+                "publication_group": "pub:f3859d35c57a3f882306c405",
+                "rank": 60,
+                "first_document_id": "v0mub8a9",
+                "first_rank": 52
+              },
+              {
+                "document_id": "n8q17oqw",
+                "publication_group": "pub:37da8fd61a264dfcc7dcc2a2",
+                "rank": 62,
+                "first_document_id": "r5nk7ne7",
+                "first_rank": 59
+              },
+              {
+                "document_id": "l11epnl4",
+                "publication_group": "pub:074f6f593ae2121713fb6f2d",
+                "rank": 65,
+                "first_document_id": "gcil6lem",
+                "first_rank": 64
+              },
+              {
+                "document_id": "ee0d8f94",
+                "publication_group": "pub:3d53738bc38d667fe51051e3",
+                "rank": 84,
+                "first_document_id": "6hiutrct",
+                "first_rank": 83
+              }
+            ],
+            "unique_publications_in_raw_top10": 7,
+            "duplicate_slots_in_raw_top10": 3
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.4670140981774818,
+            "ndcg_max": 0.8592573277953693,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 138,
+            "pool_unknown": 97,
+            "ndcg_assignment_groups": 6
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.40689921571477633,
+            "ndcg_max": 0.7700379338964355,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 8,
+            "unknown_at10": 2,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 138,
+            "pool_unknown": 97,
+            "ndcg_assignment_groups": 6
+          }
+        },
+        "haiku": {
+          "reference": {
+            "ndcg_min": 0.49480897826868153,
+            "ndcg_max": 0.7793118933274311,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 9,
+            "unknown_at10": 1,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 111,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 3
+          },
+          "deduplicated": {
+            "ndcg_min": 0.33657807057661693,
+            "ndcg_max": 0.7911728805571587,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 7,
+            "unknown_at10": 3,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 111,
+            "pool_unknown": 79,
+            "ndcg_assignment_groups": 10
+          },
+          "paired_delta": {
+            "available": true,
+            "direction": "b_minus_a",
+            "ndcg_min": -0.23520940696460058,
+            "ndcg_max": 0.11597146517434208,
+            "mrr_min": 0.0,
+            "mrr_max": 0.0,
+            "unknown_union": 3,
+            "outside_unknown": 76,
+            "ndcg_assignments": 27,
+            "mrr_assignments": 8,
+            "cutoff": 10
+          },
+          "reference_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 79,
+            "removed_duplicate_records": 21,
+            "duplicate_records": [
+              {
+                "document_id": "bpqr1s85",
+                "publication_group": "pub:5303a6f6ec0a2bd8004f63fd",
+                "rank": 4,
+                "first_document_id": "3izqneca",
+                "first_rank": 3
+              },
+              {
+                "document_id": "4roe74s9",
+                "publication_group": "pub:607cd55f3b9af3b2758e207f",
+                "rank": 6,
+                "first_document_id": "cugoy7vo",
+                "first_rank": 5
+              },
+              {
+                "document_id": "w465nsgc",
+                "publication_group": "pub:41ddf0599b1a5c38d9717d50",
+                "rank": 10,
+                "first_document_id": "9xesz6u4",
+                "first_rank": 9
+              },
+              {
+                "document_id": "znloacap",
+                "publication_group": "pub:92807a4406ab931863c3ed66",
+                "rank": 12,
+                "first_document_id": "co5g4gls",
+                "first_rank": 11
+              },
+              {
+                "document_id": "c7lsuc2b",
+                "publication_group": "pub:8c58389c8a4fc4831128f2cf",
+                "rank": 17,
+                "first_document_id": "q6z33s7s",
+                "first_rank": 16
+              },
+              {
+                "document_id": "z48x1wlz",
+                "publication_group": "pub:611b8d4013c00ee99f3d1e91",
+                "rank": 23,
+                "first_document_id": "wtmcixsz",
+                "first_rank": 15
+              },
+              {
+                "document_id": "spae84j3",
+                "publication_group": "pub:b784c6568128632debdfeec1",
+                "rank": 24,
+                "first_document_id": "9xzl9qdw",
+                "first_rank": 18
+              },
+              {
+                "document_id": "547q3vf6",
+                "publication_group": "pub:ba52a3d01a2d1a0a7f334e85",
+                "rank": 29,
+                "first_document_id": "2rldos9q",
+                "first_rank": 28
+              },
+              {
+                "document_id": "wio3ipyh",
+                "publication_group": "pub:89c9d6cc3706bc476f4cc2da",
+                "rank": 32,
+                "first_document_id": "0i4uheip",
+                "first_rank": 31
+              },
+              {
+                "document_id": "gm233euc",
+                "publication_group": "pub:98507293e653ba58b7a4e8e5",
+                "rank": 34,
+                "first_document_id": "1nolilvi",
+                "first_rank": 33
+              },
+              {
+                "document_id": "bijtwbro",
+                "publication_group": "pub:fd40568105796c5f7a43565c",
+                "rank": 36,
+                "first_document_id": "tzy6zvot",
+                "first_rank": 35
+              },
+              {
+                "document_id": "ne41q53b",
+                "publication_group": "pub:072d283063734496610f7644",
+                "rank": 42,
+                "first_document_id": "49rm7pmw",
+                "first_rank": 40
+              },
+              {
+                "document_id": "vuh12cog",
+                "publication_group": "pub:803dfa403ee7f4e109d54a51",
+                "rank": 43,
+                "first_document_id": "ovowpb9q",
+                "first_rank": 30
+              },
+              {
+                "document_id": "4uslmbmw",
+                "publication_group": "pub:59e1a840c449a6a0c2cbba4f",
+                "rank": 48,
+                "first_document_id": "4lz45ywi",
+                "first_rank": 41
+              },
+              {
+                "document_id": "wr6hh0jo",
+                "publication_group": "pub:ae5eb5b04468485b892b757b",
+                "rank": 49,
+                "first_document_id": "f4cpgkuq",
+                "first_rank": 45
+              },
+              {
+                "document_id": "4mxf5bp2",
+                "publication_group": "pub:400e43074ff657281664780f",
+                "rank": 51,
+                "first_document_id": "1t94ll58",
+                "first_rank": 50
+              },
+              {
+                "document_id": "yvhnick3",
+                "publication_group": "pub:783db26eea39ca53759cc15a",
+                "rank": 55,
+                "first_document_id": "40ktyt5q",
+                "first_rank": 53
+              },
+              {
+                "document_id": "sp3oxp6y",
+                "publication_group": "pub:f3859d35c57a3f882306c405",
+                "rank": 60,
+                "first_document_id": "v0mub8a9",
+                "first_rank": 52
+              },
+              {
+                "document_id": "n8q17oqw",
+                "publication_group": "pub:37da8fd61a264dfcc7dcc2a2",
+                "rank": 62,
+                "first_document_id": "r5nk7ne7",
+                "first_rank": 59
+              },
+              {
+                "document_id": "l11epnl4",
+                "publication_group": "pub:074f6f593ae2121713fb6f2d",
+                "rank": 65,
+                "first_document_id": "gcil6lem",
+                "first_rank": 64
+              },
+              {
+                "document_id": "ee0d8f94",
+                "publication_group": "pub:3d53738bc38d667fe51051e3",
+                "rank": 84,
+                "first_document_id": "6hiutrct",
+                "first_rank": 83
+              }
+            ],
+            "unique_publications_in_raw_top10": 7,
+            "duplicate_slots_in_raw_top10": 3
+          },
+          "deduplicated_duplicate_audit": {
+            "raw_depth": 100,
+            "unique_publications": 100,
+            "removed_duplicate_records": 0,
+            "duplicate_records": [],
+            "unique_publications_in_raw_top10": 10,
+            "duplicate_slots_in_raw_top10": 0
+          },
+          "identifier_sensitivity_reference": {
+            "ndcg_min": 0.5282751898388919,
+            "ndcg_max": 0.7774731273280667,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 10,
+            "unknown_at10": 0,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 138,
+            "pool_unknown": 97,
+            "ndcg_assignment_groups": 1
+          },
+          "identifier_sensitivity_deduplicated": {
+            "ndcg_min": 0.33657807057661693,
+            "ndcg_max": 0.7911728805571587,
+            "mrr_min": 1.0,
+            "mrr_max": 1.0,
+            "judged_at10": 7,
+            "unknown_at10": 3,
+            "ranked_at_cutoff": 10,
+            "cutoff": 10,
+            "pool_size": 138,
+            "pool_unknown": 97,
+            "ndcg_assignment_groups": 10
+          }
+        }
+      }
+    }
+  ],
+  "primary_estimand": "Stable-collapse publication ranking; reference is a post-hoc deduplicated display control.",
+  "label_policy": "Agreeing known grades supply group relevance; conflicting known grades and entirely unjudged groups remain unknown.",
+  "pool_policy": "One shared per-query pool: all frozen labeled groups plus union of all returned reference/new groups.",
+  "missing_label_bounds": "Exact 0/1/2 completion bounds conditional on this pool, not confidence intervals.",
+  "unknowns_outside_top10_affect_IDCG": true,
+  "recall_at100_claimed": false,
+  "identifier_metrics": "Secondary corpus-ID sensitivity only; not the primary publication-quality comparison.",
+  "experimental_followup": true,
+  "fresh_blind_test_claimed": false,
+  "assessor_type": "AI",
+  "human_validated": false,
+  "measurements": {
+    "reference": {
+      "api_generations": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 1,
+        "median": 1,
+        "max": 1
+      },
+      "checkpoint_wrapper_overhead_seconds": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 0.006369058787822723,
+        "median": 0.006521043134853244,
+        "max": 0.007668916834518313
+      },
+      "local_seconds": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 2.4131463083904237,
+        "median": 2.372162583982572,
+        "max": 2.667871209094301
+      },
+      "raw_request_seconds": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 4.4276891002431515,
+        "median": 4.290124166989699,
+        "max": 5.108612542040646
+      },
+      "request_latency_seconds": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 4.421320041455329,
+        "median": 4.2853202919941396,
+        "max": 5.102091498905793
+      },
+      "api_cost_usd": {
+        "known_total": "0.0055311",
+        "all_queries_have_known_cost": true,
+        "unknown_query_ids": []
+      },
+      "fallback_query_ids": [],
+      "retried_query_ids": []
+    },
+    "deduplicated": {
+      "api_generations": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 1,
+        "median": 1,
+        "max": 1
+      },
+      "checkpoint_wrapper_overhead_seconds": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 0.005451217154040932,
+        "median": 0.005308793159201741,
+        "max": 0.0062382088508456945
+      },
+      "local_seconds": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 2.2765689750202,
+        "median": 2.199495292035863,
+        "max": 2.653919250005856
+      },
+      "raw_request_seconds": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 3.997762141516432,
+        "median": 3.8817907499615103,
+        "max": 4.8028062919620425
+      },
+      "request_latency_seconds": {
+        "n": 5,
+        "all_queries_measured": true,
+        "mean": 3.9923109243623913,
+        "median": 3.8767233330290765,
+        "max": 4.797205584123731
+      },
+      "api_cost_usd": {
+        "known_total": "0.0058101",
+        "all_queries_have_known_cost": true,
+        "unknown_query_ids": []
+      },
+      "fallback_query_ids": [],
+      "retried_query_ids": []
+    }
+  },
+  "measurement_inputs": [
+    {
+      "query_id": "DRAFT-01",
+      "reference_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 5.102091498905793,
+        "raw_request_seconds": 5.108612542040646,
+        "checkpoint_wrapper_overhead_seconds": 0.006521043134853244,
+        "local_seconds": 2.372162583982572,
+        "api_cost_usd": "0.0009672",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      },
+      "deduplicated_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 4.184272872749716,
+        "raw_request_seconds": 4.189581665908918,
+        "checkpoint_wrapper_overhead_seconds": 0.005308793159201741,
+        "local_seconds": 2.2917497081216425,
+        "api_cost_usd": "0.0011096",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      }
+    },
+    {
+      "query_id": "DRAFT-12",
+      "reference_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 5.0099752503447235,
+        "raw_request_seconds": 5.017644167179242,
+        "checkpoint_wrapper_overhead_seconds": 0.007668916834518313,
+        "local_seconds": 2.667871209094301,
+        "api_cost_usd": "0.0012970",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      },
+      "deduplicated_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 4.797205584123731,
+        "raw_request_seconds": 4.8028062919620425,
+        "checkpoint_wrapper_overhead_seconds": 0.005600707838311791,
+        "local_seconds": 2.653919250005856,
+        "api_cost_usd": "0.0013781",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      }
+    },
+    {
+      "query_id": "DRAFT-22",
+      "reference_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 3.8885582501534373,
+        "raw_request_seconds": 3.893812792142853,
+        "checkpoint_wrapper_overhead_seconds": 0.005254541989415884,
+        "local_seconds": 2.3191039580851793,
+        "api_cost_usd": "0.0010663",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      },
+      "deduplicated_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 3.503435165854171,
+        "raw_request_seconds": 3.5084761248435825,
+        "checkpoint_wrapper_overhead_seconds": 0.0050409589894115925,
+        "local_seconds": 2.072879749815911,
+        "api_cost_usd": "0.0010131",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      }
+    },
+    {
+      "query_id": "DRAFT-25",
+      "reference_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 4.2853202919941396,
+        "raw_request_seconds": 4.290124166989699,
+        "checkpoint_wrapper_overhead_seconds": 0.004803874995559454,
+        "local_seconds": 2.515032249968499,
+        "api_cost_usd": "0.0010346",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      },
+      "deduplicated_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 3.8767233330290765,
+        "raw_request_seconds": 3.8817907499615103,
+        "checkpoint_wrapper_overhead_seconds": 0.005067416932433844,
+        "local_seconds": 2.199495292035863,
+        "api_cost_usd": "0.0010759",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      }
+    },
+    {
+      "query_id": "DRAFT-50",
+      "reference_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 3.820654915878549,
+        "raw_request_seconds": 3.828251832863316,
+        "checkpoint_wrapper_overhead_seconds": 0.007596916984766722,
+        "local_seconds": 2.191561540821567,
+        "api_cost_usd": "0.0011660",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      },
+      "deduplicated_measurements": {
+        "source": "fresh paired warmed uncached backend; Compare disabled",
+        "request_latency_seconds": 3.599917666055262,
+        "raw_request_seconds": 3.606155874906108,
+        "checkpoint_wrapper_overhead_seconds": 0.0062382088508456945,
+        "local_seconds": 2.1648008751217276,
+        "api_cost_usd": "0.0012334",
+        "api_generations": 1,
+        "retried": false,
+        "fallback": false
+      }
+    }
+  ],
+  "group_map_revision": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+  "group_map_manifest": {
+    "format_version": 1,
+    "groups_sha256": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+    "dataset": {
+      "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+      "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+      "documents": 171332,
+      "revision": 1
+    },
+    "corpus_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+    "metadata_sha256": "bd93215b369d586169b119a7f51a6cf4c61485c68fa8a88ae99abe181393c16b",
+    "metadata_release": "2020-07-16",
+    "mapping_recipe_sha256": {
+      "build_publication_groups.py": "0c3ab40aba3d6eeffa3f9dfdb84c31c3d795c1e07a10be0f0d5bd4e0e8026f44",
+      "publication_identity.py": "3efeff349d9523c02bd602c0c6347f7cd00eedf19de50fb46b4f3a1044728a61"
+    },
+    "corpus_documents": 171332,
+    "publication_groups": 151666,
+    "non_singleton_groups": 19448,
+    "records_in_non_singleton_groups": 39114,
+    "redundant_record_count": 19666,
+    "group_size_counts": {
+      "2": 19230,
+      "3": 218
+    },
+    "member_evidence_path": "member_evidence.json",
+    "member_evidence_sha256": "088efaac016217f78b3d12a3930d5c11addc0fcd8424d9585188bfe25195d547",
+    "representative_policy": "Completeness-ranked representative is audit only; runtime retains highest-ranked original candidate from each group.",
+    "matching_policy": "V1 exact rules preserved. Limited bilingual full-title/segment or explicit coronavirus disease2019 acronym expansion additionally requires a shared single recorded S2 work ID and identical corroborated author/year. S2 is auxiliary, never an authoritative publication ID or sufficient alone. Whole-component publication ID/version/S2/author/year conflicts reject new merges. No arbitrary substring or fuzzy title grouping.",
+    "title_variant_group_count": 686,
+    "qrels_queries_rankings_or_feedback_read": false,
+    "original_data_modified": false
+  },
+  "input_sha256": {
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/publication_dedup_v1/pilot_v2/input.json": "456c55e026aac943df7ff926c908c73491f60433923c6a664ce40c3a14bb4670",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/top10_fulltext_followup_v1/ai_relevance_judgments_v3.json": "5521cb86f8febe8dd887716b6086fe94982baa11c7dc0c9acc03a5312da3ac1c",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/publication_dedup_v1/grouping_v2/groups.json": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/new_questions_stage_eval_v1/unknown_metrics.py": "dde24b6f73a222e85ecaba1f37253993b25b4462bc4c810766f7e6cfd8464063"
+  },
+  "evaluator_sha256": "01cc7f6170e51c9c6365dbde9384add83d7572a033258cefffea8609b1228e21"
+}

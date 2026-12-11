@@ -1,0 +1,64 @@
+[
+  {
+    "query_id": "DRAFT-22",
+    "paper_id": "02890iye",
+    "grade": null,
+    "status": "needs_review",
+    "evidence_excerpt": "",
+    "rationale": "The exact publication is identified, but publisher access requires payment and no verified public full-text manuscript was found.",
+    "uncertainty": "Relevance remains unknown; title, metadata and citing-paper descriptions were not substituted for the source body.",
+    "evidence_scope": "full_text_not_retrieved_or_unverified"
+  },
+  {
+    "query_id": "DRAFT-22",
+    "paper_id": "1ldgkkkb",
+    "grade": null,
+    "status": "needs_review",
+    "evidence_excerpt": "",
+    "rationale": "The exact publication is identified, but publisher access requires payment and no verified public full-text manuscript was found.",
+    "uncertainty": "Relevance remains unknown; title, metadata and citing-paper descriptions were not substituted for the source body.",
+    "evidence_scope": "full_text_not_retrieved_or_unverified"
+  },
+  {
+    "query_id": "DRAFT-22",
+    "grade": 1,
+    "status": "graded",
+    "evidence_excerpt": "No restriction in access to labour epidural analgesia during the COVID‐19 crisis was reported by 182 (92%) of participants.",
+    "rationale": "The survey provides useful indirect evidence that labour epidural services remained available during the pandemic. It does not identify women with COVID or provide infection-specific safety, contraindication or feasibility findings for them.",
+    "uncertainty": "All five substantive body paragraphs and the table caption were read. Table 1 data on hospital geography and size are unavailable; this does not obscure the reported service-access findings. Maternal infection status is unreported.",
+    "paper_id": "rxr07ivt",
+    "evidence_scope": "verified_full_text",
+    "source_path": "TREC-COVID/results/top10_fulltext_followup_v1/sources/epidural_access/pmc_parsed.json",
+    "source_sha256": "aa6bccedfc5ca8c86504d2576ead031f48d7e4f629b85b223277afb263122b05",
+    "source_url": "https://ai2-semanticscholar-cord-19.s3-us-west-2.amazonaws.com/2020-07-16/document_parses/pmc_json/PMC7272840.xml.json",
+    "source_locator": "/body_text/1"
+  },
+  {
+    "query_id": "DRAFT-25",
+    "grade": 0,
+    "status": "graded",
+    "evidence_excerpt": "Waiting times for tests and treatment not related to covid-19 are likely to increase significantly in the second half of 2020",
+    "rationale": "The article discusses general NHS waiting lists, elective activity and diagnostic capacity. It reports no heart-attack or cardiac-emergency attendance, care-access or delay evidence, and no separately identified non-COVID cardiac population.",
+    "uncertainty": "All 11 supplied substantive paragraphs were read. The packet reports complete one-page primary-PDF text, but raw PDF bytes, visual page verification and byte-identical 2020-snapshot proof are unavailable. No cardiac-specific evidence appears in the supplied complete body.",
+    "paper_id": "72fu0keb",
+    "evidence_scope": "verified_full_text",
+    "source_path": "TREC-COVID/results/top10_fulltext_followup_v1/sources/nhs_waiting/parsed_source_v2.json",
+    "source_sha256": "9b44efe67a4901ed71cc2cb4f80f61131e06c2b68b437ac4a271c2e1865d258a",
+    "source_url": "https://www.bmj.com/content/bmj/370/bmj.m2639.full.pdf",
+    "source_locator": "/pdf/page/1/body/paragraph/01"
+  },
+  {
+    "query_id": "DRAFT-25",
+    "grade": 0,
+    "status": "graded",
+    "evidence_excerpt": "Waiting times for tests and treatment not related to covid-19 are likely to increase significantly in the second half of 2020",
+    "rationale": "The article discusses general NHS waiting lists, elective activity and diagnostic capacity. It reports no heart-attack or cardiac-emergency attendance, care-access or delay evidence, and no separately identified non-COVID cardiac population.",
+    "uncertainty": "All 11 supplied substantive paragraphs were read. The packet reports complete one-page primary-PDF text, but raw PDF bytes, visual page verification and byte-identical 2020-snapshot proof are unavailable. No cardiac-specific evidence appears in the supplied complete body.",
+    "paper_id": "p0f5lrpb",
+    "evidence_scope": "verified_full_text",
+    "source_path": "TREC-COVID/results/top10_fulltext_followup_v1/sources/nhs_waiting/parsed_source_v2.json",
+    "source_sha256": "9b44efe67a4901ed71cc2cb4f80f61131e06c2b68b437ac4a271c2e1865d258a",
+    "source_url": "https://www.bmj.com/content/bmj/370/bmj.m2639.full.pdf",
+    "source_locator": "/pdf/page/1/body/paragraph/01"
+  }
+]

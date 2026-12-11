@@ -1,0 +1,534 @@
+[
+  {
+    "query_id": "9",
+    "query": "how has COVID-19 affected Canada",
+    "metrics": {
+      "MiniLM + Haiku: clearer top30": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.8899541168509599,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku: clearer top20": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.6172839611614819,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.15457433957839825,
+        "RR@10": 0.2
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.6029875921795632,
+        "RR@10": 1.0
+      }
+    },
+    "fallback": false,
+    "papers": [
+      {
+        "document_id": "h6g65f9w",
+        "title": "Estimation of COVID-19-induced depletion of hospital resources in Ontario, Canada",
+        "judgment": 1,
+        "minilm_rank": 11,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 1,
+          "MiniLM + Haiku: clearer top20": 1,
+          "MiniLM alone": 11,
+          "Ettin fusion + Nemotron20": 35
+        }
+      },
+      {
+        "document_id": "gpxxdebo",
+        "title": "Estimation of COVID-19-induced depletion of hospital resources in Ontario, Canada.",
+        "judgment": 2,
+        "minilm_rank": 14,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 2,
+          "MiniLM + Haiku: clearer top20": 3,
+          "MiniLM alone": 14,
+          "Ettin fusion + Nemotron20": 40
+        }
+      },
+      {
+        "document_id": "u2upcaod",
+        "title": "Potential magnitude of COVID-19-induced healthcare resource depletion in Ontario, Canada",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 3,
+          "MiniLM + Haiku: clearer top20": 2,
+          "MiniLM alone": 12,
+          "Ettin fusion + Nemotron20": 30
+        }
+      },
+      {
+        "document_id": "ezirpmbd",
+        "title": "Projecting demand for critical care beds during COVID-19 outbreaks in Canada",
+        "judgment": 2,
+        "minilm_rank": 25,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 4,
+          "MiniLM + Haiku: clearer top20": 25,
+          "MiniLM alone": 25,
+          "Ettin fusion + Nemotron20": 39
+        }
+      },
+      {
+        "document_id": "9ffvdgon",
+        "title": "Projecting demand for critical care beds during COVID-19 outbreaks in Canada.",
+        "judgment": 2,
+        "minilm_rank": 26,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 5,
+          "MiniLM + Haiku: clearer top20": 26,
+          "MiniLM alone": 26,
+          "Ettin fusion + Nemotron20": 41
+        }
+      },
+      {
+        "document_id": "ieobv7q8",
+        "title": "COVID-19 in Canada: Predictions for the future and control lessons from Asia",
+        "judgment": 2,
+        "minilm_rank": 5,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 10,
+          "MiniLM + Haiku: clearer top20": 4,
+          "MiniLM alone": 5,
+          "Ettin fusion + Nemotron20": 2
+        }
+      },
+      {
+        "document_id": "54obt430",
+        "title": "Assessing the burden of COVID-19 in Canada",
+        "judgment": 2,
+        "minilm_rank": 8,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 7,
+          "MiniLM + Haiku: clearer top20": 5,
+          "MiniLM alone": 8,
+          "Ettin fusion + Nemotron20": 1
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "46",
+    "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+    "metrics": {
+      "MiniLM + Haiku: clearer top30": {
+        "Recall@100": 0.17032967032967034,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku: clearer top20": {
+        "Recall@100": 0.17032967032967034,
+        "nDCG@10": 0.8354093773782707,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.17032967032967034,
+        "nDCG@10": 0.30920225641185084,
+        "RR@10": 0.3333333333333333
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.17032967032967034,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "fallback": false,
+    "papers": [
+      {
+        "document_id": "ocguwlam",
+        "title": "Effect of Dexamethasone in Hospitalized Patients with COVID-19: Preliminary Report",
+        "judgment": 2,
+        "minilm_rank": 18,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 1,
+          "MiniLM + Haiku: clearer top20": 1,
+          "MiniLM alone": 18,
+          "Ettin fusion + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "ztd7awzv",
+        "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients.",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 2,
+          "MiniLM + Haiku: clearer top20": 2,
+          "MiniLM alone": 3,
+          "Ettin fusion + Nemotron20": 8
+        }
+      },
+      {
+        "document_id": "fqh77aaa",
+        "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients",
+        "judgment": 2,
+        "minilm_rank": 7,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 3,
+          "MiniLM + Haiku: clearer top20": 3,
+          "MiniLM alone": 7,
+          "Ettin fusion + Nemotron20": 7
+        }
+      },
+      {
+        "document_id": "6q0y3ewu",
+        "title": "Dexamethasone for COVID-19? Not so fast",
+        "judgment": 2,
+        "minilm_rank": 22,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 4,
+          "MiniLM + Haiku: clearer top20": 22,
+          "MiniLM alone": 22,
+          "Ettin fusion + Nemotron20": 10
+        }
+      },
+      {
+        "document_id": "br3ahtf7",
+        "title": "Dexamethasone for COVID-19? Not so fast.",
+        "judgment": 2,
+        "minilm_rank": 29,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 5,
+          "MiniLM + Haiku: clearer top20": 29,
+          "MiniLM alone": 29,
+          "Ettin fusion + Nemotron20": 11
+        }
+      },
+      {
+        "document_id": "m2b836k8",
+        "title": "A critical evaluation of glucocorticoids in the treatment of severe COVID-19",
+        "judgment": 2,
+        "minilm_rank": 6,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 6,
+          "MiniLM + Haiku: clearer top20": 4,
+          "MiniLM alone": 6,
+          "Ettin fusion + Nemotron20": 4
+        }
+      },
+      {
+        "document_id": "zi86r481",
+        "title": "Role of corticosteroid in the management of COVID-19: A systemic review and a Clinician’s perspective",
+        "judgment": 2,
+        "minilm_rank": 15,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 8,
+          "MiniLM + Haiku: clearer top20": 5,
+          "MiniLM alone": 15,
+          "Ettin fusion + Nemotron20": 3
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "21",
+    "query": "what are the mortality rates overall and in specific populations",
+    "metrics": {
+      "MiniLM + Haiku: clearer top30": {
+        "Recall@100": 0.09206349206349207,
+        "nDCG@10": 0.5711601909662336,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku: clearer top20": {
+        "Recall@100": 0.09206349206349207,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.09206349206349207,
+        "nDCG@10": 0.6028078051365983,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.09206349206349207,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "fallback": false,
+    "papers": [
+      {
+        "document_id": "eet3v4cs",
+        "title": "Global, regional, and national under-5 mortality, adult mortality, age-specific mortality, and life expectancy, 1970-2016: a systematic analysis for the Global Burden of Disease Study 2016.",
+        "judgment": 2,
+        "minilm_rank": 1,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 1,
+          "MiniLM + Haiku: clearer top20": 1,
+          "MiniLM alone": 1,
+          "Ettin fusion + Nemotron20": 14
+        }
+      },
+      {
+        "document_id": "ao5676lc",
+        "title": "Global Mortality Impact of the 1957–1959 Influenza Pandemic",
+        "judgment": 0,
+        "minilm_rank": 2,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 2,
+          "MiniLM + Haiku: clearer top20": 14,
+          "MiniLM alone": 2,
+          "Ettin fusion + Nemotron20": 38
+        }
+      },
+      {
+        "document_id": "36fljyl2",
+        "title": "Age-Specific Excess Mortality Patterns During the 1918–1920 Influenza Pandemic in Madrid, Spain",
+        "judgment": 0,
+        "minilm_rank": 4,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 3,
+          "MiniLM + Haiku: clearer top20": 15,
+          "MiniLM alone": 4,
+          "Ettin fusion + Nemotron20": 16
+        }
+      },
+      {
+        "document_id": "8g3vfjka",
+        "title": "Age- and Sex-Specific Risk Profiles and In-Hospital Mortality in 13,932 Spanish Stroke Patients.",
+        "judgment": 0,
+        "minilm_rank": 5,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 4,
+          "MiniLM + Haiku: clearer top20": 11,
+          "MiniLM alone": 5,
+          "Ettin fusion + Nemotron20": 61
+        }
+      },
+      {
+        "document_id": "464cqc16",
+        "title": "Trend analysis of mortality rates and causes of death in children under 5 years old in Beijing, China from 1992 to 2015 and forecast of mortality into the future: an entire population-based epidemiological study",
+        "judgment": 0,
+        "minilm_rank": 17,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 5,
+          "MiniLM + Haiku: clearer top20": 12,
+          "MiniLM alone": 17,
+          "Ettin fusion + Nemotron20": 15
+        }
+      },
+      {
+        "document_id": "0o3wjvpx",
+        "title": "EXCESS MORTALITY FROM COVID-19. WEEKLY EXCESS DEATH RATES BY AGE AND SEX FOR SWEDEN.",
+        "judgment": 2,
+        "minilm_rank": 15,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 11,
+          "MiniLM + Haiku: clearer top20": 2,
+          "MiniLM alone": 15,
+          "Ettin fusion + Nemotron20": 8
+        }
+      },
+      {
+        "document_id": "t9qdiz7n",
+        "title": "How Large Was the Mortality Increase Directly and Indirectly Caused by the COVID-19 Epidemic? An Analysis on All-Causes Mortality Data in Italy",
+        "judgment": 2,
+        "minilm_rank": 19,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 13,
+          "MiniLM + Haiku: clearer top20": 3,
+          "MiniLM alone": 19,
+          "Ettin fusion + Nemotron20": 6
+        }
+      },
+      {
+        "document_id": "ekxz577j",
+        "title": "How Large Was the Mortality Increase Directly and Indirectly Caused by the COVID-19 Epidemic? An Analysis on All-Causes Mortality Data in Italy",
+        "judgment": 2,
+        "minilm_rank": 20,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 12,
+          "MiniLM + Haiku: clearer top20": 4,
+          "MiniLM alone": 20,
+          "Ettin fusion + Nemotron20": 5
+        }
+      },
+      {
+        "document_id": "qsk9lmsc",
+        "title": "Estimating excess 1-year mortality associated with the COVID-19 pandemic according to underlying conditions and age: a population-based cohort study",
+        "judgment": 2,
+        "minilm_rank": 10,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 6,
+          "MiniLM + Haiku: clearer top20": 5,
+          "MiniLM alone": 10,
+          "Ettin fusion + Nemotron20": 43
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "11",
+    "query": "what are the guidelines for triaging patients infected with coronavirus?",
+    "metrics": {
+      "MiniLM + Haiku: clearer top30": {
+        "Recall@100": 0.10361445783132531,
+        "nDCG@10": 0.5946505325293363,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku: clearer top20": {
+        "Recall@100": 0.10361445783132531,
+        "nDCG@10": 0.8181089824322328,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.10361445783132531,
+        "nDCG@10": 0.449789489200287,
+        "RR@10": 0.3333333333333333
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.10361445783132531,
+        "nDCG@10": 0.8581437227514841,
+        "RR@10": 1.0
+      }
+    },
+    "fallback": false,
+    "papers": [
+      {
+        "document_id": "mu0g857x",
+        "title": "Adult ICU Triage During the Coronavirus Disease 2019 Pandemic: Who Will Live and Who Will Die? Recommendations to Improve Survival",
+        "judgment": 2,
+        "minilm_rank": 13,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 1,
+          "MiniLM + Haiku: clearer top20": 6,
+          "MiniLM alone": 13,
+          "Ettin fusion + Nemotron20": 7
+        }
+      },
+      {
+        "document_id": "x0me00m0",
+        "title": "Adult ICU Triage During the Coronavirus Disease 2019 Pandemic: Who Will Live and Who Will Die? Recommendations to Improve Survival",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 2,
+          "MiniLM + Haiku: clearer top20": 7,
+          "MiniLM alone": 12,
+          "Ettin fusion + Nemotron20": 8
+        }
+      },
+      {
+        "document_id": "2n3cdspj",
+        "title": "Cardiac Surgery During the Coronavirus Disease 2019 Pandemic: Perioperative Considerations and Triage Recommendations",
+        "judgment": 0,
+        "minilm_rank": 19,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 3,
+          "MiniLM + Haiku: clearer top20": 5,
+          "MiniLM alone": 19,
+          "Ettin fusion + Nemotron20": 40
+        }
+      },
+      {
+        "document_id": "y50ou7gg",
+        "title": "Triage Considerations for Patients Referred for Structural Heart Disease Intervention During the Coronavirus Disease 2019 (COVID-19) Pandemic: An ACC /SCAI Consensus Statement.",
+        "judgment": 2,
+        "minilm_rank": 6,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 4,
+          "MiniLM + Haiku: clearer top20": 8,
+          "MiniLM alone": 6,
+          "Ettin fusion + Nemotron20": 12
+        }
+      },
+      {
+        "document_id": "l8vkzbh0",
+        "title": "Triage Considerations for Patients Referred for Structural Heart Disease Intervention During the Coronavirus Disease 2019 (COVID-19) Pandemic: An ACC /SCAI Consensus Statement",
+        "judgment": 1,
+        "minilm_rank": 7,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 5,
+          "MiniLM + Haiku: clearer top20": 9,
+          "MiniLM alone": 7,
+          "Ettin fusion + Nemotron20": 13
+        }
+      },
+      {
+        "document_id": "jv3xx09f",
+        "title": "The role of triage in the prevention and control of COVID-19",
+        "judgment": 2,
+        "minilm_rank": 10,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 12,
+          "MiniLM + Haiku: clearer top20": 1,
+          "MiniLM alone": 10,
+          "Ettin fusion + Nemotron20": 4
+        }
+      },
+      {
+        "document_id": "4jag7lzb",
+        "title": "The role of triage in the prevention and control of COVID-19",
+        "judgment": 2,
+        "minilm_rank": 11,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 13,
+          "MiniLM + Haiku: clearer top20": 2,
+          "MiniLM alone": 11,
+          "Ettin fusion + Nemotron20": 5
+        }
+      },
+      {
+        "document_id": "h1z8rg9p",
+        "title": "Simple, fast and affordable triaging pathway for COVID-19",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 10,
+          "MiniLM + Haiku: clearer top20": 3,
+          "MiniLM alone": 3,
+          "Ettin fusion + Nemotron20": 2
+        }
+      },
+      {
+        "document_id": "ba5x3ysq",
+        "title": "Simple, fast and affordable triaging pathway for COVID-19.",
+        "judgment": 2,
+        "minilm_rank": 4,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "MiniLM + Haiku: clearer top30": 11,
+          "MiniLM + Haiku: clearer top20": 4,
+          "MiniLM alone": 4,
+          "Ettin fusion + Nemotron20": 3
+        }
+      }
+    ]
+  }
+]

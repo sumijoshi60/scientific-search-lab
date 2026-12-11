@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "weights_compared": [
+    50,
+    60,
+    75,
+    90
+  ],
+  "selected_minilm_percent": 60,
+  "ndcg_gain_over_equal": 0.00688372096591372,
+  "gain_bootstrap_interval_includes_zero": true,
+  "unit_tests_passed": 3,
+  "live_rankings_verified": 200,
+  "standalone_requests_verified": 10,
+  "latency_effect": "No meaningful change; same neural work",
+  "streamlit_changed": false,
+  "old_versions_preserved": true,
+  "target_above_0_90_reached": false,
+  "evaluation": "Exploratory reused topics"
+}

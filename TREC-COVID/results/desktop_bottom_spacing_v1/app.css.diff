@@ -1,0 +1,13 @@
+--- previous/app.css
++++ current/app.css
+@@ -63,8 +63,8 @@
+ 
+ /* Approved two-column composition: desktop landing screen only. */
+ @media (min-width:821px) {
+-    #custom-journal-search .cp-app[data-screen="search"] { min-height:620px; }
+-    #custom-journal-search .cp-app[data-screen="search"] .cp-main { max-width:1200px; display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); grid-template-areas:"intro search" "intro examples" "footer footer"; column-gap:56px; padding-top:64px; }
++    #custom-journal-search .cp-app[data-screen="search"] { min-height:100svh; display:grid; grid-template-rows:auto 1fr; }
++    #custom-journal-search .cp-app[data-screen="search"] .cp-main { width:100%; max-width:1200px; display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); grid-template-rows:max-content minmax(max-content,1fr) max-content; grid-template-areas:"intro search" "intro examples" "footer footer"; column-gap:56px; padding-top:max(64px,calc(64px + (100svh - 622px)/2)); }
+     #custom-journal-search .cp-app[data-screen="search"] .cp-intro { grid-area:intro; max-width:none; margin:0; padding:0; }
+     #custom-journal-search .cp-app[data-screen="search"] .cp-intro h1 { font-size:48px; text-wrap:balance; }
+     #custom-journal-search .cp-app[data-screen="search"] .cp-intro p { max-width:39ch; margin-top:23px; }

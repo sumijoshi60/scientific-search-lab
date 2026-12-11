@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "query_id_for_verification_only": "1",
+  "preparation": {
+    "method": "minilm_haiku",
+    "status": "ready",
+    "preparation_seconds": 14.526196917286143,
+    "extra_warmup_seconds": 2.6228759582154453,
+    "load_and_first_pass_seconds": 11.903320959070697,
+    "internal_requests": 2,
+    "index_source": "postgres",
+    "performed": true
+  },
+  "haiku_trace": {
+    "model": "claude-haiku-5-5",
+    "fallback": false,
+    "status": "reranked",
+    "api_calls": 1,
+    "retried": false,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true
+      }
+    ],
+    "estimated_cost_usd": "0.0009398",
+    "session_cap_usd": "0.50",
+    "reason": null,
+    "seconds": 3.295352292014286,
+    "known_cost_usd": "0.0009398",
+    "session_reserved_usd": "0.0055120"
+  },
+  "request_seconds": 5.9113398340996355,
+  "baseline_seconds": 2.61537625011988,
+  "ids": [
+    "4dtk1kyh",
+    "1mjaycee",
+    "ibn71fcd",
+    "msohf5oa",
+    "1c47w4q5",
+    "utsr0zv7",
+    "6k5ac3f2",
+    "3ll2tlzr",
+    "e6h1qvdk",
+    "dv9m19yk",
+    "7h9yjkt3",
+    "k9lcpjyo",
+    "kgifmjvb",
+    "wmfcey6f",
+    "0m5mc320",
+    "ec8lpgl3",
+    "y3uzb4dx",
+    "eju7wnb9",
+    "deee71uw",
+    "wco27nop"
+  ],
+  "live_postgres_minilm_control_matches_saved": true,
+  "one_shared_base_and_llm_pass": true,
+  "paid_calls_during_prepare": 0,
+  "streamlit_option": "minilm_haiku"
+}

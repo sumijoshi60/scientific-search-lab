@@ -1,0 +1,17 @@
+--- previous/index.html
++++ current/index.html
+@@ -36,8 +36,12 @@
+       </div>
+ 
+       <section class="cp-example" aria-label="Example question">
+-        <p>Start with a question from the collection</p>
+-        <button type="button" class="cp-example-button"><span>What evidence is there for dexamethasone as a treatment for COVID-19?</span><i data-icon="arrow-up-right" aria-hidden="true"></i></button>
++        <p><span class="cp-example-caption-mobile">Start with a question from the collection</span><span class="cp-example-caption-desktop">Try a question from the collection</span></p>
++        <div class="cp-example-list">
++          <button type="button" class="cp-example-button" data-example-query="what evidence is there for dexamethasone as a treatment for COVID-19?"><span>What evidence is there for dexamethasone as a treatment for COVID-19?</span><i data-icon="arrow-up-right" aria-hidden="true"></i></button>
++          <button type="button" class="cp-example-button cp-desktop-example" data-example-query="are cardiac complications likely in patients with COVID-19?"><span>Are cardiac complications likely in patients with COVID-19?</span><i data-icon="arrow-up-right" aria-hidden="true"></i></button>
++          <button type="button" class="cp-example-button cp-desktop-example" data-example-query="what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?"><span>What are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?</span><i data-icon="arrow-up-right" aria-hidden="true"></i></button>
++        </div>
+       </section>
+ 
+       <section class="cp-results" aria-labelledby="cp-results-title" hidden>

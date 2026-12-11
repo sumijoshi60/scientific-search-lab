@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-7a6fe0488b7a09cf986a",
+  "title": "COVID-19 infection during pregnancy: fetus as a patient deserves more attention.",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 170,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "The novel coronavirus disease 2019 (COVID-19) pandemic is causing concern also for the management and outcome of COVID-19-positive pregnant women and their offspring, as reported cases are rare. Current evidence suggests the association of COVID-19 infection in pregnancy with both severe maternal morbidity requiring intensive care and perinatal complications (preterm birth with consequent neonatal morbidity and even perinatal death). Most of the reported cases focused specifically on the maternal outcomes and possible vertical transmission, but less attention has been paid to fetus as a patient in such pregnancies. The use of antenatal steroids and fetal neuroprotection with magnesium sulfate is clearly underreported. Several recently issued guidelines suggest lowering the upper gestational age for antenatal steroid administration and also advocate extreme caution or even restraining from the use of magnesium sulfate. Also, the rate of cesarean deliveries among COVID-19 women is unacceptably high. Here we provide arguments for NOT changing the existing guidelines and caution against cesarean delivery that was the prevalent delivery mode in the reported cases and case series."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-23",
+      "question": "Does COVID in pregnancy mean the baby needs extra monitoring before birth?",
+      "guide": {
+        "query_id": "DRAFT-23",
+        "question": "Does COVID in pregnancy mean the baby needs extra monitoring before birth?",
+        "information_need": "Whether maternal COVID calls for additional fetal monitoring before birth.",
+        "grade_2_fully_relevant": "Antenatal surveillance/monitoring recommendations, serial assessment evidence or data directly evaluating extra fetal monitoring.",
+        "grade_1_partly_relevant": "Pregnancy or fetal outcomes that motivate concern but do not address monitoring; related non-COVID surveillance evidence.",
+        "grade_0_not_relevant": "Only postnatal infection/outcomes or delivery-mode discussion without prenatal monitoring relevance."
+      }
+    }
+  ]
+}

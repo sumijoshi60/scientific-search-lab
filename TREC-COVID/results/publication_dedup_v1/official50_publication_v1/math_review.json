@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "review_scope": "Independent read-only method analysis; no searches, model calls, relevance edits or prior-file writes.",
+  "publication_policy": "Each verified publication receives one query-specific grade. One agreeing known grade is retained; any disagreement among known grades becomes fully unresolved, admitting 0/1/2. Entirely unjudged groups remain unresolved. The official document-ID qrels are unchanged.",
+  "pool_policy": "For each query, use all supplied-judgment publication groups plus the union of publications returned by both saved routes. Recall describes this explicit pool, not corpus-wide completeness.",
+  "recall_marginal": {
+    "variables": "K=known positive publications in common pool; h=known positive hits inside returned prefix; u=unresolved inside; o=unresolved outside. Relevance means grade>=1.",
+    "minimum": "h / (K + o)",
+    "maximum": "(h + u) / (K + u)",
+    "requirement": "K>0. All50 actual queries satisfy this; minimum K=93."
+  },
+  "recall_paired_B_minus_A": {
+    "variables": "D=hB-hA; a=unresolved A-only; b=unresolved B-only; c=unresolved common; o=unresolved neither. K is common known-positive count.",
+    "minimum_numerator": "Nmin=D-a",
+    "minimum": "Nmin / (K+a+(c+o if Nmin>=0 else 0))",
+    "maximum_numerator": "Nmax=D+b",
+    "maximum": "Nmax / (K+b+(0 if Nmax>=0 else c+o))",
+    "proof": "For a shared completion, delta=(D+xB-xA)/(K+xA+xB+xCommon+xOutside). It is nondecreasing in B-only positives and nonincreasing in A-only positives because |D|<=K. Set exclusive counts to their endpoint values. Common/outside unknowns alter only the positive denominator, whose maximizing/minimizing endpoint depends on the signed numerator. This is exact; no exponential enumeration of the whole pool is needed."
+  },
+  "independent_recall_validation": {
+    "random_seed": 20261202,
+    "random_fixtures": 720,
+    "unresolved_counts": "0 through8",
+    "bound_pairs_checked": 2160,
+    "arithmetic": "Exact rational Fractions; enumerated every binary completion per fixture and compared both marginal intervals and the paired interval."
+  },
+  "official50_preflight": {
+    "queries": 50,
+    "maximum_shared_top10_unresolved_union": {"bm25": 5, "minilm": 3, "haiku": 4},
+    "preserved_exact_pair_guard": 12,
+    "guard_exceeded_queries": [],
+    "late_filtered_publication_depth_minimum": 63,
+    "late_filtered_publication_depth_maximum": 94,
+    "late_filtered_publication_depth_mean": 80.58,
+    "early_unique_publication_depth": 100,
+    "recall_depth_note": "Stable-collapse the saved100 original records; do not invent backfilled records. Late filtering therefore has63-94 available distinct publications, while early filtering has100. Report this difference explicitly when labeling Recall@100."
+  },
+  "new_network_calls": 0,
+  "new_model_calls": 0,
+  "existing_files_modified": false
+}

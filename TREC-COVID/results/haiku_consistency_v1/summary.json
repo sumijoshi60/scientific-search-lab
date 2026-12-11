@@ -1,0 +1,202 @@
+{
+  "queries": 3,
+  "repeats": 3,
+  "results": {
+    "1": {
+      "query": "what is the origin of COVID-19",
+      "ndcg_values": [
+        0.6794771050858173,
+        0.6794771050858173,
+        0.6794771050858173
+      ],
+      "ndcg_min": 0.6794771050858173,
+      "ndcg_max": 0.6794771050858173,
+      "ndcg_range": 0.0,
+      "ndcg_mean": 0.6794771050858173,
+      "first_relevant_ranks": [
+        1,
+        1,
+        1
+      ],
+      "unique_top10_orders": 2,
+      "unique_top10_sets": 1,
+      "mean_top10_common_papers": 10,
+      "min_top10_common_papers": 10,
+      "unique_full_orders": 3,
+      "comparisons": [
+        {
+          "repeats": [
+            1,
+            2
+          ],
+          "top10_common_papers": 10,
+          "top10_matching_positions": 6,
+          "top10_identical_order": false,
+          "ndcg_difference": 0.0
+        },
+        {
+          "repeats": [
+            1,
+            3
+          ],
+          "top10_common_papers": 10,
+          "top10_matching_positions": 10,
+          "top10_identical_order": true,
+          "ndcg_difference": 0.0
+        },
+        {
+          "repeats": [
+            2,
+            3
+          ],
+          "top10_common_papers": 10,
+          "top10_matching_positions": 6,
+          "top10_identical_order": false,
+          "ndcg_difference": 0.0
+        }
+      ]
+    },
+    "25": {
+      "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+      "ndcg_values": [
+        0.9526058178152246,
+        0.9652843890316114,
+        0.9608008655106622
+      ],
+      "ndcg_min": 0.9526058178152246,
+      "ndcg_max": 0.9652843890316114,
+      "ndcg_range": 0.012678571216386825,
+      "ndcg_mean": 0.9595636907858327,
+      "first_relevant_ranks": [
+        1,
+        1,
+        1
+      ],
+      "unique_top10_orders": 3,
+      "unique_top10_sets": 2,
+      "mean_top10_common_papers": 9.333333333333334,
+      "min_top10_common_papers": 9,
+      "unique_full_orders": 3,
+      "comparisons": [
+        {
+          "repeats": [
+            1,
+            2
+          ],
+          "top10_common_papers": 9,
+          "top10_matching_positions": 0,
+          "top10_identical_order": false,
+          "ndcg_difference": 0.012678571216386825
+        },
+        {
+          "repeats": [
+            1,
+            3
+          ],
+          "top10_common_papers": 10,
+          "top10_matching_positions": 6,
+          "top10_identical_order": false,
+          "ndcg_difference": 0.008195047695437663
+        },
+        {
+          "repeats": [
+            2,
+            3
+          ],
+          "top10_common_papers": 9,
+          "top10_matching_positions": 2,
+          "top10_identical_order": false,
+          "ndcg_difference": -0.004483523520949162
+        }
+      ]
+    },
+    "50": {
+      "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+      "ndcg_values": [
+        0.5589658343262607,
+        0.5907762284257365,
+        0.6254918393941251
+      ],
+      "ndcg_min": 0.5589658343262607,
+      "ndcg_max": 0.6254918393941251,
+      "ndcg_range": 0.06652600506786444,
+      "ndcg_mean": 0.5917446340487075,
+      "first_relevant_ranks": [
+        1,
+        1,
+        1
+      ],
+      "unique_top10_orders": 3,
+      "unique_top10_sets": 3,
+      "mean_top10_common_papers": 7.333333333333333,
+      "min_top10_common_papers": 7,
+      "unique_full_orders": 3,
+      "comparisons": [
+        {
+          "repeats": [
+            1,
+            2
+          ],
+          "top10_common_papers": 7,
+          "top10_matching_positions": 7,
+          "top10_identical_order": false,
+          "ndcg_difference": 0.031810394099475836
+        },
+        {
+          "repeats": [
+            1,
+            3
+          ],
+          "top10_common_papers": 7,
+          "top10_matching_positions": 7,
+          "top10_identical_order": false,
+          "ndcg_difference": 0.06652600506786444
+        },
+        {
+          "repeats": [
+            2,
+            3
+          ],
+          "top10_common_papers": 8,
+          "top10_matching_positions": 7,
+          "top10_identical_order": false,
+          "ndcg_difference": 0.0347156109683886
+        }
+      ]
+    }
+  },
+  "macro_by_repeat": {
+    "1": {
+      "metrics": {
+        "nDCG@10": 0.7303495857424341,
+        "Recall@100": 0.0970260253835812,
+        "RR@10": 1.0
+      }
+    },
+    "2": {
+      "metrics": {
+        "nDCG@10": 0.7451792408477217,
+        "Recall@100": 0.0970260253835812,
+        "RR@10": 1.0
+      }
+    },
+    "3": {
+      "metrics": {
+        "nDCG@10": 0.7552566033302015,
+        "Recall@100": 0.0970260253835812,
+        "RR@10": 1.0
+      }
+    }
+  },
+  "initial_request_hashes_identical_per_query": true,
+  "paid_calls": 9,
+  "retries": 0,
+  "fallbacks": 0,
+  "invalid_outputs": 0,
+  "known_cost_usd": "0.0106083",
+  "unknown_cost_queries": 0,
+  "conservative_max_reservation_usd": "0.099216",
+  "mean_haiku_stage_seconds": 2.1388308194258974,
+  "production_and_saved_results_unchanged": true,
+  "scope": "Three fixed topics, three repetitions; descriptive pilot, not full50 or held-out evaluation. No model settings, input ordering or production search changed."
+}

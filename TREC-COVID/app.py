@@ -1,200 +1,190 @@
-"""Local TREC-COVID search with saved models and Rocchio comparison."""
+"""Journal/library presentation of the fixed TREC-COVID search pipeline."""
+
+from base64 import b64encode
+from html import escape
+from pathlib import Path
 
 import streamlit as st
 
-from streamlit_engine import LABELS, SingleModelSearch
+from streamlit_dedup_engine import METHOD as UNIQUE_METHOD, LABEL as UNIQUE_LABEL
+from streamlit_dedup_engine import DedupCachedSearch as CachedSearch
+from feedback_ui import load_feedback, render_feedback, group_context
+
+DEFAULT_SEARCH_LABEL = UNIQUE_LABEL
+PAGE_SIZE = 5
+RANKED_RESULT_LIMIT = 100
+ASSETS = Path(__file__).resolve().parent / "assets"
+EXAMPLE_QUERY = "what evidence is there for dexamethasone as a treatment for COVID-19?"
+
+
+@st.cache_data(show_spinner=False)
+def interface_styles(asset_stamps):
+    """Serve the approved font locally; styling never contacts a font CDN."""
+    css = (ASSETS / "journal.css").read_text()
+    for subset in ("latin", "latin-ext"):
+        font = (ASSETS / "fonts" / f"source-serif-4-{subset}.woff2").read_bytes()
+        css = css.replace(f"__SERIF_{subset.upper().replace('-', '_')}__", b64encode(font).decode("ascii"))
+    return css
+
+
+def use_example_query():
+    """Fill the question without submitting a search or changing its settings."""
+    st.session_state["trec_query"] = EXAMPLE_QUERY
+
+
+def show_more_papers():
+    """Reveal the completed ranking; never invoke retrieval, models or APIs."""
+    available = len(st.session_state.get("trec_result", {}).get("results", []))
+    shown = st.session_state.get("trec_visible_papers", PAGE_SIZE)
+    st.session_state["trec_visible_papers"] = min(shown + PAGE_SIZE, available)
+
+
+def render_footer():
+    st.markdown('<footer class="library-footer"><span>TREC-COVID research collection</span>'
+                '<span>A fixed archive of scientific literature.</span></footer>', unsafe_allow_html=True)
 
 
 @st.cache_resource(show_spinner=False)
-def get_engine():
-    return SingleModelSearch()
+def get_engine(engine_revision="publication_unique_v2"):
+    return CachedSearch()
 
 
-def render_papers(papers, score_label, compact=False):
+def render_papers(result, papers):
+    """Display the original paper records without changing their order or scores."""
+    context = group_context(result, papers, result["model"])
     for paper in papers:
-        st.divider()
-        title = f"{paper['rank']}. {paper['title'] or 'Untitled paper'}"
-        if compact:
-            st.markdown(f"**{title}**")
-        else:
-            st.subheader(title)
-        st.caption(f"Paper ID: {paper['document_id']} · {score_label}: {paper['score']:.4f}")
-        if paper.get('hybrid_rank') is not None:
-            change=paper['hybrid_rank']-paper['rank']
-            movement=f"Up {change}" if change>0 else f"Down {-change}" if change<0 else "Unchanged"
-            st.caption(f"Hybrid rank {paper['hybrid_rank']} → reranked {paper['rank']} · {movement}")
-        with st.expander("Read abstract", expanded=paper["rank"] == 1 and not compact):
-            st.write(paper["text"] or "No abstract is provided for this paper in the dataset.")
+        with st.container(key=f"paper_{paper['rank']}"):
+            title = escape(paper["title"] or "Untitled paper")
+            rank = int(paper["rank"])
+            st.markdown(f'<h2 class="paper-title"><span class="paper-rank">{rank:02d}</span> '
+                        f'<span>{title}</span></h2>', unsafe_allow_html=True)
+            st.markdown(f'<p class="paper-meta">TREC-COVID · Paper {escape(str(paper["document_id"]))}</p>',
+                        unsafe_allow_html=True)
+            text = paper["text"] or ""
+            if text:
+                excerpt = text[:260]
+                if len(text) > 260:
+                    excerpt = excerpt.rsplit(" ", 1)[0] + "…"
+                st.markdown(f'<p class="paper-excerpt">{escape(excerpt)}</p>', unsafe_allow_html=True)
+            with st.expander("Read abstract"):
+                st.write(text or "No abstract is provided for this paper in the dataset.")
+            with st.container(key=f"paper_feedback_{rank}"):
+                render_feedback(paper, result, result["model"], context)
+
+
+def render_search_details(result):
+    """Keep run information available below the papers, without tuning controls."""
+    cache = result.get("result_cache", {})
+    trace = result.get("haiku_trace", {})
+    with st.expander("Search details"):
+        st.write("Search method: " + DEFAULT_SEARCH_LABEL)
+        st.write("Papers and indexes: PostgreSQL. One result per verified publication.")
+        st.write("The fixed method retrieves candidates, ranks up to 100 unique papers locally, and reorders the top 20 online. Papers are shown five at a time; showing more does not run the search again.")
+        if cache.get("hit"):
+            st.write(f"These are saved results. Their original search took {cache['original_request_seconds']:.2f} seconds; this request made no new paid API call.")
+        if trace:
+            cost = trace.get("estimated_cost_usd")
+            label = f"${float(cost):.6f}" if cost is not None else "Unknown; an interrupted request may have been billed."
+            st.write(("Original search API cost: " if cache.get("hit") else "Estimated API cost: ") + label)
+            st.write(f"API attempts: {trace.get('api_calls', 0)}. Corrective retry: {'yes' if trace.get('retried') else 'no'}.")
+            if trace.get("fallback") and trace.get("reason"):
+                st.write("Online ranking status: " + trace["reason"])
+        st.write("An invalid online ranking permits one corrective retry, then the complete local ranking is retained. The existing spending limits remain $0.02 per search and $0.50 per running search engine; restarting the engine resets that app limit.")
+        st.write("Feedback is saved separately and does not change these rankings. This is a fixed TREC-COVID research corpus; relevance does not establish whether a scientific claim is true.")
 
 
 def main():
-    st.set_page_config(page_title="TREC-COVID Search", page_icon="🔎", layout="wide")
-    st.title("TREC-COVID Search")
-    st.write("Search 171,332 scientific paper titles and abstracts.")
-    with st.form("trec_search_form"):
-        label = st.selectbox("Search version", list(LABELS), key="trec_model")
-        query = st.text_area("Scientific query", placeholder="For example: weather conditions and coronavirus transmission", height=100)
-        count = st.selectbox("Number of results", [5, 10, 20], key="trec_count")
-        submitted = st.form_submit_button("Search", type="primary")
-    st.caption("Exploratory versions were compared using reused test queries; their gains need independent confirmation.")
-    if LABELS[label] in ("semantic", "hybrid", "tinybert"):
-        st.caption("A new query may take tens of seconds while search versions load. Repeating the same query reuses its semantic candidates; changing the displayed result count keeps the hybrid candidate depth at 1,000 per method.")
-    if LABELS[label]=='tinybert':
-        st.caption("TinyBERT reranks up to 100 hybrid candidates even when only 5, 10 or 20 results are displayed.")
-    if submitted:
+    st.set_page_config(page_title="Scientific Search · TREC-COVID", layout="centered")
+    st.set_option("client.toolbarMode", "viewer")
+    style_files = [ASSETS / "journal.css"] + [ASSETS / "fonts" / f"source-serif-4-{subset}.woff2" for subset in ("latin", "latin-ext")]
+    st.markdown(f"<style>{interface_styles(tuple(path.stat().st_mtime_ns for path in style_files))}</style>", unsafe_allow_html=True)
+    feedback_action = st.session_state.pop("_trec_feedback_action", False)
+    previous = st.session_state.get("trec_result")
+    # Ignore any other method left in a pre-cleanup browser session. The public
+    # interface never reads algorithm/backend/count choices from widget state.
+    if previous and (previous.get("model") != UNIQUE_METHOD or previous.get("comparison_requested", False)):
         st.session_state.pop("trec_result", None)
+        previous = None
+
+    st.markdown('<header class="library-header"><span class="library-brand">Scientific Search</span>'
+                '<span class="library-collection">TREC-COVID collection</span></header>', unsafe_allow_html=True)
+    introduction = st.empty()
+    if previous is None:
+        with introduction.container():
+            st.markdown('<div class="library-intro"><h1>A question is a good<br class="desktop-break"> place to start.</h1>'
+                        '<p>Explore 171,332 scientific paper titles and abstracts.<br class="desktop-break"> '
+                        'Ask a question. Find the research behind it.</p></div>', unsafe_allow_html=True)
+    with st.form("trec_search_form", border=False):
+        question, action = st.columns([0.8, 0.2], vertical_alignment="bottom")
+        with question:
+            query = st.text_area("Your research question", placeholder="What would you like to find out?", height=130, key="trec_query")
+        with action:
+            submitted = st.form_submit_button("Search", type="primary", width="stretch")
+        st.caption("Uncached searches may send your query and candidate abstracts to Anthropic for ranking. Typical measured API cost: about $0.001 per search.")
+
+    if submitted:
         if not query.strip():
             st.warning("Enter a scientific query to search.")
         else:
             try:
-                with st.spinner("Loading the selected model and searching papers…"):
-                    result = get_engine().search(LABELS[label], query, count)
-                    result["display_model"] = label
-                    st.session_state["trec_result"] = result
-            except (OSError, ValueError, ImportError, KeyError, TypeError) as error:
-                st.error("The selected search model could not be loaded. Check the local setup or choose another version.")
-                with st.expander("Error details"):
-                    st.text(str(error))
+                with st.spinner("Searching papers…"):
+                    result = get_engine().search(
+                        UNIQUE_METHOD, query, RANKED_RESULT_LIMIT,
+                        compare_versions=False, use_inverted=True, use_postgres=True,
+                    )
+                result["display_model"] = DEFAULT_SEARCH_LABEL
+                # Commit only a successful replacement. Blank input or a failed
+                # search must leave the last completed result available to read.
+                st.session_state["trec_result"] = result
+                st.session_state["trec_visible_papers"] = PAGE_SIZE
+            except (OSError, ValueError, ImportError, KeyError, TypeError, TimeoutError):
+                message = "We couldn't complete this search. Please try again."
+                if previous:
+                    message += " Your previous results are still available below."
+                st.error(message)
+    elif not feedback_action and previous is None:
+        try:
+            with st.spinner("Preparing search…"):
+                get_engine().prepare(UNIQUE_METHOD, use_inverted=True, use_postgres=True)
+            st.caption("Ready to search.")
+        except (OSError, ValueError, ImportError, KeyError, TypeError, TimeoutError):
+            st.error("Search is temporarily unavailable. Please try again shortly.")
+
     result = st.session_state.get("trec_result")
     if result is None:
+        with st.container(key="example_question"):
+            st.caption("Try a question from the collection")
+            st.button(EXAMPLE_QUERY, type="tertiary", on_click=use_example_query)
+        render_footer()
         return
-    st.caption(f"Search version used: {result['display_model']}")
-    st.write(f"Results for: {result['query']}")
-    if not result["results"]:
+    introduction.empty()
+    load_feedback(result)
+    total = len(result["results"])
+    shown = min(st.session_state.get("trec_visible_papers", PAGE_SIZE), total)
+    papers = result["results"][:shown]
+    with st.container(key="results_heading"):
+        st.title("Papers for your question")
+    if query.strip() != result["query"]:
+        st.write(f"Last completed search: {result['query']}")
+    seconds = result["request_latency_seconds"]
+    st.write(f"Showing {shown} of {total} {'paper' if total == 1 else 'papers'} · {seconds:.2f} seconds")
+    if result.get("result_cache", {}).get("hit"):
+        st.info("Saved search results. No new API charge.")
+    if result.get("haiku_trace", {}).get("fallback"):
+        st.warning("Showing the local ranking because the final online ranking step was unavailable.")
+    if not papers:
         st.info("No matching papers found. Try different words or a more descriptive query.")
-        return
-    st.caption(f"{len(result['results'])} papers · Search time: {result['latency_seconds']*1000:.1f} ms (excludes model loading)")
-    st.caption("BM25 scores, cosine similarities, RRF scores and TinyBERT logits use different scales. None is a percentage of correctness.")
-    if result['model']=='tinybert':
-        st.caption("TinyBERT scores the query together with each candidate's title and available abstract, then reorders the same hybrid candidate set. The 512-token pair limit preserves the query and truncates paper text when needed.")
-        st.caption(f"{result['hybrid_candidate_count']} hybrid candidates retained · Added reranking time: {result['rerank_latency_seconds']*1000:.1f} ms. Timers exclude loading and the extra feedback comparison; shared steps overlap and measurements may be cached.")
-        with st.expander('Show TinyBERT rank changes'):
-            st.write('All candidates are shown below. Positive change means the paper moved up. Raw logits can be negative.')
-            st.dataframe([{'Paper ID':d['document_id'],'Title':d['title'],'Hybrid rank':d['hybrid_rank'],
-                'TinyBERT rank':d['reranked_rank'],'Change (positive = up)':d['change'],
-                'TinyBERT logit':d['score'],'Paper text truncated':d['paper_truncated']}
-                for d in result['rank_movements']],hide_index=True)
-        with st.expander('Show BM25 + Rocchio feedback'):
-            st.write('**Added terms:** '+(', '.join(t['term'] for t in result['feedback_trace']['added_terms']) or 'None'))
-            st.table([{'Paper ID':d['document_id'],'Title':d['title'],'First-pass BM25 score':d['first_pass_bm25_score']}
-                      for d in result['feedback_papers']])
-        versions=[('bm25','Original BM25'),('bm25_rocchio','BM25 + Rocchio'),
-                  ('hybrid','Hybrid retrieval'),('tinybert','Hybrid + TinyBERT')]
-        for column,(key,title) in zip(st.columns(4),versions):
-            with column:
-                data=result['comparisons'][key]
-                st.subheader(title)
-                st.caption(f"{len(data['results'])} papers · {data['latency_seconds']*1000:.1f} ms retrieval/reranking")
-                if data['results']:
-                    render_papers(data['results'],data['score_label'],compact=True)
-                else:
-                    st.info('No matching papers for this method.')
-        return
-    if result["model"] in ("semantic", "hybrid"):
-        st.caption("Semantic retrieval uses pretrained static token embeddings and exact cosine search over the full corpus. It captures learned word associations, with limited word-order/context modeling.")
-    if result["model"] == "hybrid":
-        st.caption("Hybrid combines plain BM25's top 1,000 papers with semantic search's top 1,000 using RRF (k = 60). Retrieval timers exclude loading; the BM25 pass is shared between columns, so times overlap. The semantic timer may come from the cached search for this query.")
-        with st.expander("Show how hybrid ranks are combined"):
-            st.write("RRF score = 1 / (60 + BM25 rank) + 1 / (60 + semantic rank). A paper outside a component's top 1,000 receives zero contribution from that component.")
-            st.table([{"Paper ID": d["document_id"],"BM25 rank": str(d["bm25_rank"]) if d["bm25_rank"] else "Outside top 1,000",
-                       "Semantic rank": str(d["semantic_rank"]) if d["semantic_rank"] else "Outside top 1,000","RRF score":d["rrf_score"]}
-                      for d in result["fusion_trace"]])
-        with st.expander("Show BM25 + Rocchio feedback"):
-            st.write("**Added terms:** " + (", ".join(t["term"] for t in result["feedback_trace"]["added_terms"]) or "None"))
-            st.table([{"Paper ID": d["document_id"],"Title":d["title"],"First-pass BM25 score":d["first_pass_bm25_score"]}
-                      for d in result["feedback_papers"]])
-            if result["feedback_trace"]["feedback_terms"]:
-                st.table([{"Term":t["term"],"Feedback weight":t["weight"]} for t in result["feedback_trace"]["feedback_terms"]])
-        versions = [("bm25","Original BM25"),("bm25_rocchio","BM25 + Rocchio"),
-                    ("semantic","Semantic search"),("hybrid","Hybrid retrieval")]
-        for column,(key,title) in zip(st.columns(4),versions):
-            with column:
-                data = result["comparisons"][key]
-                st.subheader(title)
-                st.caption(f"{len(data['results'])} papers · {data['latency_seconds']*1000:.1f} ms retrieval")
-                if data["results"]:
-                    render_papers(data["results"],data["score_label"],compact=True)
-                else:
-                    st.info("No matching papers for this method.")
-        return
-    if result["model"] == "bm25_rocchio":
-        trace = result["feedback_trace"]
-        st.write("**Added terms:** " + (", ".join(t["term"] for t in trace["added_terms"]) or "None"))
-        st.caption("BM25 selects 5 feedback papers. Their TF-IDF weights supply up to 20 extra terms after common words and single-letter fragments are filtered. Feedback adds term weight totaling 20% of the original query token count. Supplied relevance labels are not used.")
-        with st.expander("Show BM25 feedback papers and term weights"):
-            st.table([{"Paper ID": d["document_id"], "Title": d["title"],
-                       "First-pass BM25 score": d["first_pass_bm25_score"]} for d in result["feedback_papers"]])
-            if trace["feedback_terms"]:
-                added = {t["term"] for t in trace["added_terms"]}
-                st.table([{"Term": t["term"], "Feedback weight": t["weight"],
-                           "Source": "Added term" if t["term"] in added else "Original query term"}
-                          for t in trace["feedback_terms"]])
-            st.write("**Excluded from feedback:** " + (", ".join(sorted(trace["filtered_feedback_terms"])) or "None"))
-        st.caption("Compare paper IDs and order. Expanded scores include extra term contributions; a higher score alone does not prove better relevance. Timers exclude model loading. The original BM25 pass is reused for feedback and comparison.")
-        original, expanded = st.columns(2)
-        with original:
-            st.subheader("Original BM25")
-            st.caption(f"{len(result['original_results'])} papers · {result['original_latency_seconds']*1000:.1f} ms")
-            render_papers(result["original_results"], "BM25 score")
-        with expanded:
-            st.subheader("BM25 + Rocchio-style feedback")
-            st.caption(f"{len(result['results'])} papers · {result['latency_seconds']*1000:.1f} ms total, including both passes and feedback")
-            render_papers(result["results"], "BM25 score")
-        return
-    if result["model"] == "rocchio_filtered":
-        st.caption("Both Rocchio versions use the same first 5 feedback papers and allow up to 20 extra terms. Original feedback weight: 0.5; filtered feedback weight: 0.2. The original query stays intact. Relevance labels are not used.")
-        with st.expander("Show shared feedback papers and term weights"):
-            st.table([{"Paper ID": d["document_id"], "Title": d["title"],
-                       "First-pass cosine": d["first_pass_cosine"]} for d in result["feedback_papers"]])
-            for title, trace in [("Original Rocchio", result["comparison_rocchio_trace"]),
-                                 ("Filtered Rocchio", result["rocchio_trace"])]:
-                st.write(f"**{title}: added term weights**")
-                if trace["added_terms"]:
-                    st.table([{"Term": t["term"], "Expanded query weight": t["normalized_query_weight"]}
-                              for t in trace["added_terms"]])
-            removed = result["rocchio_trace"]["filtered_feedback_terms"]
-            st.write("**Excluded from feedback:** " + (", ".join(sorted(removed)) or "None"))
-        st.caption("Compare paper IDs and order. Cosines use different query vectors and are not percentages of correctness. Each timer excludes loading and the other comparisons; Rocchio timers include both passes.")
-        configurations = [
-            ("Original TF-IDF", "original_results", "original_latency_seconds", None),
-            ("Original Rocchio", "comparison_rocchio_results", "comparison_rocchio_latency_seconds", result["comparison_rocchio_trace"]),
-            ("Filtered Rocchio", "results", "latency_seconds", result["rocchio_trace"]),
-        ]
-        for column, (title, key, timer, trace) in zip(st.columns(3), configurations):
-            with column:
-                st.subheader(title)
-                st.caption(f"{len(result[key])} papers · {result[timer]*1000:.1f} ms")
-                if trace is not None:
-                    st.write("**Added terms:** " + (", ".join(t["term"] for t in trace["added_terms"]) or "None"))
-                else:
-                    st.write("**Query:** Original words, no expansion.")
-                render_papers(result[key], "Cosine similarity")
-        return
-    if result["model"] == "rocchio":
-        trace = result["rocchio_trace"]
-        terms = trace["added_terms"]
-        st.write("**Added terms:** " + (", ".join(t["term"] for t in terms) if terms else "No new terms were added."))
-        st.caption("Rocchio uses the top 5 first-pass papers as assumed useful feedback, adds up to 20 terms, and searches again. Supplied relevance labels are not used.")
-        with st.expander("Show feedback papers and term weights"):
-            st.write("**First-pass feedback papers**")
-            st.table([{"Paper ID": d["document_id"], "Title": d["title"],
-                       "First-pass cosine": d["first_pass_cosine"]} for d in result["feedback_papers"]])
-            if terms:
-                st.write("**Extra feature weights in the expanded query**")
-                st.table([{"Added term": t["term"], "Expanded query weight": t["normalized_query_weight"]} for t in terms])
-        st.caption("Compare the paper order below. Cosines refer to different query vectors; a larger score alone does not mean better relevance.")
-        original, expanded = st.columns(2)
-        with original:
-            st.subheader("Original TF-IDF")
-            st.caption(f"{len(result['original_results'])} papers · {result['original_latency_seconds']*1000:.1f} ms (excludes loading)")
-            render_papers(result["original_results"], "Cosine similarity")
-        with expanded:
-            st.subheader("TF-IDF + Rocchio")
-            st.caption(f"{len(result['results'])} papers · {result['latency_seconds']*1000:.1f} ms for both Rocchio passes (excludes loading and the separate comparison)")
-            render_papers(result["results"], "Cosine similarity")
-        return
-    st.subheader("Search results")
-    render_papers(result["results"], result["score_label"])
+    else:
+        render_papers(result, papers)
+        if shown < total:
+            with st.container(key="more_papers"):
+                remaining = min(PAGE_SIZE, total - shown)
+                st.button(f"Show {remaining} more {'paper' if remaining == 1 else 'papers'}",
+                          key="trec_show_more", on_click=show_more_papers, width="stretch")
+        else:
+            st.caption(f"All {total} available {'paper is' if total == 1 else 'papers are'} shown.")
+    render_search_details(result)
+    render_footer()
 
 
 if __name__ == "__main__":

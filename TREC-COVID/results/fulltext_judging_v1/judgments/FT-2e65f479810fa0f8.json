@@ -1,0 +1,22 @@
+[
+  {
+    "packet_id": "FT-2e65f479810fa0f8",
+    "query_id": "DRAFT-15",
+    "grade": 1,
+    "status": "graded",
+    "evidence_excerpt": "early rehabilitation should be granted to inpatients with COVID-19",
+    "source_locator": "/body_text/5",
+    "rationale": "Discusses ICU weakness, prolonged ventilation and early rehabilitation needs, but estimates post-ICU service requirements rather than evaluating ICU-started physiotherapy effects on liberation.",
+    "uncertainty": "Machine extraction is fragmented and the clinical-status table lacks cells; the visible material supports context, not an intervention effect."
+  },
+  {
+    "packet_id": "FT-2e65f479810fa0f8",
+    "query_id": "DRAFT-16",
+    "grade": 0,
+    "status": "graded",
+    "evidence_excerpt": "The purpose of this letter is to succinctly estimate the need for post COVID-19 resuscitation rehabilitation care",
+    "source_locator": "/body_text/0",
+    "rationale": "Estimates post-ICU rehabilitation requirements from dependency and ventilation status; no enteral feeding, nutrition support, or feeding-start timing is evaluated.",
+    "uncertainty": "The clinical-status table lacks cells and parts of the prose are fragmented, but the stated study scope and reported outcomes concern rehabilitation demand."
+  }
+]

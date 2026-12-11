@@ -1,0 +1,36 @@
+{
+  "model_id": "cross-encoder/ettin-reranker-32m-v1",
+  "revision": "b33e5ceb5110773ea9cf5e00c9bedc83a8c2afdd",
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "candidate_set": "Exact saved new BM25 top100 with PostgreSQL-sourced paper text",
+  "query_text": "Original packaged text only",
+  "labels": "No qrels read or quality metric calculated",
+  "devices": [
+    "cpu",
+    "mps"
+  ],
+  "batch_sizes": [
+    1,
+    4,
+    8
+  ],
+  "precision": "float32",
+  "attention": "SDPA; no CUDA FlashAttention or torch.compile requested",
+  "max_pair_tokens": 512,
+  "warmup": "Two full 100-candidate passes using synthetic query, discard scores",
+  "timed_passes": 2,
+  "sequence": "Fresh isolated process per device/batch, serial configuration runs",
+  "stop_limits": {
+    "process_rss_bytes": 2147483648,
+    "observed_mps_driver_bytes": 2147483648,
+    "configuration_wall_seconds": 240
+  },
+  "scope": "Resource pilot only; do not run full50-topic evaluation or change Streamlit",
+  "software": "Separate .venv-ettin32 overlay; original Torch/ST packages read-only reused, compatible Transformers and Hub installed only in overlay"
+}

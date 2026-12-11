@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-85cce91759d77ace3917",
+  "title": "Acute kidney injury in critically ill patients with COVID-19",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 245,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Acute kidney injury (AKI) has been reported in up to 25% of critically-ill patients with SARS-CoV-2 infection, especially in those with underlying comorbidities. AKI is associated with high mortality rates in this setting, especially when renal replacement therapy is required. Several studies have highlighted changes in urinary sediment, including proteinuria and hematuria, and evidence of urinary SARS-CoV-2 excretion, suggesting the presence of a renal reservoir for the virus. The pathophysiology of COVID-19 associated AKI could be related to unspecific mechanisms but also to COVID-specific mechanisms such as direct cellular injury resulting from viral entry through the receptor (ACE2) which is highly expressed in the kidney, an imbalanced renin–angotensin–aldosteron system, pro-inflammatory cytokines elicited by the viral infection and thrombotic events. Non-specific mechanisms include haemodynamic alterations, right heart failure, high levels of PEEP in patients requiring mechanical ventilation, hypovolemia, administration of nephrotoxic drugs and nosocomial sepsis. To date, there is no specific treatment for COVID-19 induced AKI. A number of investigational agents are being explored for antiviral/immunomodulatory treatment of COVID-19 and their impact on AKI is still unknown. Indications, timing and modalities of renal replacement therapy currently rely on non-specific data focusing on patients with sepsis. Further studies focusing on AKI in COVID-19 patients are urgently warranted in order to predict the risk of AKI, to identify the exact mechanisms of renal injury and to suggest targeted interventions. ELECTRONIC SUPPLEMENTARY MATERIAL: The online version of this article (10.1007/s00134-020-06153-9) contains supplementary material, which is available to authorized users."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-31",
+      "question": "Can COVID damage kidneys that were healthy before the infection?",
+      "guide": {
+        "query_id": "DRAFT-31",
+        "question": "Can COVID damage kidneys that were healthy before the infection?",
+        "information_need": "Whether acute kidney damage occurs in infected people without pre-existing kidney disease.",
+        "grade_2_fully_relevant": "New kidney injury in COVID patients whose prior kidney health is explicitly described or separated in analysis. Evidence against an increased risk can also be fully relevant.",
+        "grade_1_partly_relevant": "General COVID kidney injury where baseline kidney status is unclear, or mechanisms without the requested population detail.",
+        "grade_0_not_relevant": "Only chronic dialysis service operations or unrelated complications."
+      }
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "methods": {
+    "ettin32": {
+      "metrics": {
+        "nDCG@10": 0.8150929897352066,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9373333333333334
+      },
+      "complete_request_latency": {
+        "mean_seconds": 2.421826198291965,
+        "median_seconds": 2.3873079584445804,
+        "p95_seconds": 2.7556292956229296,
+        "max_seconds": 3.393063000170514,
+        "requests_over_1_5": 50
+      },
+      "reranking_only_latency": {
+        "mean_seconds": 2.3394536617118864,
+        "median_seconds": 2.3094604164361954,
+        "p95_seconds": 2.666246381355449,
+        "max_seconds": 3.2930187080055475,
+        "requests_over_1_5": 50
+      },
+      "fusion_only_latency": {
+        "mean_seconds": 0.0,
+        "median_seconds": 0.0,
+        "p95_seconds": 0.0,
+        "max_seconds": 0.0,
+        "requests_over_1_5": 0
+      },
+      "median_retrieval_and_lookup_seconds": 0.07473097939509898,
+      "preparation_seconds": 14.332499708049,
+      "memory": {
+        "peak_rss_bytes": 557105152,
+        "observed_mps_current_peak_bytes": 141097216,
+        "observed_mps_driver_peak_bytes": 1116340224
+      }
+    },
+    "ettin32_fusion75": {
+      "metrics": {
+        "nDCG@10": 0.8179628989850934,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.95
+      },
+      "complete_request_latency": {
+        "mean_seconds": 2.422092330874875,
+        "median_seconds": 2.3875607914524153,
+        "p95_seconds": 2.755811708164401,
+        "max_seconds": 3.3935072501190007,
+        "requests_over_1_5": 50
+      },
+      "reranking_only_latency": {
+        "mean_seconds": 2.3394536617118864,
+        "median_seconds": 2.3094604164361954,
+        "p95_seconds": 2.666246381355449,
+        "max_seconds": 3.2930187080055475,
+        "requests_over_1_5": 50
+      },
+      "fusion_only_latency": {
+        "mean_seconds": 0.00025583416689187286,
+        "median_seconds": 0.00023762497585266829,
+        "p95_seconds": 0.0003373394487425684,
+        "max_seconds": 0.001115709077566862,
+        "requests_over_1_5": 0
+      },
+      "median_retrieval_and_lookup_seconds": 0.07473097939509898,
+      "preparation_seconds": 14.332499708049,
+      "memory": {
+        "peak_rss_bytes": 557105152,
+        "observed_mps_current_peak_bytes": 141097216,
+        "observed_mps_driver_peak_bytes": 1116340224
+      }
+    },
+    "ettin68": {
+      "metrics": {
+        "nDCG@10": 0.8279059254728881,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9373333333333334
+      },
+      "complete_request_latency": {
+        "mean_seconds": 6.3855802732799205,
+        "median_seconds": 6.300002416945063,
+        "p95_seconds": 7.295272550056688,
+        "max_seconds": 7.769306499976665,
+        "requests_over_1_5": 50
+      },
+      "reranking_only_latency": {
+        "mean_seconds": 6.3044125758949665,
+        "median_seconds": 6.2161177296657115,
+        "p95_seconds": 7.213993668882176,
+        "max_seconds": 7.693148249993101,
+        "requests_over_1_5": 50
+      },
+      "fusion_only_latency": {
+        "mean_seconds": 0.0,
+        "median_seconds": 0.0,
+        "p95_seconds": 0.0,
+        "max_seconds": 0.0,
+        "requests_over_1_5": 0
+      },
+      "median_retrieval_and_lookup_seconds": 0.07420237443875521,
+      "preparation_seconds": 19.826561333145946,
+      "memory": {
+        "peak_rss_bytes": 508952576,
+        "observed_mps_current_peak_bytes": 283811584,
+        "observed_mps_driver_peak_bytes": 1116340224
+      }
+    },
+    "ettin68_fusion75": {
+      "metrics": {
+        "nDCG@10": 0.8336490230336396,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9516666666666667
+      },
+      "complete_request_latency": {
+        "mean_seconds": 6.385923742535524,
+        "median_seconds": 6.300372167024761,
+        "p95_seconds": 7.295654556073714,
+        "max_seconds": 7.769669749774039,
+        "requests_over_1_5": 50
+      },
+      "reranking_only_latency": {
+        "mean_seconds": 6.3044125758949665,
+        "median_seconds": 6.2161177296657115,
+        "p95_seconds": 7.213993668882176,
+        "max_seconds": 7.693148249993101,
+        "requests_over_1_5": 50
+      },
+      "fusion_only_latency": {
+        "mean_seconds": 0.0003227583272382617,
+        "median_seconds": 0.0002856459468603134,
+        "p95_seconds": 0.0005326685495674608,
+        "max_seconds": 0.0006783751305192709,
+        "requests_over_1_5": 0
+      },
+      "median_retrieval_and_lookup_seconds": 0.07420237443875521,
+      "preparation_seconds": 19.826561333145946,
+      "memory": {
+        "peak_rss_bytes": 508952576,
+        "observed_mps_current_peak_bytes": 283811584,
+        "observed_mps_driver_peak_bytes": 1116340224
+      }
+    }
+  },
+  "versus": {
+    "ettin68": {
+      "ettin32": {
+        "mean_delta": 0.012812935737681379,
+        "query_paired_percentile_95": [
+          -0.008047963481551488,
+          0.03336473711604473
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 24,
+        "ties": 13,
+        "regressions": 13,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "ettin32_fusion75": {
+        "mean_delta": 0.009943026487794483,
+        "query_paired_percentile_95": [
+          -0.010789285122050662,
+          0.03085241444932042
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 23,
+        "ties": 11,
+        "regressions": 16,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    },
+    "ettin68_fusion75": {
+      "ettin32": {
+        "mean_delta": 0.018556033298432827,
+        "query_paired_percentile_95": [
+          -0.007489926022393546,
+          0.04673819063647418
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 21,
+        "ties": 11,
+        "regressions": 18,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "ettin32_fusion75": {
+        "mean_delta": 0.015686124048545927,
+        "query_paired_percentile_95": [
+          -0.004452935236933299,
+          0.038014868491533044
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 21,
+        "ties": 16,
+        "regressions": 13,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "ettin68": {
+        "mean_delta": 0.005743097560751445,
+        "query_paired_percentile_95": [
+          -0.011210833666473432,
+          0.026218682091547294
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 14,
+        "ties": 16,
+        "regressions": 20,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    }
+  },
+  "best_observed": "ettin68_fusion75",
+  "target_above_0_90_reached": false,
+  "quality_scope": "All50 reused exploratory topics, no new fusion tuning. Unadjusted5000-draw paired-query intervals; shared-paper graph is one connected cluster, so no cluster interval estimable.",
+  "latency_scope": "Two serial50-query neural engine runs, one model worker at a time. Standalone and fusion share each actual neural request; standalone is elapsed through ranking, fusion elapsed through additional weightedRRF. Includes live BM25, PostgreSQL, IPC, tokenization, model and ranking/fusion; excludes preparation/browser. Paired measurements, not four independent runs."
+}

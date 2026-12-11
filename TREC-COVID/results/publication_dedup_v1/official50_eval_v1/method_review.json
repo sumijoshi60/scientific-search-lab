@@ -1,0 +1,37 @@
+{
+  "status": "read_only_method_review",
+  "existing_unique_official_full50_neural_evaluation_found": false,
+  "existing_candidate_only_official_audit_queries": 50,
+  "candidate_only_official_duplicate_slots_top10": 94,
+  "candidate_only_official_duplicate_slots_top100": 971,
+  "candidate_only_audit_neural_models_loaded": false,
+  "candidate_only_audit_paid_calls": 0,
+  "official_query_path": "TREC-COVID/data/raw/queries.jsonl",
+  "official_qrels_path": "TREC-COVID/data/raw/qrels/test.tsv",
+  "usable_qrel_rows": 66334,
+  "minus_one_sentinels_excluded": 2,
+  "official_alias_grade_conflict_groups": 1101,
+  "queries_with_official_alias_conflicts": 50,
+  "primary_policy": "Unchanged official corpus-ID qrels and exact returned IDs; linear nDCG@10, positive>=1 Recall@100/MRR@10; unjudged gets zero credit without proof of irrelevance. No alias transfer or AI grades.",
+  "secondary_policy": "Publication diagnostics only; preserve and report conflicting known grades without replacement.",
+  "historical_clearer_prompt_context": {
+    "metrics": {
+      "nDCG@10": 0.873032222143791,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    },
+    "latency": {
+      "mean_seconds": 4.887326514935121,
+      "median_seconds": 4.6680646039312705,
+      "p95_seconds": 5.967581214639358,
+      "max_seconds": 6.866981917060912,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "api_cost_usd": "0.0549442"
+  },
+  "scope": "All50 official topics are repeatedly reused exploratory benchmark queries, not a new independent holdout. Fresh paired original/unique runs are main comparison; historical timing is context only.",
+  "production_files_modified": false,
+  "network_calls": 0,
+  "inference_calls": 0
+}

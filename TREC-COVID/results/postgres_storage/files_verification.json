@@ -1,0 +1,1118 @@
+{
+  "bm25": {
+    "preparation": {
+      "method": "bm25",
+      "status": "ready",
+      "load_and_first_pass_seconds": 2.058678291970864,
+      "extra_warmup_seconds": 0.05226716585457325,
+      "preparation_seconds": 2.111373250139877,
+      "internal_requests": 2,
+      "practice_results_discarded": true,
+      "performed": true
+    },
+    "queries": 50,
+    "top_100_order_unchanged": true,
+    "max_absolute_score_delta": 0.0,
+    "metrics": {
+      "nDCG@10": 0.5755442346549012,
+      "Recall@100": 0.09371444233134371,
+      "MRR@10": 0.758
+    },
+    "normal_top10_request_ms": {
+      "median": 59.122437494806945,
+      "p95": 63.90092896763235,
+      "maximum": 65.2004168368876,
+      "over_1500": 0
+    },
+    "sql_lookup_ms": null,
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 0.0590297079179436,
+        "record_lookup": null
+      },
+      {
+        "query_id": "2",
+        "seconds": 0.06029237504117191,
+        "record_lookup": null
+      },
+      {
+        "query_id": "3",
+        "seconds": 0.041105167008936405,
+        "record_lookup": null
+      },
+      {
+        "query_id": "4",
+        "seconds": 0.042487042024731636,
+        "record_lookup": null
+      },
+      {
+        "query_id": "5",
+        "seconds": 0.0550224999897182,
+        "record_lookup": null
+      },
+      {
+        "query_id": "6",
+        "seconds": 0.060773582896217704,
+        "record_lookup": null
+      },
+      {
+        "query_id": "7",
+        "seconds": 0.05098133301362395,
+        "record_lookup": null
+      },
+      {
+        "query_id": "8",
+        "seconds": 0.062395290937274694,
+        "record_lookup": null
+      },
+      {
+        "query_id": "9",
+        "seconds": 0.03545862506143749,
+        "record_lookup": null
+      },
+      {
+        "query_id": "10",
+        "seconds": 0.0626560419332236,
+        "record_lookup": null
+      },
+      {
+        "query_id": "11",
+        "seconds": 0.058324625017121434,
+        "record_lookup": null
+      },
+      {
+        "query_id": "12",
+        "seconds": 0.05862733395770192,
+        "record_lookup": null
+      },
+      {
+        "query_id": "13",
+        "seconds": 0.05932787503115833,
+        "record_lookup": null
+      },
+      {
+        "query_id": "14",
+        "seconds": 0.05794704193249345,
+        "record_lookup": null
+      },
+      {
+        "query_id": "15",
+        "seconds": 0.05513520794920623,
+        "record_lookup": null
+      },
+      {
+        "query_id": "16",
+        "seconds": 0.03806150006130338,
+        "record_lookup": null
+      },
+      {
+        "query_id": "17",
+        "seconds": 0.05783845903351903,
+        "record_lookup": null
+      },
+      {
+        "query_id": "18",
+        "seconds": 0.060812999960035086,
+        "record_lookup": null
+      },
+      {
+        "query_id": "19",
+        "seconds": 0.06095887487754226,
+        "record_lookup": null
+      },
+      {
+        "query_id": "20",
+        "seconds": 0.05680070794187486,
+        "record_lookup": null
+      },
+      {
+        "query_id": "21",
+        "seconds": 0.059995667077600956,
+        "record_lookup": null
+      },
+      {
+        "query_id": "22",
+        "seconds": 0.05951462499797344,
+        "record_lookup": null
+      },
+      {
+        "query_id": "23",
+        "seconds": 0.060520750004798174,
+        "record_lookup": null
+      },
+      {
+        "query_id": "24",
+        "seconds": 0.06109120789915323,
+        "record_lookup": null
+      },
+      {
+        "query_id": "25",
+        "seconds": 0.057912124786525965,
+        "record_lookup": null
+      },
+      {
+        "query_id": "26",
+        "seconds": 0.059324500150978565,
+        "record_lookup": null
+      },
+      {
+        "query_id": "27",
+        "seconds": 0.05726316710934043,
+        "record_lookup": null
+      },
+      {
+        "query_id": "28",
+        "seconds": 0.06235537491738796,
+        "record_lookup": null
+      },
+      {
+        "query_id": "29",
+        "seconds": 0.05885966680943966,
+        "record_lookup": null
+      },
+      {
+        "query_id": "30",
+        "seconds": 0.057361166924238205,
+        "record_lookup": null
+      },
+      {
+        "query_id": "31",
+        "seconds": 0.054835832910612226,
+        "record_lookup": null
+      },
+      {
+        "query_id": "32",
+        "seconds": 0.05339779215864837,
+        "record_lookup": null
+      },
+      {
+        "query_id": "33",
+        "seconds": 0.05416741594672203,
+        "record_lookup": null
+      },
+      {
+        "query_id": "34",
+        "seconds": 0.06330645806156099,
+        "record_lookup": null
+      },
+      {
+        "query_id": "35",
+        "seconds": 0.05716862506233156,
+        "record_lookup": null
+      },
+      {
+        "query_id": "36",
+        "seconds": 0.059215167071670294,
+        "record_lookup": null
+      },
+      {
+        "query_id": "37",
+        "seconds": 0.05981029104441404,
+        "record_lookup": null
+      },
+      {
+        "query_id": "38",
+        "seconds": 0.0637797920498997,
+        "record_lookup": null
+      },
+      {
+        "query_id": "39",
+        "seconds": 0.06093579204753041,
+        "record_lookup": null
+      },
+      {
+        "query_id": "40",
+        "seconds": 0.0640000409912318,
+        "record_lookup": null
+      },
+      {
+        "query_id": "41",
+        "seconds": 0.06488195806741714,
+        "record_lookup": null
+      },
+      {
+        "query_id": "42",
+        "seconds": 0.057969917077571154,
+        "record_lookup": null
+      },
+      {
+        "query_id": "43",
+        "seconds": 0.06100304191932082,
+        "record_lookup": null
+      },
+      {
+        "query_id": "44",
+        "seconds": 0.06129933404736221,
+        "record_lookup": null
+      },
+      {
+        "query_id": "45",
+        "seconds": 0.05818670894950628,
+        "record_lookup": null
+      },
+      {
+        "query_id": "46",
+        "seconds": 0.06098491698503494,
+        "record_lookup": null
+      },
+      {
+        "query_id": "47",
+        "seconds": 0.05846312502399087,
+        "record_lookup": null
+      },
+      {
+        "query_id": "48",
+        "seconds": 0.0652004168368876,
+        "record_lookup": null
+      },
+      {
+        "query_id": "49",
+        "seconds": 0.061956209130585194,
+        "record_lookup": null
+      },
+      {
+        "query_id": "50",
+        "seconds": 0.05794462491758168,
+        "record_lookup": null
+      }
+    ]
+  },
+  "semantic": {
+    "preparation": {
+      "method": "semantic",
+      "status": "ready",
+      "load_and_first_pass_seconds": 9.062636374961585,
+      "extra_warmup_seconds": 0.25641099992208183,
+      "preparation_seconds": 9.320294082863256,
+      "internal_requests": 2,
+      "practice_results_discarded": true,
+      "performed": true
+    },
+    "queries": 50,
+    "top_100_order_unchanged": true,
+    "max_absolute_score_delta": 0.0,
+    "metrics": {
+      "nDCG@10": 0.44543993521542835,
+      "Recall@100": 0.07185719022179182,
+      "MRR@10": 0.6115555555555555
+    },
+    "normal_top10_request_ms": {
+      "median": 209.92039586417377,
+      "p95": 217.17477313941345,
+      "maximum": 224.86229101195931,
+      "over_1500": 0
+    },
+    "sql_lookup_ms": null,
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 0.2144672079011798,
+        "record_lookup": null
+      },
+      {
+        "query_id": "2",
+        "seconds": 0.20922070811502635,
+        "record_lookup": null
+      },
+      {
+        "query_id": "3",
+        "seconds": 0.21314791613258421,
+        "record_lookup": null
+      },
+      {
+        "query_id": "4",
+        "seconds": 0.21270183310844004,
+        "record_lookup": null
+      },
+      {
+        "query_id": "5",
+        "seconds": 0.21618879190646112,
+        "record_lookup": null
+      },
+      {
+        "query_id": "6",
+        "seconds": 0.21595120802521706,
+        "record_lookup": null
+      },
+      {
+        "query_id": "7",
+        "seconds": 0.2100656668189913,
+        "record_lookup": null
+      },
+      {
+        "query_id": "8",
+        "seconds": 0.20926612499170005,
+        "record_lookup": null
+      },
+      {
+        "query_id": "9",
+        "seconds": 0.2095923749729991,
+        "record_lookup": null
+      },
+      {
+        "query_id": "10",
+        "seconds": 0.21215216699056327,
+        "record_lookup": null
+      },
+      {
+        "query_id": "11",
+        "seconds": 0.20830620802007616,
+        "record_lookup": null
+      },
+      {
+        "query_id": "12",
+        "seconds": 0.2093062500935048,
+        "record_lookup": null
+      },
+      {
+        "query_id": "13",
+        "seconds": 0.20783062488771975,
+        "record_lookup": null
+      },
+      {
+        "query_id": "14",
+        "seconds": 0.2115604591090232,
+        "record_lookup": null
+      },
+      {
+        "query_id": "15",
+        "seconds": 0.20977512490935624,
+        "record_lookup": null
+      },
+      {
+        "query_id": "16",
+        "seconds": 0.22486229101195931,
+        "record_lookup": null
+      },
+      {
+        "query_id": "17",
+        "seconds": 0.2192992081400007,
+        "record_lookup": null
+      },
+      {
+        "query_id": "18",
+        "seconds": 0.20958800008520484,
+        "record_lookup": null
+      },
+      {
+        "query_id": "19",
+        "seconds": 0.2084524161182344,
+        "record_lookup": null
+      },
+      {
+        "query_id": "20",
+        "seconds": 0.21210920810699463,
+        "record_lookup": null
+      },
+      {
+        "query_id": "21",
+        "seconds": 0.208469791803509,
+        "record_lookup": null
+      },
+      {
+        "query_id": "22",
+        "seconds": 0.2107489169575274,
+        "record_lookup": null
+      },
+      {
+        "query_id": "23",
+        "seconds": 0.21452116617001593,
+        "record_lookup": null
+      },
+      {
+        "query_id": "24",
+        "seconds": 0.2083044999744743,
+        "record_lookup": null
+      },
+      {
+        "query_id": "25",
+        "seconds": 0.21312141604721546,
+        "record_lookup": null
+      },
+      {
+        "query_id": "26",
+        "seconds": 0.20918629202060401,
+        "record_lookup": null
+      },
+      {
+        "query_id": "27",
+        "seconds": 0.20858070789836347,
+        "record_lookup": null
+      },
+      {
+        "query_id": "28",
+        "seconds": 0.21468804101459682,
+        "record_lookup": null
+      },
+      {
+        "query_id": "29",
+        "seconds": 0.21020950004458427,
+        "record_lookup": null
+      },
+      {
+        "query_id": "30",
+        "seconds": 0.20882149995304644,
+        "record_lookup": null
+      },
+      {
+        "query_id": "31",
+        "seconds": 0.20908062485978007,
+        "record_lookup": null
+      },
+      {
+        "query_id": "32",
+        "seconds": 0.20631666597910225,
+        "record_lookup": null
+      },
+      {
+        "query_id": "33",
+        "seconds": 0.209156250115484,
+        "record_lookup": null
+      },
+      {
+        "query_id": "34",
+        "seconds": 0.20941395801492035,
+        "record_lookup": null
+      },
+      {
+        "query_id": "35",
+        "seconds": 0.20855033304542303,
+        "record_lookup": null
+      },
+      {
+        "query_id": "36",
+        "seconds": 0.21183654200285673,
+        "record_lookup": null
+      },
+      {
+        "query_id": "37",
+        "seconds": 0.2173525420948863,
+        "record_lookup": null
+      },
+      {
+        "query_id": "38",
+        "seconds": 0.21315587498247623,
+        "record_lookup": null
+      },
+      {
+        "query_id": "39",
+        "seconds": 0.20946637517772615,
+        "record_lookup": null
+      },
+      {
+        "query_id": "40",
+        "seconds": 0.2106750828679651,
+        "record_lookup": null
+      },
+      {
+        "query_id": "41",
+        "seconds": 0.20849258406087756,
+        "record_lookup": null
+      },
+      {
+        "query_id": "42",
+        "seconds": 0.207008957862854,
+        "record_lookup": null
+      },
+      {
+        "query_id": "43",
+        "seconds": 0.2169574999716133,
+        "record_lookup": null
+      },
+      {
+        "query_id": "44",
+        "seconds": 0.20832337508909404,
+        "record_lookup": null
+      },
+      {
+        "query_id": "45",
+        "seconds": 0.21046170801855624,
+        "record_lookup": null
+      },
+      {
+        "query_id": "46",
+        "seconds": 0.21066408301703632,
+        "record_lookup": null
+      },
+      {
+        "query_id": "47",
+        "seconds": 0.2082594169769436,
+        "record_lookup": null
+      },
+      {
+        "query_id": "48",
+        "seconds": 0.20706145814619958,
+        "record_lookup": null
+      },
+      {
+        "query_id": "49",
+        "seconds": 0.21109629212878644,
+        "record_lookup": null
+      },
+      {
+        "query_id": "50",
+        "seconds": 0.2116325420793146,
+        "record_lookup": null
+      }
+    ]
+  },
+  "hybrid": {
+    "preparation": {
+      "method": "hybrid",
+      "status": "ready",
+      "load_and_first_pass_seconds": 0.28800133313052356,
+      "extra_warmup_seconds": 0.27591254096478224,
+      "preparation_seconds": 0.5665083748754114,
+      "internal_requests": 2,
+      "practice_results_discarded": true,
+      "performed": true
+    },
+    "queries": 50,
+    "top_100_order_unchanged": true,
+    "max_absolute_score_delta": 0.0,
+    "metrics": {
+      "nDCG@10": 0.6254947636470951,
+      "Recall@100": 0.09960567862337834,
+      "MRR@10": 0.8640000000000001
+    },
+    "normal_top10_request_ms": {
+      "median": 288.75939606223255,
+      "p95": 320.0039458461106,
+      "maximum": 340.3651248663664,
+      "over_1500": 0
+    },
+    "sql_lookup_ms": null,
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 0.30036858399398625,
+        "record_lookup": null
+      },
+      {
+        "query_id": "2",
+        "seconds": 0.3014557911083102,
+        "record_lookup": null
+      },
+      {
+        "query_id": "3",
+        "seconds": 0.2840627918485552,
+        "record_lookup": null
+      },
+      {
+        "query_id": "4",
+        "seconds": 0.2830934999510646,
+        "record_lookup": null
+      },
+      {
+        "query_id": "5",
+        "seconds": 0.318883917061612,
+        "record_lookup": null
+      },
+      {
+        "query_id": "6",
+        "seconds": 0.2880186252295971,
+        "record_lookup": null
+      },
+      {
+        "query_id": "7",
+        "seconds": 0.28014904190786183,
+        "record_lookup": null
+      },
+      {
+        "query_id": "8",
+        "seconds": 0.2881452499423176,
+        "record_lookup": null
+      },
+      {
+        "query_id": "9",
+        "seconds": 0.2550606250297278,
+        "record_lookup": null
+      },
+      {
+        "query_id": "10",
+        "seconds": 0.2904656659811735,
+        "record_lookup": null
+      },
+      {
+        "query_id": "11",
+        "seconds": 0.3209203330334276,
+        "record_lookup": null
+      },
+      {
+        "query_id": "12",
+        "seconds": 0.288421249948442,
+        "record_lookup": null
+      },
+      {
+        "query_id": "13",
+        "seconds": 0.2849633749574423,
+        "record_lookup": null
+      },
+      {
+        "query_id": "14",
+        "seconds": 0.28517370903864503,
+        "record_lookup": null
+      },
+      {
+        "query_id": "15",
+        "seconds": 0.28282500011846423,
+        "record_lookup": null
+      },
+      {
+        "query_id": "16",
+        "seconds": 0.2644593750592321,
+        "record_lookup": null
+      },
+      {
+        "query_id": "17",
+        "seconds": 0.28571495809592307,
+        "record_lookup": null
+      },
+      {
+        "query_id": "18",
+        "seconds": 0.2869473749306053,
+        "record_lookup": null
+      },
+      {
+        "query_id": "19",
+        "seconds": 0.28506133309565485,
+        "record_lookup": null
+      },
+      {
+        "query_id": "20",
+        "seconds": 0.2900019169319421,
+        "record_lookup": null
+      },
+      {
+        "query_id": "21",
+        "seconds": 0.28872462501749396,
+        "record_lookup": null
+      },
+      {
+        "query_id": "22",
+        "seconds": 0.298282666830346,
+        "record_lookup": null
+      },
+      {
+        "query_id": "23",
+        "seconds": 0.28519449988380075,
+        "record_lookup": null
+      },
+      {
+        "query_id": "24",
+        "seconds": 0.2959390829782933,
+        "record_lookup": null
+      },
+      {
+        "query_id": "25",
+        "seconds": 0.3099365830421448,
+        "record_lookup": null
+      },
+      {
+        "query_id": "26",
+        "seconds": 0.2903149579651654,
+        "record_lookup": null
+      },
+      {
+        "query_id": "27",
+        "seconds": 0.2851623340975493,
+        "record_lookup": null
+      },
+      {
+        "query_id": "28",
+        "seconds": 0.28519783285446465,
+        "record_lookup": null
+      },
+      {
+        "query_id": "29",
+        "seconds": 0.33175716712139547,
+        "record_lookup": null
+      },
+      {
+        "query_id": "30",
+        "seconds": 0.3403651248663664,
+        "record_lookup": null
+      },
+      {
+        "query_id": "31",
+        "seconds": 0.2952384171076119,
+        "record_lookup": null
+      },
+      {
+        "query_id": "32",
+        "seconds": 0.2933846248779446,
+        "record_lookup": null
+      },
+      {
+        "query_id": "33",
+        "seconds": 0.2864793750923127,
+        "record_lookup": null
+      },
+      {
+        "query_id": "34",
+        "seconds": 0.2966016670688987,
+        "record_lookup": null
+      },
+      {
+        "query_id": "35",
+        "seconds": 0.30340858385898173,
+        "record_lookup": null
+      },
+      {
+        "query_id": "36",
+        "seconds": 0.30135895893909037,
+        "record_lookup": null
+      },
+      {
+        "query_id": "37",
+        "seconds": 0.29755370900966227,
+        "record_lookup": null
+      },
+      {
+        "query_id": "38",
+        "seconds": 0.29574579116888344,
+        "record_lookup": null
+      },
+      {
+        "query_id": "39",
+        "seconds": 0.28879416710697114,
+        "record_lookup": null
+      },
+      {
+        "query_id": "40",
+        "seconds": 0.2902981659863144,
+        "record_lookup": null
+      },
+      {
+        "query_id": "41",
+        "seconds": 0.2928433329798281,
+        "record_lookup": null
+      },
+      {
+        "query_id": "42",
+        "seconds": 0.28146658302284777,
+        "record_lookup": null
+      },
+      {
+        "query_id": "43",
+        "seconds": 0.2942962080705911,
+        "record_lookup": null
+      },
+      {
+        "query_id": "44",
+        "seconds": 0.2885495841037482,
+        "record_lookup": null
+      },
+      {
+        "query_id": "45",
+        "seconds": 0.2810431660618633,
+        "record_lookup": null
+      },
+      {
+        "query_id": "46",
+        "seconds": 0.29110545897856355,
+        "record_lookup": null
+      },
+      {
+        "query_id": "47",
+        "seconds": 0.28323033289052546,
+        "record_lookup": null
+      },
+      {
+        "query_id": "48",
+        "seconds": 0.28766837483271956,
+        "record_lookup": null
+      },
+      {
+        "query_id": "49",
+        "seconds": 0.2951785000041127,
+        "record_lookup": null
+      },
+      {
+        "query_id": "50",
+        "seconds": 0.28058783314190805,
+        "record_lookup": null
+      }
+    ]
+  },
+  "tinybert": {
+    "preparation": {
+      "method": "tinybert",
+      "status": "ready",
+      "load_and_first_pass_seconds": 0.855301541974768,
+      "extra_warmup_seconds": 0.6450515419710428,
+      "preparation_seconds": 1.505269582848996,
+      "internal_requests": 2,
+      "practice_results_discarded": true,
+      "performed": true
+    },
+    "queries": 50,
+    "top_100_order_unchanged": true,
+    "max_absolute_score_delta": 0.0,
+    "metrics": {
+      "nDCG@10": 0.6841245902043354,
+      "Recall@100": 0.09960567862337834,
+      "MRR@10": 0.9566666666666666
+    },
+    "normal_top10_request_ms": {
+      "median": 702.7186454506591,
+      "p95": 876.7192437779158,
+      "maximum": 1621.178791159764,
+      "over_1500": 1
+    },
+    "sql_lookup_ms": null,
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 0.5501142500434071,
+        "record_lookup": null
+      },
+      {
+        "query_id": "2",
+        "seconds": 0.6451527499593794,
+        "record_lookup": null
+      },
+      {
+        "query_id": "3",
+        "seconds": 0.6841167090460658,
+        "record_lookup": null
+      },
+      {
+        "query_id": "4",
+        "seconds": 0.6542565838899463,
+        "record_lookup": null
+      },
+      {
+        "query_id": "5",
+        "seconds": 0.7514918330125511,
+        "record_lookup": null
+      },
+      {
+        "query_id": "6",
+        "seconds": 0.6620531671214849,
+        "record_lookup": null
+      },
+      {
+        "query_id": "7",
+        "seconds": 0.822595417033881,
+        "record_lookup": null
+      },
+      {
+        "query_id": "8",
+        "seconds": 1.4152057499159127,
+        "record_lookup": null
+      },
+      {
+        "query_id": "9",
+        "seconds": 1.621178791159764,
+        "record_lookup": null
+      },
+      {
+        "query_id": "10",
+        "seconds": 0.7327301669865847,
+        "record_lookup": null
+      },
+      {
+        "query_id": "11",
+        "seconds": 0.6527926670387387,
+        "record_lookup": null
+      },
+      {
+        "query_id": "12",
+        "seconds": 0.7891188331414014,
+        "record_lookup": null
+      },
+      {
+        "query_id": "13",
+        "seconds": 0.6290308341849595,
+        "record_lookup": null
+      },
+      {
+        "query_id": "14",
+        "seconds": 0.6541137911844999,
+        "record_lookup": null
+      },
+      {
+        "query_id": "15",
+        "seconds": 0.642015874851495,
+        "record_lookup": null
+      },
+      {
+        "query_id": "16",
+        "seconds": 0.602724916068837,
+        "record_lookup": null
+      },
+      {
+        "query_id": "17",
+        "seconds": 0.6984607090707868,
+        "record_lookup": null
+      },
+      {
+        "query_id": "18",
+        "seconds": 0.7014361249748617,
+        "record_lookup": null
+      },
+      {
+        "query_id": "19",
+        "seconds": 0.6217364999465644,
+        "record_lookup": null
+      },
+      {
+        "query_id": "20",
+        "seconds": 0.721085665980354,
+        "record_lookup": null
+      },
+      {
+        "query_id": "21",
+        "seconds": 0.787940040929243,
+        "record_lookup": null
+      },
+      {
+        "query_id": "22",
+        "seconds": 0.7040011659264565,
+        "record_lookup": null
+      },
+      {
+        "query_id": "23",
+        "seconds": 0.6918697080109268,
+        "record_lookup": null
+      },
+      {
+        "query_id": "24",
+        "seconds": 0.6799992909654975,
+        "record_lookup": null
+      },
+      {
+        "query_id": "25",
+        "seconds": 0.7365699168294668,
+        "record_lookup": null
+      },
+      {
+        "query_id": "26",
+        "seconds": 0.6849809170234948,
+        "record_lookup": null
+      },
+      {
+        "query_id": "27",
+        "seconds": 0.6923377919010818,
+        "record_lookup": null
+      },
+      {
+        "query_id": "28",
+        "seconds": 0.7255870001390576,
+        "record_lookup": null
+      },
+      {
+        "query_id": "29",
+        "seconds": 0.7777350421529263,
+        "record_lookup": null
+      },
+      {
+        "query_id": "30",
+        "seconds": 0.743880916852504,
+        "record_lookup": null
+      },
+      {
+        "query_id": "31",
+        "seconds": 0.7172913330141455,
+        "record_lookup": null
+      },
+      {
+        "query_id": "32",
+        "seconds": 0.7640235419385135,
+        "record_lookup": null
+      },
+      {
+        "query_id": "33",
+        "seconds": 0.6894305420573801,
+        "record_lookup": null
+      },
+      {
+        "query_id": "34",
+        "seconds": 0.70686383289285,
+        "record_lookup": null
+      },
+      {
+        "query_id": "35",
+        "seconds": 0.7628682081121951,
+        "record_lookup": null
+      },
+      {
+        "query_id": "36",
+        "seconds": 0.8031757499556988,
+        "record_lookup": null
+      },
+      {
+        "query_id": "37",
+        "seconds": 0.8776940000243485,
+        "record_lookup": null
+      },
+      {
+        "query_id": "38",
+        "seconds": 0.8755278750322759,
+        "record_lookup": null
+      },
+      {
+        "query_id": "39",
+        "seconds": 0.7182081248611212,
+        "record_lookup": null
+      },
+      {
+        "query_id": "40",
+        "seconds": 0.7751270839944482,
+        "record_lookup": null
+      },
+      {
+        "query_id": "41",
+        "seconds": 0.7130207088775933,
+        "record_lookup": null
+      },
+      {
+        "query_id": "42",
+        "seconds": 0.6567033750470728,
+        "record_lookup": null
+      },
+      {
+        "query_id": "43",
+        "seconds": 0.5525755418930203,
+        "record_lookup": null
+      },
+      {
+        "query_id": "44",
+        "seconds": 0.6772440001368523,
+        "record_lookup": null
+      },
+      {
+        "query_id": "45",
+        "seconds": 0.5870588750112802,
+        "record_lookup": null
+      },
+      {
+        "query_id": "46",
+        "seconds": 0.7284959577955306,
+        "record_lookup": null
+      },
+      {
+        "query_id": "47",
+        "seconds": 0.6395049160346389,
+        "record_lookup": null
+      },
+      {
+        "query_id": "48",
+        "seconds": 0.6721300838980824,
+        "record_lookup": null
+      },
+      {
+        "query_id": "49",
+        "seconds": 0.7878700001165271,
+        "record_lookup": null
+      },
+      {
+        "query_id": "50",
+        "seconds": 0.6976604158990085,
+        "record_lookup": null
+      }
+    ]
+  }
+}

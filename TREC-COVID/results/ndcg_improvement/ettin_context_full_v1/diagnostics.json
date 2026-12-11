@@ -1,0 +1,23 @@
+{
+  "whole1024": {
+    "long_input_scores_changed_above1e_5": 449,
+    "long_input_pairs": 449,
+    "median_abs_long_score_delta": 0.030417442321777344,
+    "max_abs_long_score_delta": 0.6376934051513672,
+    "queries_top10_order_changed": 6,
+    "queries_top100_order_changed": 47
+  },
+  "passages512": {
+    "long_input_scores_changed_above1e_5": 449,
+    "long_input_pairs": 449,
+    "median_abs_long_score_delta": 0.43221378326416016,
+    "max_abs_long_score_delta": 6.4027557373046875,
+    "queries_top10_order_changed": 13,
+    "queries_top100_order_changed": 49
+  },
+  "mask_raw_scores": {
+    "ettin512": 8.079703330993652,
+    "whole1024": 8.074695587158203,
+    "passages512": 9.329258918762207
+  }
+}

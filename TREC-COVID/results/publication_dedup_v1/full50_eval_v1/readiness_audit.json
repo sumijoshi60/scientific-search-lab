@@ -1,0 +1,33 @@
+{
+  "status": "ready_code_audit_passed",
+  "runtime_results_not_yet_evaluated": true,
+  "runner_sha256": "614b3f90f1a29597ceedf1472a20986a98613d228b3613fbf64a580efe875dab",
+  "no_runtime_blockers_found": true,
+  "audited_invariants": [
+    "Prespecified20/20/10 native sessions, never dynamiccap resets",
+    "Global verifiedusage plusunresolved heldreserve bounded0.50",
+    "Max200generations/cumulative issuedreservation1.12; native request/session limits unchanged",
+    "No completedorinterrupted generation silentlyreplayed",
+    "All100 candidateID/title/abstract/metadata checkpointed beforegeneration",
+    "SharedoneMiniLMworker andfixedmodelpromptbatch8FP32",
+    "Top20Haiku permutation/tail andfallback ordering enforced",
+    "Measured checkpoint/capture overhead subtracted consistently"
+  ],
+  "helper_checks_passed": 7,
+  "helper_check_scope": [
+    "Exact50queryscope andfrozenquestiontext",
+    "Candidateidentity/tail andmeasurementcoverage",
+    "Knownjudgmentdictionary immutability",
+    "Sharedpoolrefinement/conflictguard",
+    "LinearP95/missingcostunknown",
+    "No midpointwins/losses",
+    "Duplicatezero-gain atoriginaldisplaypositions"
+  ],
+  "files": {
+    "evaluate_full50.py": "90b92590c1273b3f1e2f4dc11e13ec145a27c6ee216f8783fdc25bc7596e85b6",
+    "self_check.py": "98ebd1312284dc1327e377475ab09390dca692ec2fc639a7666215ac05763cd6"
+  },
+  "network_calls": 0,
+  "models_loaded": false,
+  "oldfiles_written": false
+}

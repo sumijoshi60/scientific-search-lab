@@ -1,0 +1,49 @@
+{
+  "scope": "Five-query resource/text-coverage pilot only, no quality metrics or full50 evaluation, no live app changes",
+  "query_ids": [
+    "1",
+    "12",
+    "18",
+    "25",
+    "50"
+  ],
+  "selection": "Four familiar resource topics plus masks(18), where earlier audit found a truncated result section; fixed before pilot, no quality selection",
+  "candidate_pool": "Same new BM25 top100 from PostgreSQL-built full corpus, cached source records unchanged",
+  "model": "Pinned Ettin32 from existing isolated environment and existing local assets",
+  "configurations": {
+    "baseline512": {
+      "pair_cap": 512,
+      "batch_size": 8,
+      "mode": "whole"
+    },
+    "whole1024": {
+      "pair_cap": 1024,
+      "batch_size": 4,
+      "mode": "whole"
+    },
+    "passages512": {
+      "pair_cap": 512,
+      "batch_size": 8,
+      "mode": "passages",
+      "aggregation": "maximum raw logit over all passages for each original paper",
+      "repeat_title": true,
+      "overlap_abstract_tokens": 64,
+      "token_budget_margin": 8,
+      "coverage": "All original abstract characters covered; no passage count truncation"
+    }
+  },
+  "common": {
+    "device": "mps",
+    "precision": "float32",
+    "attention": "sdpa",
+    "cpu_threads": 4,
+    "timed_passes": 2,
+    "warmup_passes": 2,
+    "max_pairs_per_query": 1200,
+    "worker_wall_limit_seconds": 300,
+    "process_rss_and_observed_mps_driver_limit_bytes": 2147483648
+  },
+  "latency_scope": "Reranking-only, including live pair/passage construction, tokenization, inference, host conversion, max aggregation and100-paper sorting. Retrieval, database lookup, IPC, initialization and browser excluded. No cached query scores.",
+  "limits": "One fresh pilot process per configuration, sequential. Current app remains unchanged; its existing resources/other apps may affect memory pressure and timing. System swap recorded before/after.",
+  "checkpoint": "Explain resource and coverage findings before any full50-query quality comparison"
+}

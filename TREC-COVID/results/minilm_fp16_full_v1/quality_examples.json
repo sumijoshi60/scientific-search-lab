@@ -1,0 +1,102 @@
+[
+  {
+    "query_id": "45",
+    "query": "How has the COVID-19 pandemic impacted mental health?",
+    "ndcg_delta": 0.04061466121226287,
+    "changes": [
+      {
+        "document_id": "880lwnde",
+        "fp32_rank": 1,
+        "fp16_rank": 2,
+        "title": "Impact of the COVID-19 Pandemic on Adult Mental Health",
+        "grade": 1,
+        "fp32_score": 8.952066421508789,
+        "fp16_score": 8.953125
+      },
+      {
+        "document_id": "4q1j6g44",
+        "fp32_rank": 2,
+        "fp16_rank": 1,
+        "title": "A population mental health perspective on the impact of COVID-19.",
+        "grade": 2,
+        "fp32_score": 8.94992446899414,
+        "fp16_score": 8.953125
+      }
+    ]
+  },
+  {
+    "query_id": "24",
+    "query": "what kinds of complications related to COVID-19 are associated with diabetes",
+    "ndcg_delta": -0.004822623363964995,
+    "changes": [
+      {
+        "document_id": "e5mf6qdo",
+        "fp32_rank": 4,
+        "fp16_rank": 5,
+        "title": "Prevention and management of COVID-19 among patients with diabetes: an appraisal of the literature",
+        "grade": 2,
+        "fp32_score": 7.134200096130371,
+        "fp16_score": 7.1328125
+      },
+      {
+        "document_id": "9uymi395",
+        "fp32_rank": 5,
+        "fp16_rank": 4,
+        "title": "The Association of Cardiovascular Diseases and Diabetes Mellitus with COVID-19 (SARS-CoV-2) and Their Possible Mechanisms",
+        "grade": 1,
+        "fp32_score": 7.132681846618652,
+        "fp16_score": 7.1328125
+      }
+    ]
+  },
+  {
+    "query_id": "5",
+    "query": "what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?",
+    "ndcg_delta": -0.006744848662945779,
+    "changes": [
+      {
+        "document_id": "2gvpn4zr",
+        "fp32_rank": 5,
+        "fp16_rank": 6,
+        "title": "Identification of Antiviral Drug Candidates against SARS-CoV-2 from FDA-Approved Drugs",
+        "grade": 2,
+        "fp32_score": 6.683498859405518,
+        "fp16_score": 6.6796875
+      },
+      {
+        "document_id": "w3ido97l",
+        "fp32_rank": 6,
+        "fp16_rank": 5,
+        "title": "Montelukast drug activity and potential against SARS-CoV-2",
+        "grade": "unjudged",
+        "fp32_score": 6.682456970214844,
+        "fp16_score": 6.68359375
+      }
+    ]
+  },
+  {
+    "query_id": "14",
+    "query": "what evidence is there related to COVID-19 super spreaders",
+    "ndcg_delta": -0.003932700162582736,
+    "changes": [
+      {
+        "document_id": "qw05apnf",
+        "fp32_rank": 7,
+        "fp16_rank": 8,
+        "title": "The impact of super-spreaders in COVID-19: mapping genome variation worldwide",
+        "grade": 2,
+        "fp32_score": 5.548908233642578,
+        "fp16_score": 5.54296875
+      },
+      {
+        "document_id": "tcfert9a",
+        "fp32_rank": 8,
+        "fp16_rank": 7,
+        "title": "Exercise against SARS-CoV-2 (COVID-19): Does workout intensity matter? (A mini review of some indirect evidence related to obesity)",
+        "grade": "unjudged",
+        "fp32_score": 5.5469970703125,
+        "fp16_score": 5.546875
+      }
+    ]
+  }
+]

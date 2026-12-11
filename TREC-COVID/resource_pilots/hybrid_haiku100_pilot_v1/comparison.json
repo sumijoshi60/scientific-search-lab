@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "candidate_depth": 100,
+  "metrics": {
+    "Hybrid": {
+      "nDCG@10": 0.48548616501752206,
+      "Recall@100": 0.06371386485042288,
+      "MRR@10": 0.9
+    },
+    "Hybrid + TinyBERT100": {
+      "nDCG@10": 0.5890147885116306,
+      "Recall@100": 0.06371386485042288,
+      "MRR@10": 1.0
+    },
+    "Hybrid + Haiku100": {
+      "nDCG@10": 0.6015124301215584,
+      "Recall@100": 0.06371386485042288,
+      "MRR@10": 1.0
+    },
+    "MiniLM + Haiku20": {
+      "nDCG@10": 0.7478763612399397,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "Ettin fusion + Nemotron20": {
+      "nDCG@10": 0.7719765768740195,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    }
+  },
+  "latency": {
+    "Hybrid": {
+      "mean_seconds": 0.3405608834698796,
+      "median_seconds": 0.31432908307760954,
+      "max_seconds": 0.4115142500959337,
+      "historical": false
+    },
+    "Hybrid + TinyBERT100": {
+      "mean_seconds": 1.230624441569671,
+      "median_seconds": 0.9084915409330279,
+      "max_seconds": 2.757515874924138,
+      "historical": false
+    },
+    "Hybrid + Haiku100": {
+      "mean_seconds": 6.88809554176405,
+      "median_seconds": 8.310028542065993,
+      "max_seconds": 8.670724249910563,
+      "historical": false
+    },
+    "MiniLM + Haiku20": {
+      "mean_seconds": 4.761605149786919,
+      "median_seconds": 4.815235582878813,
+      "max_seconds": 5.224114875076339,
+      "historical": true
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_seconds": 6.715257183136418,
+      "median_seconds": 6.8627516659908,
+      "max_seconds": 8.451158374780789,
+      "historical": true
+    }
+  },
+  "comparisons": {
+    "Hybrid": {
+      "mean_ndcg_delta": 0.11602626510403631,
+      "wins": 2,
+      "ties": 3,
+      "losses": 0
+    },
+    "Hybrid + TinyBERT100": {
+      "mean_ndcg_delta": 0.012497641609927784,
+      "wins": 3,
+      "ties": 0,
+      "losses": 2
+    },
+    "MiniLM + Haiku20": {
+      "mean_ndcg_delta": -0.14636393111838142,
+      "wins": 1,
+      "ties": 1,
+      "losses": 3
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_ndcg_delta": -0.1704641467524612,
+      "wins": 0,
+      "ties": 1,
+      "losses": 4
+    }
+  },
+  "estimated_api_cost_usd": {
+    "Hybrid": "0",
+    "Hybrid + TinyBERT100": "0",
+    "Hybrid + Haiku100": "0.0344766",
+    "MiniLM + Haiku20": "0.0056857",
+    "Ettin fusion + Nemotron20": "0"
+  },
+  "generation_calls": 8,
+  "retries": 3,
+  "fallbacks": 2,
+  "usage": {
+    "input_tokens": 332426,
+    "output_tokens": 2468
+  },
+  "haiku_stage_mean_seconds": 6.543893708009273,
+  "counter_mean_seconds": 0.8083928417880089,
+  "scope": "Five reused exploratory topics only. Fresh hybrid/TinyBERT/Haiku timings, historical MiniLM+Haiku/Nemotron timings. Haiku ranks all100 full title/abstracts, TinyBERT ranks same100 with512-token pair cap. Other cascades use different BM25 candidate pool and20-paper LLM stage. Includes token counter/retry/fallback, excludes loading/warmup/browser. API estimates from usage, not invoice."
+}

@@ -1,0 +1,355 @@
+{
+  "examples": [
+    {
+      "query_id": "9",
+      "query": "how has COVID-19 affected Canada",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.20418848167539266,
+          "nDCG@10": 0.3787833386759354,
+          "RR@10": 0.5
+        },
+        "nemotron_single": {
+          "Recall@100": 0.20418848167539266,
+          "nDCG@10": 0.6029875921795632,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "u8hogdyf",
+          "title": "Has the COVID-19 Pandemic Affected MPs\u2019 Representational Activities?",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 1,
+            "nemotron_single": 8
+          }
+        },
+        {
+          "document_id": "54obt430",
+          "title": "Assessing the burden of COVID-19 in Canada",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "nemotron_single": 1
+          }
+        },
+        {
+          "document_id": "ieobv7q8",
+          "title": "COVID-19 in Canada: Predictions for the future and control lessons from Asia",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 3,
+            "nemotron_single": 2
+          }
+        },
+        {
+          "document_id": "lz0chxab",
+          "title": "The impact of COVID\u201019 on food retail and food service in Canada: Preliminary assessment",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 4,
+            "nemotron_single": 17
+          }
+        },
+        {
+          "document_id": "kgifmjvb",
+          "title": "Tracking the origin of early COVID-19 cases in Canada",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 5,
+            "nemotron_single": 15
+          }
+        },
+        {
+          "document_id": "vwwt70mo",
+          "title": "Canada needs to rapidly escalate public health interventions for its COVID-19 mitigation strategies",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 18,
+            "nemotron_single": 3
+          }
+        },
+        {
+          "document_id": "9hbgn66l",
+          "title": "Temporal estimates of case-fatality rate for COVID-19 outbreaks in Canada and the United States",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 20,
+            "nemotron_single": 4
+          }
+        },
+        {
+          "document_id": "4v3d86h3",
+          "title": "Novel Coronavirus, Old Partisanship: COVID-19 Attitudes and Behaviours in the United States and Canada",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 7,
+            "nemotron_single": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "21",
+      "query": "what are the mortality rates overall and in specific populations",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.09206349206349207,
+          "nDCG@10": 0.7967610662472993,
+          "RR@10": 1.0
+        },
+        "nemotron_single": {
+          "Recall@100": 0.09206349206349207,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "f3eogz0n",
+          "title": "Population-level COVID-19 mortality risk for non-elderly individuals overall and for non-elderly individuals without underlying diseases in pandemic epicenters",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 1,
+            "nemotron_single": 1
+          }
+        },
+        {
+          "document_id": "eet3v4cs",
+          "title": "Global, regional, and national under-5 mortality, adult mortality, age-specific mortality, and life expectancy, 1970-2016: a systematic analysis for the Global Burden of Disease Study 2016.",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "nemotron_single": 14
+          }
+        },
+        {
+          "document_id": "lizwiate",
+          "title": "Population-Level Mortality Rates from Novel Coronavirus (COVID-19) in South Korea",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 3,
+            "nemotron_single": 3
+          }
+        },
+        {
+          "document_id": "2cwvga0k",
+          "title": "Population-level COVID-19 mortality risk for non-elderly individuals overall and for non-elderly individuals without underlying diseases in pandemic epicenters",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 4,
+            "nemotron_single": 2
+          }
+        },
+        {
+          "document_id": "cysj93kv",
+          "title": "COVID-19 death rates by age and sex and the resulting mortality vulnerability of countries and regions in the world",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 5,
+            "nemotron_single": 7
+          }
+        },
+        {
+          "document_id": "qzb8a22l",
+          "title": "Belgian Covid-19 Mortality, Excess Deaths, Number of Deaths per Million, and Infection Fatality Rates (8 March - 9 May 2020)",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 11,
+            "nemotron_single": 4
+          }
+        },
+        {
+          "document_id": "ekxz577j",
+          "title": "How Large Was the Mortality Increase Directly and Indirectly Caused by the COVID-19 Epidemic? An Analysis on All-Causes Mortality Data in Italy",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 13,
+            "nemotron_single": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "3",
+      "query": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.05732484076433121,
+          "nDCG@10": 0.9305687780632227,
+          "RR@10": 1.0
+        },
+        "nemotron_single": {
+          "Recall@100": 0.05732484076433121,
+          "nDCG@10": 0.8155721639306736,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "wfftfkam",
+          "title": "COVID\u201019 is milder in children possibly due to cross immunity",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 1,
+            "nemotron_single": 9
+          }
+        },
+        {
+          "document_id": "rs79r7kc",
+          "title": "Protective immunity after COVID-19 has been questioned: What can we do without SARS-CoV-2-IgG detection?",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 2,
+            "nemotron_single": 10
+          }
+        },
+        {
+          "document_id": "rsz7ch2a",
+          "title": "Protective immunity after COVID-19 has been questioned: what can we do without SARS-CoV-2-IgG detection?",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 3,
+            "nemotron_single": 11
+          }
+        },
+        {
+          "document_id": "01q4pu9k",
+          "title": "Cross-immunity between respiratory coronaviruses may limit COVID-19 fatalities",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 4,
+            "nemotron_single": 4
+          }
+        },
+        {
+          "document_id": "buwz6lu3",
+          "title": "Lack of cross-neutralization by SARS patient sera towards SARS-CoV-2",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 5,
+            "nemotron_single": 14
+          }
+        },
+        {
+          "document_id": "t3sjv4hv",
+          "title": "SARS-CoV-2 infection protects against rechallenge in rhesus macaques",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 14,
+            "nemotron_single": 1
+          }
+        },
+        {
+          "document_id": "car394ou",
+          "title": "SARS-CoV-2 infection protects against rechallenge in rhesus macaques",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 13,
+            "nemotron_single": 2
+          }
+        },
+        {
+          "document_id": "7jwhypgs",
+          "title": "Cross-reactive neutralization of SARS-CoV-2 by serum antibodies from recovered SARS patients and immunized animals",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 9,
+            "nemotron_single": 3
+          }
+        },
+        {
+          "document_id": "ygwdldae",
+          "title": "Immunization with the receptor\u2013binding domain of SARS-CoV-2 elicits antibodies cross-neutralizing SARS-CoV-2 and SARS-CoV without antibody-dependent enhancement",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 17,
+            "nemotron_single": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "33",
+      "query": "What vaccine candidates are being tested for Covid-19?",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.14590747330960854,
+          "nDCG@10": 0.8339131444555136,
+          "RR@10": 1.0
+        },
+        "nemotron_single": {
+          "Recall@100": 0.14590747330960854,
+          "nDCG@10": 0.8150213405723072,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "l9l6z1o0",
+          "title": "[At least 68 vaccine candidates under development].",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 1,
+            "nemotron_single": 1
+          }
+        },
+        {
+          "document_id": "o8bkorjn",
+          "title": "Vaccines for COVID-19: The current state of play",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "nemotron_single": 2
+          }
+        },
+        {
+          "document_id": "zwf26o63",
+          "title": "Another Set of Coronavirus Vaccine Candidates",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 3,
+            "nemotron_single": 10
+          }
+        },
+        {
+          "document_id": "ievuxa6k",
+          "title": "Vaccines for COVID-19: the current state of play",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 4,
+            "nemotron_single": 3
+          }
+        },
+        {
+          "document_id": "zwsvlnwe",
+          "title": "A single-dose live-attenuated YF17D-vectored SARS-CoV2 vaccine candidate",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 5,
+            "nemotron_single": 11
+          }
+        },
+        {
+          "document_id": "z5q82rmp",
+          "title": "Global efforts on vaccines for COVID-19: Since, sooner or later, we all will catch the coronavirus",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 9,
+            "nemotron_single": 4
+          }
+        },
+        {
+          "document_id": "sdtiyrab",
+          "title": "Global efforts on vaccines for COVID-19: Since, sooner or later, we all will catch the coronavirus.",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 11,
+            "nemotron_single": 5
+          }
+        }
+      ]
+    }
+  ]
+}

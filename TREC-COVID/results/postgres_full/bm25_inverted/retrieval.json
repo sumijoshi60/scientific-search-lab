@@ -1,0 +1,924 @@
+{
+  "method": "bm25_inverted",
+  "queries": 50,
+  "rounds": 3,
+  "top_k": 100,
+  "ranking_rows": 5000,
+  "client_latency": {
+    "n": 150,
+    "mean_ms": 58.425708687864244,
+    "median_ms": 58.976291911676526,
+    "p95_ms": 64.16220893152058,
+    "max_ms": 194.72991698421538,
+    "under_1500_ms": 150
+  },
+  "timing_records": [
+    {
+      "query_id": "1",
+      "round": 1,
+      "client_ms": 59.86612499691546,
+      "returned": 100
+    },
+    {
+      "query_id": "2",
+      "round": 1,
+      "client_ms": 58.967625023797154,
+      "returned": 100
+    },
+    {
+      "query_id": "3",
+      "round": 1,
+      "client_ms": 41.131791891530156,
+      "returned": 100
+    },
+    {
+      "query_id": "4",
+      "round": 1,
+      "client_ms": 41.47045803256333,
+      "returned": 100
+    },
+    {
+      "query_id": "5",
+      "round": 1,
+      "client_ms": 194.72991698421538,
+      "returned": 100
+    },
+    {
+      "query_id": "6",
+      "round": 1,
+      "client_ms": 60.08662492968142,
+      "returned": 100
+    },
+    {
+      "query_id": "7",
+      "round": 1,
+      "client_ms": 51.10270902514458,
+      "returned": 100
+    },
+    {
+      "query_id": "8",
+      "round": 1,
+      "client_ms": 60.90554199181497,
+      "returned": 100
+    },
+    {
+      "query_id": "9",
+      "round": 1,
+      "client_ms": 35.412624944001436,
+      "returned": 100
+    },
+    {
+      "query_id": "10",
+      "round": 1,
+      "client_ms": 62.61133309453726,
+      "returned": 100
+    },
+    {
+      "query_id": "11",
+      "round": 1,
+      "client_ms": 58.10541706159711,
+      "returned": 100
+    },
+    {
+      "query_id": "12",
+      "round": 1,
+      "client_ms": 57.52575001679361,
+      "returned": 100
+    },
+    {
+      "query_id": "13",
+      "round": 1,
+      "client_ms": 57.16820782981813,
+      "returned": 100
+    },
+    {
+      "query_id": "14",
+      "round": 1,
+      "client_ms": 55.92979211360216,
+      "returned": 100
+    },
+    {
+      "query_id": "15",
+      "round": 1,
+      "client_ms": 56.395041989162564,
+      "returned": 100
+    },
+    {
+      "query_id": "16",
+      "round": 1,
+      "client_ms": 37.7037909347564,
+      "returned": 100
+    },
+    {
+      "query_id": "17",
+      "round": 1,
+      "client_ms": 56.590833934023976,
+      "returned": 100
+    },
+    {
+      "query_id": "18",
+      "round": 1,
+      "client_ms": 59.9989159964025,
+      "returned": 100
+    },
+    {
+      "query_id": "19",
+      "round": 1,
+      "client_ms": 59.43387490697205,
+      "returned": 100
+    },
+    {
+      "query_id": "20",
+      "round": 1,
+      "client_ms": 57.68908397294581,
+      "returned": 100
+    },
+    {
+      "query_id": "21",
+      "round": 1,
+      "client_ms": 59.376582968980074,
+      "returned": 100
+    },
+    {
+      "query_id": "22",
+      "round": 1,
+      "client_ms": 58.341416995972395,
+      "returned": 100
+    },
+    {
+      "query_id": "23",
+      "round": 1,
+      "client_ms": 60.23645796813071,
+      "returned": 100
+    },
+    {
+      "query_id": "24",
+      "round": 1,
+      "client_ms": 60.35849987529218,
+      "returned": 100
+    },
+    {
+      "query_id": "25",
+      "round": 1,
+      "client_ms": 58.48258384503424,
+      "returned": 100
+    },
+    {
+      "query_id": "26",
+      "round": 1,
+      "client_ms": 60.06937497295439,
+      "returned": 100
+    },
+    {
+      "query_id": "27",
+      "round": 1,
+      "client_ms": 56.02983315475285,
+      "returned": 100
+    },
+    {
+      "query_id": "28",
+      "round": 1,
+      "client_ms": 62.618750147521496,
+      "returned": 100
+    },
+    {
+      "query_id": "29",
+      "round": 1,
+      "client_ms": 55.748374899849296,
+      "returned": 100
+    },
+    {
+      "query_id": "30",
+      "round": 1,
+      "client_ms": 60.74787490069866,
+      "returned": 100
+    },
+    {
+      "query_id": "31",
+      "round": 1,
+      "client_ms": 54.933832958340645,
+      "returned": 100
+    },
+    {
+      "query_id": "32",
+      "round": 1,
+      "client_ms": 53.97333297878504,
+      "returned": 100
+    },
+    {
+      "query_id": "33",
+      "round": 1,
+      "client_ms": 53.15387505106628,
+      "returned": 100
+    },
+    {
+      "query_id": "34",
+      "round": 1,
+      "client_ms": 60.61841710470617,
+      "returned": 100
+    },
+    {
+      "query_id": "35",
+      "round": 1,
+      "client_ms": 56.93741701543331,
+      "returned": 100
+    },
+    {
+      "query_id": "36",
+      "round": 1,
+      "client_ms": 58.985042152926326,
+      "returned": 100
+    },
+    {
+      "query_id": "37",
+      "round": 1,
+      "client_ms": 102.54795919172466,
+      "returned": 100
+    },
+    {
+      "query_id": "38",
+      "round": 1,
+      "client_ms": 64.1950408462435,
+      "returned": 100
+    },
+    {
+      "query_id": "39",
+      "round": 1,
+      "client_ms": 62.199957901611924,
+      "returned": 100
+    },
+    {
+      "query_id": "40",
+      "round": 1,
+      "client_ms": 64.16220893152058,
+      "returned": 100
+    },
+    {
+      "query_id": "41",
+      "round": 1,
+      "client_ms": 66.28908310085535,
+      "returned": 100
+    },
+    {
+      "query_id": "42",
+      "round": 1,
+      "client_ms": 59.64054213836789,
+      "returned": 100
+    },
+    {
+      "query_id": "43",
+      "round": 1,
+      "client_ms": 61.689040856435895,
+      "returned": 100
+    },
+    {
+      "query_id": "44",
+      "round": 1,
+      "client_ms": 61.43179186619818,
+      "returned": 100
+    },
+    {
+      "query_id": "45",
+      "round": 1,
+      "client_ms": 58.93370904959738,
+      "returned": 100
+    },
+    {
+      "query_id": "46",
+      "round": 1,
+      "client_ms": 60.52637496031821,
+      "returned": 100
+    },
+    {
+      "query_id": "47",
+      "round": 1,
+      "client_ms": 59.08437492325902,
+      "returned": 100
+    },
+    {
+      "query_id": "48",
+      "round": 1,
+      "client_ms": 65.53300004452467,
+      "returned": 100
+    },
+    {
+      "query_id": "49",
+      "round": 1,
+      "client_ms": 60.59816712513566,
+      "returned": 100
+    },
+    {
+      "query_id": "50",
+      "round": 1,
+      "client_ms": 59.56725007854402,
+      "returned": 100
+    },
+    {
+      "query_id": "1",
+      "round": 2,
+      "client_ms": 60.52170810289681,
+      "returned": 100
+    },
+    {
+      "query_id": "2",
+      "round": 2,
+      "client_ms": 59.19758300296962,
+      "returned": 100
+    },
+    {
+      "query_id": "3",
+      "round": 2,
+      "client_ms": 41.378583991900086,
+      "returned": 100
+    },
+    {
+      "query_id": "4",
+      "round": 2,
+      "client_ms": 41.790959192439914,
+      "returned": 100
+    },
+    {
+      "query_id": "5",
+      "round": 2,
+      "client_ms": 55.018499959260225,
+      "returned": 100
+    },
+    {
+      "query_id": "6",
+      "round": 2,
+      "client_ms": 59.59525005891919,
+      "returned": 100
+    },
+    {
+      "query_id": "7",
+      "round": 2,
+      "client_ms": 51.09929200261831,
+      "returned": 100
+    },
+    {
+      "query_id": "8",
+      "round": 2,
+      "client_ms": 60.6238751206547,
+      "returned": 100
+    },
+    {
+      "query_id": "9",
+      "round": 2,
+      "client_ms": 35.61916691251099,
+      "returned": 100
+    },
+    {
+      "query_id": "10",
+      "round": 2,
+      "client_ms": 62.84083309583366,
+      "returned": 100
+    },
+    {
+      "query_id": "11",
+      "round": 2,
+      "client_ms": 62.42520804516971,
+      "returned": 100
+    },
+    {
+      "query_id": "12",
+      "round": 2,
+      "client_ms": 58.01395792514086,
+      "returned": 100
+    },
+    {
+      "query_id": "13",
+      "round": 2,
+      "client_ms": 57.132125133648515,
+      "returned": 100
+    },
+    {
+      "query_id": "14",
+      "round": 2,
+      "client_ms": 56.4560831990093,
+      "returned": 100
+    },
+    {
+      "query_id": "15",
+      "round": 2,
+      "client_ms": 54.84333308413625,
+      "returned": 100
+    },
+    {
+      "query_id": "16",
+      "round": 2,
+      "client_ms": 37.976082880049944,
+      "returned": 100
+    },
+    {
+      "query_id": "17",
+      "round": 2,
+      "client_ms": 56.36829207651317,
+      "returned": 100
+    },
+    {
+      "query_id": "18",
+      "round": 2,
+      "client_ms": 60.6024581938982,
+      "returned": 100
+    },
+    {
+      "query_id": "19",
+      "round": 2,
+      "client_ms": 60.18712488003075,
+      "returned": 100
+    },
+    {
+      "query_id": "20",
+      "round": 2,
+      "client_ms": 57.0313751231879,
+      "returned": 100
+    },
+    {
+      "query_id": "21",
+      "round": 2,
+      "client_ms": 61.08120805583894,
+      "returned": 100
+    },
+    {
+      "query_id": "22",
+      "round": 2,
+      "client_ms": 58.726292103528976,
+      "returned": 100
+    },
+    {
+      "query_id": "23",
+      "round": 2,
+      "client_ms": 60.71895896457136,
+      "returned": 100
+    },
+    {
+      "query_id": "24",
+      "round": 2,
+      "client_ms": 60.79216697253287,
+      "returned": 100
+    },
+    {
+      "query_id": "25",
+      "round": 2,
+      "client_ms": 57.84395802766085,
+      "returned": 100
+    },
+    {
+      "query_id": "26",
+      "round": 2,
+      "client_ms": 60.90599996969104,
+      "returned": 100
+    },
+    {
+      "query_id": "27",
+      "round": 2,
+      "client_ms": 56.54712487012148,
+      "returned": 100
+    },
+    {
+      "query_id": "28",
+      "round": 2,
+      "client_ms": 63.25087510049343,
+      "returned": 100
+    },
+    {
+      "query_id": "29",
+      "round": 2,
+      "client_ms": 56.59966706298292,
+      "returned": 100
+    },
+    {
+      "query_id": "30",
+      "round": 2,
+      "client_ms": 56.11979099921882,
+      "returned": 100
+    },
+    {
+      "query_id": "31",
+      "round": 2,
+      "client_ms": 54.40254183486104,
+      "returned": 100
+    },
+    {
+      "query_id": "32",
+      "round": 2,
+      "client_ms": 54.21433295123279,
+      "returned": 100
+    },
+    {
+      "query_id": "33",
+      "round": 2,
+      "client_ms": 53.4681670833379,
+      "returned": 100
+    },
+    {
+      "query_id": "34",
+      "round": 2,
+      "client_ms": 60.682292096316814,
+      "returned": 100
+    },
+    {
+      "query_id": "35",
+      "round": 2,
+      "client_ms": 56.12933402881026,
+      "returned": 100
+    },
+    {
+      "query_id": "36",
+      "round": 2,
+      "client_ms": 58.65779099985957,
+      "returned": 100
+    },
+    {
+      "query_id": "37",
+      "round": 2,
+      "client_ms": 58.673499850556254,
+      "returned": 100
+    },
+    {
+      "query_id": "38",
+      "round": 2,
+      "client_ms": 62.510541174560785,
+      "returned": 100
+    },
+    {
+      "query_id": "39",
+      "round": 2,
+      "client_ms": 61.54820788651705,
+      "returned": 100
+    },
+    {
+      "query_id": "40",
+      "round": 2,
+      "client_ms": 62.0665408205241,
+      "returned": 100
+    },
+    {
+      "query_id": "41",
+      "round": 2,
+      "client_ms": 63.2772920653224,
+      "returned": 100
+    },
+    {
+      "query_id": "42",
+      "round": 2,
+      "client_ms": 56.81412504054606,
+      "returned": 100
+    },
+    {
+      "query_id": "43",
+      "round": 2,
+      "client_ms": 60.01199991442263,
+      "returned": 100
+    },
+    {
+      "query_id": "44",
+      "round": 2,
+      "client_ms": 61.04262499138713,
+      "returned": 100
+    },
+    {
+      "query_id": "45",
+      "round": 2,
+      "client_ms": 57.81395803205669,
+      "returned": 100
+    },
+    {
+      "query_id": "46",
+      "round": 2,
+      "client_ms": 59.23458398319781,
+      "returned": 100
+    },
+    {
+      "query_id": "47",
+      "round": 2,
+      "client_ms": 59.69258397817612,
+      "returned": 100
+    },
+    {
+      "query_id": "48",
+      "round": 2,
+      "client_ms": 65.1956251822412,
+      "returned": 100
+    },
+    {
+      "query_id": "49",
+      "round": 2,
+      "client_ms": 60.06475002504885,
+      "returned": 100
+    },
+    {
+      "query_id": "50",
+      "round": 2,
+      "client_ms": 57.73083306849003,
+      "returned": 100
+    },
+    {
+      "query_id": "1",
+      "round": 3,
+      "client_ms": 59.62262488901615,
+      "returned": 100
+    },
+    {
+      "query_id": "2",
+      "round": 3,
+      "client_ms": 58.9849587995559,
+      "returned": 100
+    },
+    {
+      "query_id": "3",
+      "round": 3,
+      "client_ms": 41.41462501138449,
+      "returned": 100
+    },
+    {
+      "query_id": "4",
+      "round": 3,
+      "client_ms": 41.667416924610734,
+      "returned": 100
+    },
+    {
+      "query_id": "5",
+      "round": 3,
+      "client_ms": 54.94175013154745,
+      "returned": 100
+    },
+    {
+      "query_id": "6",
+      "round": 3,
+      "client_ms": 59.37487515620887,
+      "returned": 100
+    },
+    {
+      "query_id": "7",
+      "round": 3,
+      "client_ms": 51.251959055662155,
+      "returned": 100
+    },
+    {
+      "query_id": "8",
+      "round": 3,
+      "client_ms": 60.67587481811643,
+      "returned": 100
+    },
+    {
+      "query_id": "9",
+      "round": 3,
+      "client_ms": 35.24079197086394,
+      "returned": 100
+    },
+    {
+      "query_id": "10",
+      "round": 3,
+      "client_ms": 60.56737503968179,
+      "returned": 100
+    },
+    {
+      "query_id": "11",
+      "round": 3,
+      "client_ms": 57.71737499162555,
+      "returned": 100
+    },
+    {
+      "query_id": "12",
+      "round": 3,
+      "client_ms": 57.62929189950228,
+      "returned": 100
+    },
+    {
+      "query_id": "13",
+      "round": 3,
+      "client_ms": 56.77308305166662,
+      "returned": 100
+    },
+    {
+      "query_id": "14",
+      "round": 3,
+      "client_ms": 56.0096250846982,
+      "returned": 100
+    },
+    {
+      "query_id": "15",
+      "round": 3,
+      "client_ms": 54.107999894768,
+      "returned": 100
+    },
+    {
+      "query_id": "16",
+      "round": 3,
+      "client_ms": 37.53433399833739,
+      "returned": 100
+    },
+    {
+      "query_id": "17",
+      "round": 3,
+      "client_ms": 56.58154096454382,
+      "returned": 100
+    },
+    {
+      "query_id": "18",
+      "round": 3,
+      "client_ms": 59.67845884151757,
+      "returned": 100
+    },
+    {
+      "query_id": "19",
+      "round": 3,
+      "client_ms": 59.3539581168443,
+      "returned": 100
+    },
+    {
+      "query_id": "20",
+      "round": 3,
+      "client_ms": 55.53333298303187,
+      "returned": 100
+    },
+    {
+      "query_id": "21",
+      "round": 3,
+      "client_ms": 59.32083399966359,
+      "returned": 100
+    },
+    {
+      "query_id": "22",
+      "round": 3,
+      "client_ms": 58.34012501873076,
+      "returned": 100
+    },
+    {
+      "query_id": "23",
+      "round": 3,
+      "client_ms": 60.306958854198456,
+      "returned": 100
+    },
+    {
+      "query_id": "24",
+      "round": 3,
+      "client_ms": 60.44674990698695,
+      "returned": 100
+    },
+    {
+      "query_id": "25",
+      "round": 3,
+      "client_ms": 57.04966699704528,
+      "returned": 100
+    },
+    {
+      "query_id": "26",
+      "round": 3,
+      "client_ms": 59.55999996513128,
+      "returned": 100
+    },
+    {
+      "query_id": "27",
+      "round": 3,
+      "client_ms": 56.07708403840661,
+      "returned": 100
+    },
+    {
+      "query_id": "28",
+      "round": 3,
+      "client_ms": 62.415166990831494,
+      "returned": 100
+    },
+    {
+      "query_id": "29",
+      "round": 3,
+      "client_ms": 55.68845896050334,
+      "returned": 100
+    },
+    {
+      "query_id": "30",
+      "round": 3,
+      "client_ms": 55.652708979323506,
+      "returned": 100
+    },
+    {
+      "query_id": "31",
+      "round": 3,
+      "client_ms": 53.96508309058845,
+      "returned": 100
+    },
+    {
+      "query_id": "32",
+      "round": 3,
+      "client_ms": 53.96704189479351,
+      "returned": 100
+    },
+    {
+      "query_id": "33",
+      "round": 3,
+      "client_ms": 53.11566684395075,
+      "returned": 100
+    },
+    {
+      "query_id": "34",
+      "round": 3,
+      "client_ms": 60.39070896804333,
+      "returned": 100
+    },
+    {
+      "query_id": "35",
+      "round": 3,
+      "client_ms": 55.84170902147889,
+      "returned": 100
+    },
+    {
+      "query_id": "36",
+      "round": 3,
+      "client_ms": 58.43033385463059,
+      "returned": 100
+    },
+    {
+      "query_id": "37",
+      "round": 3,
+      "client_ms": 58.47483407706022,
+      "returned": 100
+    },
+    {
+      "query_id": "38",
+      "round": 3,
+      "client_ms": 62.078332994133234,
+      "returned": 100
+    },
+    {
+      "query_id": "39",
+      "round": 3,
+      "client_ms": 61.22883292846382,
+      "returned": 100
+    },
+    {
+      "query_id": "40",
+      "round": 3,
+      "client_ms": 61.9809590280056,
+      "returned": 100
+    },
+    {
+      "query_id": "41",
+      "round": 3,
+      "client_ms": 63.26616695150733,
+      "returned": 100
+    },
+    {
+      "query_id": "42",
+      "round": 3,
+      "client_ms": 56.76062521524727,
+      "returned": 100
+    },
+    {
+      "query_id": "43",
+      "round": 3,
+      "client_ms": 59.95400017127395,
+      "returned": 100
+    },
+    {
+      "query_id": "44",
+      "round": 3,
+      "client_ms": 61.498125083744526,
+      "returned": 100
+    },
+    {
+      "query_id": "45",
+      "round": 3,
+      "client_ms": 57.873958023265004,
+      "returned": 100
+    },
+    {
+      "query_id": "46",
+      "round": 3,
+      "client_ms": 59.1565000358969,
+      "returned": 100
+    },
+    {
+      "query_id": "47",
+      "round": 3,
+      "client_ms": 59.0574168600142,
+      "returned": 100
+    },
+    {
+      "query_id": "48",
+      "round": 3,
+      "client_ms": 65.08308299817145,
+      "returned": 100
+    },
+    {
+      "query_id": "49",
+      "round": 3,
+      "client_ms": 60.113250045105815,
+      "returned": 100
+    },
+    {
+      "query_id": "50",
+      "round": 3,
+      "client_ms": 57.72558297030628,
+      "returned": 100
+    }
+  ],
+  "load_and_connect_ms": 3229.3797079473734,
+  "excluded_warmup_ms": 2018.783416133374,
+  "ranking_stable_all_rounds": true,
+  "bm25_matches_saved_original": true,
+  "queries_with_no_results": [],
+  "server_execution_latency": null,
+  "boundary": "Retained index or persistent SQL connection: query processing, top100 scoring/selection, title+abstract fetch and Python result assembly. Initial load/connect and one warmup excluded; no Streamlit/browser time."
+}

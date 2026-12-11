@@ -1,0 +1,101 @@
+{
+  "methods": {
+    "ettin": {
+      "metrics": {
+        "nDCG@10": 0.8150929897352066,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9373333333333334
+      },
+      "complete_request_latency": {
+        "median_seconds": 1.742859999416396,
+        "mean_seconds": 1.734619797435589,
+        "p95_seconds": 1.9172497437917626,
+        "max_seconds": 2.0339024160057306,
+        "requests_over_1_5": 48
+      },
+      "preparation_seconds": 10.39225195790641,
+      "median_retrieval_and_lookup_seconds": 0.06391556246671826,
+      "memory": {
+        "peak_rss_bytes": 605519872,
+        "observed_mps_current_peak_bytes": 141097216,
+        "observed_mps_driver_peak_bytes": 1116340224
+      },
+      "reranking_only_latency": {
+        "median_seconds": 1.6740660209907219,
+        "mean_seconds": 1.6655748250242324,
+        "p95_seconds": 1.854098033090122,
+        "max_seconds": 1.960540666943416,
+        "requests_over_1_5": 45
+      }
+    },
+    "minilm": {
+      "metrics": {
+        "nDCG@10": 0.7592823005785373,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.8723333333333333
+      },
+      "complete_request_latency": {
+        "median_seconds": 1.5036320000654086,
+        "mean_seconds": 1.5029988208785654,
+        "p95_seconds": 1.6690081475186163,
+        "max_seconds": 1.730930000077933,
+        "requests_over_1_5": 26
+      },
+      "preparation_seconds": 7.791845666011795,
+      "median_retrieval_and_lookup_seconds": 0.0690378334838897,
+      "memory": null
+    },
+    "best_fusion": {
+      "metrics": {
+        "nDCG@10": 0.7864604699069758,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9433333333333335
+      },
+      "complete_request_latency": {
+        "median_seconds": 1.494743874995038,
+        "mean_seconds": 1.4991512341750786,
+        "p95_seconds": 1.6880735436338,
+        "max_seconds": 1.7311539580114186,
+        "requests_over_1_5": 24
+      },
+      "preparation_seconds": 7.715362000046298,
+      "median_retrieval_and_lookup_seconds": 0.06797477090731263,
+      "memory": null
+    }
+  },
+  "ettin_vs": {
+    "minilm": {
+      "mean_delta": 0.0558106891566692,
+      "query_paired_percentile_95": [
+        0.01202628659461414,
+        0.10327680256402962
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 27,
+      "ties": 9,
+      "regressions": 14,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "best_fusion": {
+      "mean_delta": 0.02863251982823055,
+      "query_paired_percentile_95": [
+        -0.008304810005590198,
+        0.06628998927543911
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 28,
+      "ties": 6,
+      "regressions": 16,
+      "draws": 5000,
+      "seed": 20261116
+    }
+  },
+  "target_above_0_90_reached": false,
+  "evaluation_scope": "50 reused exploratory topics; no model training, per-query rules, new fusion tuning, or independent held-out confirmation. Query-paired bootstrap intervals are unadjusted; shared-paper graph has one cluster.",
+  "latency_scope": "Three independent sequential 50-query complete warmed engine runs, not summed cached stage estimates. No browser rendering or preparation in request latency."
+}

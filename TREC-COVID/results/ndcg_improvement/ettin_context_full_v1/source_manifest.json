@@ -1,0 +1,38 @@
+{
+  "sources_sha256": {
+    "TREC-COVID/preflight_ettin_context.py": "1deda6126a6ea710ffe5df9e52cff14457067fae8d011db6a1ddf31817bf916b",
+    "TREC-COVID/ettin_context_reranker.py": "2f1ad30992d0047887dc132594d42ae4895a5b3f8b157556dc2a9cf08e9980c4",
+    "TREC-COVID/ettin_context_worker.py": "207578aca26c5a0f5618ae4f3cb806bc21a4cc7fe7cab22fade41127ba79fe17",
+    "TREC-COVID/ettin_context_search.py": "1c057a84e344573fb7426c1e0e27464fc74a37621ff8b3c387b17157aa82f676",
+    "TREC-COVID/run_ettin_context_full.py": "a1d573a136695c2b8c94f90918f8ecf5d7eb5ec11f57fef4588e7904620858f3",
+    "TREC-COVID/evaluate_ettin_context_full.py": "18700721c6e29e33bc36d170c1257af1b3785f3fd23eb24ddefb9ebb2d2b728b",
+    "TREC-COVID/verify_ettin_context_full.py": "08c90a90d4b74a986f407d8350a07838d4bc62398c084ba66da2966887f22595",
+    "TREC-COVID/search_ettin_context.py": "ece68a08e48d31f888d1198c2d9bb31df30ac26077fc997c2ec75b73cbaf9bb1"
+  },
+  "artifacts_sha256": {
+    "protected_before.json": "a544926389a39bdbdc86490e573846427b3d0d80a186580940382c100d480da8",
+    "REPORT.md": "2c6bc7580c3092bcb382923579b00b33e8299ed40e1aab70860621445a148d97",
+    "examples.json": "b7fc313915e071fc6b773f09a8ff37cef7aa121acd97c773e025bfc5f964aed7",
+    "measurements.json": "1c9c449a24acb4ad7f4bf6b6021097d4c7d437c112269e7fd61ec97b15d34f40",
+    "measurements.partial.json": "1c9c449a24acb4ad7f4bf6b6021097d4c7d437c112269e7fd61ec97b15d34f40",
+    "diagnostics.json": "e2e38e13810de505ead838173c3af785eb8a63dbd0385e24fe9fd815daad52f3",
+    "comparison.json": "8f222c4862f541ab9261b5547ff93f279fac40e6e33cc28da2f16ff36a71874f",
+    "protocol.json": "37053c8597dbb01cf28ef3e29d818f58cc95ceff69949f258fad36b2cb459777",
+    "verification.json": "d11e0f5c162f95b773b74ae56ba6fbce883c357135f4ac63db39d849ba02cb75",
+    "preflight.json": "dea3cda82b267c319237e96f155bfc2497c9368060e174a0a51d9437dd9523ac",
+    "completion.json": "3693a9e2510e420b8545170571eece8a1a35e9e4e7dab4f2df3c4796ac83b129",
+    "passages512/measurements.json": "bcf79ad8e83c41692262ad1b7ca4668af5080673c6860404edfd13037bac8b99",
+    "passages512/rankings.tsv": "f996ed1e40b27a527aa6663ac293183c1ddd5eecc567a16e833274ad3c786417",
+    "passages512/evaluation.json": "cd3647ecbf39f20ffed3b5f719e5437ab617dc3ea4cc9d26a7bd2cdc54bb6ba7",
+    "whole1024/measurements.json": "6aabfbf4497dfdb3fac6414d1cf124d490c14b799c82e193cd082fe98566259a",
+    "whole1024/rankings.tsv": "752e408598a5435973334cdbb09c278b0b3f574db1446b704ff36911a6a5a4f3",
+    "whole1024/evaluation.json": "fda879a76237bde5dbdab94a6a48e997373bd01d4192e2530f50ecc469527357",
+    "ettin_fusion75/measurements.json": "105aeec68c947669aaec427ddae7b3e2602cf1dc2787100f668af6ead972371a",
+    "ettin_fusion75/rankings.tsv": "b45bc95ddfffdb9a8e0f695f2b41ae1df9f63115aa37247a699a76616c7adc61",
+    "ettin_fusion75/evaluation.json": "ec32ce7b7027f019820c0978763e2f6da7e90b6846f933d23f216caa6b6a596f",
+    "ettin512/measurements.json": "561fff2446fa5ac4c803cdf8d1db27406c691f1a971638a4a3d35d64a9306851",
+    "ettin512/rankings.tsv": "2192a085ee7cf5d688c4a5a28778b4fdd9326b26971c04821f0332fa744955d2",
+    "ettin512/evaluation.json": "22e50e6838bcba97b7ef27649de06d2e4d07bddad3f725e604b10a9ec0e2e594"
+  },
+  "reused_passage_rule_sha256": "f66003e3b8046e5d6e6984b8aca98e775039c6394b6788aa3129757b8ad2e886"
+}

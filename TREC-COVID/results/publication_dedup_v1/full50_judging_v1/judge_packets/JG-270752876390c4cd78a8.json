@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-270752876390c4cd78a8",
+  "title": "Mental health service activity during COVID-19 lockdown: South London and Maudsley data on working age community and home treatment team services and mortality from February to mid-May 2020",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 196,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "The lockdown and social distancing policy response to the COVID-19 pandemic in the UK has a potentially important impact on provision of mental healthcare; however, there has been relatively little quantification of this. Taking advantage of the Clinical Record Interactive Search (CRIS) data resource with 24-hourly updates of electronic mental health records data, this paper describes daily caseloads and contact numbers (face-to-face and virtual) for home treatment teams (HTTs) and working age adult community mental health teams (CMHTs) from 1st February to 15th May 2020 at the South London and Maudsley NHS Trust (SLaM), a large mental health service provider for 1.2m residents in south London. In addition daily deaths are described for all current and previous SLaM service users over this period and the same dates in 2019. In summary, the CMHT sector showed relatively stable caseloads and total contact numbers, but a substantial shift from face-to-face to virtual contacts, while HTTs showed the same changeover but reductions in caseloads and total contacts (although potentially an activity rise again during May). Number of deaths for the two months between 16th March and 15th May were 2.4-fold higher in 2020 than 2019, with 958 excess deaths."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-29",
+      "question": "How well did routine GP appointments by video work during lockdown?",
+      "guide": {
+        "query_id": "DRAFT-29",
+        "question": "How well did routine GP appointments by video work during lockdown?",
+        "information_need": "How well video consultations delivered routine primary care during lockdown.",
+        "grade_2_fully_relevant": "Routine GP/primary-care video consultations evaluated for quality, access, continuity, patient experience or effectiveness during restrictions.",
+        "grade_1_partly_relevant": "Telephone-only or specialist telemedicine evidence, or unevaluated video-service proposals with useful related information.",
+        "grade_0_not_relevant": "Psychiatric/general pandemic outcomes or hospital care with no useful remote primary-care information."
+      }
+    }
+  ]
+}

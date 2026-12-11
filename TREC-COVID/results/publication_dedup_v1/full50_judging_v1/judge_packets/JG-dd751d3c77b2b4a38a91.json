@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-dd751d3c77b2b4a38a91",
+  "title": "Cesarean Section in a Pregnant Woman with COVID-19: First Case in Portugal",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 118,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "We report the first cesarean delivery in a woman with COVID-19 in a level III hospital in Portugal. It refers to a healthy woman with a term pregnancy that tested positive for COVID-19 on the day of labor induction. Given a Bishop score < 4 and the prior history of a cesarean section, the team decided to perform a surgical delivery. Appropriate personal protective equipment and safety circuits were employed, as described in more detail in the case report. Both the mother and the newborn are well. With this report we aimed to share our concerns, clinical management, maternal and neonatal outcomes, and to present our current circuits and adjustments regarding the COVID-19 pandemic in our maternity hospital."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-21",
+      "question": "If I have COVID when I go into labour, would I need a C-section?",
+      "guide": {
+        "query_id": "DRAFT-21",
+        "question": "If I have COVID when I go into labour, would I need a C-section?",
+        "information_need": "Whether maternal COVID changes the need for caesarean versus vaginal delivery.",
+        "grade_2_fully_relevant": "Delivery-mode indications, comparisons, maternal/neonatal outcomes linked to mode, or guidance directly addressing the decision.",
+        "grade_1_partly_relevant": "Pregnancy/COVID outcomes or transmission findings that inform the context but do not address delivery choice.",
+        "grade_0_not_relevant": "Only general childhood COVID outcomes or pregnancy topics unrelated to delivery mode."
+      }
+    }
+  ]
+}

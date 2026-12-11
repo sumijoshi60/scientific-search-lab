@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-db1209c6e961bb5d78b8",
+  "title": "Bench-to-bedside review: Adjuncts to mechanical ventilation in patients with acute lung injury",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 197,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Mechanical ventilation is indispensable for the survival of patients with acute lung injury and acute respiratory distress syndrome. However, excessive tidal volumes and inadequate lung recruitment may contribute to mortality by causing ventilator-induced lung injury. This bench-to-bedside review presents the scientific rationale for using adjuncts to mechanical ventilation aimed at optimizing lung recruitment and preventing the deleterious consequences of reduced tidal volume. To enhance CO(2 )elimination when tidal volume is reduced, the following are possible: first, ventilator respiratory frequency can be increased without necessarily generating intrinsic positive end-expiratory pressure; second, instrumental dead space can be reduced by replacing the heat and moisture exchanger with a conventional humidifier; and third, expiratory washout can be used for replacing the CO(2)-laden gas present at end expiration in the instrumental dead space by a fresh gas (this method is still experimental). For optimizing lung recruitment and preventing lung derecruitment there are the following possibilities: first, recruitment manoeuvres may be performed in the most hypoxaemic patients before implementing the preset positive end-expiratory pressure or after episodes of accidental lung derecruitment; second, the patient can be turned to the prone position; third, closed-circuit endotracheal suctioning is to be preferred to open endotracheal suctioning."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-13",
+      "question": "For someone with COVID on a ventilator, does using lower pressure help protect their lungs?",
+      "guide": {
+        "query_id": "DRAFT-13",
+        "question": "For someone with COVID on a ventilator, does using lower pressure help protect their lungs?",
+        "information_need": "Whether lung-protective ventilator pressures/settings help intubated COVID patients.",
+        "grade_2_fully_relevant": "COVID ventilation-pressure/volume strategies linked to lung injury, outcomes or directly applicable management guidance.",
+        "grade_1_partly_relevant": "COVID respiratory mechanics without a clear setting strategy, or useful non-COVID ARDS ventilation evidence.",
+        "grade_0_not_relevant": "Negative-pressure isolation rooms, oxygen delivery in non-intubated patients only, or unrelated pressure measurements."
+      }
+    }
+  ]
+}

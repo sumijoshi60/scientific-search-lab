@@ -1,0 +1,38 @@
+{
+  "status": "awaiting_private_Claude_key_setup",
+  "created_at_utc": "2026-11-27T05:46:14.596548+00:00",
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "scope": "Five-query MiniLM + Haiku pilot only; no full50 or Streamlit promotion",
+  "pipeline": "Existing PostgreSQL-built multifield BM25 top100 -> existing MiniLM reranks100 -> Haiku reorders20; retain MiniLM ranks21-100",
+  "minilm_route": "QualitySearch.search(method=minilm, top_k=100); no new BM25/MiniLM fusion-weight tuning",
+  "haiku_model_requested": "claude-haiku-5-5",
+  "api_provider": "Direct Anthropic using existing Claude Console account",
+  "api_version": "2026-10-21",
+  "max_spend_usd": "0.10",
+  "budget_policy": "Before generation, enforce a conservative token-cost reservation under the application cap; stop rather than exceed it. No model upgrades, tools, credit purchases or auto top-up.",
+  "calls": "Five initial ranking requests; at most one corrective retry per query, maximum10 generation calls",
+  "validation": "Structured JSON if supported, complete unique temporaryIDs, one corrective retry; then entire MiniLM ranking fallback; keep every query in evaluation",
+  "quality": "Supplied qrels only after rankings frozen; existing ir_measures/direct checks, nDCG@10/Recall@100/MRR@10; reused topics exploratory",
+  "comparators": [
+    "MiniLM alone on the same five queries",
+    "Saved current best Ettin68/BM25 on the same five queries",
+    "Saved Ettin68/BM25 + Nemotron on the same five queries"
+  ],
+  "fairness_note": "Changing both intermediate reranker and LLM is a cascade/system comparison, not an isolated Haiku-versus-Nemotron model test",
+  "latency": "Measure real complete MiniLM+Haiku requests including corrective retry/fallback, exclude preparation/browser; label saved comparator timings historical, never add unrelated old/new stage means as measured total",
+  "cost": "Record actual Anthropic input/output/cache usage and priced estimates; Console invoice is authoritative. Confirm model pricing/access before any generation.",
+  "preservation": "No existing app/defaults/model/index/evaluation changes. Claude key in ignored private .env.claude; no keys in chat, logs or Git.",
+  "no_generation_calls_yet": true,
+  "pricing_checked": {
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "input_per_million_usd": "0.10",
+    "output_per_million_usd": "0.50",
+    "tier": "Individual prompts <=100000 tokens; recheck before pilot"
+  }
+}

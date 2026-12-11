@@ -1,0 +1,83 @@
+{
+  "metrics": {
+    "ensemble": {
+      "nDCG@10": 0.8308787857302754,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.945
+    },
+    "ettin68_fusion75": {
+      "nDCG@10": 0.8336490230336396,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9516666666666667
+    },
+    "ettin32_fusion75": {
+      "nDCG@10": 0.8179628989850934,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.95
+    },
+    "ettin68": {
+      "nDCG@10": 0.8279059254728881,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9373333333333334
+    }
+  },
+  "ensemble_vs": {
+    "ettin68_fusion75": {
+      "mean_delta": -0.002770237303364027,
+      "query_paired_percentile_95": [
+        -0.014747484375633418,
+        0.007324771034890042
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 15,
+      "ties": 18,
+      "regressions": 17,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "ettin32_fusion75": {
+      "mean_delta": 0.012915886745181899,
+      "query_paired_percentile_95": [
+        -0.0013827348060604014,
+        0.029452833086260302
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 25,
+      "ties": 14,
+      "regressions": 11,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "ettin68": {
+      "mean_delta": 0.0029728602573874194,
+      "query_paired_percentile_95": [
+        -0.013950244381175389,
+        0.02027532646698405
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 17,
+      "ties": 12,
+      "regressions": 21,
+      "draws": 5000,
+      "seed": 20261116
+    }
+  },
+  "observed_best": "ettin68_fusion75",
+  "target_above_0_90_reached": false,
+  "previous_measured_best_latency": {
+    "mean_seconds": 6.385923742535524,
+    "median_seconds": 6.300372167024761,
+    "p95_seconds": 7.295654556073714,
+    "max_seconds": 7.769669749774039,
+    "requests_over_1_5": 50
+  },
+  "live_ensemble_latency_measured": false,
+  "latency_note": "Saved-list fusion CPU timing is not full search latency; future dual-model requests would add32M inference. No speed claim from cached ranks.",
+  "scope": "Fixed50/25/25 weights, all50 previously reused exploratory topics, no sweep. Paired-query5000-draw intervals unadjusted; shared-paper graph one cluster."
+}

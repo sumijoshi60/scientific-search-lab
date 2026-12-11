@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "protected_old_files_unchanged": 2740,
+  "old_corpus_database_labels_and_results_preserved": true,
+  "default_label_unchanged": true,
+  "tests_passed": 48,
+  "local_queries_audited": 100,
+  "final_pilot_queries": 5,
+  "final_pilot_generations": 10,
+  "global_generations": 20,
+  "global_known_usage_cost_usd": "0.0226849",
+  "new_group_map_revision": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+  "known_duplicate_pairs_checked": 4,
+  "all_new_stage_rankings_have100_distinct_verified_publications": true,
+  "new_final_top10_duplicate_slots": 0,
+  "quality_improvement_established": false,
+  "additional_models_downloaded": false,
+  "source_artifact_sha256": {
+    "TREC-COVID/publication_identity.py": "3efeff349d9523c02bd602c0c6347f7cd00eedf19de50fb46b4f3a1044728a61",
+    "TREC-COVID/publication_dedup_search.py": "2ba6eb83893ee8436b243f6843b22af0432f9eaf8fba0e90cc2db2eef4f9717c",
+    "TREC-COVID/streamlit_dedup_engine.py": "001c9b2100ad53a51dac2012ef65c899e9cb0715599d483cbb56fa39a8939071",
+    "TREC-COVID/app.py": "00e8a10e0b8f6e6e54f56f04fc810a5b65915619d1bb35d032660c0ff69d9ad4",
+    "TREC-COVID/results/publication_dedup_v1/grouping_v2/groups.json": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+    "TREC-COVID/results/publication_dedup_v1/pilot_v2/evaluation.json": "841c6d08755fc72e26403cc5c686b7f41e7da67f1c27cb950a8f2bc307bf53ce",
+    "TREC-COVID/results/publication_dedup_v1/REPORT.md": "51266794a06b8f22dfc16b5d71bfb834ca6b70cedc82de58771d9f9522ec1b06"
+  },
+  "app_health_verified": true
+}

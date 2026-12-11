@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from streamlit.testing.v1 import AppTest
+from test_ui_helpers import baseline_app
 
 
 ROOT = Path(__file__).resolve().parent
@@ -11,13 +12,14 @@ ROOT = Path(__file__).resolve().parent
 
 class StreamlitChecks(unittest.TestCase):
     def test_a_tinybert_four_way_comparison_matches_saved_results(self):
-        app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=180).run()
+        app=baseline_app(str(ROOT/'app_lab.py'),default_timeout=180).run()
+        app.checkbox(key="compare_versions").check()
         self.assertEqual(app.selectbox(key='trec_model').value,'Original TF-IDF')
         queries={q['_id']:q['text'] for q in json.loads((ROOT/'results/tinybert_rerank/queries.json').read_text())}
         folders={'bm25':'semantic_hybrid/bm25_control','bm25_rocchio':'bm25_rocchio/expanded',
                  'hybrid':'semantic_hybrid/hybrid','tinybert':'tinybert_rerank/reranked'}
         traces={t['query_id']:t for t in map(json.loads,(ROOT/'results/tinybert_rerank/traces.jsonl').read_text().splitlines())}
-        app.selectbox(key='trec_model').select('Hybrid + TinyBERT — compare all four')
+        app.selectbox(key='trec_model').select('Hybrid + TinyBERT')
         for qid,count in [('46',10),('46',20),('8',10)]:
             app.text_area[0].set_value(queries[qid])
             app.selectbox(key='trec_count').select(count)
@@ -77,7 +79,8 @@ class StreamlitChecks(unittest.TestCase):
         self.assertEqual(len(app.exception),0)
 
     def test_all_four_semantic_hybrid_versions_match_saved_results(self):
-        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=180).run()
+        app = baseline_app(str(ROOT / "app_lab.py"), default_timeout=180).run()
+        app.checkbox(key="compare_versions").check()
         self.assertEqual(app.selectbox(key="trec_model").value, "Original TF-IDF")
         queries = {q["_id"]:q["text"] for q in json.loads((ROOT/"results/semantic_hybrid/queries.json").read_text())}
         folders = {"bm25":"semantic_hybrid/bm25_control", "bm25_rocchio":"bm25_rocchio/expanded",
@@ -91,7 +94,7 @@ class StreamlitChecks(unittest.TestCase):
             for actual,saved in zip(rows,expected):
                 self.assertAlmostEqual(actual["score"],float(saved["score"]),places=6 if method=="semantic" else 12)
 
-        app.selectbox(key="trec_model").select("Hybrid retrieval — compare all four")
+        app.selectbox(key="trec_model").select("Hybrid retrieval")
         for qid,count in [("46",10),("46",20),("48",10)]:
             app.text_area[0].set_value(queries[qid])
             app.selectbox(key="trec_count").select(count)
@@ -135,9 +138,10 @@ class StreamlitChecks(unittest.TestCase):
         self.assertEqual(len(app.exception),0)
 
     def test_bm25_feedback_matches_saved_rankings_and_accepts_new_queries(self):
-        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+        app = baseline_app(str(ROOT / "app_lab.py"), default_timeout=120).run()
+        app.checkbox(key="compare_versions").check()
         self.assertEqual(app.selectbox(key="trec_model").value, "Original TF-IDF")
-        app.selectbox(key="trec_model").select("BM25 + Rocchio-style feedback — compare BM25")
+        app.selectbox(key="trec_model").select("BM25 + Rocchio-style feedback")
         traces = {t["query_id"]: t for t in map(json.loads, (ROOT / "results/bm25_rocchio/feedback_traces.jsonl").read_text().splitlines())}
         for qid, count in [("23", 10), ("42", 20)]:
             app.text_area[0].set_value(traces[qid]["query"])
@@ -184,9 +188,10 @@ class StreamlitChecks(unittest.TestCase):
         self.assertEqual(len(app.exception), 0)
 
     def test_filtered_three_way_comparison_matches_saved_experiment(self):
-        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+        app = baseline_app(str(ROOT / "app_lab.py"), default_timeout=120).run()
+        app.checkbox(key="compare_versions").check()
         self.assertEqual(app.selectbox(key="trec_model").value, "Original TF-IDF")
-        app.selectbox(key="trec_model").select("Filtered Rocchio — compare all three")
+        app.selectbox(key="trec_model").select("Filtered Rocchio")
         traces = {r["query_id"]: r for r in map(json.loads, (ROOT / "results/rocchio_filtered/feedback_traces.jsonl").read_text().splitlines())}
         old_traces = {r["query_id"]: r for r in map(json.loads, (ROOT / "results/rocchio/feedback_traces.jsonl").read_text().splitlines())}
         for qid, count in [("33", 10), ("43", 20)]:
@@ -227,7 +232,8 @@ class StreamlitChecks(unittest.TestCase):
         self.assertEqual(len(app.exception), 0)
 
     def test_rocchio_comparison_matches_saved_results_and_terms(self):
-        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+        app = baseline_app(str(ROOT / "app_lab.py"), default_timeout=120).run()
+        app.checkbox(key="compare_versions").check()
         self.assertEqual(app.selectbox(key="trec_model").value, "Original TF-IDF")
         label = "Original TF-IDF + Rocchio — exploratory"
         traces = {r["query_id"]: r for r in map(json.loads, (ROOT / "results/rocchio/feedback_traces.jsonl").read_text().splitlines())}
@@ -272,7 +278,8 @@ class StreamlitChecks(unittest.TestCase):
         self.assertEqual(len(app.exception), 0)
 
     def test_remaining_saved_models(self):
-        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+        app = baseline_app(str(ROOT / "app_lab.py"), default_timeout=120).run()
+        app.checkbox(key="compare_versions").check()
         query = "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?"
         for label, name in [
             ("Log TF + stemming + stop-word filtering — exploratory", "stem_stopwords"),
@@ -292,7 +299,8 @@ class StreamlitChecks(unittest.TestCase):
                 self.assertAlmostEqual(actual["score"], float(saved["score"]), places=12)
 
     def test_saved_rankings_model_switching_and_input_states(self):
-        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+        app = baseline_app(str(ROOT / "app_lab.py"), default_timeout=120).run()
+        app.checkbox(key="compare_versions").check()
         self.assertEqual(len(app.exception), 0)
         self.assertEqual(app.selectbox(key="trec_model").value, "Original TF-IDF")
         query = "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?"

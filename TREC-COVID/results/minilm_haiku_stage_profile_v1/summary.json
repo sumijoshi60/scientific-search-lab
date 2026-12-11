@@ -1,0 +1,88 @@
+{
+  "queries": 50,
+  "paid_calls": 0,
+  "all_saved_MiniLM_orders_match": true,
+  "max_score_difference": 0.0,
+  "stages": {
+    "total_seconds": {
+      "mean_seconds": 2.217285176673904,
+      "median_seconds": 2.2015168744837865,
+      "p95_seconds": 2.5427700398955495,
+      "max_seconds": 3.099948500050232
+    },
+    "retrieval_and_lookup_seconds": {
+      "mean_seconds": 0.08074486914556474,
+      "median_seconds": 0.07912035402841866,
+      "p95_seconds": 0.10793362878030166,
+      "max_seconds": 0.11944483290426433
+    },
+    "postgres_begin_seconds": {
+      "mean_seconds": 0.0015044991159811616,
+      "median_seconds": 0.001120270579122007,
+      "p95_seconds": 0.00328704185085371,
+      "max_seconds": 0.008715417003259063
+    },
+    "bm25_seconds": {
+      "mean_seconds": 0.06455257420893759,
+      "median_seconds": 0.06247633299790323,
+      "p95_seconds": 0.08078555861720815,
+      "max_seconds": 0.09852812509052455
+    },
+    "postgres_fetch_seconds": {
+      "mean_seconds": 0.014262538333423436,
+      "median_seconds": 0.011021728510968387,
+      "p95_seconds": 0.031816081539727745,
+      "max_seconds": 0.043966207886114717
+    },
+    "postgres_finish_seconds": {
+      "mean_seconds": 0.00031414334662258623,
+      "median_seconds": 0.00029187556356191635,
+      "p95_seconds": 0.0004091686918400227,
+      "max_seconds": 0.0005221250467002392
+    },
+    "minilm_worker_roundtrip_seconds": {
+      "mean_seconds": 2.136497229016386,
+      "median_seconds": 2.120287583442405,
+      "p95_seconds": 2.4714894077391363,
+      "max_seconds": 2.9942288750316948
+    },
+    "minilm_scoring_seconds": {
+      "mean_seconds": 2.127030031653121,
+      "median_seconds": 2.1113911455031484,
+      "p95_seconds": 2.458038739440963,
+      "max_seconds": 2.9779721670784056
+    }
+  },
+  "minilm_unique_texts": {
+    "min": 100,
+    "max": 100
+  },
+  "previous_five_live_queries": {
+    "queries": 5,
+    "new_paid_calls": 0,
+    "stages": {
+      "access_seconds": {
+        "mean_seconds": 0.0006734999362379313,
+        "median_seconds": 0.0005689999088644981,
+        "p95_seconds": 0.0012888249475508926,
+        "max_seconds": 0.0014454999472945929
+      },
+      "counter_seconds": {
+        "mean_seconds": 0.3322609082330018,
+        "median_seconds": 0.3268753329757601,
+        "p95_seconds": 0.3468356414232403,
+        "max_seconds": 0.34764733305200934
+      },
+      "generation_seconds": {
+        "mean_seconds": 2.1418829667381942,
+        "median_seconds": 2.2981560837943107,
+        "p95_seconds": 2.5531528999097644,
+        "max_seconds": 2.604782458161935
+      }
+    },
+    "input_tokens_mean": 11275.4,
+    "output_tokens_mean": 70.0,
+    "note": "Existing paired run; generation includes upload, provider queue/inference, download and JSON decoding. Not pure model compute."
+  },
+  "production_sources_unchanged": true
+}

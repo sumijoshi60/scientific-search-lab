@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-25af797a65c9076c9b05",
+  "title": "Hospital care in Departments defined as COVID-free: A proposal for a safe hospitalization protecting healthcare professionals and patients not affected by COVID-19.",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 321,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "The COVID-19 pandemic influenced the normal course of clinical practice leading to significant delays in the delivery of healthcare services for patients non affected by COVID-19. In the near future, it will be crucial to identify facilities capable of providing health care in compliance with the safety of healthcare professionals, administrative staff and patients. All the staff involved in the project of a Covid-free hospital should be subjected to a diagnostic swab for COVID-19 before the beginning of healthcare activity and then periodically in order to avoid the risk of contamination of patients during the process of care. The modifications of various activities involved in the process of care are described: outpatient care, reception of inpatients, inpatient ward and operating room. For outpatient care, modality of appointment procedure, characteristics of waiting room and personal protective equipment (PPE) for healthcare professionals and administrative staff are presented. Reception of inpatients shall be conditional on a negative swab for COVID-19 obtained with a drive-in procedure. The management of the operating room represents the most crucial step of the patient's care process. The surgical team should be restricted and monitored with periodic swabs; surgical procedures should be performed by experienced surgeons according to standard procedures; surgical training experimental treatments and research protocols should be suspended. Adequate personal protective equipment and measures to reduce aerosolization in the operating room (closed circuits, continuous cycle insufflators, fume extraction) should be adopted. Prevention of possible transmission of the virus during procedures in open, laparoscopic and endoscopic surgery is to use a multi-tactic approach, which includes correct filtration and ventilation of the operating room, the use of appropriate PPE (FFP3 plus surgical mask and protective visor for all the staff working in the operating room) and smoke evacuation devices with a suction and filter system. on behalf of the UrOP Executive Committee Giuseppe Ludovico, Angelo Cafarelli, Ottavio De Cobelli, Ferdinando De Marco, Giovanni Ferrari, Stefano Pecoraro, Angelo Porreca, Domenico Tuzzolo."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-49",
+      "question": "How did hospitals work out how much protective gear they'd need?",
+      "guide": {
+        "query_id": "DRAFT-49",
+        "question": "How did hospitals work out how much protective gear they'd need?",
+        "information_need": "How hospitals estimated protective-equipment requirements.",
+        "grade_2_fully_relevant": "PPE consumption/demand models, forecasting methods, stock planning or evaluations of requirement estimates.",
+        "grade_1_partly_relevant": "PPE shortages or procurement problems without a substantive estimation/planning method.",
+        "grade_0_not_relevant": "Mask efficacy/type comparisons or general infection prevention without supply-estimation relevance."
+      }
+    }
+  ]
+}

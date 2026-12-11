@@ -1,0 +1,104 @@
+[
+  {
+    "query_id": "DRAFT-48",
+    "question": "How much extra medical waste did hospitals produce during COVID?",
+    "guide": {
+      "query_id": "DRAFT-48",
+      "question": "How much extra medical waste did hospitals produce during COVID?",
+      "information_need": "How much additional healthcare waste was generated during COVID.",
+      "grade_2_fully_relevant": "Measured or projected medical-waste quantities, composition or capacity burdens explicitly addressing increased generation.",
+      "grade_1_partly_relevant": "Waste-handling guidance or qualitative concerns without useful quantity/capacity estimates.",
+      "grade_0_not_relevant": "Viral survival on surfaces or disinfectant effectiveness alone."
+    },
+    "paper": {
+      "packet_id": "DRAFT-48-P012",
+      "title": "Reverse Logistics Network Design for Effective Management of Medical Waste in Epidemic Outbreaks: Insights from the Coronavirus Disease 2019 (COVID-19) Outbreak in Wuhan (China)",
+      "abstract": "The outbreak of an epidemic disease may pose significant treats to human beings and may further lead to a global crisis. In order to control the spread of an epidemic, the effective management of rapidly increased medical waste through establishing a temporary reverse logistics system is of vital importance. However, no research has been conducted with the focus on the design of an epidemic reverse logistics network for dealing with medical waste during epidemic outbreaks, which, if improperly treated, may accelerate disease spread and pose a significant risk for both medical staffs and patients. Therefore, this paper proposes a novel multi-objective multi-period mixed integer program for reverse logistics network design in epidemic outbreaks, which aims at determining the best locations of temporary facilities and the transportation strategies for effective management of the exponentially increased medical waste within a very short period. The application of the model is illustrated with a case study based on the outbreak of the coronavirus disease 2019 (COVID-19) in Wuhan, China. Even though the uncertainty of the future COVID-19 spread tendency is very high at the time of this research, several general policy recommendations can still be obtained based on computational experiments and quantitative analyses. Among other insights, the results suggest installing temporary incinerators may be an effective solution for managing the tremendous increase of medical waste during the COVID-19 outbreak in Wuhan, but the location selection of these temporary incinerators is of significant importance. Due to the limitation on available data and knowledge at present stage, more real-world information are needed to assess the effectiveness of the current solution."
+    }
+  },
+  {
+    "query_id": "DRAFT-49",
+    "question": "How did hospitals work out how much protective gear they'd need?",
+    "guide": {
+      "query_id": "DRAFT-49",
+      "question": "How did hospitals work out how much protective gear they'd need?",
+      "information_need": "How hospitals estimated protective-equipment requirements.",
+      "grade_2_fully_relevant": "PPE consumption/demand models, forecasting methods, stock planning or evaluations of requirement estimates.",
+      "grade_1_partly_relevant": "PPE shortages or procurement problems without a substantive estimation/planning method.",
+      "grade_0_not_relevant": "Mask efficacy/type comparisons or general infection prevention without supply-estimation relevance."
+    },
+    "paper": {
+      "packet_id": "DRAFT-49-P002",
+      "title": "Use of personal protective equipment against coronavirus disease 2019 by healthcare professionals in Wuhan, China: cross sectional study",
+      "abstract": "OBJECTIVE: To examine the protective effects of appropriate personal protective equipment for frontline healthcare professionals who provided care for patients with coronavirus disease 2019 (covid-19). DESIGN: Cross sectional study. SETTING: Four hospitals in Wuhan, China. PARTICIPANTS: 420 healthcare professionals (116 doctors and 304 nurses) who were deployed to Wuhan by two affiliated hospitals of Sun Yat-sen University and Nanfang Hospital of Southern Medical University for 6-8 weeks from 24 January to 7 April 2020. These study participants were provided with appropriate personal protective equipment to deliver healthcare to patients admitted to hospital with covid-19 and were involved in aerosol generating procedures. 77 healthcare professionals with no exposure history to covid-19 and 80 patients who had recovered from covid-19 were recruited to verify the accuracy of antibody testing. MAIN OUTCOME MEASURES: Covid-19 related symptoms (fever, cough, and dyspnoea) and evidence of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection, defined as a positive test for virus specific nucleic acids in nasopharyngeal swabs, or a positive test for IgM or IgG antibodies in the serum samples. RESULTS: The average age of study participants was 35.8 years and 68.1% (286/420) were women. These study participants worked 4-6 hour shifts for an average of 5.4 days a week; they worked an average of 16.2 hours each week in intensive care units. All 420 study participants had direct contact with patients with covid-19 and performed at least one aerosol generating procedure. During the deployment period in Wuhan, none of the study participants reported covid-19 related symptoms. When the participants returned home, they all tested negative for SARS-CoV-2 specific nucleic acids and IgM or IgG antibodies (95% confidence interval 0.0 to 0.7%). CONCLUSION: Before a safe and effective vaccine becomes available, healthcare professionals remain susceptible to covid-19. Despite being at high risk of exposure, study participants were appropriately protected and did not contract infection or develop protective immunity against SARS-CoV-2. Healthcare systems must give priority to the procurement and distribution of personal protective equipment, and provide adequate training to healthcare professionals in its use."
+    }
+  },
+  {
+    "query_id": "DRAFT-49",
+    "question": "How did hospitals work out how much protective gear they'd need?",
+    "guide": {
+      "query_id": "DRAFT-49",
+      "question": "How did hospitals work out how much protective gear they'd need?",
+      "information_need": "How hospitals estimated protective-equipment requirements.",
+      "grade_2_fully_relevant": "PPE consumption/demand models, forecasting methods, stock planning or evaluations of requirement estimates.",
+      "grade_1_partly_relevant": "PPE shortages or procurement problems without a substantive estimation/planning method.",
+      "grade_0_not_relevant": "Mask efficacy/type comparisons or general infection prevention without supply-estimation relevance."
+    },
+    "paper": {
+      "packet_id": "DRAFT-49-P033",
+      "title": "Strategies for Rational Use of Personal Protective Equipment (PPE) Among Healthcare Providers During the COVID-19 Crisis",
+      "abstract": "As the coronavirus 2019 (COVID-19) began spreading globally with no clear treatment in sight, prevention became a major part of controlling the disease and its effects. COVID-19 spreads from the aerosols of an infected individual whether they are showing any symptoms or not. Therefore, it becomes nearly impossible to point exactly where the patient is. This is where personal protective equipment (PPE) comes in. These are masks, respirators, gloves, and in hospitals where the contact with the infected and confirmed patient is direct, also gowns or body covers. The PPEs play a major role in the prevention and control of the COVID-19. The PPE is able to prevent any invasion of the virus particles into the system of an individual which is why it is an essential item to have for healthcare workers. Due to the high demand for PPEs all around the world, it is important to optimize the use of protective gear and ration the supplies so that the demand are met. However, there are guidelines recommended by the World Health Organization (WHO) and the Centers for Disease Control and Prevention (CDC) to maintain the supply in the wake of this increased demand of PPE, how the manufacturers should track their supplies, and how the recipients should manage them. Various strategies can be used to increase the re-use of PPEs during the COVID-19 pandemic that has modified the donning and doffing procedure."
+    }
+  },
+  {
+    "query_id": "DRAFT-50",
+    "question": "Did changing staff rotas help hospitals keep COVID wards running?",
+    "guide": {
+      "query_id": "DRAFT-50",
+      "question": "Did changing staff rotas help hospitals keep COVID wards running?",
+      "information_need": "Whether changing staffing schedules helped maintain COVID ward coverage.",
+      "grade_2_fully_relevant": "Rota/staff-deployment evaluations, simulations or specified staffing plans connecting schedule changes to ward cover, capacity or service continuity.",
+      "grade_1_partly_relevant": "Staff absence/headcounts or proposed schedules without a clear link to coverage effectiveness.",
+      "grade_0_not_relevant": "Burnout or other staff mental-health effects alone, or patient triage without staffing-schedule information."
+    },
+    "paper": {
+      "packet_id": "DRAFT-50-P022",
+      "title": "Transformation of a large multi-speciality hospital into a dedicated COVID-19 centre during the coronavirus pandemic",
+      "abstract": "INTRODUCTION: The article describes the process of converting a large multi-specialized hospital into one dedicated to COVID-19 patients, and present established standards of work organization in all the wards and training system of the medical and supporting staff. The several weeks pandemic of the COVID-19 disease has forced the healthcare systems of numerous countries to adjust their resources to the care of the growing number of COVID-19 patients. Managers were presented with the challenge of protecting the healthcare workers from transmission of the disease within medical institutions, and issues concerning the physical and psychological depletion of personnel. MATERIAL AND METHODS: Based on analyses of the structure and work processes in Central Clinical Hospital (CCH) reconstructive strategic plan was developed. It included: division of existing wards into observation and isolation wards; installing locks; weekly plan for supplying personal protection equipment (PPE); designating new access to the hospital and communication routes; training of medical and supporting staff. The plan was implemented from the first days of conversion of the hospital. RESULTS: The wards of the CCH were converted for observation and isolation, and each one was fitted with sanitary locks. There was a big improvement in the supply of PPE for the medical staff. Separation of the 'dirty' and 'clean' parts of the CCH were attained, and widespread intensive training not only protected personnel against infections, but also diminished unrest which was discernable at the beginning of conversion. CONCLUSIONS: The transformation efforts will ultimately be appraised at the end of the epidemic, but the data looks encouraging. Two weeks after conversion, the testing of hospital Staff was started and by the end of April, 459 tests were had been conducted, of which only 11 were positive."
+    }
+  },
+  {
+    "query_id": "DRAFT-42",
+    "question": "Did road accidents go down during lockdown?",
+    "guide": {
+      "query_id": "DRAFT-42",
+      "question": "Did road accidents go down during lockdown?",
+      "information_need": "Whether road accidents or traffic injuries changed during lockdown.",
+      "grade_2_fully_relevant": "Road-accident, traffic-injury or trauma changes linked to restrictions, including severity or counts with an interpretable comparison.",
+      "grade_1_partly_relevant": "Traffic volume or mobility changes without accident/injury outcomes.",
+      "grade_0_not_relevant": "Violent crime, domestic violence or infection transmission alone."
+    },
+    "paper": {
+      "packet_id": "DRAFT-42-P013",
+      "title": "Variation in volumes and characteristics of trauma patients admitted to a level one trauma centre during national level 4 lockdown for COVID-19 in New Zealand.",
+      "abstract": "AIM The aims of this study were to describe the variation in volumes and types of injuries admitted to a level one trauma centre in New Zealand over two 14-day periods before and during the national level 4 lockdown for COVID-19; and highlight communities at risk of preventable injury that may impact negatively on hospital resources. METHOD A retrospective, descriptive study of prospectively collected data in the Midland Trauma Registry in New Zealand. RESULTS Overall there was a reduction of 43% in all injury-related admissions with significant reductions seen in major injury (50% reduction), males (50% reduction) and children aged 0-14 years (48% reduction). Results for ethnicity and persons aged over 14 years were within 3% deviation of this overall 43% reduction. Injuries at home, particularly falls, predominate. CONCLUSION Despite the significant reduction in admissions during level 4 lockdown, hospitals should continue to provide full services until resource limitations are unavoidable. Immediate messaging is recommended to reduce rates of injury on the farm and at home, specifically falls prevention. Ongoing attention of road users to road safety is essential to reduce the incidence of preventable major injury. These immediate measures can potentially reduce unnecessary pressure on hospital beds and resources during the pandemic."
+    }
+  },
+  {
+    "query_id": "DRAFT-41",
+    "question": "Did air pollution drop when cities went into lockdown?",
+    "guide": {
+      "query_id": "DRAFT-41",
+      "question": "Did air pollution drop when cities went into lockdown?",
+      "information_need": "Whether lockdown changed ambient air pollution in cities.",
+      "grade_2_fully_relevant": "Measured or modelled pollution changes during restrictions, including increases, decreases or no change, with a meaningful temporal/comparison basis.",
+      "grade_1_partly_relevant": "Urban emissions/mobility/policy information without direct air-quality results.",
+      "grade_0_not_relevant": "Weather effects on viral survival/transmission or pollution-health associations without lockdown-related air-quality change."
+    },
+    "paper": {
+      "packet_id": "DRAFT-41-P013",
+      "title": "Unexpected air pollution with marked emission reductions during the COVID-19 outbreak in China.",
+      "abstract": "The absence of motor vehicle traffic and suspended manufacturing during the COVID-19 pandemic in China produced a unique experiment to assess the efficiency of air pollution mitigation. Up to 90% reduction of certain emissions during the city-lockdown period can be identified from satellite and ground-based observations. Unexpectedly, extreme particulate matter levels simultaneously occurred in northern China. Our synergistic observation analyses and model simulations show that anomalously high humidity promoted aerosol heterogeneous chemistry, along with stagnant airflow and uninterrupted emissions from power plants and petrochemical facilities, contributing to severe haze formation. Also, because of non-linear production chemistry and titration of ozone in winter, reduced nitrogen oxides resulted in ozone enhancement in urban areas, further increasing the atmospheric oxidizing capacity and facilitating secondary aerosol formation."
+    }
+  }
+]

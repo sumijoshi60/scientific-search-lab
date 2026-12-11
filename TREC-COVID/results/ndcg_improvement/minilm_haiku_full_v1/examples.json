@@ -1,0 +1,466 @@
+[
+  {
+    "query_id": "33",
+    "query": "What vaccine candidates are being tested for Covid-19?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.14590747330960854,
+        "nDCG@10": 0.933745776545611,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.14590747330960854,
+        "nDCG@10": 0.9652843890316114,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.14590747330960854,
+        "nDCG@10": 0.8339131444555136,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.14590747330960854,
+        "nDCG@10": 0.8150213405723072,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "akbq0ogs",
+        "title": "Phase 1/2 Study to Describe the Safety and Immunogenicity of a COVID-19 RNA Vaccine Candidate (BNT162b1) in Adults 18 to 55 Years of Age: Interim Report",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 17,
+          "MiniLM + Haiku": 1,
+          "Ettin-68M / BM25": 19,
+          "Ettin fusion + Nemotron": 13
+        }
+      },
+      {
+        "document_id": "n2405b3k",
+        "title": "Development of an inactivated vaccine candidate, BBIBP-CorV, with potent protection against SARS-CoV-2",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 18,
+          "MiniLM + Haiku": 2,
+          "Ettin-68M / BM25": 48,
+          "Ettin fusion + Nemotron": 48
+        }
+      },
+      {
+        "document_id": "5bftuzw5",
+        "title": "Development of an inactivated vaccine candidate for SARS-CoV-2",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 19,
+          "MiniLM + Haiku": 3,
+          "Ettin-68M / BM25": 25,
+          "Ettin fusion + Nemotron": 25
+        }
+      },
+      {
+        "document_id": "jgbjxgh1",
+        "title": "Evaluation of the immunogenicity of prime-boost vaccination with the replication-deficient viral vectored COVID-19 vaccine candidate ChAdOx1 nCoV-19",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 7,
+          "MiniLM + Haiku": 4,
+          "Ettin-68M / BM25": 29,
+          "Ettin fusion + Nemotron": 29
+        }
+      },
+      {
+        "document_id": "f5xs0tv2",
+        "title": "Immunogenicity of a DNA vaccine candidate for COVID-19",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 3,
+          "MiniLM + Haiku": 5,
+          "Ettin-68M / BM25": 15,
+          "Ettin fusion + Nemotron": 12
+        }
+      },
+      {
+        "document_id": "l9l6z1o0",
+        "title": "[At least 68 vaccine candidates under development].",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 51,
+          "MiniLM + Haiku": 51,
+          "Ettin-68M / BM25": 1,
+          "Ettin fusion + Nemotron": 1
+        }
+      },
+      {
+        "document_id": "o8bkorjn",
+        "title": "Vaccines for COVID-19: The current state of play",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 4,
+          "MiniLM + Haiku": 6,
+          "Ettin-68M / BM25": 2,
+          "Ettin fusion + Nemotron": 2
+        }
+      },
+      {
+        "document_id": "ievuxa6k",
+        "title": "Vaccines for COVID-19: the current state of play",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 5,
+          "MiniLM + Haiku": 7,
+          "Ettin-68M / BM25": 4,
+          "Ettin fusion + Nemotron": 3
+        }
+      },
+      {
+        "document_id": "z5q82rmp",
+        "title": "Global efforts on vaccines for COVID-19: Since, sooner or later, we all will catch the coronavirus",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 21,
+          "MiniLM + Haiku": 21,
+          "Ettin-68M / BM25": 9,
+          "Ettin fusion + Nemotron": 4
+        }
+      },
+      {
+        "document_id": "sdtiyrab",
+        "title": "Global efforts on vaccines for COVID-19: Since, sooner or later, we all will catch the coronavirus.",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 20,
+          "MiniLM + Haiku": 8,
+          "Ettin-68M / BM25": 11,
+          "Ettin fusion + Nemotron": 5
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "49",
+    "query": "do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.0931174089068826,
+        "nDCG@10": 0.6836403717755394,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.0931174089068826,
+        "nDCG@10": 0.9652843890316114,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.0931174089068826,
+        "nDCG@10": 0.7255228070292814,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.0931174089068826,
+        "nDCG@10": 0.8197766457067317,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "dptgg05n",
+        "title": "Characterization of anti-viral immunity in recovered individuals infected by SARS-CoV-2",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 1,
+          "MiniLM + Haiku": 1,
+          "Ettin-68M / BM25": 1,
+          "Ettin fusion + Nemotron": 1
+        }
+      },
+      {
+        "document_id": "70jg65o2",
+        "title": "Cross-reactivity of neutralizing antibody and its correlation with circulating T follicular cells in recovered COVID-19 individuals",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 2,
+          "MiniLM + Haiku": 2,
+          "Ettin-68M / BM25": 9,
+          "Ettin fusion + Nemotron": 2
+        }
+      },
+      {
+        "document_id": "wdfzrzkt",
+        "title": "Robust T cell immunity in convalescent individuals with asymptomatic or mild COVID-19",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 5,
+          "MiniLM + Haiku": 3,
+          "Ettin-68M / BM25": 16,
+          "Ettin fusion + Nemotron": 4
+        }
+      },
+      {
+        "document_id": "5czqzmvj",
+        "title": "Humoral and circulating follicular helper T cell responses in recovered patients with COVID-19",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 7,
+          "MiniLM + Haiku": 4,
+          "Ettin-68M / BM25": 3,
+          "Ettin fusion + Nemotron": 3
+        }
+      },
+      {
+        "document_id": "uifnjio5",
+        "title": "Neutralizing antibody responses to SARS-CoV-2 in a COVID-19 recovered patient cohort and their implications",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 19,
+          "MiniLM + Haiku": 5,
+          "Ettin-68M / BM25": 24,
+          "Ettin fusion + Nemotron": 24
+        }
+      },
+      {
+        "document_id": "itu39mln",
+        "title": "Long-Term Persistence of Robust Antibody and Cytotoxic T Cell Responses in Recovered Patients Infected with SARS Coronavirus",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 29,
+          "MiniLM + Haiku": 29,
+          "Ettin-68M / BM25": 2,
+          "Ettin fusion + Nemotron": 5
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "19",
+    "query": "what type of hand sanitizer is needed to destroy Covid-19?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.1891891891891892,
+        "nDCG@10": 0.3957543579996276,
+        "RR@10": 0.3333333333333333
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.1891891891891892,
+        "nDCG@10": 0.5802018391308555,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.1891891891891892,
+        "nDCG@10": 0.6837292600295145,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.1891891891891892,
+        "nDCG@10": 0.7868449598286217,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "y777xosr",
+        "title": "Hand Sanitizers: A Review of Ingredients, Mechanisms of Action, Modes of Delivery, and Efficacy Against Coronaviruses",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 9,
+          "MiniLM + Haiku": 1,
+          "Ettin-68M / BM25": 4,
+          "Ettin fusion + Nemotron": 1
+        }
+      },
+      {
+        "document_id": "0qfoc553",
+        "title": "Synergistic effects of anionic surfactants on coronavirus (SARS-CoV-2) virucidal efficiency of sanitizing fluids to fight COVID-19",
+        "judgment": 0,
+        "ranks": {
+          "MiniLM": 15,
+          "MiniLM + Haiku": 2,
+          "Ettin-68M / BM25": 23,
+          "Ettin fusion + Nemotron": 23
+        }
+      },
+      {
+        "document_id": "eevs62xf",
+        "title": "COVID-19 and frequent use of hand sanitizers; human health and environmental hazards by exposure pathways",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 3,
+          "MiniLM + Haiku": 3,
+          "Ettin-68M / BM25": 1,
+          "Ettin fusion + Nemotron": 8
+        }
+      },
+      {
+        "document_id": "hma2kvn2",
+        "title": "COVID-19 and frequent use of hand sanitizers; human health and environmental hazards by exposure pathways",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 4,
+          "MiniLM + Haiku": 4,
+          "Ettin-68M / BM25": 2,
+          "Ettin fusion + Nemotron": 9
+        }
+      },
+      {
+        "document_id": "uhhk4t7f",
+        "title": "The pandemic of COVID-19 and its implications for the purity and authenticity of alcohol-based hand sanitizers: The health risks associated with falsified sanitizers and recommendations for regulatory and public health bodies",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 5,
+          "MiniLM + Haiku": 5,
+          "Ettin-68M / BM25": 3,
+          "Ettin fusion + Nemotron": 6
+        }
+      },
+      {
+        "document_id": "d26y5291",
+        "title": "Hand Sanitizers: A Review on Formulation Aspects, Adverse Effects, and Regulations",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 62,
+          "MiniLM + Haiku": 62,
+          "Ettin-68M / BM25": 6,
+          "Ettin fusion + Nemotron": 2
+        }
+      },
+      {
+        "document_id": "i0ll585x",
+        "title": "Hand Sanitizers: A Review on Formulation Aspects, Adverse Effects, and Regulations",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 61,
+          "MiniLM + Haiku": 61,
+          "Ettin-68M / BM25": 8,
+          "Ettin fusion + Nemotron": 3
+        }
+      },
+      {
+        "document_id": "d6v5mkj7",
+        "title": "Hand sanitisers amid CoViD-19: A critical review of alcohol-based products on the market and formulation approaches to respond to increasing demand.",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 26,
+          "MiniLM + Haiku": 26,
+          "Ettin-68M / BM25": 9,
+          "Ettin fusion + Nemotron": 4
+        }
+      },
+      {
+        "document_id": "rv2akbj8",
+        "title": "Hand sanitisers amid CoViD-19: A critical review of alcohol-based products on the market and formulation approaches to respond to increasing demand",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 30,
+          "MiniLM + Haiku": 30,
+          "Ettin-68M / BM25": 11,
+          "Ettin fusion + Nemotron": 5
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "41",
+    "query": "What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.11254019292604502,
+        "nDCG@10": 0.9363792118010483,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.11254019292604502,
+        "nDCG@10": 0.8354093773782707,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.11254019292604502,
+        "nDCG@10": 0.9305687780632227,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.11254019292604502,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "80w0wu9e",
+        "title": "The impact of COVID-19 on African American communities in the United States",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 2,
+          "MiniLM + Haiku": 1,
+          "Ettin-68M / BM25": 1,
+          "Ettin fusion + Nemotron": 1
+        }
+      },
+      {
+        "document_id": "yq7enzvm",
+        "title": "Social Equity and COVID‐19: The Case of African Americans",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 1,
+          "MiniLM + Haiku": 2,
+          "Ettin-68M / BM25": 6,
+          "Ettin fusion + Nemotron": 9
+        }
+      },
+      {
+        "document_id": "8yvu9xhw",
+        "title": "Disproportionate COVID-19 Related Mortality Amongst African Americans in Four Southern States in the United States",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 7,
+          "MiniLM + Haiku": 3,
+          "Ettin-68M / BM25": 12,
+          "Ettin fusion + Nemotron": 4
+        }
+      },
+      {
+        "document_id": "3lkahro8",
+        "title": "Disproportionate incidence of COVID-19 in African Americans correlates with dynamic segregation",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 5,
+          "MiniLM + Haiku": 4,
+          "Ettin-68M / BM25": 7,
+          "Ettin fusion + Nemotron": 3
+        }
+      },
+      {
+        "document_id": "crqvdk4k",
+        "title": "Blacks/African Americans are 5 Times More Likely to Develop COVID-19: Spatial Modeling of New York City ZIP Code-level Testing Results",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 16,
+          "MiniLM + Haiku": 5,
+          "Ettin-68M / BM25": 25,
+          "Ettin fusion + Nemotron": 25
+        }
+      },
+      {
+        "document_id": "bgpep5lc",
+        "title": "Racial Disparity of Coronavirus Disease 2019 (COVID-19) in African American Communities",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 11,
+          "MiniLM + Haiku": 7,
+          "Ettin-68M / BM25": 5,
+          "Ettin fusion + Nemotron": 2
+        }
+      },
+      {
+        "document_id": "rxgnrrx8",
+        "title": "Differences in race and other state‐level characteristics and associations with mortality from COVID‐19 infection",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 9,
+          "MiniLM + Haiku": 11,
+          "Ettin-68M / BM25": 18,
+          "Ettin fusion + Nemotron": 5
+        }
+      }
+    ]
+  }
+]

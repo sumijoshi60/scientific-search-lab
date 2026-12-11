@@ -1,0 +1,24 @@
+{
+  "original_corpus_and_indexes_denied": true,
+  "subprocesses_inherit_guard": true,
+  "methods": [
+    "bm25",
+    "semantic",
+    "hybrid",
+    "tinybert"
+  ],
+  "all_returned_10_results": true,
+  "full_file_paper_cache_loaded": false,
+  "legacy_neural_worker_started": false,
+  "stats": {
+    "pid": 9823,
+    "loads": {
+      "encoder": 1,
+      "reranker": 1,
+      "indexes": {
+        "trec": 1
+      }
+    },
+    "peak_rss_bytes": 1325776896
+  }
+}

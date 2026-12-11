@@ -1,0 +1,41 @@
+{
+  "before": {
+    "queries": 5,
+    "mean_seconds": 5.125475374981761,
+    "median_seconds": 5.046176875010133,
+    "mean_local_seconds": 2.300427224719897,
+    "mean_access_seconds": 0.46719872476533053,
+    "mean_counter_seconds": 0.4150243582203984,
+    "mean_generation_seconds": 1.9383092083968223,
+    "free_network_mean_seconds": 0.8889398666564375,
+    "metrics": {
+      "nDCG@10": 0.7260010401132267,
+      "Recall@100": 0.07982165531960113,
+      "RR@10": 1.0
+    },
+    "cost_usd": "0.0058127",
+    "fallbacks": 0
+  },
+  "after": {
+    "queries": 5,
+    "mean_seconds": 4.755755275255069,
+    "median_seconds": 5.009349667001516,
+    "mean_local_seconds": 2.2771883168723432,
+    "mean_access_seconds": 0.0006734999362379313,
+    "mean_counter_seconds": 0.3322609082330018,
+    "mean_generation_seconds": 2.1418829667381942,
+    "free_network_mean_seconds": 0.3547199750086293,
+    "metrics": {
+      "nDCG@10": 0.738725197753017,
+      "Recall@100": 0.07982165531960113,
+      "RR@10": 1.0
+    },
+    "cost_usd": "0.0058127",
+    "fallbacks": 0
+  },
+  "initial_paid_request_bodies_identical": true,
+  "paid_calls": 10,
+  "ranking_identical_pairs": 0,
+  "free_network_pairs": 10,
+  "scope": "Five paired live queries, not a new full50 evaluation"
+}

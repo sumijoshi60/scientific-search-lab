@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "Haiku_request_equivalence": {
+    "1": true,
+    "12": true,
+    "25": false,
+    "38": true,
+    "50": true
+  },
+  "Haiku_payload_hashes": {
+    "fp32": {
+      "1": "7a805fb3da6efa93e3b30e630966ff835a0dd7501dc6acd1075158e0d55ea0de",
+      "12": "860df8380fb124c5c8fce87df17b36479ae9521d985d8291e579d1a9e5cbdeab",
+      "25": "ccf2222331b9862cd12f0fcea502be3d64c7c83c0830cc495ec6bd8d9aa3672c",
+      "38": "d1b845be86f933601b535f134f21edc234a12363703efd55410f96a0b2bdfe48",
+      "50": "09f8c6fc3943d2a1a41379fcfe9c6cc1398a4747cfc7bf7126e5c261001f3091"
+    },
+    "fp16": {
+      "1": "7a805fb3da6efa93e3b30e630966ff835a0dd7501dc6acd1075158e0d55ea0de",
+      "12": "860df8380fb124c5c8fce87df17b36479ae9521d985d8291e579d1a9e5cbdeab",
+      "25": "0e574a7b39c0124a60f5b6e0659e43e241413689a8fd1be22dfbd00a81da9459",
+      "38": "d1b845be86f933601b535f134f21edc234a12363703efd55410f96a0b2bdfe48",
+      "50": "09f8c6fc3943d2a1a41379fcfe9c6cc1398a4747cfc7bf7126e5c261001f3091"
+    }
+  },
+  "API_calls": 0,
+  "credential_reads": 0,
+  "streamlit_cache_revision_preserved": true
+}

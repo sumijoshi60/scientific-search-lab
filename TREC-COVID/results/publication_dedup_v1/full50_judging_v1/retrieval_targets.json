@@ -1,0 +1,868 @@
+[
+  {
+    "publication_group": "pub:0ae559a26348e4d45eaed560",
+    "query_id": "DRAFT-22",
+    "title": "The timing of labor epidurals in COVID-19 parturients: a balance of risk and benefit.",
+    "aliases": [
+      {
+        "_id": "02890iye",
+        "title": "The timing of labor epidurals in COVID-19 parturients: a balance of risk and benefit.",
+        "text": "",
+        "metadata": {
+          "url": "https://doi.org/10.1213/ane.0000000000004974; https://www.ncbi.nlm.nih.gov/pubmed/32404588/",
+          "pubmed_id": "32404588"
+        }
+      },
+      {
+        "_id": "1ldgkkkb",
+        "title": "The timing of labor epidurals in COVID-19 parturients: a balance of risk and benefit",
+        "text": "",
+        "metadata": {
+          "url": "",
+          "pubmed_id": ""
+        }
+      }
+    ],
+    "target_key": "DRAFT-22|pub:0ae559a26348e4d45eaed560",
+    "reason": "No usable text",
+    "prior_override": {
+      "publication_group": "pub:0ae559a26348e4d45eaed560",
+      "status": "unavailable",
+      "reason": "publisher_payment_required_and_no_verified_public_author_copy_found",
+      "source_path": null,
+      "source_sha256": null,
+      "source_url": null,
+      "source_document_id": null,
+      "identity_verified": false,
+      "version_verified": false,
+      "started_utc": "2026-12-01T18:09:34.565379+00:00",
+      "attempts": [],
+      "source_metadata_sha256": "bd93215b369d586169b119a7f51a6cf4c61485c68fa8a88ae99abe181393c16b",
+      "publication_map_sha256": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+      "paid_API_calls": 0,
+      "known_negative_evidence": {
+        "reason": "publisher_payment_required_and_no_verified_public_author_copy_found",
+        "record_path": "TREC-COVID/results/top10_fulltext_followup_v1/retrieval_records/epidural_timing.json",
+        "record_sha256": "246ccf941ac32ca6f794db0ffc7965762523d4cfd1c9788a17741ea1d2aeb56c",
+        "note": "Prior exact publisher402 and repository-negative evidence reused; no access-control bypass."
+      },
+      "completed_utc": "2026-12-01T18:09:34.566516+00:00"
+    },
+    "cached_fulltext_available": false
+  },
+  {
+    "publication_group": "pub:cf423b75cd464c794223a941",
+    "query_id": "DRAFT-42",
+    "title": "Lockdown: more domestic accidents than COVID-19 in children",
+    "aliases": [
+      {
+        "_id": "c1ckfou4",
+        "title": "Lockdown: more domestic accidents than COVID-19 in children",
+        "text": "",
+        "metadata": {
+          "url": "",
+          "pubmed_id": ""
+        }
+      },
+      {
+        "_id": "du5sskle",
+        "title": "Lockdown: more domestic accidents than COVID-19 in children.",
+        "text": "",
+        "metadata": {
+          "url": "https://doi.org/10.1136/archdischild-2020-319547; https://www.ncbi.nlm.nih.gov/pubmed/32487724/",
+          "pubmed_id": "32487724"
+        }
+      }
+    ],
+    "target_key": "DRAFT-42|pub:cf423b75cd464c794223a941",
+    "reason": "No usable text",
+    "prior_override": {
+      "publication_group": "pub:cf423b75cd464c794223a941",
+      "status": "unavailable",
+      "reason": "No verified substantive full text obtained through checked public routes.",
+      "source_path": null,
+      "source_sha256": null,
+      "source_url": null,
+      "source_document_id": null,
+      "identity_verified": false,
+      "version_verified": false,
+      "started_utc": "2026-12-01T18:11:11.236125+00:00",
+      "attempts": [
+        {
+          "route": "official_PMC_EuropePMC",
+          "source_alias_id": "du5sskle",
+          "record": {
+            "schema_version": 1,
+            "paper_id": "du5sskle",
+            "original_title": "Lockdown: more domestic accidents than COVID-19 in children.",
+            "original_identifiers": {
+              "pmcids": [],
+              "pmids": [
+                "32487724"
+              ],
+              "dois": [
+                "10.1136/archdischild-2020-319547"
+              ]
+            },
+            "started_utc": "2026-12-01T18:11:11.236634+00:00",
+            "inventory_sha256": "new_target_metadata_inventory",
+            "protocol_sha256": "aaf1901f99d780280f7d338c5bdb0e5d5858295ae5a99842c8e5489e6d26d685",
+            "identity_resolution": {
+              "status": "unavailable",
+              "reason": "not_retrieved_via_attempted_official_PMC_routes",
+              "identifiers": {
+                "pmcids": [],
+                "pmids": [
+                  "32487724"
+                ],
+                "dois": [
+                  "10.1136/archdischild-2020-319547"
+                ]
+              },
+              "method": "original_identifiers",
+              "alias_paper_ids": [],
+              "discovery_metadata": [
+                {
+                  "id": "32487724",
+                  "source": "MED",
+                  "pmid": "32487724",
+                  "doi": "10.1136/archdischild-2020-319547",
+                  "title": "Lockdown: more domestic accidents than COVID-19 in children.",
+                  "authorString": "Bressan S, Gallo E, Tirelli F, Gregori D, Da Dalt L.",
+                  "authorList": {
+                    "author": [
+                      {
+                        "fullName": "Bressan S",
+                        "lastName": "Bressan",
+                        "firstName": "Silvia",
+                        "initials": "S",
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "Division of Paediatric Emergency Medicine, Department of Women's and Children's Health, University of Padova, Padova, Italy silviabress@gmail.com."
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "fullName": "Gallo E",
+                        "lastName": "Gallo",
+                        "firstName": "Elisa",
+                        "initials": "E",
+                        "authorId": {
+                          "type": "ORCID",
+                          "value": "0000-0002-0827-4474"
+                        },
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "Epidemiology and Public Health, Department of Cardiac, Thoracic and Vascular Sciences and Public Health, University of Padova, Padova, Italy."
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "fullName": "Tirelli F",
+                        "lastName": "Tirelli",
+                        "firstName": "Francesca",
+                        "initials": "F",
+                        "authorId": {
+                          "type": "ORCID",
+                          "value": "0000-0002-9947-4059"
+                        },
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "PhD Program, Department of Women's and Children's Health, University of Padova, Padova, Italy."
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "fullName": "Gregori D",
+                        "lastName": "Gregori",
+                        "firstName": "Dario",
+                        "initials": "D",
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "Epidemiology and Public Health, Department of Cardiac, Thoracic and Vascular Sciences and Public Health, University of Padova, Padova, Italy."
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "fullName": "Da Dalt L",
+                        "lastName": "Da Dalt",
+                        "firstName": "Liviana",
+                        "initials": "L",
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "Division of Paediatric Emergency Medicine, Department of Women's and Children's Health, University of Padova, Padova, Italy."
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "authorIdList": {
+                    "authorId": [
+                      {
+                        "type": "ORCID",
+                        "value": "0000-0002-0827-4474"
+                      },
+                      {
+                        "type": "ORCID",
+                        "value": "0000-0002-9947-4059"
+                      }
+                    ]
+                  },
+                  "dataLinksTagsList": {
+                    "dataLinkstag": [
+                      "altmetrics"
+                    ]
+                  },
+                  "journalInfo": {
+                    "issue": "2",
+                    "volume": "106",
+                    "journalIssueId": 3095035,
+                    "dateOfPublication": "2021 Feb",
+                    "monthOfPublication": 2,
+                    "yearOfPublication": 2021,
+                    "journal": {
+                      "medlineAbbreviation": "Arch Dis Child",
+                      "title": "Archives of disease in childhood",
+                      "essn": "1468-2044",
+                      "issn": "0003-9888",
+                      "nlmid": "0372434",
+                      "isoabbreviation": "Arch Dis Child"
+                    },
+                    "printPublicationDate": "2021-02-01"
+                  },
+                  "pubYear": "2021",
+                  "pageInfo": "e3",
+                  "affiliation": "Division of Paediatric Emergency Medicine, Department of Women's and Children's Health, University of Padova, Padova, Italy silviabress@gmail.com.",
+                  "publicationStatus": "ppublish",
+                  "language": "eng",
+                  "pubModel": "Print-Electronic",
+                  "pubTypeList": {
+                    "pubType": [
+                      "Letter"
+                    ]
+                  },
+                  "meshHeadingList": {
+                    "meshHeading": [
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Humans"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Wounds and Injuries",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "N",
+                              "abbreviation": "DI",
+                              "qualifierName": "diagnosis"
+                            },
+                            {
+                              "majorTopic_YN": "N",
+                              "abbreviation": "ET",
+                              "qualifierName": "etiology"
+                            },
+                            {
+                              "majorTopic_YN": "Y",
+                              "abbreviation": "EP",
+                              "qualifierName": "epidemiology"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Trauma Severity Indices"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Incidence"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Risk Factors"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Accidents, Home",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "Y",
+                              "abbreviation": "TD",
+                              "qualifierName": "trends"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Health Policy"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Adolescent"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Child"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Child, Preschool"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Infant"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Emergency Service, Hospital",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "Y",
+                              "abbreviation": "TD",
+                              "qualifierName": "trends"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Italy",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "N",
+                              "abbreviation": "EP",
+                              "qualifierName": "epidemiology"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Female"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Male"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "COVID-19",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "Y",
+                              "abbreviation": "PC",
+                              "qualifierName": "prevention & control"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "Y",
+                        "descriptorName": "Physical Distancing"
+                      }
+                    ]
+                  },
+                  "keywordList": {
+                    "keyword": [
+                      "epidemiology",
+                      "toxicology"
+                    ]
+                  },
+                  "subsetList": {
+                    "subset": [
+                      {
+                        "code": "IM",
+                        "name": "Index Medicus"
+                      }
+                    ]
+                  },
+                  "fullTextUrlList": {
+                    "fullTextUrl": [
+                      {
+                        "availability": "Subscription required",
+                        "availabilityCode": "S",
+                        "documentStyle": "doi",
+                        "site": "DOI",
+                        "url": "https://doi.org/10.1136/archdischild-2020-319547"
+                      }
+                    ]
+                  },
+                  "isOpenAccess": "N",
+                  "inEPMC": "N",
+                  "inPMC": "N",
+                  "citedByCount": 50,
+                  "hasReferences": "Y",
+                  "hasTextMinedTerms": "N",
+                  "hasDbCrossReferences": "N",
+                  "hasPDF": "N",
+                  "hasBook": "N",
+                  "hasSuppl": "N",
+                  "hasLabsLinks": "Y",
+                  "hasData": "N",
+                  "authMan": "N",
+                  "epmcAuthMan": "N",
+                  "nihAuthMan": "N",
+                  "hasTMAccessionNumbers": "N",
+                  "dateOfCompletion": "2021-01-28",
+                  "dateOfCreation": "2020-06-04",
+                  "dateOfRevision": "2021-01-28",
+                  "electronicPublicationDate": "2020-06-02",
+                  "firstPublicationDate": "2020-06-02",
+                  "firstIndexDate": "2020-06-04",
+                  "hasEvaluations": "N"
+                },
+                {
+                  "id": "32487724",
+                  "source": "MED",
+                  "pmid": "32487724",
+                  "doi": "10.1136/archdischild-2020-319547",
+                  "title": "Lockdown: more domestic accidents than COVID-19 in children.",
+                  "authorString": "Bressan S, Gallo E, Tirelli F, Gregori D, Da Dalt L.",
+                  "authorList": {
+                    "author": [
+                      {
+                        "fullName": "Bressan S",
+                        "lastName": "Bressan",
+                        "firstName": "Silvia",
+                        "initials": "S",
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "Division of Paediatric Emergency Medicine, Department of Women's and Children's Health, University of Padova, Padova, Italy silviabress@gmail.com."
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "fullName": "Gallo E",
+                        "lastName": "Gallo",
+                        "firstName": "Elisa",
+                        "initials": "E",
+                        "authorId": {
+                          "type": "ORCID",
+                          "value": "0000-0002-0827-4474"
+                        },
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "Epidemiology and Public Health, Department of Cardiac, Thoracic and Vascular Sciences and Public Health, University of Padova, Padova, Italy."
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "fullName": "Tirelli F",
+                        "lastName": "Tirelli",
+                        "firstName": "Francesca",
+                        "initials": "F",
+                        "authorId": {
+                          "type": "ORCID",
+                          "value": "0000-0002-9947-4059"
+                        },
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "PhD Program, Department of Women's and Children's Health, University of Padova, Padova, Italy."
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "fullName": "Gregori D",
+                        "lastName": "Gregori",
+                        "firstName": "Dario",
+                        "initials": "D",
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "Epidemiology and Public Health, Department of Cardiac, Thoracic and Vascular Sciences and Public Health, University of Padova, Padova, Italy."
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "fullName": "Da Dalt L",
+                        "lastName": "Da Dalt",
+                        "firstName": "Liviana",
+                        "initials": "L",
+                        "authorAffiliationDetailsList": {
+                          "authorAffiliation": [
+                            {
+                              "affiliation": "Division of Paediatric Emergency Medicine, Department of Women's and Children's Health, University of Padova, Padova, Italy."
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "authorIdList": {
+                    "authorId": [
+                      {
+                        "type": "ORCID",
+                        "value": "0000-0002-0827-4474"
+                      },
+                      {
+                        "type": "ORCID",
+                        "value": "0000-0002-9947-4059"
+                      }
+                    ]
+                  },
+                  "dataLinksTagsList": {
+                    "dataLinkstag": [
+                      "altmetrics"
+                    ]
+                  },
+                  "journalInfo": {
+                    "issue": "2",
+                    "volume": "106",
+                    "journalIssueId": 3095035,
+                    "dateOfPublication": "2021 Feb",
+                    "monthOfPublication": 2,
+                    "yearOfPublication": 2021,
+                    "journal": {
+                      "medlineAbbreviation": "Arch Dis Child",
+                      "title": "Archives of disease in childhood",
+                      "essn": "1468-2044",
+                      "issn": "0003-9888",
+                      "nlmid": "0372434",
+                      "isoabbreviation": "Arch Dis Child"
+                    },
+                    "printPublicationDate": "2021-02-01"
+                  },
+                  "pubYear": "2021",
+                  "pageInfo": "e3",
+                  "affiliation": "Division of Paediatric Emergency Medicine, Department of Women's and Children's Health, University of Padova, Padova, Italy silviabress@gmail.com.",
+                  "publicationStatus": "ppublish",
+                  "language": "eng",
+                  "pubModel": "Print-Electronic",
+                  "pubTypeList": {
+                    "pubType": [
+                      "Letter"
+                    ]
+                  },
+                  "meshHeadingList": {
+                    "meshHeading": [
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Humans"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Wounds and Injuries",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "N",
+                              "abbreviation": "DI",
+                              "qualifierName": "diagnosis"
+                            },
+                            {
+                              "majorTopic_YN": "N",
+                              "abbreviation": "ET",
+                              "qualifierName": "etiology"
+                            },
+                            {
+                              "majorTopic_YN": "Y",
+                              "abbreviation": "EP",
+                              "qualifierName": "epidemiology"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Trauma Severity Indices"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Incidence"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Risk Factors"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Accidents, Home",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "Y",
+                              "abbreviation": "TD",
+                              "qualifierName": "trends"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Health Policy"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Adolescent"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Child"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Child, Preschool"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Infant"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Emergency Service, Hospital",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "Y",
+                              "abbreviation": "TD",
+                              "qualifierName": "trends"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Italy",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "N",
+                              "abbreviation": "EP",
+                              "qualifierName": "epidemiology"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Female"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "Male"
+                      },
+                      {
+                        "majorTopic_YN": "N",
+                        "descriptorName": "COVID-19",
+                        "meshQualifierList": {
+                          "meshQualifier": [
+                            {
+                              "majorTopic_YN": "Y",
+                              "abbreviation": "PC",
+                              "qualifierName": "prevention & control"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "majorTopic_YN": "Y",
+                        "descriptorName": "Physical Distancing"
+                      }
+                    ]
+                  },
+                  "keywordList": {
+                    "keyword": [
+                      "epidemiology",
+                      "toxicology"
+                    ]
+                  },
+                  "subsetList": {
+                    "subset": [
+                      {
+                        "code": "IM",
+                        "name": "Index Medicus"
+                      }
+                    ]
+                  },
+                  "fullTextUrlList": {
+                    "fullTextUrl": [
+                      {
+                        "availability": "Subscription required",
+                        "availabilityCode": "S",
+                        "documentStyle": "doi",
+                        "site": "DOI",
+                        "url": "https://doi.org/10.1136/archdischild-2020-319547"
+                      }
+                    ]
+                  },
+                  "isOpenAccess": "N",
+                  "inEPMC": "N",
+                  "inPMC": "N",
+                  "citedByCount": 50,
+                  "hasReferences": "Y",
+                  "hasTextMinedTerms": "N",
+                  "hasDbCrossReferences": "N",
+                  "hasPDF": "N",
+                  "hasBook": "N",
+                  "hasSuppl": "N",
+                  "hasLabsLinks": "Y",
+                  "hasData": "N",
+                  "authMan": "N",
+                  "epmcAuthMan": "N",
+                  "nihAuthMan": "N",
+                  "hasTMAccessionNumbers": "N",
+                  "dateOfCompletion": "2021-01-28",
+                  "dateOfCreation": "2020-06-04",
+                  "dateOfRevision": "2021-01-28",
+                  "electronicPublicationDate": "2020-06-02",
+                  "firstPublicationDate": "2020-06-02",
+                  "firstIndexDate": "2020-06-04",
+                  "hasEvaluations": "N"
+                }
+              ]
+            },
+            "request_log": [
+              {
+                "kind": "EuropePMC_core_discovery",
+                "query": "EXT_ID:32487724 AND SRC:MED",
+                "schema_version": 1,
+                "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32487724+AND+SRC%3AMED&format=json&resultType=core&pageSize=100",
+                "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32487724+AND+SRC%3AMED&format=json&resultType=core&pageSize=100",
+                "fetched_utc": "2026-12-01T06:57:20.547054+00:00",
+                "http_status": 200,
+                "content_type": "application/json;charset=UTF-8",
+                "raw_path": "sources/reused_f8af118dda10b77a96a2edee3d5c6a6fa55aca12c8b803ea67861f3b04f4d9ed.json",
+                "raw_sha256": "f8af118dda10b77a96a2edee3d5c6a6fa55aca12c8b803ea67861f3b04f4d9ed",
+                "response_bytes": 5359,
+                "error": null,
+                "attempts": [
+                  {
+                    "started_utc": "2026-12-01T06:57:17.528207+00:00",
+                    "completed_utc": "2026-12-01T06:57:20.543861+00:00",
+                    "http_status": 200,
+                    "error": null,
+                    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32487724+AND+SRC%3AMED&format=json&resultType=core&pageSize=100",
+                    "response_bytes": 5359
+                  }
+                ],
+                "request_cache_path": "metadata/request_6ca1b83958efec71cccfd881dc6d4c27717c1b72ab6518ca47df46adb89b780b.json",
+                "reused_prior_request_path": "TREC-COVID/results/fulltext_judging_v1/metadata/request_6ca1b83958efec71cccfd881dc6d4c27717c1b72ab6518ca47df46adb89b780b.json",
+                "reused_prior_request_sha256": "628a4c7abe342c8f74cbad36b85ad6b3d5d8e09b7d3651c6ab9c50fc711c3f32",
+                "hit_count": 1
+              },
+              {
+                "kind": "EuropePMC_core_discovery",
+                "query": "DOI:\"10.1136/archdischild-2020-319547\"",
+                "schema_version": 1,
+                "requested_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1136%2Farchdischild-2020-319547%22&format=json&resultType=core&pageSize=100",
+                "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1136%2Farchdischild-2020-319547%22&format=json&resultType=core&pageSize=100",
+                "fetched_utc": "2026-12-01T06:57:28.331074+00:00",
+                "http_status": 200,
+                "content_type": "application/json;charset=UTF-8",
+                "raw_path": "sources/reused_3d9c270679951868ced052e8d59e58a96799fd0c3ef229b3b7692acfd0ecaf83.json",
+                "raw_sha256": "3d9c270679951868ced052e8d59e58a96799fd0c3ef229b3b7692acfd0ecaf83",
+                "response_bytes": 5326,
+                "error": null,
+                "attempts": [
+                  {
+                    "started_utc": "2026-12-01T06:57:20.550191+00:00",
+                    "completed_utc": "2026-12-01T06:57:28.327594+00:00",
+                    "http_status": 200,
+                    "error": null,
+                    "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1136%2Farchdischild-2020-319547%22&format=json&resultType=core&pageSize=100",
+                    "response_bytes": 5326
+                  }
+                ],
+                "request_cache_path": "metadata/request_2cfd004598d98d4ae435f13e199dee231e3b6c4626d38cf0ba7f5825b7173941.json",
+                "reused_prior_request_path": "TREC-COVID/results/fulltext_judging_v1/metadata/request_2cfd004598d98d4ae435f13e199dee231e3b6c4626d38cf0ba7f5825b7173941.json",
+                "reused_prior_request_sha256": "0be35e402ca29337dd7ebe2bab72e4b9992ce9061a86997b90b5be58adf335a1",
+                "hit_count": 1
+              }
+            ],
+            "publisher_fallback_candidates": [
+              {
+                "url": "https://doi.org/10.1136/archdischild-2020-319547",
+                "origin": "exact_DOI_redirect",
+                "availability": "not_checked"
+              },
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1136/archdischild-2020-319547",
+                "origin": "EuropePMC_fullTextUrlList"
+              },
+              {
+                "url": "https://doi.org/10.1136/archdischild-2020-319547",
+                "origin": "original_corpus_metadata",
+                "availability": "not_checked"
+              },
+              {
+                "url": "https://www.ncbi.nlm.nih.gov/pubmed/32487724/",
+                "origin": "original_corpus_metadata",
+                "availability": "not_checked"
+              }
+            ],
+            "status": "unavailable",
+            "usable_for_judging": false,
+            "source_body_path": null,
+            "parsed_source_path": null,
+            "provenance": null,
+            "null_reason": "not_retrieved_via_attempted_official_PMC_routes",
+            "completed_utc": "2026-12-01T18:11:11.251058+00:00"
+          }
+        }
+      ],
+      "source_metadata_sha256": "bd93215b369d586169b119a7f51a6cf4c61485c68fa8a88ae99abe181393c16b",
+      "publication_map_sha256": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+      "paid_API_calls": 0,
+      "completed_utc": "2026-12-01T18:16:52.634554+00:00",
+      "focused_title_discovery": {
+        "completed_utc": "2026-12-01T18:16:52.634554+00:00",
+        "publisher_pdf": {
+          "url": "https://adc.bmj.com/content/archdischild/early/2020/06/01/archdischild-2020-319547.full.pdf",
+          "http_status": 403,
+          "route": "web_open",
+          "no_retry_or_bypass": true
+        },
+        "institutional_repository": {
+          "url": "https://www.research.unipd.it/handle/11577/3353441",
+          "http_status": 403,
+          "request_log": [
+            {
+              "path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/metadata/focused_title_discovery/de25c490cc02ed11dadac7c51ada530d7dc6472b9afd5fbc22ca4144fb958076.json",
+              "sha256": "bf4e4b2e06253f1685f62e6986aba3cd11dddbed63398571ebd32a15b35a1ea2",
+              "request": {
+                "requested_url": "https://www.research.unipd.it/handle/11577/3353441",
+                "fetched_utc": "2026-12-01T18:14:22.484306+00:00",
+                "http_status": 403,
+                "final_url": "https://www.research.unipd.it/handle/11577/3353441",
+                "error": "HTTP Error 403: Forbidden"
+              }
+            }
+          ]
+        },
+        "alternate_institutional_record": {
+          "url": "https://www.research.unipd.it/handle/11577/3462201",
+          "indexed_record": "Exact DOI,title,and authors match; record states no associated files. Web open cache miss. No body obtained."
+        },
+        "conclusion": "No verified lawful substantive full text obtained in this bounded title-discovery pass; remain unknown. Search snippets were not used as relevance evidence."
+      }
+    },
+    "cached_fulltext_available": false
+  }
+]

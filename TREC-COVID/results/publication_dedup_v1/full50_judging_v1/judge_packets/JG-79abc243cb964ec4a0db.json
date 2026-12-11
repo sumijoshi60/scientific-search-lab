@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-79abc243cb964ec4a0db",
+  "title": "Disposable Isolation Device to Reduce COVID-19 Contamination During CT Scanning",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 206,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "RATIONALE AND OBJECTIVES: The use of chest computed tomography (CT) in the era of the COVID-19 pandemic raises concern regarding the transmission risks to patients and staff caused by CT room contamination. Meanwhile the Center for Disease Control guidance for air exchange in between patients may heavily impact workflows. To design a portable custom isolation device to reduce imaging equipment contamination during a pandemic. MATERIALS AND METHODS: Center for Disease Control air exchange guidelines and requirements were reviewed. Device functional requirements were outlined and designed. Engineering requirements were reviewed. Methods of practice and risk mitigation plans were outlined including donning and doffing procedures and failure modes. Cost impact was assessed in terms of CT patient throughput. RESULTS: CT air exchange solutions and alternatives were reviewed. Multiple isolation bag device designs were considered. Several designs were custom fabricated, prototyped and reduced to practice. A final design was tested on volunteers for comfort, test-fit, air seal, and breathability. Less than 14 times enhanced patient throughput was estimated, in an ideal setting, which could more than counterbalance the cost of the device itself. CONCLUSION: A novel isolation bag device is feasible for use in CT and might facilitate containment and reduce contamination in radiology departments during the COVID Pandemic."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-09",
+      "question": "How do labs stop one sample contaminating another during COVID testing?",
+      "guide": {
+        "query_id": "DRAFT-09",
+        "question": "How do labs stop one sample contaminating another during COVID testing?",
+        "information_need": "How to prevent analytical cross-contamination between COVID test samples.",
+        "grade_2_fully_relevant": "Laboratory quality-control evidence or procedures addressing carryover, cross-sample contamination or contamination-related false positives.",
+        "grade_1_partly_relevant": "General molecular-testing contamination control with useful applicability but little COVID-specific detail.",
+        "grade_0_not_relevant": "Only person-to-person transmission, staff PPE or environmental disinfection without analytical sample contamination."
+      }
+    }
+  ]
+}

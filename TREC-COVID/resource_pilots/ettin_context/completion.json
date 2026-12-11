@@ -1,0 +1,19 @@
+{
+  "status": "five_query_context_pilot_complete",
+  "configurations": [
+    "baseline512",
+    "whole1024",
+    "passages512"
+  ],
+  "timed_calls": 30,
+  "unit_tests_passed": 3,
+  "input_candidate_pairs": 500,
+  "baseline_truncated_pairs": 42,
+  "whole1024_truncated_pairs": 2,
+  "passages_cover_all_abstract_characters": true,
+  "quality_metrics_calculated": false,
+  "full50_evaluation_run": false,
+  "live_app_changed": false,
+  "existing_models_indexes_results_preserved": true,
+  "recommended_next_stage": "Full50 fixed quality/latency comparison, starting with1024 and retaining passage scoring as separate comparison"
+}

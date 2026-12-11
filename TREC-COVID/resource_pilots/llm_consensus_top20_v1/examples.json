@@ -1,0 +1,1130 @@
+{
+  "examples": [
+    {
+      "query_id": "1",
+      "query": "what is the origin of COVID-19",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.07378335949764521,
+          "nDCG@10": 0.4607020564154558,
+          "RR@10": 0.5
+        },
+        "old_single": {
+          "Recall@100": 0.07378335949764521,
+          "nDCG@10": 0.6636532980006349,
+          "RR@10": 1.0
+        },
+        "new_single": {
+          "Recall@100": 0.07378335949764521,
+          "nDCG@10": 0.6718483456960727,
+          "RR@10": 1.0
+        },
+        "consensus": {
+          "Recall@100": 0.07378335949764521,
+          "nDCG@10": 0.7268712872705927,
+          "RR@10": 1.0
+        },
+        "diagnostic_consensus": {
+          "Recall@100": 0.07378335949764521,
+          "nDCG@10": 0.7220486639066278,
+          "RR@10": 1.0
+        },
+        "old_two_order_no_retry": {
+          "Recall@100": 0.07378335949764521,
+          "nDCG@10": 0.7220486639066278,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "kgifmjvb",
+          "title": "Tracking the origin of early COVID-19 cases in Canada",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 1,
+            "old_single": 17,
+            "new_single": 17,
+            "consensus": 17,
+            "diagnostic_consensus": 17,
+            "old_two_order_no_retry": 17
+          }
+        },
+        {
+          "document_id": "1mjaycee",
+          "title": "COVID-19 infection: Origin, transmission, and characteristics of human coronaviruses",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "old_single": 6,
+            "new_single": 4,
+            "consensus": 4,
+            "diagnostic_consensus": 5,
+            "old_two_order_no_retry": 5
+          }
+        },
+        {
+          "document_id": "dv9m19yk",
+          "title": "[What is the origin of SARS-CoV-2?]",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 3,
+            "old_single": 1,
+            "new_single": 1,
+            "consensus": 6,
+            "diagnostic_consensus": 7,
+            "old_two_order_no_retry": 6
+          }
+        },
+        {
+          "document_id": "wmfcey6f",
+          "title": "Tracking the origin of early COVID-19 cases in Canada",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 4,
+            "old_single": 18,
+            "new_single": 18,
+            "consensus": 18,
+            "diagnostic_consensus": 18,
+            "old_two_order_no_retry": 18
+          }
+        },
+        {
+          "document_id": "3ll2tlzr",
+          "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19)",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 5,
+            "old_single": 7,
+            "new_single": 7,
+            "consensus": 8,
+            "diagnostic_consensus": 8,
+            "old_two_order_no_retry": 8
+          }
+        },
+        {
+          "document_id": "e6h1qvdk",
+          "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19).",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 6,
+            "old_single": 8,
+            "new_single": 8,
+            "consensus": 9,
+            "diagnostic_consensus": 14,
+            "old_two_order_no_retry": 9
+          }
+        },
+        {
+          "document_id": "utsr0zv7",
+          "title": "The Human Coronavirus Disease COVID-19: Its Origin, Characteristics, and Insights into Potential Drugs and Its Mechanisms",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 7,
+            "old_single": 4,
+            "new_single": 5,
+            "consensus": 5,
+            "diagnostic_consensus": 3,
+            "old_two_order_no_retry": 4
+          }
+        },
+        {
+          "document_id": "1c47w4q5",
+          "title": "Origin, Potential Therapeutic Targets and Treatment for Coronavirus Disease (COVID-19)",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 8,
+            "old_single": 5,
+            "new_single": 6,
+            "consensus": 3,
+            "diagnostic_consensus": 6,
+            "old_two_order_no_retry": 3
+          }
+        },
+        {
+          "document_id": "4dtk1kyh",
+          "title": "Origin of Novel Coronavirus (COVID-19): A Computational Biology Study using Artificial Intelligence",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 9,
+            "old_single": 3,
+            "new_single": 3,
+            "consensus": 1,
+            "diagnostic_consensus": 1,
+            "old_two_order_no_retry": 1
+          }
+        },
+        {
+          "document_id": "ec8lpgl3",
+          "title": "Scientists \u2018strongly condemn\u2019 rumors and conspiracy theories about origin of coronavirus outbreak ;Science ;AAAS",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 10,
+            "old_single": 16,
+            "new_single": 16,
+            "consensus": 16,
+            "diagnostic_consensus": 16,
+            "old_two_order_no_retry": 16
+          }
+        },
+        {
+          "document_id": "75773gwg",
+          "title": "Zoonotic origins of human coronavirus 2019 (HCoV-19 / SARS-CoV-2): why is this work important?",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 16,
+            "old_single": 2,
+            "new_single": 2,
+            "consensus": 2,
+            "diagnostic_consensus": 2,
+            "old_two_order_no_retry": 2
+          }
+        },
+        {
+          "document_id": "msohf5oa",
+          "title": "The origin, transmission and clinical therapies on coronavirus disease 2019 (COVID-19) outbreak \u2013 an update on the status",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 13,
+            "old_single": 9,
+            "new_single": 9,
+            "consensus": 11,
+            "diagnostic_consensus": 9,
+            "old_two_order_no_retry": 11
+          }
+        },
+        {
+          "document_id": "ibn71fcd",
+          "title": "The origin, transmission and clinical therapies on coronavirus disease 2019 (COVID-19) outbreak - an update on the status",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 14,
+            "old_single": 10,
+            "new_single": 10,
+            "consensus": 10,
+            "diagnostic_consensus": 10,
+            "old_two_order_no_retry": 10
+          }
+        },
+        {
+          "document_id": "6k5ac3f2",
+          "title": "Novel SARS-CoV-2/COVID-19: Origin, pathogenesis, genes and genetic variations, immune responses and phylogenetic analysis",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 18,
+            "old_single": 11,
+            "new_single": 11,
+            "consensus": 7,
+            "diagnostic_consensus": 11,
+            "old_two_order_no_retry": 7
+          }
+        },
+        {
+          "document_id": "agchvvx9",
+          "title": "SARS-CoV-2 (COVID-19): Zoonotic Origin and Susceptibility of Domestic and Wild Animals",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 15,
+            "old_single": 14,
+            "new_single": 14,
+            "consensus": 12,
+            "diagnostic_consensus": 4,
+            "old_two_order_no_retry": 12
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "12",
+      "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.05194805194805195,
+          "nDCG@10": 0.344286265747593,
+          "RR@10": 0.25
+        },
+        "old_single": {
+          "Recall@100": 0.05194805194805195,
+          "nDCG@10": 0.5740559553624026,
+          "RR@10": 1.0
+        },
+        "new_single": {
+          "Recall@100": 0.05194805194805195,
+          "nDCG@10": 0.5740559553624026,
+          "RR@10": 1.0
+        },
+        "consensus": {
+          "Recall@100": 0.05194805194805195,
+          "nDCG@10": 0.5109909911320597,
+          "RR@10": 1.0
+        },
+        "diagnostic_consensus": {
+          "Recall@100": 0.05194805194805195,
+          "nDCG@10": 0.4555163070423064,
+          "RR@10": 1.0
+        },
+        "old_two_order_no_retry": {
+          "Recall@100": 0.05194805194805195,
+          "nDCG@10": 0.344286265747593,
+          "RR@10": 0.25
+        }
+      },
+      "papers": [
+        {
+          "document_id": "e4sshkgk",
+          "title": "Best Practices for Healthcare Facility and Regional Stockpile Maintenance and Sustainment: A Literature Review.",
+          "judgment": "unjudged",
+          "ranks": {
+            "current_best": 1,
+            "old_single": 20,
+            "new_single": 20,
+            "consensus": 16,
+            "diagnostic_consensus": 14,
+            "old_two_order_no_retry": 1
+          }
+        },
+        {
+          "document_id": "bmnq9b41",
+          "title": "Hospital affiliated long term care facility COVID-19 containment strategy by using prevalence testing and infection control best practices",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 2,
+            "old_single": 4,
+            "new_single": 4,
+            "consensus": 4,
+            "diagnostic_consensus": 6,
+            "old_two_order_no_retry": 2
+          }
+        },
+        {
+          "document_id": "q49c71l1",
+          "title": "COVID-19 and quarantine orders: A practical approach",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 3,
+            "old_single": 3,
+            "new_single": 3,
+            "consensus": 2,
+            "diagnostic_consensus": 2,
+            "old_two_order_no_retry": 3
+          }
+        },
+        {
+          "document_id": "nlfr3lth",
+          "title": "Response to the COVID-19 Pandemic: Practical Guide to Rapidly Deploying Home Workstations to Guarantee Radiology Services During Quarantine, Social Distancing, and Stay Home Orders.",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 4,
+            "old_single": 10,
+            "new_single": 10,
+            "consensus": 11,
+            "diagnostic_consensus": 16,
+            "old_two_order_no_retry": 4
+          }
+        },
+        {
+          "document_id": "0vkuxggb",
+          "title": "Response to the COVID-19 Pandemic: Practical Guide to Rapidly Deploying Home Workstations to Guarantee Radiology Services During Quarantine, Social Distancing, and Stay Home Orders",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 5,
+            "old_single": 11,
+            "new_single": 11,
+            "consensus": 13,
+            "diagnostic_consensus": 15,
+            "old_two_order_no_retry": 5
+          }
+        },
+        {
+          "document_id": "tg02icy0",
+          "title": "Home-based exercise note in Covid-19 quarantine situation for office workers: A commentary.",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 6,
+            "old_single": 8,
+            "new_single": 8,
+            "consensus": 10,
+            "diagnostic_consensus": 12,
+            "old_two_order_no_retry": 6
+          }
+        },
+        {
+          "document_id": "sj4ohk38",
+          "title": "Home-based exercise note in Covid-19 quarantine situation for office workers: A commentary",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 7,
+            "old_single": 9,
+            "new_single": 9,
+            "consensus": 14,
+            "diagnostic_consensus": 13,
+            "old_two_order_no_retry": 7
+          }
+        },
+        {
+          "document_id": "hdbbgee2",
+          "title": "Addressing the Gaps in Preparation for Quarantine",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 8,
+            "old_single": 2,
+            "new_single": 2,
+            "consensus": 3,
+            "diagnostic_consensus": 3,
+            "old_two_order_no_retry": 8
+          }
+        },
+        {
+          "document_id": "iphuh7wp",
+          "title": "Achieving Safe, Effective, and Compassionate Quarantine or Isolation of Older Adults With Dementia in Nursing Homes",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 9,
+            "old_single": 5,
+            "new_single": 5,
+            "consensus": 6,
+            "diagnostic_consensus": 5,
+            "old_two_order_no_retry": 9
+          }
+        },
+        {
+          "document_id": "csd3p35k",
+          "title": "Philippine Teachers\u2019 Practices to Deal with Anxiety amid COVID-19",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 10,
+            "old_single": 18,
+            "new_single": 17,
+            "consensus": 19,
+            "diagnostic_consensus": 17,
+            "old_two_order_no_retry": 10
+          }
+        },
+        {
+          "document_id": "nyan7jnt",
+          "title": "The psychological impact of quarantine and how to reduce it: rapid review of the evidence",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 11,
+            "old_single": 1,
+            "new_single": 1,
+            "consensus": 1,
+            "diagnostic_consensus": 1,
+            "old_two_order_no_retry": 11
+          }
+        },
+        {
+          "document_id": "q03884i9",
+          "title": "Achieving Safe, Effective and Compassionate Quarantine or Isolation of Older Adults with Dementia in Nursing Homes.",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 12,
+            "old_single": 6,
+            "new_single": 6,
+            "consensus": 5,
+            "diagnostic_consensus": 4,
+            "old_two_order_no_retry": 12
+          }
+        },
+        {
+          "document_id": "azgfda21",
+          "title": "A home hospitalization system based on the Internet of things, Fog computing and cloud computing",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 14,
+            "old_single": 7,
+            "new_single": 7,
+            "consensus": 7,
+            "diagnostic_consensus": 10,
+            "old_two_order_no_retry": 14
+          }
+        },
+        {
+          "document_id": "icjz78mm",
+          "title": "Personal Protective Equipment: Current Best Practices for Orthopedic Teams",
+          "judgment": "unjudged",
+          "ranks": {
+            "current_best": 19,
+            "old_single": 13,
+            "new_single": 13,
+            "consensus": 8,
+            "diagnostic_consensus": 8,
+            "old_two_order_no_retry": 19
+          }
+        },
+        {
+          "document_id": "wskmzg7d",
+          "title": "Personal Protective Equipment: Current Best Practices for Orthopaedic Teams",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 15,
+            "old_single": 12,
+            "new_single": 12,
+            "consensus": 9,
+            "diagnostic_consensus": 9,
+            "old_two_order_no_retry": 15
+          }
+        },
+        {
+          "document_id": "8z3l5k4l",
+          "title": "2018 AAHA Infection Control, Prevention, and Biosecurity Guidelines.",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 13,
+            "old_single": 14,
+            "new_single": 14,
+            "consensus": 12,
+            "diagnostic_consensus": 7,
+            "old_two_order_no_retry": 13
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "25",
+      "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.05671077504725898,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "old_single": {
+          "Recall@100": 0.05671077504725898,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "new_single": {
+          "Recall@100": 0.05671077504725898,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "consensus": {
+          "Recall@100": 0.05671077504725898,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "diagnostic_consensus": {
+          "Recall@100": 0.05671077504725898,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "old_two_order_no_retry": {
+          "Recall@100": 0.05671077504725898,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "9k8r18x7",
+          "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 1,
+            "old_single": 3,
+            "new_single": 3,
+            "consensus": 7,
+            "diagnostic_consensus": 11,
+            "old_two_order_no_retry": 7
+          }
+        },
+        {
+          "document_id": "t996fbad",
+          "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "old_single": 4,
+            "new_single": 4,
+            "consensus": 8,
+            "diagnostic_consensus": 12,
+            "old_two_order_no_retry": 8
+          }
+        },
+        {
+          "document_id": "pd70i3d8",
+          "title": "Neutrophil-to-Lymphocyte Ratio Predicts Severe Illness Patients with 2019 Novel Coronavirus in the Early Stage",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 3,
+            "old_single": 1,
+            "new_single": 1,
+            "consensus": 1,
+            "diagnostic_consensus": 8,
+            "old_two_order_no_retry": 6
+          }
+        },
+        {
+          "document_id": "dmbc8kb4",
+          "title": "Prediction of the severity of Corona Virus Disease 2019 and its adverse clinical outcomes.",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 4,
+            "old_single": 2,
+            "new_single": 2,
+            "consensus": 3,
+            "diagnostic_consensus": 1,
+            "old_two_order_no_retry": 2
+          }
+        },
+        {
+          "document_id": "eiofivki",
+          "title": "Detectable 2019-nCoV viral RNA in blood is a strong indicator for the further clinical severity",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 5,
+            "old_single": 5,
+            "new_single": 5,
+            "consensus": 9,
+            "diagnostic_consensus": 7,
+            "old_two_order_no_retry": 9
+          }
+        },
+        {
+          "document_id": "2bjn0fmr",
+          "title": "Prediction of the severity of Corona Virus Disease 2019 and its adverse clinical outcomes",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 6,
+            "old_single": 20,
+            "new_single": 20,
+            "consensus": 13,
+            "diagnostic_consensus": 2,
+            "old_two_order_no_retry": 15
+          }
+        },
+        {
+          "document_id": "aph6yf7n",
+          "title": "The role of biomarkers in diagnosis of COVID-19 - A systematic review",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 7,
+            "old_single": 10,
+            "new_single": 10,
+            "consensus": 14,
+            "diagnostic_consensus": 14,
+            "old_two_order_no_retry": 13
+          }
+        },
+        {
+          "document_id": "r8mn4lzv",
+          "title": "The role of biomarkers in diagnosis of COVID-19 \u2013 A systematic review",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 8,
+            "old_single": 11,
+            "new_single": 11,
+            "consensus": 15,
+            "diagnostic_consensus": 15,
+            "old_two_order_no_retry": 14
+          }
+        },
+        {
+          "document_id": "wesk2dhi",
+          "title": "Using IL-2R/lymphocytes for predicting the clinical progression of patients with COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 9,
+            "old_single": 6,
+            "new_single": 6,
+            "consensus": 4,
+            "diagnostic_consensus": 3,
+            "old_two_order_no_retry": 3
+          }
+        },
+        {
+          "document_id": "apgh3j3r",
+          "title": "Hematologic, biochemical and immune biomarker abnormalities associated with severe illness and mortality in coronavirus disease 2019 (COVID-19): a meta-analysis",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 10,
+            "old_single": 8,
+            "new_single": 8,
+            "consensus": 6,
+            "diagnostic_consensus": 5,
+            "old_two_order_no_retry": 5
+          }
+        },
+        {
+          "document_id": "7dy95eta",
+          "title": "Using IL\u20102R/lymphocytes for predicting the clinical progression of patients with COVID\u201019",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 19,
+            "old_single": 7,
+            "new_single": 7,
+            "consensus": 2,
+            "diagnostic_consensus": 4,
+            "old_two_order_no_retry": 1
+          }
+        },
+        {
+          "document_id": "fg69m7o0",
+          "title": "Hematologic, biochemical and immune biomarker abnormalities associated with severe illness and mortality in coronavirus disease 2019 (COVID-19): a meta-analysis.",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 14,
+            "old_single": 9,
+            "new_single": 9,
+            "consensus": 5,
+            "diagnostic_consensus": 6,
+            "old_two_order_no_retry": 4
+          }
+        },
+        {
+          "document_id": "0deyspy2",
+          "title": "[Analysis of clinical features of 29 patients with 2019 novel coronavirus pneumonia].",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 20,
+            "old_single": 14,
+            "new_single": 14,
+            "consensus": 10,
+            "diagnostic_consensus": 9,
+            "old_two_order_no_retry": 10
+          }
+        },
+        {
+          "document_id": "iprkszdn",
+          "title": "[Analysis of clinical features of 29 patients with 2019 novel coronavirus pneumonia].",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 17,
+            "old_single": 13,
+            "new_single": 13,
+            "consensus": 11,
+            "diagnostic_consensus": 10,
+            "old_two_order_no_retry": 11
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "38",
+      "query": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.05608214849921011,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "old_single": {
+          "Recall@100": 0.05608214849921011,
+          "nDCG@10": 0.9681896059005243,
+          "RR@10": 1.0
+        },
+        "new_single": {
+          "Recall@100": 0.05608214849921011,
+          "nDCG@10": 0.9681896059005243,
+          "RR@10": 1.0
+        },
+        "consensus": {
+          "Recall@100": 0.05608214849921011,
+          "nDCG@10": 0.9608008655106622,
+          "RR@10": 1.0
+        },
+        "diagnostic_consensus": {
+          "Recall@100": 0.05608214849921011,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "old_two_order_no_retry": {
+          "Recall@100": 0.05608214849921011,
+          "nDCG@10": 0.9608008655106622,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "uxehz43v",
+          "title": "A dynamic immune response shapes COVID-19 progression",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 1,
+            "old_single": 3,
+            "new_single": 3,
+            "consensus": 8,
+            "diagnostic_consensus": 10,
+            "old_two_order_no_retry": 8
+          }
+        },
+        {
+          "document_id": "xm0n9iu4",
+          "title": "A Dynamic Immune Response Shapes COVID-19 Progression",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "old_single": 2,
+            "new_single": 2,
+            "consensus": 7,
+            "diagnostic_consensus": 7,
+            "old_two_order_no_retry": 7
+          }
+        },
+        {
+          "document_id": "ot5v8n0c",
+          "title": "COVID-19: Pathogenesis, Genetic Polymorphism, Clinical Features and Laboratory Findings.",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 3,
+            "old_single": 8,
+            "new_single": 8,
+            "consensus": 12,
+            "diagnostic_consensus": 6,
+            "old_two_order_no_retry": 12
+          }
+        },
+        {
+          "document_id": "fqlv35vo",
+          "title": "The pathogenesis and treatment of the `Cytokine Storm' in COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 4,
+            "old_single": 5,
+            "new_single": 5,
+            "consensus": 5,
+            "diagnostic_consensus": 4,
+            "old_two_order_no_retry": 5
+          }
+        },
+        {
+          "document_id": "cn3bpmwj",
+          "title": "Mechanism of inflammatory response in associated comorbidities in COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 5,
+            "old_single": 15,
+            "new_single": 15,
+            "consensus": 11,
+            "diagnostic_consensus": 11,
+            "old_two_order_no_retry": 11
+          }
+        },
+        {
+          "document_id": "6hzlbpxg",
+          "title": "COVID-19: pathogenesis, genetic polymorphism, clinical features and laboratory findings",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 6,
+            "old_single": 9,
+            "new_single": 9,
+            "consensus": 13,
+            "diagnostic_consensus": 5,
+            "old_two_order_no_retry": 13
+          }
+        },
+        {
+          "document_id": "oj0zthe9",
+          "title": "COVID-19: a collision of complement, coagulation and inflammatory pathways",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 7,
+            "old_single": 11,
+            "new_single": 11,
+            "consensus": 10,
+            "diagnostic_consensus": 8,
+            "old_two_order_no_retry": 10
+          }
+        },
+        {
+          "document_id": "iaatjew2",
+          "title": "The pathogenesis and treatment of the `Cytokine Storm' in COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 8,
+            "old_single": 6,
+            "new_single": 6,
+            "consensus": 4,
+            "diagnostic_consensus": 2,
+            "old_two_order_no_retry": 4
+          }
+        },
+        {
+          "document_id": "d7q6u7vj",
+          "title": "Lessons from dermatology about inflammatory responses in Covid-19.",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 9,
+            "old_single": 18,
+            "new_single": 18,
+            "consensus": 18,
+            "diagnostic_consensus": 16,
+            "old_two_order_no_retry": 18
+          }
+        },
+        {
+          "document_id": "qpblq9y8",
+          "title": "Lessons from dermatology about inflammatory responses in Covid-19",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 10,
+            "old_single": 17,
+            "new_single": 17,
+            "consensus": 17,
+            "diagnostic_consensus": 17,
+            "old_two_order_no_retry": 17
+          }
+        },
+        {
+          "document_id": "iqx0rxun",
+          "title": "Pathogenic T cells and inflammatory monocytes incite inflammatory storm in severe COVID-19 patients",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 18,
+            "old_single": 1,
+            "new_single": 1,
+            "consensus": 1,
+            "diagnostic_consensus": 1,
+            "old_two_order_no_retry": 1
+          }
+        },
+        {
+          "document_id": "57qod8v1",
+          "title": "Cytokine storm in COVID-19: pathogenesis and overview of anti-inflammatory agents used in treatment",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 19,
+            "old_single": 4,
+            "new_single": 4,
+            "consensus": 2,
+            "diagnostic_consensus": 3,
+            "old_two_order_no_retry": 2
+          }
+        },
+        {
+          "document_id": "r3a3xr8b",
+          "title": "Cytokine storm in COVID-19: pathogenesis and overview of anti-inflammatory agents used in treatment",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 20,
+            "old_single": 7,
+            "new_single": 7,
+            "consensus": 3,
+            "diagnostic_consensus": 15,
+            "old_two_order_no_retry": 3
+          }
+        },
+        {
+          "document_id": "j6jb4j3b",
+          "title": "Immunological and inflammatory profiles in mild and severe cases of COVID-19",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 13,
+            "old_single": 10,
+            "new_single": 10,
+            "consensus": 6,
+            "diagnostic_consensus": 14,
+            "old_two_order_no_retry": 6
+          }
+        },
+        {
+          "document_id": "gkjb1y83",
+          "title": "COVID\u201019: a collision of complement, coagulation and inflammatory pathways",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 14,
+            "old_single": 12,
+            "new_single": 12,
+            "consensus": 9,
+            "diagnostic_consensus": 9,
+            "old_two_order_no_retry": 9
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "50",
+      "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.16058394160583941,
+          "nDCG@10": 0.6524893343503063,
+          "RR@10": 1.0
+        },
+        "old_single": {
+          "Recall@100": 0.16058394160583941,
+          "nDCG@10": 0.650990191731575,
+          "RR@10": 1.0
+        },
+        "new_single": {
+          "Recall@100": 0.16058394160583941,
+          "nDCG@10": 0.650990191731575,
+          "RR@10": 1.0
+        },
+        "consensus": {
+          "Recall@100": 0.16058394160583941,
+          "nDCG@10": 0.6586189511213197,
+          "RR@10": 1.0
+        },
+        "diagnostic_consensus": {
+          "Recall@100": 0.16058394160583941,
+          "nDCG@10": 0.6621738004438051,
+          "RR@10": 1.0
+        },
+        "old_two_order_no_retry": {
+          "Recall@100": 0.16058394160583941,
+          "nDCG@10": 0.6586189511213197,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "1v0f2dtx",
+          "title": "SARS-CoV-2 mRNA Vaccine Development Enabled by Prototype Pathogen Preparedness",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 1,
+            "old_single": 1,
+            "new_single": 1,
+            "consensus": 1,
+            "diagnostic_consensus": 1,
+            "old_two_order_no_retry": 1
+          }
+        },
+        {
+          "document_id": "xbze5s3c",
+          "title": "An Evidence Based Perspective on mRNA-SARS-CoV-2 Vaccine Development",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "old_single": 2,
+            "new_single": 2,
+            "consensus": 2,
+            "diagnostic_consensus": 2,
+            "old_two_order_no_retry": 2
+          }
+        },
+        {
+          "document_id": "qq22z25y",
+          "title": "A SARS-CoV-2 Vaccination Strategy Focused on Population-Scale Immunity",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 3,
+            "old_single": 5,
+            "new_single": 5,
+            "consensus": 5,
+            "diagnostic_consensus": 10,
+            "old_two_order_no_retry": 5
+          }
+        },
+        {
+          "document_id": "q77da2y3",
+          "title": "Designing a novel mRNA vaccine against SARS-CoV-2: An immunoinformatics approach",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 4,
+            "old_single": 4,
+            "new_single": 4,
+            "consensus": 3,
+            "diagnostic_consensus": 3,
+            "old_two_order_no_retry": 3
+          }
+        },
+        {
+          "document_id": "7jsponjx",
+          "title": "The SARS-CoV-2 Vaccine Pipeline: an Overview",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 5,
+            "old_single": 7,
+            "new_single": 7,
+            "consensus": 7,
+            "diagnostic_consensus": 6,
+            "old_two_order_no_retry": 7
+          }
+        },
+        {
+          "document_id": "eq2ahtlc",
+          "title": "Vaccination strategies to combat novel corona virus SARS-CoV-2",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 6,
+            "old_single": 9,
+            "new_single": 9,
+            "consensus": 9,
+            "diagnostic_consensus": 7,
+            "old_two_order_no_retry": 8
+          }
+        },
+        {
+          "document_id": "rl2qxd03",
+          "title": "The SARS-CoV-2 Vaccine Pipeline: an Overview",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 7,
+            "old_single": 8,
+            "new_single": 8,
+            "consensus": 8,
+            "diagnostic_consensus": 5,
+            "old_two_order_no_retry": 9
+          }
+        },
+        {
+          "document_id": "7yq8zqxq",
+          "title": "SARS-CoV-2 Vaccines: Status Report",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 8,
+            "old_single": 10,
+            "new_single": 10,
+            "consensus": 10,
+            "diagnostic_consensus": 12,
+            "old_two_order_no_retry": 11
+          }
+        },
+        {
+          "document_id": "ptvsie6m",
+          "title": "A single dose SARS-CoV-2 simulating particle vaccine induces potent neutralizing activities",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 9,
+            "old_single": 3,
+            "new_single": 3,
+            "consensus": 4,
+            "diagnostic_consensus": 4,
+            "old_two_order_no_retry": 4
+          }
+        },
+        {
+          "document_id": "mxcfkyui",
+          "title": "SARS-CoV-2 will constantly sweep its tracks: a vaccine containing CpG motifs in 'lasso' for the multi-faced virus",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 10,
+            "old_single": 16,
+            "new_single": 16,
+            "consensus": 17,
+            "diagnostic_consensus": 16,
+            "old_two_order_no_retry": 16
+          }
+        },
+        {
+          "document_id": "4ab3d00h",
+          "title": "Identification of SARS-CoV-2 Vaccine Epitopes Predicted to Induce Long-term Population-Scale Immunity",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 17,
+            "old_single": 6,
+            "new_single": 6,
+            "consensus": 6,
+            "diagnostic_consensus": 9,
+            "old_two_order_no_retry": 6
+          }
+        },
+        {
+          "document_id": "gl0wiyt2",
+          "title": "Progress and Prospects on Vaccine Development against SARS-CoV-2",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 15,
+            "old_single": 11,
+            "new_single": 11,
+            "consensus": 12,
+            "diagnostic_consensus": 8,
+            "old_two_order_no_retry": 10
+          }
+        }
+      ]
+    }
+  ]
+}

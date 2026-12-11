@@ -1,0 +1,27 @@
+{
+  "source_sha256": {
+    "TREC-COVID/ettin_rank_fusion.py": "e9a3422f4c9594291c3c6a2d5704a8d43fd5144dcb3f179c1b16db7bead8e377",
+    "TREC-COVID/compare_ettin_fusion.py": "f3e698c0a2038415ac1fc18313426b9cb2724d1a561e041b5643259f8ee367a5",
+    "TREC-COVID/benchmark_ettin_fusion.py": "8c4753c0239ea00fc3872217e46f0098de2421a61490d55fa5493d8a651e9b23",
+    "TREC-COVID/verify_ettin_fusion.py": "67886082315cc4ac75e5da487169097bd474f7ea9b48b5ca11790a6d02eb7de2",
+    "TREC-COVID/search_ettin_fusion.py": "21448ef71d918d9243bb4e7c18b60b6d89bf002518427858cb2c45b06f0bff8d"
+  },
+  "artifact_sha256": {
+    "protected_before.json": "282fcda5ae8070837c5bbec1cc85e52e39ce41f471164f5ce45db6ed237a782c",
+    "REPORT.md": "2c0822e90e8a22de1b0975a3511110de7fda3cf15f98378edde43b5ec46c481f",
+    "examples.json": "c52379bb03dd984b93f9f0f2a9eca8494d830fbcc597200d5a5e511e82c112b5",
+    "comparison.json": "9d46e369db98a303f5c1be51403d507fe56d02094b57e6387df3b67d1e351b50",
+    "protocol.json": "65f617189f6d3222c43bf82fc0a91cc003ba49e55fbd1f774b1c7b00fa97036e",
+    "verification.json": "569dc24c5796adc9f3ef1bbdf90e4a38234a4c883b624539a5a731a2602d135b",
+    "fusion_microbenchmark.json": "9cb048e79d3037b7d9d2668308578e82dc2a4b21fe763dfe56679d1a2e8bf056",
+    "latency.json": "fedfbcc734ace39d15e5c03b8d6bd910badd4ed0e9bebf13e8c5072948465cce",
+    "latency.partial.json": "ac9c6cd81bccdb0b8d273d9a98c8fb5b917f92b7b1d9c7ab4536feb78098f3c7",
+    "completion.json": "4791970a767021306474a2b417d2ffd7bc07eccbbd5836ee4bfbef6801d53e12",
+    "ettin_75/rankings.tsv": "b45bc95ddfffdb9a8e0f695f2b41ae1df9f63115aa37247a699a76616c7adc61",
+    "ettin_75/evaluation.json": "c1e70f8594a67752ad8d6ac6400cec68a0eaa83f1bd424162bf10656a2a6a5cf",
+    "ettin_50/rankings.tsv": "a518b3fc8f3fb1aee4ded0f3a68c0a1049dc78988dd8a1b9893d3a16c227f7e7",
+    "ettin_50/evaluation.json": "edf84f19a227dd2ba8e7ef52859c467fc7b6186897f3ae280ac57d31a3489315",
+    "ettin_60/rankings.tsv": "a67f79a69652b8499c30379e84d32c9bc0abfa2163e63b17832c1d40ffa9b0f4",
+    "ettin_60/evaluation.json": "831aa5cfb0c2550e8a9819300a88aac7559f2b3e377e55c992ee387d648c73fd"
+  }
+}

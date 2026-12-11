@@ -1,0 +1,15 @@
+{
+  "status": "prospective_top10_unknown_only_evidence_extension",
+  "baseline_labels": "TREC-COVID/results/top10_fulltext_followup_v1/ai_relevance_judgments_v3.json",
+  "baseline_labels_sha256": "5521cb86f8febe8dd887716b6086fe94982baa11c7dc0c9acc03a5312da3ac1c",
+  "frozen_guides": "TREC-COVID/results/ai_judging_full_v1/effective_guides.json",
+  "frozen_guides_sha256": "128d6d9cb609d41be93316f398742d6506c8c84b99c2b3d68948a9e630f86148",
+  "publication_groups": "TREC-COVID/results/publication_dedup_v1/grouping_v2/groups.json",
+  "publication_groups_sha256": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+  "eligibility": "Union of raw Haiku top10 and top10 after stable publication collapse of each full100 ranking, for both fixed variants.",
+  "known_label_policy": "An agreeing known alias grade resolves a publication; conflicting known alias grades remain unknown and are excluded from new grading.",
+  "source_policy": "Prefer prior identity/version-verified full text. Otherwise use the most informative original corpus abstract from a verified publication alias. Never grade from title or search snippets alone. Insufficient evidence stays null. A null abstract judgment may be supplemented by verified full text.",
+  "preservation": "Every existing non-null judgment and every non-target row is preserved exactly; all old pairs retained. Old source files, labels and rankings are read-only.",
+  "masked_judging": "One immutable query/publication packet; no ranks, method, corpus IDs, source URL or old labels. AI-only; no human validation.",
+  "no_new_inference_or_paid_API_calls": true
+}

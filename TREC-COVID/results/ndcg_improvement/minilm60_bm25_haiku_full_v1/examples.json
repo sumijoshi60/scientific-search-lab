@@ -1,0 +1,604 @@
+[
+  {
+    "query_id": "9",
+    "query": "how has COVID-19 affected Canada",
+    "metrics": {
+      "60% MiniLM /40% BM25 + Haiku20": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.7581222075890715,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.5388856921828065,
+        "RR@10": 1.0
+      },
+      "60/40 fusion alone": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.3887982541898191,
+        "RR@10": 0.5
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.15457433957839825,
+        "RR@10": 0.2
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.6029875921795632,
+        "RR@10": 1.0
+      }
+    },
+    "top20_change": {
+      "added": [
+        "vwwt70mo",
+        "mzaxgbtc",
+        "wmfcey6f",
+        "kgifmjvb"
+      ],
+      "removed": [
+        "qqgse5gn",
+        "0p192lmv",
+        "fbq90100",
+        "ore5d84k"
+      ]
+    },
+    "papers": [
+      {
+        "document_id": "el11o2cg",
+        "title": "COVID-19 Pandemic: Global Impact and Potential Implications for Cardiovascular Disease in Canada",
+        "judgment": 2,
+        "minilm_rank": 13,
+        "fusion_rank": 7,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 1,
+          "MiniLM + Haiku20": 4,
+          "60/40 fusion alone": 7,
+          "MiniLM alone": 13,
+          "Ettin fusion + Nemotron20": 19
+        }
+      },
+      {
+        "document_id": "ieobv7q8",
+        "title": "COVID-19 in Canada: Predictions for the future and control lessons from Asia",
+        "judgment": 2,
+        "minilm_rank": 5,
+        "fusion_rank": 2,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 2,
+          "MiniLM + Haiku20": 12,
+          "60/40 fusion alone": 2,
+          "MiniLM alone": 5,
+          "Ettin fusion + Nemotron20": 2
+        }
+      },
+      {
+        "document_id": "54obt430",
+        "title": "Assessing the burden of COVID-19 in Canada",
+        "judgment": 2,
+        "minilm_rank": 8,
+        "fusion_rank": 3,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 3,
+          "MiniLM + Haiku20": 5,
+          "60/40 fusion alone": 3,
+          "MiniLM alone": 8,
+          "Ettin fusion + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "vwwt70mo",
+        "title": "Canada needs to rapidly escalate public health interventions for its COVID-19 mitigation strategies",
+        "judgment": 2,
+        "minilm_rank": 28,
+        "fusion_rank": 11,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 4,
+          "MiniLM + Haiku20": 28,
+          "60/40 fusion alone": 11,
+          "MiniLM alone": 28,
+          "Ettin fusion + Nemotron20": 3
+        }
+      },
+      {
+        "document_id": "h6g65f9w",
+        "title": "Estimation of COVID-19-induced depletion of hospital resources in Ontario, Canada",
+        "judgment": 1,
+        "minilm_rank": 11,
+        "fusion_rank": 12,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 5,
+          "MiniLM + Haiku20": 1,
+          "60/40 fusion alone": 12,
+          "MiniLM alone": 11,
+          "Ettin fusion + Nemotron20": 35
+        }
+      },
+      {
+        "document_id": "gpxxdebo",
+        "title": "Estimation of COVID-19-induced depletion of hospital resources in Ontario, Canada.",
+        "judgment": 2,
+        "minilm_rank": 14,
+        "fusion_rank": 18,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 7,
+          "MiniLM + Haiku20": 2,
+          "60/40 fusion alone": 18,
+          "MiniLM alone": 14,
+          "Ettin fusion + Nemotron20": 40
+        }
+      },
+      {
+        "document_id": "u2upcaod",
+        "title": "Potential magnitude of COVID-19-induced healthcare resource depletion in Ontario, Canada",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "fusion_rank": 16,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 6,
+          "MiniLM + Haiku20": 3,
+          "60/40 fusion alone": 16,
+          "MiniLM alone": 12,
+          "Ettin fusion + Nemotron20": 30
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "10",
+    "query": "has social distancing had an impact on slowing the spread of COVID-19?",
+    "metrics": {
+      "60% MiniLM /40% BM25 + Haiku20": {
+        "Recall@100": 0.15368421052631578,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20": {
+        "Recall@100": 0.15368421052631578,
+        "nDCG@10": 0.8899541168509599,
+        "RR@10": 1.0
+      },
+      "60/40 fusion alone": {
+        "Recall@100": 0.15368421052631578,
+        "nDCG@10": 0.9118499466982855,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.15368421052631578,
+        "nDCG@10": 0.8318631784784161,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.15368421052631578,
+        "nDCG@10": 0.9608008655106622,
+        "RR@10": 1.0
+      }
+    },
+    "top20_change": {
+      "added": [
+        "p1jeiljo",
+        "uwix8ftr",
+        "axymuyev",
+        "n0nch8he",
+        "s74jgknw",
+        "xbuypaf6"
+      ],
+      "removed": [
+        "ibrrr546",
+        "v941u1t1",
+        "noyx53ej",
+        "tusqf260",
+        "esa5700v",
+        "h6ngg7ea"
+      ]
+    },
+    "papers": [
+      {
+        "document_id": "pn02p843",
+        "title": "U.S. county level analysis to determine If social distancing slowed the spread of COVID-19",
+        "judgment": 2,
+        "minilm_rank": 1,
+        "fusion_rank": 1,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 1,
+          "MiniLM + Haiku20": 4,
+          "60/40 fusion alone": 1,
+          "MiniLM alone": 1,
+          "Ettin fusion + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "ls408b2b",
+        "title": "Social distancing to slow the U.S. COVID-19 epidemic: an interrupted time-series analysis",
+        "judgment": 2,
+        "minilm_rank": 16,
+        "fusion_rank": 4,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 2,
+          "MiniLM + Haiku20": 5,
+          "60/40 fusion alone": 4,
+          "MiniLM alone": 16,
+          "Ettin fusion + Nemotron20": 3
+        }
+      },
+      {
+        "document_id": "ereh4ub8",
+        "title": "Strong Social Distancing Measures In The United States Reduced The COVID-19 Growth Rate.",
+        "judgment": 2,
+        "minilm_rank": 9,
+        "fusion_rank": 17,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 3,
+          "MiniLM + Haiku20": 3,
+          "60/40 fusion alone": 17,
+          "MiniLM alone": 9,
+          "Ettin fusion + Nemotron20": 4
+        }
+      },
+      {
+        "document_id": "h62xj47p",
+        "title": "Strong Social Distancing Measures In The United States Reduced The COVID-19 Growth Rate",
+        "judgment": 2,
+        "minilm_rank": 10,
+        "fusion_rank": 15,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 4,
+          "MiniLM + Haiku20": 2,
+          "60/40 fusion alone": 15,
+          "MiniLM alone": 10,
+          "Ettin fusion + Nemotron20": 5
+        }
+      },
+      {
+        "document_id": "cb5ebiiv",
+        "title": "Fever and mobility data indicate social distancing has reduced incidence of communicable disease in the United States",
+        "judgment": 2,
+        "minilm_rank": 4,
+        "fusion_rank": 6,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 5,
+          "MiniLM + Haiku20": 8,
+          "60/40 fusion alone": 6,
+          "MiniLM alone": 4,
+          "Ettin fusion + Nemotron20": 10
+        }
+      },
+      {
+        "document_id": "h6ngg7ea",
+        "title": "Strong Social Distancing Measures In The United States Reduced The COVID-19 Growth Rate",
+        "judgment": 1,
+        "minilm_rank": 13,
+        "fusion_rank": 22,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 22,
+          "MiniLM + Haiku20": 1,
+          "60/40 fusion alone": 22,
+          "MiniLM alone": 13,
+          "Ettin fusion + Nemotron20": 6
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "43",
+    "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+    "metrics": {
+      "60% MiniLM /40% BM25 + Haiku20": {
+        "Recall@100": 0.24110671936758893,
+        "nDCG@10": 0.7663491917568946,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20": {
+        "Recall@100": 0.24110671936758893,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "60/40 fusion alone": {
+        "Recall@100": 0.24110671936758893,
+        "nDCG@10": 0.7538142945344393,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.24110671936758893,
+        "nDCG@10": 0.8136152663221259,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.24110671936758893,
+        "nDCG@10": 0.8899541168509599,
+        "RR@10": 1.0
+      }
+    },
+    "top20_change": {
+      "added": [
+        "7eksp1sj",
+        "4jjuwc9r",
+        "1h5a4bit"
+      ],
+      "removed": [
+        "bbu44tg2",
+        "xjt50jra",
+        "03aubqeb"
+      ]
+    },
+    "papers": [
+      {
+        "document_id": "daxggfj5",
+        "title": "Has COVID-19 Changed Crime? Crime Rates in the United States during the Pandemic",
+        "judgment": 2,
+        "minilm_rank": 7,
+        "fusion_rank": 2,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 1,
+          "MiniLM + Haiku20": 8,
+          "60/40 fusion alone": 2,
+          "MiniLM alone": 7,
+          "Ettin fusion + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "po2c65nb",
+        "title": "Impact of social distancing during COVID-19 pandemic on crime in Los Angeles and Indianapolis",
+        "judgment": 0,
+        "minilm_rank": 8,
+        "fusion_rank": 4,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 2,
+          "MiniLM + Haiku20": 12,
+          "60/40 fusion alone": 4,
+          "MiniLM alone": 8,
+          "Ettin fusion + Nemotron20": 3
+        }
+      },
+      {
+        "document_id": "ssv1arr1",
+        "title": "Show me a man or a woman alone and I'll show you a saint: Changes in the frequency of criminal incidents during the COVID-19 pandemic",
+        "judgment": 2,
+        "minilm_rank": 9,
+        "fusion_rank": 7,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 3,
+          "MiniLM + Haiku20": 13,
+          "60/40 fusion alone": 7,
+          "MiniLM alone": 9,
+          "Ettin fusion + Nemotron20": 4
+        }
+      },
+      {
+        "document_id": "lcmkribq",
+        "title": "Crime Rates in a Pandemic: the Largest Criminological Experiment in History",
+        "judgment": 0,
+        "minilm_rank": 5,
+        "fusion_rank": 5,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 4,
+          "MiniLM + Haiku20": 11,
+          "60/40 fusion alone": 5,
+          "MiniLM alone": 5,
+          "Ettin fusion + Nemotron20": 19
+        }
+      },
+      {
+        "document_id": "urlsn7vv",
+        "title": "The Impact of Covid-19 on Community-Based Violence Interventions",
+        "judgment": 2,
+        "minilm_rank": 18,
+        "fusion_rank": 11,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 5,
+          "MiniLM + Haiku20": 18,
+          "60/40 fusion alone": 11,
+          "MiniLM alone": 18,
+          "Ettin fusion + Nemotron20": 26
+        }
+      },
+      {
+        "document_id": "ypzpui37",
+        "title": "Home is not always a haven: The domestic violence crisis amid the COVID-19 pandemic",
+        "judgment": 2,
+        "minilm_rank": 16,
+        "fusion_rank": 20,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 8,
+          "MiniLM + Haiku20": 1,
+          "60/40 fusion alone": 20,
+          "MiniLM alone": 16,
+          "Ettin fusion + Nemotron20": 25
+        }
+      },
+      {
+        "document_id": "er50rvxw",
+        "title": "Domestic violence amid COVID-19.",
+        "judgment": 2,
+        "minilm_rank": 17,
+        "fusion_rank": 17,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 9,
+          "MiniLM + Haiku20": 2,
+          "60/40 fusion alone": 17,
+          "MiniLM alone": 17,
+          "Ettin fusion + Nemotron20": 11
+        }
+      },
+      {
+        "document_id": "ekajojon",
+        "title": "When Stay-at-Home Orders Leave Victims Unsafe at Home: Exploring the Risk and Consequences of Intimate Partner Violence during the COVID-19 Pandemic",
+        "judgment": 2,
+        "minilm_rank": 1,
+        "fusion_rank": 1,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 6,
+          "MiniLM + Haiku20": 3,
+          "60/40 fusion alone": 1,
+          "MiniLM alone": 1,
+          "Ettin fusion + Nemotron20": 9
+        }
+      },
+      {
+        "document_id": "miem1poh",
+        "title": "The impact of the Covid-19 pandemic on domestic violence: The dark side of home isolation during quarantine.",
+        "judgment": 2,
+        "minilm_rank": 2,
+        "fusion_rank": 3,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 10,
+          "MiniLM + Haiku20": 4,
+          "60/40 fusion alone": 3,
+          "MiniLM alone": 2,
+          "Ettin fusion + Nemotron20": 6
+        }
+      },
+      {
+        "document_id": "onxosato",
+        "title": "The impact of the Covid-19 pandemic on domestic violence: The dark side of home isolation during quarantine",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "fusion_rank": 6,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 11,
+          "MiniLM + Haiku20": 5,
+          "60/40 fusion alone": 6,
+          "MiniLM alone": 3,
+          "Ettin fusion + Nemotron20": 7
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "49",
+    "query": "do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?",
+    "metrics": {
+      "60% MiniLM /40% BM25 + Haiku20": {
+        "Recall@100": 0.0931174089068826,
+        "nDCG@10": 0.7595282818392528,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20": {
+        "Recall@100": 0.0931174089068826,
+        "nDCG@10": 0.9652843890316114,
+        "RR@10": 1.0
+      },
+      "60/40 fusion alone": {
+        "Recall@100": 0.0931174089068826,
+        "nDCG@10": 0.6725469217358846,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.0931174089068826,
+        "nDCG@10": 0.6836403717755394,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.0931174089068826,
+        "nDCG@10": 0.8197766457067317,
+        "RR@10": 1.0
+      }
+    },
+    "top20_change": {
+      "added": [
+        "nj1p4ehx",
+        "anaqgzvi",
+        "88fv2ea4",
+        "vnzp9cno",
+        "mbeyduzy",
+        "itu39mln",
+        "6tgyvmnv"
+      ],
+      "removed": [
+        "d4sjferd",
+        "avhxj8jk",
+        "8aezcyf9",
+        "uifnjio5",
+        "yzffm05r",
+        "ix4zo0ha",
+        "yrfcqf4b"
+      ]
+    },
+    "papers": [
+      {
+        "document_id": "dptgg05n",
+        "title": "Characterization of anti-viral immunity in recovered individuals infected by SARS-CoV-2",
+        "judgment": 2,
+        "minilm_rank": 1,
+        "fusion_rank": 1,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 1,
+          "MiniLM + Haiku20": 1,
+          "60/40 fusion alone": 1,
+          "MiniLM alone": 1,
+          "Ettin fusion + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "70jg65o2",
+        "title": "Cross-reactivity of neutralizing antibody and its correlation with circulating T follicular cells in recovered COVID-19 individuals",
+        "judgment": 2,
+        "minilm_rank": 2,
+        "fusion_rank": 5,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 2,
+          "MiniLM + Haiku20": 2,
+          "60/40 fusion alone": 5,
+          "MiniLM alone": 2,
+          "Ettin fusion + Nemotron20": 2
+        }
+      },
+      {
+        "document_id": "5czqzmvj",
+        "title": "Humoral and circulating follicular helper T cell responses in recovered patients with COVID-19",
+        "judgment": 2,
+        "minilm_rank": 7,
+        "fusion_rank": 3,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 3,
+          "MiniLM + Haiku20": 4,
+          "60/40 fusion alone": 3,
+          "MiniLM alone": 7,
+          "Ettin fusion + Nemotron20": 3
+        }
+      },
+      {
+        "document_id": "wdfzrzkt",
+        "title": "Robust T cell immunity in convalescent individuals with asymptomatic or mild COVID-19",
+        "judgment": 2,
+        "minilm_rank": 5,
+        "fusion_rank": 2,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 4,
+          "MiniLM + Haiku20": 3,
+          "60/40 fusion alone": 2,
+          "MiniLM alone": 5,
+          "Ettin fusion + Nemotron20": 4
+        }
+      },
+      {
+        "document_id": "eml8uilb",
+        "title": "Intrafamilial Exposure to SARS-CoV-2 Induces Cellular Immune Response without Seroconversion",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "fusion_rank": 14,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 5,
+          "MiniLM + Haiku20": 7,
+          "60/40 fusion alone": 14,
+          "MiniLM alone": 12,
+          "Ettin fusion + Nemotron20": 17
+        }
+      },
+      {
+        "document_id": "uifnjio5",
+        "title": "Neutralizing antibody responses to SARS-CoV-2 in a COVID-19 recovered patient cohort and their implications",
+        "judgment": 2,
+        "minilm_rank": 19,
+        "fusion_rank": 35,
+        "ranks": {
+          "60% MiniLM /40% BM25 + Haiku20": 35,
+          "MiniLM + Haiku20": 5,
+          "60/40 fusion alone": 35,
+          "MiniLM alone": 19,
+          "Ettin fusion + Nemotron20": 24
+        }
+      }
+    ]
+  }
+]

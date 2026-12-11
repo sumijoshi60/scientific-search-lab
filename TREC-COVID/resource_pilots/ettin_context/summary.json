@@ -1,0 +1,122 @@
+{
+  "configurations": {
+    "baseline512": {
+      "median_seconds": 1.5778791250195354,
+      "mean_seconds": 1.5964304666034876,
+      "p95_seconds": 1.72350290796021,
+      "maximum_seconds": 1.7265219578985125,
+      "timed_calls": 10,
+      "calls_over_1_5_seconds": 8,
+      "memory": {
+        "peak_rss_bytes": 483557376,
+        "observed_mps_current_peak_bytes": 141096960,
+        "observed_mps_driver_peak_bytes": 1107951616
+      },
+      "max_observed_padded_tokens": 512,
+      "model_load_including_import_seconds": 4.588526208186522,
+      "model_load_plus_warmup_seconds": 9.533205250278115,
+      "first_pass_pairs": 500,
+      "max_pairs_per_query": 100,
+      "max_passages_per_paper": 1,
+      "max_score_delta_on_inputs_already_fitting512": 0.0,
+      "repeated_order_changes": 0,
+      "swap_before": {
+        "raw": "total = 6144.00M  used = 4920.75M  free = 1223.25M  (encrypted)",
+        "used_bytes": 5159780352.0
+      },
+      "swap_after": {
+        "raw": "total = 6144.00M  used = 5779.69M  free = 364.31M  (encrypted)",
+        "used_bytes": 6060444221.44
+      }
+    },
+    "whole1024": {
+      "median_seconds": 1.7067500000121072,
+      "mean_seconds": 1.8164929705671966,
+      "p95_seconds": 2.21089215792017,
+      "maximum_seconds": 2.40307958307676,
+      "timed_calls": 10,
+      "calls_over_1_5_seconds": 10,
+      "memory": {
+        "peak_rss_bytes": 629932032,
+        "observed_mps_current_peak_bytes": 139494656,
+        "observed_mps_driver_peak_bytes": 1107951616
+      },
+      "max_observed_padded_tokens": 1024,
+      "model_load_including_import_seconds": 4.445009249961004,
+      "model_load_plus_warmup_seconds": 8.399604999925941,
+      "first_pass_pairs": 500,
+      "max_pairs_per_query": 100,
+      "max_passages_per_paper": 1,
+      "max_score_delta_on_inputs_already_fitting512": 0.0,
+      "repeated_order_changes": 0,
+      "swap_before": {
+        "raw": "total = 6144.00M  used = 5779.69M  free = 364.31M  (encrypted)",
+        "used_bytes": 6060444221.44
+      },
+      "swap_after": {
+        "raw": "total = 7168.00M  used = 5879.44M  free = 1288.56M  (encrypted)",
+        "used_bytes": 6165039677.44
+      }
+    },
+    "passages512": {
+      "median_seconds": 1.8391862085554749,
+      "mean_seconds": 1.8686346042901278,
+      "p95_seconds": 2.216587033052929,
+      "maximum_seconds": 2.224956957856193,
+      "timed_calls": 10,
+      "calls_over_1_5_seconds": 10,
+      "memory": {
+        "peak_rss_bytes": 504299520,
+        "observed_mps_current_peak_bytes": 141095680,
+        "observed_mps_driver_peak_bytes": 1107951616
+      },
+      "max_observed_padded_tokens": 511,
+      "model_load_including_import_seconds": 4.327050291001797,
+      "model_load_plus_warmup_seconds": 8.205877166241407,
+      "first_pass_pairs": 544,
+      "max_pairs_per_query": 115,
+      "max_passages_per_paper": 3,
+      "max_score_delta_on_inputs_already_fitting512": 0.0,
+      "repeated_order_changes": 0,
+      "swap_before": {
+        "raw": "total = 7168.00M  used = 5879.44M  free = 1288.56M  (encrypted)",
+        "used_bytes": 6165039677.44
+      },
+      "swap_after": {
+        "raw": "total = 7168.00M  used = 5872.88M  free = 1295.12M  (encrypted)",
+        "used_bytes": 6158161018.88
+      }
+    }
+  },
+  "coverage": {
+    "candidate_pairs": 500,
+    "pairs_longer_than512": 42,
+    "pairs_longer_than1024": 2,
+    "passage_abstract_character_coverage_verified": true
+  },
+  "mask_example": {
+    "document_id": "8ko7mmu3",
+    "full_pair_tokens": 747,
+    "title": "Physical distancing, face masks, and eye protection to prevent person-to-person transmission of SARS-CoV-2 and COVID-19: a systematic review and meta-analysis",
+    "passage_spans": [
+      {
+        "start": 0,
+        "end": 1994
+      },
+      {
+        "start": 1770,
+        "end": 3070
+      }
+    ]
+  },
+  "baseline_reference_max_score_delta": 0.0,
+  "baseline_reference_orders_match": true,
+  "protected_existing_files": 309,
+  "intentional_changes": [
+    ".gitignore"
+  ],
+  "all_other_existing_files_unchanged": true,
+  "quality_metrics_calculated": false,
+  "full50_evaluation_run": false,
+  "caution": "Five reused topics, two timed passes each. Reranking-only, not full search. Batch4 for1024 vs8 for512, so this compares practical configurations rather than a single-variable length ablation. No accuracy inference from resources or raw scores."
+}

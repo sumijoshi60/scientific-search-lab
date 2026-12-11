@@ -1,0 +1,434 @@
+{
+  "note": "Post-hoc illustrations selected to show wins, losses and unresolved failures, not independent evidence.",
+  "examples": [
+    {
+      "query_id": "3",
+      "query": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+      "delta_ndcg": 0.20969034952146826,
+      "ndcg": {
+        "50": 0.5423496427163021,
+        "60": 0.7520399922377704,
+        "75": 0.7602873615839094,
+        "90": 0.8704960246620607
+      },
+      "papers": [
+        {
+          "paper_id": "wfftfkam",
+          "title": "COVID\u201019 is milder in children possibly due to cross immunity",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "50": 1,
+            "60": 1,
+            "75": 1,
+            "90": 1,
+            "minilm_only": 1
+          }
+        },
+        {
+          "paper_id": "2c4jk2ms",
+          "title": "SARS Cov2 infection in a renal transplanted patients. A case report.",
+          "judgment": 0,
+          "bm25_rank": 5,
+          "ranks": {
+            "50": 2,
+            "60": 2,
+            "75": 4,
+            "90": 15,
+            "minilm_only": 18
+          }
+        },
+        {
+          "paper_id": "ygwdldae",
+          "title": "Immunization with the receptor\u2013binding domain of SARS-CoV-2 elicits antibodies cross-neutralizing SARS-CoV-2 and SARS-CoV without antibody-dependent enhancement",
+          "judgment": 1,
+          "bm25_rank": 11,
+          "ranks": {
+            "50": 3,
+            "60": 5,
+            "75": 16,
+            "90": 19,
+            "minilm_only": 22
+          }
+        },
+        {
+          "paper_id": "01q4pu9k",
+          "title": "Cross-immunity between respiratory coronaviruses may limit COVID-19 fatalities",
+          "judgment": 2,
+          "bm25_rank": 48,
+          "ranks": {
+            "50": 9,
+            "60": 3,
+            "75": 2,
+            "90": 2,
+            "minilm_only": 2
+          }
+        },
+        {
+          "paper_id": "8i1u1a9t",
+          "title": "Lack of cross-neutralization by SARS patient sera towards SARS-CoV-2",
+          "judgment": 2,
+          "bm25_rank": 74,
+          "ranks": {
+            "50": 21,
+            "60": 13,
+            "75": 7,
+            "90": 5,
+            "minilm_only": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "18",
+      "query": "what are the best masks for preventing infection by Covid-19?",
+      "delta_ndcg": 0.0806625038166463,
+      "ndcg": {
+        "50": 0.7532995842251067,
+        "60": 0.833962088041753,
+        "75": 0.8739675298366664,
+        "90": 0.8876193684023149
+      },
+      "papers": [
+        {
+          "paper_id": "f4sd7vbi",
+          "title": "Use of N95, Surgical, and Cloth Masks to Prevent COVID-19 in Health Care and Community Settings: Living Practice Points From the American College of Physicians (Version 1)",
+          "judgment": 2,
+          "bm25_rank": 8,
+          "ranks": {
+            "50": 1,
+            "60": 1,
+            "75": 1,
+            "90": 1,
+            "minilm_only": 1
+          }
+        },
+        {
+          "paper_id": "kshjqsdj",
+          "title": "Masks for Prevention of Respiratory Virus Infections, Including SARS-CoV-2, in Health Care and Community Settings: A Living Rapid Review",
+          "judgment": 1,
+          "bm25_rank": 2,
+          "ranks": {
+            "50": 2,
+            "60": 3,
+            "75": 3,
+            "90": 5,
+            "minilm_only": 7
+          }
+        },
+        {
+          "paper_id": "j0lpy07l",
+          "title": "Masks for Prevention of Respiratory Virus Infections, Including SARS-CoV-2, in Health Care and Community Settings: A Living Rapid Review",
+          "judgment": 2,
+          "bm25_rank": 3,
+          "ranks": {
+            "50": 3,
+            "60": 2,
+            "75": 2,
+            "90": 3,
+            "minilm_only": 6
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "9",
+      "query": "how has COVID-19 affected Canada",
+      "delta_ndcg": -0.12015667530038793,
+      "ndcg": {
+        "50": 0.508954929490207,
+        "60": 0.3887982541898191,
+        "75": 0.29727159644205703,
+        "90": 0.1884441521277154
+      },
+      "papers": [
+        {
+          "paper_id": "ieobv7q8",
+          "title": "COVID-19 in Canada: Predictions for the future and control lessons from Asia",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "50": 1,
+            "60": 2,
+            "75": 2,
+            "90": 3,
+            "minilm_only": 5
+          }
+        },
+        {
+          "paper_id": "u8hogdyf",
+          "title": "Has the COVID-19 Pandemic Affected MPs\u2019 Representational Activities?",
+          "judgment": 0,
+          "bm25_rank": 2,
+          "ranks": {
+            "50": 2,
+            "60": 1,
+            "75": 1,
+            "90": 2,
+            "minilm_only": 4
+          }
+        },
+        {
+          "paper_id": "54obt430",
+          "title": "Assessing the burden of COVID-19 in Canada",
+          "judgment": 2,
+          "bm25_rank": 10,
+          "ranks": {
+            "50": 3,
+            "60": 3,
+            "75": 4,
+            "90": 6,
+            "minilm_only": 8
+          }
+        },
+        {
+          "paper_id": "lz0chxab",
+          "title": "The impact of COVID\u201019 on food retail and food service in Canada: Preliminary assessment",
+          "judgment": 0,
+          "bm25_rank": 36,
+          "ranks": {
+            "50": 4,
+            "60": 4,
+            "75": 3,
+            "90": 1,
+            "minilm_only": 1
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "8",
+      "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+      "delta_ndcg": -0.06625422345438903,
+      "ndcg": {
+        "50": 0.826813366651774,
+        "60": 0.7605591431973849,
+        "75": 0.6936634693435663,
+        "90": 0.6870862194136605
+      },
+      "papers": [
+        {
+          "paper_id": "hnbatlj0",
+          "title": "Evaluating the massive underreporting and undertesting of COVID-19 cases in multiple global epicenters",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "50": 1,
+            "60": 1,
+            "75": 1,
+            "90": 2,
+            "minilm_only": 4
+          }
+        },
+        {
+          "paper_id": "ckecol7i",
+          "title": "Evaluating the massive underreporting and undertesting of COVID-19 cases in multiple global epicenters",
+          "judgment": 2,
+          "bm25_rank": 2,
+          "ranks": {
+            "50": 2,
+            "60": 2,
+            "75": 3,
+            "90": 6,
+            "minilm_only": 7
+          }
+        },
+        {
+          "paper_id": "kusqyumn",
+          "title": "Underreporting of death by COVID-19 in Brazil's second most populous state",
+          "judgment": 2,
+          "bm25_rank": 5,
+          "ranks": {
+            "50": 3,
+            "60": 3,
+            "75": 4,
+            "90": 5,
+            "minilm_only": 6
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "46",
+      "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+      "delta_ndcg": -0.0649082073023326,
+      "ndcg": {
+        "50": 0.8438473537695654,
+        "60": 0.7789391464672328,
+        "75": 0.6640955573742984,
+        "90": 0.4210475602673226
+      },
+      "papers": [
+        {
+          "paper_id": "ztd7awzv",
+          "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients.",
+          "judgment": 2,
+          "bm25_rank": 10,
+          "ranks": {
+            "50": 1,
+            "60": 1,
+            "75": 1,
+            "90": 2,
+            "minilm_only": 3
+          }
+        },
+        {
+          "paper_id": "fqh77aaa",
+          "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients",
+          "judgment": 2,
+          "bm25_rank": 9,
+          "ranks": {
+            "50": 2,
+            "60": 2,
+            "75": 4,
+            "90": 6,
+            "minilm_only": 7
+          }
+        },
+        {
+          "paper_id": "ocguwlam",
+          "title": "Effect of Dexamethasone in Hospitalized Patients with COVID-19: Preliminary Report",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "50": 3,
+            "60": 5,
+            "75": 7,
+            "90": 14,
+            "minilm_only": 18
+          }
+        },
+        {
+          "paper_id": "9eo0leey",
+          "title": "Hydroxychloroquine as prophylaxis or treatment for COVID-19: What does the evidence say?",
+          "judgment": 0,
+          "bm25_rank": 24,
+          "ranks": {
+            "50": 5,
+            "60": 3,
+            "75": 2,
+            "90": 1,
+            "minilm_only": 1
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "12",
+      "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+      "delta_ndcg": 0.001966350081291368,
+      "ndcg": {
+        "50": 0.2965142327227204,
+        "60": 0.2984805828040118,
+        "75": 0.3443438597564632,
+        "90": 0.21352998131550108
+      },
+      "papers": [
+        {
+          "paper_id": "0ojan1ey",
+          "title": "Impact of Home Quarantine on Physical Activity Among Older Adults Living at Home During the COVID-19 Pandemic: Qualitative Interview Study",
+          "judgment": 0,
+          "bm25_rank": 1,
+          "ranks": {
+            "50": 1,
+            "60": 1,
+            "75": 1,
+            "90": 1,
+            "minilm_only": 1
+          }
+        },
+        {
+          "paper_id": "k6qbxrg6",
+          "title": "Monitoring and Management of Home-Quarantined Patients With COVID-19 Using a WeChat-Based Telemedicine System: Retrospective Cohort Study",
+          "judgment": 1,
+          "bm25_rank": 4,
+          "ranks": {
+            "50": 2,
+            "60": 2,
+            "75": 3,
+            "90": 3,
+            "minilm_only": 5
+          }
+        },
+        {
+          "paper_id": "e4sshkgk",
+          "title": "Best Practices for Healthcare Facility and Regional Stockpile Maintenance and Sustainment: A Literature Review.",
+          "judgment": "unjudged",
+          "bm25_rank": 11,
+          "ranks": {
+            "50": 3,
+            "60": 3,
+            "75": 2,
+            "90": 2,
+            "minilm_only": 2
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "15",
+      "query": "how long can the coronavirus live outside the body",
+      "delta_ndcg": 0.0023846139576121916,
+      "ndcg": {
+        "50": 0.218676239575155,
+        "60": 0.2210608535327672,
+        "75": 0.21072384528972132,
+        "90": 0.1877014513055928
+      },
+      "papers": [
+        {
+          "paper_id": "65kw5eof",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside-Wuhan patients, China",
+          "judgment": 0,
+          "bm25_rank": 8,
+          "ranks": {
+            "50": 1,
+            "60": 1,
+            "75": 1,
+            "90": 1,
+            "minilm_only": 1
+          }
+        },
+        {
+          "paper_id": "up5jpq45",
+          "title": "Shell disorder analysis predicts greater resilience of the SARS-CoV-2 (COVID-19) outside the body and in body fluids",
+          "judgment": 1,
+          "bm25_rank": 1,
+          "ranks": {
+            "50": 2,
+            "60": 4,
+            "75": 5,
+            "90": 9,
+            "minilm_only": 12
+          }
+        },
+        {
+          "paper_id": "75u57fw1",
+          "title": "Shell disorder analysis predicts greater resilience of the SARS-CoV-2 (COVID-19) outside the body and in body fluids",
+          "judgment": 2,
+          "bm25_rank": 2,
+          "ranks": {
+            "50": 3,
+            "60": 3,
+            "75": 4,
+            "90": 8,
+            "minilm_only": 11
+          }
+        },
+        {
+          "paper_id": "wfnlp15o",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside\u2010Wuhan patients, China",
+          "judgment": 0,
+          "bm25_rank": 9,
+          "ranks": {
+            "50": 4,
+            "60": 2,
+            "75": 2,
+            "90": 2,
+            "minilm_only": 4
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-a2d37aa1ef6558fdc2a5",
+  "title": "Learning in times of lockdown: how Covid-19 is affecting education and food security in India",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 134,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "A vast majority of the relief and rehabilitation packages announced in the months following the nationwide lockdown in India have focused on economic rehabilitation. However, the education sector has remained absent from this effort, including in India’s central government’s 250 billion dollar stimulus package. In this paper, we discuss the implications of lockdown-induced school and rural child-care center closures on education and health outcomes for the urban and rural poor. We especially focus on food and nutritional security of children who depend on school feeding and supplementary nutrition programs. We argue that the impacts are likely to be much more severe for girls as well as for children from already disadvantaged ethnic and caste groups. We also discuss ways in which existing social security programs can be leveraged and strengthened to ameliorate these impacts."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-27",
+      "question": "Could children still get their usual vaccinations during lockdown?",
+      "guide": {
+        "query_id": "DRAFT-27",
+        "question": "Could children still get their usual vaccinations during lockdown?",
+        "information_need": "Whether routine childhood immunisation remained accessible during lockdown.",
+        "grade_2_fully_relevant": "Non-COVID childhood vaccination access, delivery, uptake, missed doses or coverage changes during restrictions.",
+        "grade_1_partly_relevant": "General child-health service barriers with limited vaccination-specific information.",
+        "grade_0_not_relevant": "COVID vaccine candidates, infected-child outcomes or school reopening alone."
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "dataset": {
+    "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+    "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+    "documents": 171332,
+    "revision": 1
+  },
+  "source": "PostgreSQL repeatable-read snapshot",
+  "config": {
+    "model_id": "sentence-transformers/static-retrieval-mrl-en-v1",
+    "dimension": 1024,
+    "max_length": null,
+    "query_prefix": "",
+    "document_prefix": "",
+    "dtype": "float32",
+    "candidate_depth": 1000,
+    "rrf_k": 60,
+    "feedback": false,
+    "model_precision": "float32 CPU",
+    "batching": "256 records, library length grouping",
+    "empty_document": "Zero vector, excluded from retrieval; row/ID retained"
+  },
+  "empty_ids": [
+    "ivoyalxq"
+  ],
+  "model_manifest_sha256": "812c438d4e7b4387f0d7a113d6b9729b78ae18eda0d9a9a2d7be077cdf81e520",
+  "recipe_source_sha256": {
+    "semantic_encoder.py": "2c2a8f2f22ff6501b81b6daf4483edf3aceba9db54061eec9db809f31355606e",
+    "semantic_core.py": "8055f7a2a8432ff2b2dd5e3b21fc69ead227067f74c0b8b114b4a99dfcd66374"
+  },
+  "artifact_sha256": {
+    "embeddings.npy": "78cb990666c09df99a21baad23e5d95f03972a41934b77e5f926dd032f61449c",
+    "token_lengths.npy": "3786dcf0abc204abd9413d977632cf096f9fccf059419a851558522a5ea43792",
+    "ids.json": "69603d254fb0191a1b830f2cf83fd8ac61d514911a2625afafefc3c69299bdba"
+  }
+}

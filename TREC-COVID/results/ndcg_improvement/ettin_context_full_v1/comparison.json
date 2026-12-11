@@ -1,0 +1,170 @@
+{
+  "methods": {
+    "ettin512": {
+      "metrics": {
+        "nDCG@10": 0.8150929897352066,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9373333333333334
+      },
+      "complete_request_latency": {
+        "median_seconds": 2.522006770479493,
+        "mean_seconds": 2.6148192240158097,
+        "p95_seconds": 3.2784594039432706,
+        "max_seconds": 4.071683791931719,
+        "requests_over1_5": 50
+      },
+      "preparation_seconds": 16.33788474998437,
+      "memory": {
+        "peak_rss_bytes": 480722944,
+        "observed_mps_current_peak_bytes": 141097216,
+        "observed_mps_driver_peak_bytes": 1116340224
+      }
+    },
+    "whole1024": {
+      "metrics": {
+        "nDCG@10": 0.8150226428155619,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9373333333333334
+      },
+      "complete_request_latency": {
+        "median_seconds": 2.6452964791096747,
+        "mean_seconds": 2.6585116624319927,
+        "p95_seconds": 3.1491020849905906,
+        "max_seconds": 3.299407583894208,
+        "requests_over1_5": 50
+      },
+      "preparation_seconds": 12.577329708030447,
+      "memory": {
+        "peak_rss_bytes": 628604928,
+        "observed_mps_current_peak_bytes": 139891456,
+        "observed_mps_driver_peak_bytes": 1116340224
+      },
+      "reranking_only_latency": {
+        "median_seconds": 2.5690435625147074,
+        "mean_seconds": 2.586389434230514,
+        "p95_seconds": 3.0717410815064796,
+        "max_seconds": 3.220358124934137,
+        "requests_over1_5": 50
+      },
+      "total_model_pairs": 5000
+    },
+    "passages512": {
+      "metrics": {
+        "nDCG@10": 0.8178757464513278,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9446666666666667
+      },
+      "complete_request_latency": {
+        "median_seconds": 2.842306938022375,
+        "mean_seconds": 2.8842959916871043,
+        "p95_seconds": 3.498591048375238,
+        "max_seconds": 4.6131236248183995,
+        "requests_over1_5": 50
+      },
+      "preparation_seconds": 13.479565334040672,
+      "memory": {
+        "peak_rss_bytes": 628359168,
+        "observed_mps_current_peak_bytes": 141096960,
+        "observed_mps_driver_peak_bytes": 1107951616
+      },
+      "reranking_only_latency": {
+        "median_seconds": 2.7617799589643255,
+        "mean_seconds": 2.798484887438826,
+        "p95_seconds": 3.3109808355337007,
+        "max_seconds": 4.519170374842361,
+        "requests_over1_5": 50
+      },
+      "total_model_pairs": 5480
+    },
+    "ettin_fusion75": {
+      "metrics": {
+        "nDCG@10": 0.8179628989850934,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.95
+      },
+      "complete_request_latency": {
+        "median_seconds": 2.353451187373139,
+        "mean_seconds": 2.3522450073761867,
+        "p95_seconds": 2.594029385014437,
+        "max_seconds": 2.8104428329970688,
+        "requests_over1_5": 50
+      },
+      "preparation_seconds": 12.103160625090823,
+      "memory": {
+        "peak_rss_bytes": 628228096,
+        "observed_mps_current_peak_bytes": 141097216,
+        "observed_mps_driver_peak_bytes": 1107951616
+      }
+    }
+  },
+  "versus": {
+    "whole1024": {
+      "ettin512": {
+        "mean_delta": -7.034691964472816e-05,
+        "query_paired_percentile_95": [
+          -0.0005103942684934303,
+          0.000352022214667993
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 1,
+        "ties": 47,
+        "regressions": 2,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "ettin_fusion75": {
+        "mean_delta": -0.0029402561695316266,
+        "query_paired_percentile_95": [
+          -0.020709481286093696,
+          0.014817205598074184
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 17,
+        "ties": 12,
+        "regressions": 21,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    },
+    "passages512": {
+      "ettin512": {
+        "mean_delta": 0.0027827567161211376,
+        "query_paired_percentile_95": [
+          -0.0026604438239830152,
+          0.00920252386835541
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 6,
+        "ties": 41,
+        "regressions": 3,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "ettin_fusion75": {
+        "mean_delta": -8.715253376576082e-05,
+        "query_paired_percentile_95": [
+          -0.017653193671801785,
+          0.017840883586403275
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 18,
+        "ties": 12,
+        "regressions": 20,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    }
+  },
+  "observed_best": "ettin_fusion75",
+  "target_above0_90_reached": false,
+  "scope": "All50 reused topics, fixed standalone variants, no new fusion tuning. Exploratory unadjusted paired-query intervals; shared-paper groups form one connected cluster.",
+  "timing": "Four independent complete warmed50-query engine runs including actual PostgreSQL/retrieval/IPC/inference/aggregation/fusion. Loading and browser rendering excluded."
+}

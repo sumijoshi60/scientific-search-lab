@@ -1,0 +1,218 @@
+{
+  "note": "Post-hoc illustrations, including a selected regression; not representative independent evidence. Null rank means outside returned top100.",
+  "examples": [
+    {
+      "query_id": "46",
+      "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+      "ndcg": {
+        "previous": 0.7883542950365111,
+        "fast": 0.7801592473410734,
+        "best_quality": 0.8438473537695654
+      },
+      "papers": [
+        {
+          "paper_id": "pec5ezyy",
+          "title": "Routine antiemetic prophylaxis with dexamethasone during COVID-19: Should oncologists reconsider?",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 1,
+            "new_bm25_tinybert": 1,
+            "new_bm25_minilm_fusion": 24
+          }
+        },
+        {
+          "paper_id": "tw3luwll",
+          "title": "The use of dexamethasone in the treatment of COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 2,
+            "new_bm25_tinybert": null,
+            "new_bm25_minilm_fusion": null
+          }
+        },
+        {
+          "paper_id": "6q0y3ewu",
+          "title": "Dexamethasone for COVID-19? Not so fast",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 3,
+            "new_bm25_tinybert": 2,
+            "new_bm25_minilm_fusion": 4
+          }
+        },
+        {
+          "paper_id": "br3ahtf7",
+          "title": "Dexamethasone for COVID-19? Not so fast.",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 4,
+            "new_bm25_tinybert": 3,
+            "new_bm25_minilm_fusion": 8
+          }
+        },
+        {
+          "paper_id": "ztd7awzv",
+          "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients.",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 8,
+            "new_bm25_tinybert": 8,
+            "new_bm25_minilm_fusion": 1
+          }
+        },
+        {
+          "paper_id": "fqh77aaa",
+          "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 7,
+            "new_bm25_tinybert": 6,
+            "new_bm25_minilm_fusion": 2
+          }
+        },
+        {
+          "paper_id": "ocguwlam",
+          "title": "Effect of Dexamethasone in Hospitalized Patients with COVID-19: Preliminary Report",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 31,
+            "new_bm25_tinybert": 31,
+            "new_bm25_minilm_fusion": 3
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "8",
+      "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+      "ndcg": {
+        "previous": 0.4416493975656717,
+        "fast": 0.37653456878529123,
+        "best_quality": 0.826813366651774
+      },
+      "papers": [
+        {
+          "paper_id": "42efk4s5",
+          "title": "Covid-19: Lack of testing led to patients being discharged to care homes with virus, say auditors",
+          "judgment": "unjudged",
+          "ranks": {
+            "previous_hybrid_tinybert": 1,
+            "new_bm25_tinybert": 1,
+            "new_bm25_minilm_fusion": 15
+          }
+        },
+        {
+          "paper_id": "17pav1bg",
+          "title": "Covid-19: Lack of testing led to patients being discharged to care homes with virus, say auditors.",
+          "judgment": "unjudged",
+          "ranks": {
+            "previous_hybrid_tinybert": 2,
+            "new_bm25_tinybert": 2,
+            "new_bm25_minilm_fusion": 13
+          }
+        },
+        {
+          "paper_id": "uzrxtgrg",
+          "title": "The need for COVID-19 research in low- and middle-income countries",
+          "judgment": 1,
+          "ranks": {
+            "previous_hybrid_tinybert": 3,
+            "new_bm25_tinybert": null,
+            "new_bm25_minilm_fusion": null
+          }
+        },
+        {
+          "paper_id": "ckecol7i",
+          "title": "Evaluating the massive underreporting and undertesting of COVID-19 cases in multiple global epicenters",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 4,
+            "new_bm25_tinybert": 3,
+            "new_bm25_minilm_fusion": 2
+          }
+        },
+        {
+          "paper_id": "hnbatlj0",
+          "title": "Evaluating the massive underreporting and undertesting of COVID-19 cases in multiple global epicenters",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 5,
+            "new_bm25_tinybert": 4,
+            "new_bm25_minilm_fusion": 1
+          }
+        },
+        {
+          "paper_id": "kusqyumn",
+          "title": "Underreporting of death by COVID-19 in Brazil's second most populous state",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 23,
+            "new_bm25_tinybert": 21,
+            "new_bm25_minilm_fusion": 3
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "3",
+      "query": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+      "ndcg": {
+        "previous": 0.895863359683992,
+        "fast": 0.8919204669322514,
+        "best_quality": 0.5423496427163021
+      },
+      "papers": [
+        {
+          "paper_id": "wfftfkam",
+          "title": "COVID\u201019 is milder in children possibly due to cross immunity",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 1,
+            "new_bm25_tinybert": 1,
+            "new_bm25_minilm_fusion": 1
+          }
+        },
+        {
+          "paper_id": "01q4pu9k",
+          "title": "Cross-immunity between respiratory coronaviruses may limit COVID-19 fatalities",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 2,
+            "new_bm25_tinybert": 2,
+            "new_bm25_minilm_fusion": 9
+          }
+        },
+        {
+          "paper_id": "8i1u1a9t",
+          "title": "Lack of cross-neutralization by SARS patient sera towards SARS-CoV-2",
+          "judgment": 2,
+          "ranks": {
+            "previous_hybrid_tinybert": 3,
+            "new_bm25_tinybert": 3,
+            "new_bm25_minilm_fusion": 21
+          }
+        },
+        {
+          "paper_id": "2c4jk2ms",
+          "title": "SARS Cov2 infection in a renal transplanted patients. A case report.",
+          "judgment": 0,
+          "ranks": {
+            "previous_hybrid_tinybert": 33,
+            "new_bm25_tinybert": 16,
+            "new_bm25_minilm_fusion": 2
+          }
+        },
+        {
+          "paper_id": "ygwdldae",
+          "title": "Immunization with the receptor\u2013binding domain of SARS-CoV-2 elicits antibodies cross-neutralizing SARS-CoV-2 and SARS-CoV without antibody-dependent enhancement",
+          "judgment": 1,
+          "ranks": {
+            "previous_hybrid_tinybert": 39,
+            "new_bm25_tinybert": 19,
+            "new_bm25_minilm_fusion": 3
+          }
+        }
+      ]
+    }
+  ]
+}

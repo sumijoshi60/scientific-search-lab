@@ -1,0 +1,22 @@
+{
+  "sources_sha256": {
+    "TREC-COVID/resource_pilots/ettin_context/worker.py": "030beb3c051a8f97b478b2e1b8cc10448ba939d9fd900089bab2956b71744f2e",
+    "TREC-COVID/resource_pilots/ettin_context/run.py": "b1aa0dbb6ca117f675410713328955d6e421956116e6c31409c191fc051fc7ce",
+    "TREC-COVID/resource_pilots/ettin_context/passages.py": "f66003e3b8046e5d6e6984b8aca98e775039c6394b6788aa3129757b8ad2e886",
+    "TREC-COVID/resource_pilots/ettin_context/test_passages.py": "3cc66c6935b83262c9ce9f8b99cb310cdfcc35205aeb91c0d01aae734d770e27",
+    "TREC-COVID/resource_pilots/ettin_context/analyze.py": "91eefe2860e1861c9bb59877926c7d652b4edf35665a082d1dd443d5a7d0c7a7"
+  },
+  "artifacts_sha256": {
+    "baseline512.json": "7873ff63a13e4243af45355710dc10fb35658ce5f6a1c149e663d88d9164d86e",
+    "summary.json": "71fa8c237a20bc16fc1bf30f74dc9117eef2e78fd1278da9ba0b5f3795e45820",
+    "protected_before.json": "56a5e00b267575384e569c7017b06bb42a08e87417f2a7f51294307a91278da6",
+    "whole1024.json": "71f40c89dc7f8e2f6276937d4f0cca8460ee038f5a3891d8f6186cb56f2c78ac",
+    "REPORT.md": "3e428773866377a6e8e33fdc7327345cf049edb1378e9418956b2afeebadc6f8",
+    "passages512.json": "07d1bfda368a7f1c2254935c9cf264e980116be6065ea0db94146a5f391790df",
+    "protocol.json": "522b7767288a4690e55369162309dbd34946dee19cf121141fcaf08bdcbc216e",
+    "run_status.json": "45609fe97d5929975aca64dd1319134099e1970387949c8c44462a62b913d5f3",
+    "candidate_pairs.json": "1f1a7d731d45d49f2784eb75e8db95c63dfba5f7d4044bca3eed56907dd68101",
+    "completion.json": "b579bce028568fc01795507501b084800d101a156871f6b09a3d6c941d221ad7"
+  },
+  "existing_ettin_source_sha256": "3ad058472aae9a5f1be932b54fcc01c8b3ad9e94635c76df4213081ae6134077"
+}

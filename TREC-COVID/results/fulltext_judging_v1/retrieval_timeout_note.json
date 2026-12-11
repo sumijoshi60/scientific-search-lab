@@ -1,0 +1,10 @@
+{
+  "old_socket_timeout_seconds": 30,
+  "new_socket_timeout_seconds": 10,
+  "reason": "Some official full-text endpoints stall; bound network waits without changing identity/evidence rules. Existing immutable request and paper checkpoints are reused.",
+  "explicit_transient_retries": 1,
+  "rate_limit_unchanged": true,
+  "search_settings_changed": false,
+  "eligible_pairs_changed": false,
+  "unknown_grades_changed_by_timeout": false
+}

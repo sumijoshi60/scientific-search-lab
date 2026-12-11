@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "query_id": "33",
+      "method": "ettin68",
+      "count": 5,
+      "compare": false,
+      "saved_ids_and_scores_exact": true,
+      "neural_passes": 1
+    },
+    {
+      "query_id": "8",
+      "method": "ettin68_fusion75",
+      "count": 20,
+      "compare": true,
+      "saved_ids_and_scores_exact": true,
+      "neural_passes": 1
+    },
+    {
+      "query_id": "18",
+      "method": "ettin68",
+      "count": 10,
+      "compare": false,
+      "saved_ids_and_scores_exact": true,
+      "neural_passes": 1
+    }
+  ],
+  "same_worker_reused": true,
+  "warmup_shared_between_standalone_and_fusion": true,
+  "lazy_load": true,
+  "novel_query_empty_query_and_no_matches_checked": true,
+  "original_default_and_options_preserved": true
+}

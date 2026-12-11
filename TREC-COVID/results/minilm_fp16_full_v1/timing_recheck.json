@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "queries": [
+    "3",
+    "39",
+    "29"
+  ],
+  "repeats": 2,
+  "rows": [
+    {
+      "query_id": "3",
+      "repeat": 1,
+      "precision": "fp32",
+      "seconds": 2.107812999980524,
+      "original_seconds": 2.074790291953832
+    },
+    {
+      "query_id": "3",
+      "repeat": 1,
+      "precision": "fp16",
+      "seconds": 2.1617301660589874,
+      "original_seconds": 4.941229125019163
+    },
+    {
+      "query_id": "39",
+      "repeat": 1,
+      "precision": "fp16",
+      "seconds": 2.1535592079162598,
+      "original_seconds": 4.32922991598025
+    },
+    {
+      "query_id": "39",
+      "repeat": 1,
+      "precision": "fp32",
+      "seconds": 2.097621874883771,
+      "original_seconds": 1.8759648751001805
+    },
+    {
+      "query_id": "29",
+      "repeat": 1,
+      "precision": "fp32",
+      "seconds": 2.291360249975696,
+      "original_seconds": 2.2201013748999685
+    },
+    {
+      "query_id": "29",
+      "repeat": 1,
+      "precision": "fp16",
+      "seconds": 2.8135277919936925,
+      "original_seconds": 3.1869116658344865
+    },
+    {
+      "query_id": "3",
+      "repeat": 2,
+      "precision": "fp16",
+      "seconds": 2.2080214170273393,
+      "original_seconds": 4.941229125019163
+    },
+    {
+      "query_id": "3",
+      "repeat": 2,
+      "precision": "fp32",
+      "seconds": 2.1650317078456283,
+      "original_seconds": 2.074790291953832
+    },
+    {
+      "query_id": "39",
+      "repeat": 2,
+      "precision": "fp32",
+      "seconds": 1.8827647911384702,
+      "original_seconds": 1.8759648751001805
+    },
+    {
+      "query_id": "39",
+      "repeat": 2,
+      "precision": "fp16",
+      "seconds": 1.6225667919497937,
+      "original_seconds": 4.32922991598025
+    },
+    {
+      "query_id": "29",
+      "repeat": 2,
+      "precision": "fp16",
+      "seconds": 1.9869367089122534,
+      "original_seconds": 3.1869116658344865
+    },
+    {
+      "query_id": "29",
+      "repeat": 2,
+      "precision": "fp32",
+      "seconds": 2.46750675002113,
+      "original_seconds": 2.2201013748999685
+    }
+  ],
+  "mean_seconds": {
+    "fp32": 2.1686830623075366,
+    "fp16": 2.157723680643054
+  },
+  "per_query_means": {
+    "3": {
+      "fp32": 2.136422353913076,
+      "fp16": 2.1848757915431634
+    },
+    "39": {
+      "fp32": 1.9901933330111206,
+      "fp16": 1.8880629999330267
+    },
+    "29": {
+      "fp32": 2.379433499998413,
+      "fp16": 2.400232250452973
+    }
+  },
+  "original_scores_and_orders_reproduced_exactly": true,
+  "API_calls": 0,
+  "scope": "Selected three slowest FP16 topics, alternating precision order. Diagnostic only; original50-query observations retained. Both models loaded together; no new memory comparison."
+}

@@ -1,0 +1,44 @@
+{
+  "cpu": {
+    "status": "ok",
+    "load_seconds": 5.423784292070195,
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 2.4678994591813534
+      },
+      {
+        "query_id": "25",
+        "seconds": 3.9262172910384834
+      },
+      {
+        "query_id": "50",
+        "seconds": 3.831218791892752
+      }
+    ],
+    "peak_rss_bytes": 764706816,
+    "same_order_as_cpu": true,
+    "max_logit_delta_vs_cpu": 0.0
+  },
+  "mps": {
+    "status": "ok",
+    "load_seconds": 0.8638297501020133,
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 2.454012041911483
+      },
+      {
+        "query_id": "25",
+        "seconds": 2.6162113749887794
+      },
+      {
+        "query_id": "50",
+        "seconds": 2.66161133418791
+      }
+    ],
+    "peak_rss_bytes": 764706816,
+    "same_order_as_cpu": true,
+    "max_logit_delta_vs_cpu": 4.291534423828125e-06
+  }
+}

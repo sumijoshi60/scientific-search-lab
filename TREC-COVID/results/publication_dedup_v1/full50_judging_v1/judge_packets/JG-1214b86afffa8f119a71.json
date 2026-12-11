@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-1214b86afffa8f119a71",
+  "title": "Clinical impact of RT-PCR for pediatric acute respiratory infections: a controlled clinical trial.",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 253,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "OBJECTIVE Real-time polymerase chain reaction (RT-PCR) testing is a quick sensitive method for detecting respiratory pathogens. We evaluated the diagnostic yield of RT-PCR assays and measured the effect of rapid reporting on patient care. METHODS In a controlled clinical trial, nasal wash specimens were obtained from patients <12 years of age with suspected acute respiratory infections. In addition to the standard hospital protocol, RT-PCR assays for 17 pathogens were performed. The RT-PCR results were communicated to the clinicians within 12 to 36 hours in the intervention group and after 4 weeks in the control group. RESULTS A total of 583 patients were included (mean age: 8.1 months [range: 0-107.5 months]): 298 in the intervention group and 285 in the control group. Eighty-two percent of nasal wash specimens tested positive for ≥1 pathogen. Respiratory syncytial virus was the most frequently encountered (55%) pathogen. There were no significant differences between the groups with respect to hospital admissions (intervention group: 223 admissions; control group: 211 admissions; P = .825), length of hospital stay (mean ± SD: 3.68 ± 2.68 days [intervention group] and 3.96 ± 2.67 days [control group]; P = .178), or duration of antibiotic use (mean ± SD: 6.52 ± 2.15 days [intervention group] and 6.97 ± 2.86 days [control group]; P = .490), when antibiotic treatment had been initiated. CONCLUSIONS RT-PCR testing has a high yield of viral diagnoses, but rapid communication does not lead to decreases in hospital admissions, shorter hospital stays, or less antibiotic use for children with acute respiratory infections."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-07",
+      "question": "My PCR report has a Ct number. What does that actually measure?",
+      "guide": {
+        "query_id": "DRAFT-07",
+        "question": "My PCR report has a Ct number. What does that actually measure?",
+        "information_need": "What the PCR cycle-threshold number measures and how it should be interpreted.",
+        "grade_2_fully_relevant": "Explanation of Ct measurement, its relationship to detected nucleic acid, assay dependence or interpretation limits. A general PCR methods paper can qualify without a COVID cohort.",
+        "grade_1_partly_relevant": "COVID studies using Ct substantively but explaining its measurement or interpretation only partly.",
+        "grade_0_not_relevant": "A bare Ct mention, a non-PCR score, or prognosis claims that provide no explanation of the measurement."
+      }
+    }
+  ]
+}

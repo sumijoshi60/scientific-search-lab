@@ -1,0 +1,26 @@
+{
+  "live_rankings_checked": 200,
+  "unique_queries": 50,
+  "score_rows_checked": 20000,
+  "candidate_membership_and_finite_scores_verified": true,
+  "context_checks": {
+    "whole1024": {
+      "short_input_pairs_checked": 4551,
+      "max_short_input_score_delta": 0.0,
+      "max_pilot_score_delta": 0.0,
+      "pilot_top100_order_changes": 0
+    },
+    "passages512": {
+      "short_input_pairs_checked": 4551,
+      "max_short_input_score_delta": 9.5367431640625e-07,
+      "max_pilot_score_delta": 0.0,
+      "pilot_top100_order_changes": 0
+    }
+  },
+  "abstracts_with_complete_passage_coverage": 5000,
+  "passage_pairs_scored": 5480,
+  "old_controls_ids_order_scores_exact": true,
+  "existing_files_checked": 326,
+  "changed_existing_files": [],
+  "live_streamlit_and_saved_versions_preserved": true
+}

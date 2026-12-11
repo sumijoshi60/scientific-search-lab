@@ -1,0 +1,44 @@
+{
+  "verified_utc": "2026-12-04T17:14:00.702138+00:00",
+  "protected_source_count": 286,
+  "changed_protected_sources": [],
+  "streamlit_app_exactly_preserved": true,
+  "streamlit_design_exactly_preserved": true,
+  "tests_passed": 12,
+  "saved_query_rankings_checked": 50,
+  "saved_record_ID_rank_score_title_text_order_preserved": true,
+  "javascript_syntax": "passed",
+  "manual_checks": [
+    "real query",
+    "blank query",
+    "example fills input",
+    "Enter submits",
+    "repeat query cached",
+    "Show5more reveals10 without search",
+    "desktop reader",
+    "phone inline reader",
+    "Escape close",
+    "lower paper Enter retains visible expanded disclosure",
+    "next Tab source link",
+    "feedback saved correct paper ID/rank/model",
+    "no browser console warnings or errors"
+  ],
+  "backend_call": {
+    "method": "minilm_haiku_unique",
+    "top_k": 100,
+    "compare_versions": false,
+    "use_inverted": true,
+    "use_postgres": true
+  },
+  "new_dependencies": [],
+  "runtime": "local only, http://127.0.0.1:8512/",
+  "backup": "streamlit_saved",
+  "existing_design_preserved": true,
+  "detector_findings": "27:2 warnings explained by pinned palette and font-parser false positive;25 type/radius advisories inherited from approved preview",
+  "independent_visual_review": {
+    "disposition": "ship",
+    "scope": "Connected custom frontend against approved preview",
+    "material_fixes": 0,
+    "required_captures_valid": 8
+  }
+}

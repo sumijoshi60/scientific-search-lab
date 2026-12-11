@@ -1,0 +1,20 @@
+{
+  "status": "full50_context_comparison_complete",
+  "routes": [
+    "ettin512",
+    "whole1024",
+    "passages512",
+    "ettin_fusion75"
+  ],
+  "complete_warmed_requests": 200,
+  "new_context_variants_saved": 2,
+  "current_streamlit_changed": false,
+  "old_versions_preserved": true,
+  "protected_files_unchanged": 326,
+  "observed_best": "ettin_fusion75",
+  "whole1024_ndcg": 0.8150226428155619,
+  "passages512_ndcg": 0.8178757464513278,
+  "interpretation": "No clear quality/latency gain over current fusion; context variants stay separate",
+  "target_above0_90_reached": false,
+  "evaluation": "Exploratory reused50topics"
+}

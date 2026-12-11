@@ -1,0 +1,597 @@
+[
+  {
+    "query_id": "1",
+    "query": "what is the origin of COVID-19",
+    "metrics": {
+      "Hybrid": {
+        "Recall@100": 0.01726844583987441,
+        "nDCG@10": 0.16506882472356013,
+        "RR@10": 1.0
+      },
+      "Hybrid + TinyBERT100": {
+        "Recall@100": 0.01726844583987441,
+        "nDCG@10": 0.3343803519180736,
+        "RR@10": 1.0
+      },
+      "Hybrid + Haiku100": {
+        "Recall@100": 0.01726844583987441,
+        "nDCG@10": 0.16506882472356013,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.6794771050858173,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.6636532980006349,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "dv9m19yk",
+        "title": "[What is the origin of SARS-CoV-2?]",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 1,
+          "Hybrid + TinyBERT100": 10,
+          "Hybrid + Haiku100": 1
+        }
+      },
+      {
+        "document_id": "t5ycl437",
+        "title": "Covid-19./ Covid-19",
+        "judgment": "unjudged",
+        "ranks": {
+          "Hybrid": 2,
+          "Hybrid + TinyBERT100": 19,
+          "Hybrid + Haiku100": 2
+        }
+      },
+      {
+        "document_id": "hmvo5b0q",
+        "title": "Understanding Coronavirus",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 3,
+          "Hybrid + TinyBERT100": 59,
+          "Hybrid + Haiku100": 3
+        }
+      },
+      {
+        "document_id": "jb05x03a",
+        "title": "COVID-19",
+        "judgment": "unjudged",
+        "ranks": {
+          "Hybrid": 4,
+          "Hybrid + TinyBERT100": 26,
+          "Hybrid + Haiku100": 4
+        }
+      },
+      {
+        "document_id": "5d7zien3",
+        "title": "The COVID‐19 epidemic of manuscripts",
+        "judgment": 0,
+        "ranks": {
+          "Hybrid": 5,
+          "Hybrid + TinyBERT100": 13,
+          "Hybrid + Haiku100": 5
+        }
+      },
+      {
+        "document_id": "3ll2tlzr",
+        "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19)",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 77,
+          "Hybrid + TinyBERT100": 1,
+          "Hybrid + Haiku100": 77
+        }
+      },
+      {
+        "document_id": "e6h1qvdk",
+        "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19).",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 80,
+          "Hybrid + TinyBERT100": 2,
+          "Hybrid + Haiku100": 80
+        }
+      },
+      {
+        "document_id": "0paafp5j",
+        "title": "Anesthesia and COVID-19: What We Should Know and What We Should Do.",
+        "judgment": 0,
+        "ranks": {
+          "Hybrid": 7,
+          "Hybrid + TinyBERT100": 3,
+          "Hybrid + Haiku100": 7
+        }
+      },
+      {
+        "document_id": "cniyembt",
+        "title": "Could India be the origin of next COVID-19 like epidemic?",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 26,
+          "Hybrid + TinyBERT100": 4,
+          "Hybrid + Haiku100": 26
+        }
+      },
+      {
+        "document_id": "zd7smm8r",
+        "title": "Could India be the origin of next COVID-19 like epidemic?",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 28,
+          "Hybrid + TinyBERT100": 5,
+          "Hybrid + Haiku100": 28
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "12",
+    "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+    "metrics": {
+      "Hybrid": {
+        "Recall@100": 0.06168831168831169,
+        "nDCG@10": 0.30620397117438813,
+        "RR@10": 1.0
+      },
+      "Hybrid + TinyBERT100": {
+        "Recall@100": 0.06168831168831169,
+        "nDCG@10": 0.49594327090538753,
+        "RR@10": 1.0
+      },
+      "Hybrid + Haiku100": {
+        "Recall@100": 0.06168831168831169,
+        "nDCG@10": 0.5050987554128813,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.4738520152089774,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.5452393946378882,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "nyan7jnt",
+        "title": "The psychological impact of quarantine and how to reduce it: rapid review of the evidence",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 1,
+          "Hybrid + TinyBERT100": 16,
+          "Hybrid + Haiku100": 1
+        }
+      },
+      {
+        "document_id": "q49c71l1",
+        "title": "COVID-19 and quarantine orders: A practical approach",
+        "judgment": 0,
+        "ranks": {
+          "Hybrid": 3,
+          "Hybrid + TinyBERT100": 25,
+          "Hybrid + Haiku100": 2
+        }
+      },
+      {
+        "document_id": "ufbmmlmj",
+        "title": "Quarantine and its legal dimension",
+        "judgment": 0,
+        "ranks": {
+          "Hybrid": 2,
+          "Hybrid + TinyBERT100": 19,
+          "Hybrid + Haiku100": 3
+        }
+      },
+      {
+        "document_id": "s0zdqd6d",
+        "title": "How to improve adherence with quarantine: Rapid review of the evidence",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 13,
+          "Hybrid + TinyBERT100": 37,
+          "Hybrid + Haiku100": 4
+        }
+      },
+      {
+        "document_id": "9hrrkqgi",
+        "title": "How to improve adherence with quarantine: Rapid review of the evidence",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 16,
+          "Hybrid + TinyBERT100": 27,
+          "Hybrid + Haiku100": 5
+        }
+      },
+      {
+        "document_id": "q03884i9",
+        "title": "Achieving Safe, Effective and Compassionate Quarantine or Isolation of Older Adults with Dementia in Nursing Homes.",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 35,
+          "Hybrid + TinyBERT100": 1,
+          "Hybrid + Haiku100": 23
+        }
+      },
+      {
+        "document_id": "iphuh7wp",
+        "title": "Achieving Safe, Effective, and Compassionate Quarantine or Isolation of Older Adults With Dementia in Nursing Homes",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 31,
+          "Hybrid + TinyBERT100": 2,
+          "Hybrid + Haiku100": 24
+        }
+      },
+      {
+        "document_id": "1fo24dq8",
+        "title": "Quarantine hospitals are essential for COVID-19 contention.",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 49,
+          "Hybrid + TinyBERT100": 3,
+          "Hybrid + Haiku100": 25
+        }
+      },
+      {
+        "document_id": "yo2zancp",
+        "title": "Quarantine hospitals are essential for COVID-19 contention",
+        "judgment": 0,
+        "ranks": {
+          "Hybrid": 52,
+          "Hybrid + TinyBERT100": 4,
+          "Hybrid + Haiku100": 26
+        }
+      },
+      {
+        "document_id": "bu617h9z",
+        "title": "Quarantine Stressing Voluntary Compliance",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 38,
+          "Hybrid + TinyBERT100": 5,
+          "Hybrid + Haiku100": 65
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "25",
+    "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+    "metrics": {
+      "Hybrid": {
+        "Recall@100": 0.030245746691871456,
+        "nDCG@10": 0.5072380780124418,
+        "RR@10": 0.5
+      },
+      "Hybrid + TinyBERT100": {
+        "Recall@100": 0.030245746691871456,
+        "nDCG@10": 0.565747993246821,
+        "RR@10": 1.0
+      },
+      "Hybrid + Haiku100": {
+        "Recall@100": 0.030245746691871456,
+        "nDCG@10": 0.8884746192941302,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 0.9633180389503199,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "9k8r18x7",
+        "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 2,
+          "Hybrid + TinyBERT100": 1,
+          "Hybrid + Haiku100": 1
+        }
+      },
+      {
+        "document_id": "t996fbad",
+        "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 4,
+          "Hybrid + TinyBERT100": 2,
+          "Hybrid + Haiku100": 2
+        }
+      },
+      {
+        "document_id": "pd70i3d8",
+        "title": "Neutrophil-to-Lymphocyte Ratio Predicts Severe Illness Patients with 2019 Novel Coronavirus in the Early Stage",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 5,
+          "Hybrid + TinyBERT100": 3,
+          "Hybrid + Haiku100": 3
+        }
+      },
+      {
+        "document_id": "aph6yf7n",
+        "title": "The role of biomarkers in diagnosis of COVID-19 - A systematic review",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 3,
+          "Hybrid + TinyBERT100": 43,
+          "Hybrid + Haiku100": 4
+        }
+      },
+      {
+        "document_id": "r8mn4lzv",
+        "title": "The role of biomarkers in diagnosis of COVID-19 – A systematic review",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 6,
+          "Hybrid + TinyBERT100": 41,
+          "Hybrid + Haiku100": 5
+        }
+      },
+      {
+        "document_id": "o6bkxn7l",
+        "title": "A Diabetic Patient With 2019-nCoV (COVID-19) Infection Who Recovered and Was Discharged From Hospital",
+        "judgment": 0,
+        "ranks": {
+          "Hybrid": 97,
+          "Hybrid + TinyBERT100": 4,
+          "Hybrid + Haiku100": 35
+        }
+      },
+      {
+        "document_id": "e5uyahea",
+        "title": "A Diabetic Patient With 2019-nCoV (COVID-19) Infection Who Recovered and Was Discharged From Hospital",
+        "judgment": "unjudged",
+        "ranks": {
+          "Hybrid": 92,
+          "Hybrid + TinyBERT100": 5,
+          "Hybrid + Haiku100": 34
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "38",
+    "query": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+    "metrics": {
+      "Hybrid": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "Hybrid + TinyBERT100": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 0.924301329451995,
+        "RR@10": 1.0
+      },
+      "Hybrid + Haiku100": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "uxehz43v",
+        "title": "A dynamic immune response shapes COVID-19 progression",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 1,
+          "Hybrid + TinyBERT100": 6,
+          "Hybrid + Haiku100": 1
+        }
+      },
+      {
+        "document_id": "xm0n9iu4",
+        "title": "A Dynamic Immune Response Shapes COVID-19 Progression",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 2,
+          "Hybrid + TinyBERT100": 4,
+          "Hybrid + Haiku100": 2
+        }
+      },
+      {
+        "document_id": "iaatjew2",
+        "title": "The pathogenesis and treatment of the `Cytokine Storm' in COVID-19",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 3,
+          "Hybrid + TinyBERT100": 14,
+          "Hybrid + Haiku100": 3
+        }
+      },
+      {
+        "document_id": "fqlv35vo",
+        "title": "The pathogenesis and treatment of the `Cytokine Storm' in COVID-19",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 5,
+          "Hybrid + TinyBERT100": 13,
+          "Hybrid + Haiku100": 4
+        }
+      },
+      {
+        "document_id": "oj0zthe9",
+        "title": "COVID-19: a collision of complement, coagulation and inflammatory pathways",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 4,
+          "Hybrid + TinyBERT100": 20,
+          "Hybrid + Haiku100": 5
+        }
+      },
+      {
+        "document_id": "41gth6o0",
+        "title": "Inflammatory and Coagulative Considerations for the Management of Orthopaedic Trauma Patients With COVID-19: A Review of the Current Evidence and Our Surgical Experience",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 17,
+          "Hybrid + TinyBERT100": 1,
+          "Hybrid + Haiku100": 17
+        }
+      },
+      {
+        "document_id": "ldjqczvr",
+        "title": "Inflammatory and Coagulative Considerations for the Management of Orthopaedic Trauma Patients with COVID-19: A Review of the Current Evidence and Our Surgical Experience",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 19,
+          "Hybrid + TinyBERT100": 2,
+          "Hybrid + Haiku100": 19
+        }
+      },
+      {
+        "document_id": "2ilinc5k",
+        "title": "Potential role of endothelial cell surface ectopic redox complexes in COVID-19 disease pathogenesis",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 22,
+          "Hybrid + TinyBERT100": 3,
+          "Hybrid + Haiku100": 22
+        }
+      },
+      {
+        "document_id": "9xci72v0",
+        "title": "A close-up on COVID-19 and cardiovascular diseases",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 78,
+          "Hybrid + TinyBERT100": 5,
+          "Hybrid + Haiku100": 78
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "50",
+    "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+    "metrics": {
+      "Hybrid": {
+        "Recall@100": 0.15328467153284672,
+        "nDCG@10": 0.4489199511772205,
+        "RR@10": 1.0
+      },
+      "Hybrid + TinyBERT100": {
+        "Recall@100": 0.15328467153284672,
+        "nDCG@10": 0.6247009970358761,
+        "RR@10": 1.0
+      },
+      "Hybrid + Haiku100": {
+        "Recall@100": 0.15328467153284672,
+        "nDCG@10": 0.4489199511772205,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.6227346469545847,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.650990191731575,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "xbze5s3c",
+        "title": "An Evidence Based Perspective on mRNA-SARS-CoV-2 Vaccine Development",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 1,
+          "Hybrid + TinyBERT100": 2,
+          "Hybrid + Haiku100": 1
+        }
+      },
+      {
+        "document_id": "1v0f2dtx",
+        "title": "SARS-CoV-2 mRNA Vaccine Development Enabled by Prototype Pathogen Preparedness",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 2,
+          "Hybrid + TinyBERT100": 1,
+          "Hybrid + Haiku100": 2
+        }
+      },
+      {
+        "document_id": "m1bvurwi",
+        "title": "Rapid development of an inactivated vaccine for SARS-CoV-2",
+        "judgment": 0,
+        "ranks": {
+          "Hybrid": 3,
+          "Hybrid + TinyBERT100": 46,
+          "Hybrid + Haiku100": 3
+        }
+      },
+      {
+        "document_id": "8zzi6gu9",
+        "title": "From SARS-CoV to SARS-CoV-2: safety and broad-spectrum are important for coronavirus vaccine development",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 4,
+          "Hybrid + TinyBERT100": 5,
+          "Hybrid + Haiku100": 4
+        }
+      },
+      {
+        "document_id": "eq2ahtlc",
+        "title": "Vaccination strategies to combat novel corona virus SARS-CoV-2",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 5,
+          "Hybrid + TinyBERT100": 20,
+          "Hybrid + Haiku100": 5
+        }
+      },
+      {
+        "document_id": "ptvsie6m",
+        "title": "A single dose SARS-CoV-2 simulating particle vaccine induces potent neutralizing activities",
+        "judgment": 1,
+        "ranks": {
+          "Hybrid": 15,
+          "Hybrid + TinyBERT100": 3,
+          "Hybrid + Haiku100": 15
+        }
+      },
+      {
+        "document_id": "q77da2y3",
+        "title": "Designing a novel mRNA vaccine against SARS-CoV-2: An immunoinformatics approach",
+        "judgment": 2,
+        "ranks": {
+          "Hybrid": 17,
+          "Hybrid + TinyBERT100": 4,
+          "Hybrid + Haiku100": 17
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,402 @@
+{
+  "DRAFT-01": {
+    "query_id": "DRAFT-01",
+    "question": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+    "information_need": "How often a swab-based COVID diagnostic test misses an infected person.",
+    "grade_2_fully_relevant": "False-negative frequency or sensitivity in infected people, including repeat-swab studies that establish missed infections. Swab-based tests qualify; PCR need not be the only assay.",
+    "grade_1_partly_relevant": "Relevant explanations of sampling/timing errors without estimating missed infections, or related non-swab accuracy evidence.",
+    "grade_0_not_relevant": "Only faster test development, antibody-test availability, or population undercounting without test false-negative evidence."
+  },
+  "DRAFT-02": {
+    "query_id": "DRAFT-02",
+    "question": "How soon after exposure is a PCR test likely to pick COVID up?",
+    "information_need": "When PCR becomes able to detect infection after exposure.",
+    "grade_2_fully_relevant": "PCR detectability or false-negative rates by time since exposure; an explicit timing model or directly applicable testing-timing guidance also qualifies.",
+    "grade_1_partly_relevant": "Time since symptom onset without a clear exposure link, or PCR accuracy without timing.",
+    "grade_0_not_relevant": "Only incubation symptoms, quarantine duration, or laboratory turnaround speed."
+  },
+  "DRAFT-03": {
+    "query_id": "DRAFT-03",
+    "question": "Are saliva samples as reliable as nose swabs for PCR testing?",
+    "information_need": "Relative reliability of saliva and nasal swabs for PCR.",
+    "grade_2_fully_relevant": "Direct saliva-versus-nasal or nasopharyngeal PCR comparison, including agreement, detection rates or accuracy.",
+    "grade_1_partly_relevant": "Performance of one specimen type without a meaningful comparison, or analogous evidence from another infection.",
+    "grade_0_not_relevant": "Only testing speed, antibody assays or unrelated specimen types with no useful saliva/nasal comparison."
+  },
+  "DRAFT-04": {
+    "query_id": "DRAFT-04",
+    "question": "Can a swab I collect myself work as well as one taken by a nurse?",
+    "information_need": "Whether self-collected swabs perform as well as clinician-collected swabs.",
+    "grade_2_fully_relevant": "Direct evaluation of self-versus-clinician collection for COVID detection, with agreement, accuracy or collection adequacy outcomes.",
+    "grade_1_partly_relevant": "Self-collection feasibility or acceptance without diagnostic performance, or useful related collection-method evidence.",
+    "grade_0_not_relevant": "Only access to home testing or delivery of kits, without information about collection reliability."
+  },
+  "DRAFT-05": {
+    "query_id": "DRAFT-05",
+    "question": "If a lab tests several people's samples together, can it miss infections?",
+    "information_need": "Whether combining several samples reduces the chance of detecting an infection.",
+    "grade_2_fully_relevant": "Pooled COVID testing with dilution effects, detection limits, missed infections, sensitivity or an explicit model of those outcomes.",
+    "grade_1_partly_relevant": "Pooling feasibility, cost or throughput with limited detection-performance information.",
+    "grade_0_not_relevant": "Population prevalence estimates or testing availability without a substantive pooling-accuracy connection."
+  },
+  "DRAFT-06": {
+    "query_id": "DRAFT-06",
+    "question": "Can a chest CT tell COVID apart from other kinds of pneumonia?",
+    "information_need": "Whether CT distinguishes COVID from other pneumonias.",
+    "grade_2_fully_relevant": "Diagnostic discrimination using non-COVID pneumonia controls, specificity/accuracy results, or a direct synthesis of distinguishing imaging evidence.",
+    "grade_1_partly_relevant": "COVID CT appearances without adequate differential comparison, or related differential-imaging context.",
+    "grade_0_not_relevant": "Only severity scoring, transmission or non-lung imaging with no diagnostic discrimination evidence."
+  },
+  "DRAFT-07": {
+    "query_id": "DRAFT-07",
+    "question": "My PCR report has a Ct number. What does that actually measure?",
+    "information_need": "What the PCR cycle-threshold number measures and how it should be interpreted.",
+    "grade_2_fully_relevant": "Explanation of Ct measurement, its relationship to detected nucleic acid, assay dependence or interpretation limits. A general PCR methods paper can qualify without a COVID cohort.",
+    "grade_1_partly_relevant": "COVID studies using Ct substantively but explaining its measurement or interpretation only partly.",
+    "grade_0_not_relevant": "A bare Ct mention, a non-PCR score, or prognosis claims that provide no explanation of the measurement."
+  },
+  "DRAFT-08": {
+    "query_id": "DRAFT-08",
+    "question": "Why would two labs get different PCR results from the same sample?",
+    "information_need": "Why laboratories can disagree when testing the same sample by PCR.",
+    "grade_2_fully_relevant": "Inter-laboratory comparisons, assay/target/cutoff differences, calibration, extraction or handling effects explicitly connected to discrepant results.",
+    "grade_1_partly_relevant": "Single-laboratory reproducibility or test-accuracy work that provides useful but indirect explanations.",
+    "grade_0_not_relevant": "Differences between patients or disease rates without laboratory-result comparability."
+  },
+  "DRAFT-09": {
+    "query_id": "DRAFT-09",
+    "question": "How do labs stop one sample contaminating another during COVID testing?",
+    "information_need": "How to prevent analytical cross-contamination between COVID test samples.",
+    "grade_2_fully_relevant": "Laboratory quality-control evidence or procedures addressing carryover, cross-sample contamination or contamination-related false positives.",
+    "grade_1_partly_relevant": "General molecular-testing contamination control with useful applicability but little COVID-specific detail.",
+    "grade_0_not_relevant": "Only person-to-person transmission, staff PPE or environmental disinfection without analytical sample contamination."
+  },
+  "DRAFT-10": {
+    "query_id": "DRAFT-10",
+    "question": "How do researchers check whether a COVID test is accurate if PCR can miss cases too?",
+    "information_need": "How diagnostic accuracy can be evaluated when the reference test is imperfect.",
+    "grade_2_fully_relevant": "Composite references, repeated testing, clinical adjudication, latent-class or other methods explicitly addressing imperfect reference standards. General diagnostic-method papers can qualify.",
+    "grade_1_partly_relevant": "An accuracy study recognizing reference-test limitations without explaining how they are handled.",
+    "grade_0_not_relevant": "Only test speed, assay availability or accuracy claims that never address the imperfect-reference problem."
+  },
+  "DRAFT-11": {
+    "query_id": "DRAFT-11",
+    "question": "Does lying on your stomach help if you're awake and struggling to breathe with COVID?",
+    "information_need": "Whether prone positioning helps awake, non-intubated COVID patients with breathing difficulty.",
+    "grade_2_fully_relevant": "Outcomes, comparisons or directly applicable guidance on awake proning, including oxygenation, intubation need, feasibility and harms.",
+    "grade_1_partly_relevant": "Proning only in intubated patients, non-COVID awake-proning evidence, or limited useful positioning context.",
+    "grade_0_not_relevant": "General respiratory care with no substantive prone-positioning evidence."
+  },
+  "DRAFT-12": {
+    "query_id": "DRAFT-12",
+    "question": "When is high-flow oxygen useful instead of a breathing machine for COVID?",
+    "information_need": "When high-flow oxygen is a useful alternative or step before invasive ventilation.",
+    "grade_2_fully_relevant": "COVID high-flow oxygen outcomes, patient-selection/escalation criteria, comparative evidence or directly applicable respiratory-support guidance.",
+    "grade_1_partly_relevant": "High-flow oxygen discussion without useful outcomes/selection information, or analogous non-COVID respiratory evidence.",
+    "grade_0_not_relevant": "Only resource rationing, oxygen supplies or mortality rates without evaluating the support strategy."
+  },
+  "DRAFT-13": {
+    "query_id": "DRAFT-13",
+    "question": "For someone with COVID on a ventilator, does using lower pressure help protect their lungs?",
+    "information_need": "Whether lung-protective ventilator pressures/settings help intubated COVID patients.",
+    "grade_2_fully_relevant": "COVID ventilation-pressure/volume strategies linked to lung injury, outcomes or directly applicable management guidance.",
+    "grade_1_partly_relevant": "COVID respiratory mechanics without a clear setting strategy, or useful non-COVID ARDS ventilation evidence.",
+    "grade_0_not_relevant": "Negative-pressure isolation rooms, oxygen delivery in non-intubated patients only, or unrelated pressure measurements."
+  },
+  "DRAFT-14": {
+    "query_id": "DRAFT-14",
+    "question": "How do doctors know when a COVID patient is ready to come off a ventilator?",
+    "information_need": "How to assess readiness to stop invasive ventilation in COVID patients.",
+    "grade_2_fully_relevant": "Weaning, spontaneous-breathing assessment, extubation criteria, liberation outcomes or practical COVID-specific guidance.",
+    "grade_1_partly_relevant": "Related ventilator management without readiness criteria, or applicable non-COVID weaning evidence.",
+    "grade_0_not_relevant": "Hospital admission/triage decisions or long-term recovery studies with no ventilator-liberation information."
+  },
+  "DRAFT-15": {
+    "query_id": "DRAFT-15",
+    "question": "Can starting physio in ICU help someone with COVID get off the ventilator sooner?",
+    "information_need": "Whether physiotherapy begun in ICU helps ventilated COVID patients come off support sooner.",
+    "grade_2_fully_relevant": "Early ICU mobilisation/physiotherapy with ventilator duration, liberation or relevant weaning outcomes; a direct synthesis also qualifies.",
+    "grade_1_partly_relevant": "Acute ICU rehabilitation addressing feasibility/function but not ventilation outcomes, or analogous critical-care evidence.",
+    "grade_0_not_relevant": "Only post-discharge rehabilitation or community exercise without acute ICU treatment information."
+  },
+  "DRAFT-16": {
+    "query_id": "DRAFT-16",
+    "question": "Should tube feeding start early for someone in ICU with COVID?",
+    "information_need": "Whether and when to begin enteral tube feeding during COVID critical illness.",
+    "grade_2_fully_relevant": "Early-versus-later enteral nutrition, timing criteria, feasibility, safety or patient outcomes in COVID ICU care.",
+    "grade_1_partly_relevant": "General COVID nutrition support without useful timing information, or relevant non-COVID critical-care guidance.",
+    "grade_0_not_relevant": "Vitamin supplements alone, household food habits or community food access."
+  },
+  "DRAFT-17": {
+    "query_id": "DRAFT-17",
+    "question": "When should dialysis start if a COVID patient's kidneys are failing?",
+    "information_need": "When to initiate dialysis/renal replacement therapy for acute kidney failure during COVID.",
+    "grade_2_fully_relevant": "Initiation timing, clinical indications, comparisons or management guidance for COVID-associated acute kidney failure.",
+    "grade_1_partly_relevant": "Acute kidney injury burden or dialysis outcomes without initiation decisions; analogous non-COVID timing evidence.",
+    "grade_0_not_relevant": "Routine maintenance-dialysis scheduling/access alone, or unrelated organ complications."
+  },
+  "DRAFT-18": {
+    "query_id": "DRAFT-18",
+    "question": "How do hospitals safely move a COVID patient on ECMO to another hospital?",
+    "information_need": "How to transfer a patient already receiving ECMO between hospitals during COVID.",
+    "grade_2_fully_relevant": "Transport planning, equipment, team procedures, monitoring, feasibility or adverse events for such transfers.",
+    "grade_1_partly_relevant": "General ECMO retrieval/transport evidence without COVID, or COVID ECMO discussion with limited transport information.",
+    "grade_0_not_relevant": "Only ECMO allocation, indications or efficacy without anything useful about transfer."
+  },
+  "DRAFT-19": {
+    "query_id": "DRAFT-19",
+    "question": "Can bedside ultrasound help doctors follow lung changes in someone with COVID?",
+    "information_need": "Whether bedside lung ultrasound can monitor changes during COVID illness.",
+    "grade_2_fully_relevant": "Serial lung-ultrasound assessment, tracking progression/response, practical monitoring utility or directly applicable guidance.",
+    "grade_1_partly_relevant": "One-time diagnostic lung-ultrasound findings without monitoring, or related non-COVID monitoring evidence.",
+    "grade_0_not_relevant": "Ultrasound of unrelated organs or imaging papers with no useful lung-ultrasound content."
+  },
+  "DRAFT-20": {
+    "query_id": "DRAFT-20",
+    "question": "Does a video laryngoscope make it easier to intubate a COVID patient?",
+    "information_need": "Whether video laryngoscopy improves the practical performance of intubating COVID patients.",
+    "grade_2_fully_relevant": "Device comparisons, first-pass success, intubation time, ease, or directly applicable airway guidance addressing video laryngoscopy.",
+    "grade_1_partly_relevant": "COVID airway management with limited device-performance information, or relevant non-COVID device comparisons.",
+    "grade_0_not_relevant": "General PPE or staff infection risk without substantive airway-device information."
+  },
+  "DRAFT-21": {
+    "query_id": "DRAFT-21",
+    "question": "If I have COVID when I go into labour, would I need a C-section?",
+    "information_need": "Whether maternal COVID changes the need for caesarean versus vaginal delivery.",
+    "grade_2_fully_relevant": "Delivery-mode indications, comparisons, maternal/neonatal outcomes linked to mode, or guidance directly addressing the decision.",
+    "grade_1_partly_relevant": "Pregnancy/COVID outcomes or transmission findings that inform the context but do not address delivery choice.",
+    "grade_0_not_relevant": "Only general childhood COVID outcomes or pregnancy topics unrelated to delivery mode."
+  },
+  "DRAFT-22": {
+    "query_id": "DRAFT-22",
+    "question": "Can someone with COVID still have an epidural during labour?",
+    "information_need": "Whether epidural labour analgesia is feasible and safe during maternal COVID.",
+    "grade_2_fully_relevant": "Labour epidural/neuraxial analgesia with COVID-specific safety, contraindications, feasibility or guidance.",
+    "grade_1_partly_relevant": "Broader obstetric anaesthesia or non-obstetric COVID neuraxial evidence with useful indirect information.",
+    "grade_0_not_relevant": "Antiviral treatment, non-anaesthetic delivery topics, or general COVID care with no useful neuraxial content."
+  },
+  "DRAFT-23": {
+    "query_id": "DRAFT-23",
+    "question": "Does COVID in pregnancy mean the baby needs extra monitoring before birth?",
+    "information_need": "Whether maternal COVID calls for additional fetal monitoring before birth.",
+    "grade_2_fully_relevant": "Antenatal surveillance/monitoring recommendations, serial assessment evidence or data directly evaluating extra fetal monitoring.",
+    "grade_1_partly_relevant": "Pregnancy or fetal outcomes that motivate concern but do not address monitoring; related non-COVID surveillance evidence.",
+    "grade_0_not_relevant": "Only postnatal infection/outcomes or delivery-mode discussion without prenatal monitoring relevance."
+  },
+  "DRAFT-24": {
+    "query_id": "DRAFT-24",
+    "question": "How did hospitals decide which non-urgent operations to postpone during COVID?",
+    "information_need": "How hospitals prioritised deferring or continuing non-urgent operations during the pandemic.",
+    "grade_2_fully_relevant": "Elective-surgery postponement criteria, prioritisation frameworks, scheduling decisions or evaluations of those decisions.",
+    "grade_1_partly_relevant": "Cancellation volumes, service disruption or operative guidance without clear deferral criteria.",
+    "grade_0_not_relevant": "Only prioritising infected patients for ICU care or routine clinical triage unrelated to planned surgery."
+  },
+  "DRAFT-25": {
+    "query_id": "DRAFT-25",
+    "question": "Were people without COVID waiting longer to get help for a heart attack?",
+    "information_need": "Whether people without COVID experienced delays seeking or receiving heart-attack care during the pandemic.",
+    "grade_2_fully_relevant": "Heart-attack/acute-coronary-syndrome care delays during pandemic restrictions with an explicitly non-COVID population or a separately reported non-COVID subgroup. Includes delays seeking help, reaching hospital or receiving treatment.",
+    "grade_1_partly_relevant": "Changes in cardiac emergency attendance or care access without clear delay evidence or infection-status separation.",
+    "grade_0_not_relevant": "Only cardiac damage caused by COVID infection, without the care-delay question."
+  },
+  "DRAFT-26": {
+    "query_id": "DRAFT-26",
+    "question": "Did cancer treatment get delayed because of COVID restrictions?",
+    "information_need": "Whether pandemic restrictions disrupted or delayed cancer treatment.",
+    "grade_2_fully_relevant": "Oncology treatment postponement, interruption, scheduling/access changes or their consequences during the pandemic.",
+    "grade_1_partly_relevant": "Cancer-service guidance or patient concerns without clear treatment-disruption evidence.",
+    "grade_0_not_relevant": "Cancer drugs repurposed for COVID, or infection risk in cancer patients without treatment-access information."
+  },
+  "DRAFT-27": {
+    "query_id": "DRAFT-27",
+    "question": "Could children still get their usual vaccinations during lockdown?",
+    "information_need": "Whether routine childhood immunisation remained accessible during lockdown.",
+    "grade_2_fully_relevant": "Non-COVID childhood vaccination access, delivery, uptake, missed doses or coverage changes during restrictions.",
+    "grade_1_partly_relevant": "General child-health service barriers with limited vaccination-specific information.",
+    "grade_0_not_relevant": "COVID vaccine candidates, infected-child outcomes or school reopening alone."
+  },
+  "DRAFT-28": {
+    "query_id": "DRAFT-28",
+    "question": "Were people missing TB diagnosis or treatment during the pandemic?",
+    "information_need": "Whether pandemic disruption caused missed/delayed tuberculosis diagnosis or treatment.",
+    "grade_2_fully_relevant": "TB service access, notifications linked to detection disruption, diagnostic delays, treatment interruptions or service-continuity evidence.",
+    "grade_1_partly_relevant": "General TB/pandemic service discussion without clear access/disruption evidence.",
+    "grade_0_not_relevant": "TB/COVID clinical co-management or drug interactions without service-access information."
+  },
+  "DRAFT-29": {
+    "query_id": "DRAFT-29",
+    "question": "How well did routine GP appointments by video work during lockdown?",
+    "information_need": "How well video consultations delivered routine primary care during lockdown.",
+    "grade_2_fully_relevant": "Routine GP/primary-care video consultations evaluated for quality, access, continuity, patient experience or effectiveness during restrictions.",
+    "grade_1_partly_relevant": "Telephone-only or specialist telemedicine evidence, or unevaluated video-service proposals with useful related information.",
+    "grade_0_not_relevant": "Psychiatric/general pandemic outcomes or hospital care with no useful remote primary-care information."
+  },
+  "DRAFT-30": {
+    "query_id": "DRAFT-30",
+    "question": "Did people have trouble getting contraception during lockdown?",
+    "information_need": "Whether people could obtain contraception during pandemic restrictions.",
+    "grade_2_fully_relevant": "Contraceptive-service availability, supply, appointments, access barriers or use affected by restrictions.",
+    "grade_1_partly_relevant": "Broader sexual/reproductive service disruption with limited contraceptive-specific evidence.",
+    "grade_0_not_relevant": "Delivery-mode decisions, pregnancy infection outcomes or unrelated reproductive biology."
+  },
+  "DRAFT-31": {
+    "query_id": "DRAFT-31",
+    "question": "Can COVID damage kidneys that were healthy before the infection?",
+    "information_need": "Whether acute kidney damage occurs in infected people without pre-existing kidney disease.",
+    "grade_2_fully_relevant": "New kidney injury in COVID patients whose prior kidney health is explicitly described or separated in analysis. Evidence against an increased risk can also be fully relevant.",
+    "grade_1_partly_relevant": "General COVID kidney injury where baseline kidney status is unclear, or mechanisms without the requested population detail.",
+    "grade_0_not_relevant": "Only chronic dialysis service operations or unrelated complications."
+  },
+  "DRAFT-32": {
+    "query_id": "DRAFT-32",
+    "question": "Can COVID cause liver problems before someone has received any treatment?",
+    "information_need": "Whether liver abnormalities occur before COVID treatment, rather than being attributable only to drugs.",
+    "grade_2_fully_relevant": "Hepatic findings at presentation/before treatment, or evidence explicitly distinguishing infection-related findings from medication effects.",
+    "grade_1_partly_relevant": "COVID liver abnormalities with unclear timing or mixed treated/untreated populations.",
+    "grade_0_not_relevant": "Only treatment-induced liver toxicity or unrelated liver disease without pre-treatment COVID information."
+  },
+  "DRAFT-33": {
+    "query_id": "DRAFT-33",
+    "question": "Can COVID trigger a stroke in someone who was otherwise healthy?",
+    "information_need": "Whether stroke occurs during COVID in people previously described as otherwise healthy.",
+    "grade_2_fully_relevant": "COVID-associated stroke cases or analyses explicitly addressing prior health/risk status, including evidence against the proposed association.",
+    "grade_1_partly_relevant": "General COVID stroke studies with unclear prior health or mixed risk groups.",
+    "grade_0_not_relevant": "Only cardiac injury, general mortality or inflammatory mechanisms without useful stroke evidence."
+  },
+  "DRAFT-34": {
+    "query_id": "DRAFT-34",
+    "question": "How do doctors treat blood clots in COVID patients without causing too much bleeding?",
+    "information_need": "How anticoagulant treatment balances clot prevention/treatment with bleeding risk in COVID.",
+    "grade_2_fully_relevant": "Anticoagulation strategy, dose/intensity, selection or monitoring explicitly addressing thrombotic and bleeding tradeoffs.",
+    "grade_1_partly_relevant": "Clot burden or anticoagulation discussion without a clear bleeding/treatment-balance assessment.",
+    "grade_0_not_relevant": "Only explanations of death or inflammation without useful clot-treatment information."
+  },
+  "DRAFT-35": {
+    "query_id": "DRAFT-35",
+    "question": "Should someone with asthma keep using their regular inhaler if they get COVID?",
+    "information_need": "Whether maintenance asthma inhalers should be continued when a person has COVID.",
+    "grade_2_fully_relevant": "Continuation/withdrawal decisions, maintenance-inhaler safety or guidance for people with asthma and COVID.",
+    "grade_1_partly_relevant": "Asthma/COVID risk or respiratory medication evidence without a clear maintenance-treatment decision.",
+    "grade_0_not_relevant": "Systemic steroid trials in hospitalised non-asthma populations alone, or unrelated antiviral therapy."
+  },
+  "DRAFT-36": {
+    "query_id": "DRAFT-36",
+    "question": "Do transplant patients need changes to their anti-rejection medicines if they get COVID?",
+    "information_need": "How to manage existing anti-rejection medication when a transplant recipient develops COVID.",
+    "grade_2_fully_relevant": "Continuing, reducing or stopping transplant immunosuppression, relevant interactions, rejection consequences or management guidance.",
+    "grade_1_partly_relevant": "COVID outcomes in transplant recipients with limited medication-management detail.",
+    "grade_0_not_relevant": "General post-infection immunity, non-transplant immunosuppression or unrelated transplantation topics."
+  },
+  "DRAFT-37": {
+    "query_id": "DRAFT-37",
+    "question": "Should people with HIV keep taking their usual medicines while being treated for COVID?",
+    "information_need": "Whether established HIV treatment can continue during COVID care.",
+    "grade_2_fully_relevant": "Antiretroviral continuation, interactions, compatibility or management guidance for people living with HIV who receive COVID treatment.",
+    "grade_1_partly_relevant": "HIV/COVID co-infection outcomes with little routine-treatment management information.",
+    "grade_0_not_relevant": "HIV drugs used experimentally against COVID in people without HIV, without compatibility/continuation information."
+  },
+  "DRAFT-38": {
+    "query_id": "DRAFT-38",
+    "question": "Can someone be treated for TB and COVID at the same time?",
+    "information_need": "Whether and how active tuberculosis and COVID can be treated concurrently.",
+    "grade_2_fully_relevant": "Concurrent treatment, drug compatibility/interactions, sequencing, safety or outcomes directly addressing co-management.",
+    "grade_1_partly_relevant": "Co-infection diagnosis/outcomes without useful concurrent-treatment information.",
+    "grade_0_not_relevant": "TB service disruption alone or repurposing a drug without active TB/COVID co-management."
+  },
+  "DRAFT-39": {
+    "query_id": "DRAFT-39",
+    "question": "How do doctors tell dengue apart from COVID when the symptoms look alike?",
+    "information_need": "How to distinguish dengue from COVID when presentations overlap.",
+    "grade_2_fully_relevant": "Differential diagnostic reasoning, comparative tests/features, or misleading/cross-reactive results explicitly addressing both diseases.",
+    "grade_1_partly_relevant": "Co-infection reports or descriptions of only one disease with limited differential information.",
+    "grade_0_not_relevant": "Seasonal-flu comparisons alone or unrelated infection/symptom inventories."
+  },
+  "DRAFT-40": {
+    "query_id": "DRAFT-40",
+    "question": "Do COVID patients need antibiotics if there's no sign of a bacterial infection?",
+    "information_need": "Whether antibiotics are justified for COVID patients without evidence of bacterial infection.",
+    "grade_2_fully_relevant": "Antibiotic prescribing/withholding, empirical-use criteria, stewardship, benefit/harms or guidance addressing absent/unconfirmed bacterial infection.",
+    "grade_1_partly_relevant": "Bacterial co-infection prevalence or treatment of confirmed bacterial infections that provides useful prescribing context.",
+    "grade_0_not_relevant": "Antiviral drug studies, animal screening or unrelated antibiotic use without the stewardship question."
+  },
+  "DRAFT-41": {
+    "query_id": "DRAFT-41",
+    "question": "Did air pollution drop when cities went into lockdown?",
+    "information_need": "Whether lockdown changed ambient air pollution in cities.",
+    "grade_2_fully_relevant": "Measured or modelled pollution changes during restrictions, including increases, decreases or no change, with a meaningful temporal/comparison basis.",
+    "grade_1_partly_relevant": "Urban emissions/mobility/policy information without direct air-quality results.",
+    "grade_0_not_relevant": "Weather effects on viral survival/transmission or pollution-health associations without lockdown-related air-quality change."
+  },
+  "DRAFT-42": {
+    "query_id": "DRAFT-42",
+    "question": "Did road accidents go down during lockdown?",
+    "information_need": "Whether road accidents or traffic injuries changed during lockdown.",
+    "grade_2_fully_relevant": "Road-accident, traffic-injury or trauma changes linked to restrictions, including severity or counts with an interpretable comparison.",
+    "grade_1_partly_relevant": "Traffic volume or mobility changes without accident/injury outcomes.",
+    "grade_0_not_relevant": "Violent crime, domestic violence or infection transmission alone."
+  },
+  "DRAFT-43": {
+    "query_id": "DRAFT-43",
+    "question": "Did working from home change how much people moved or exercised?",
+    "information_need": "Whether working from home changed physical activity or sitting time.",
+    "grade_2_fully_relevant": "Activity, exercise, movement or sedentary behaviour explicitly linked to home-working populations during the pandemic.",
+    "grade_1_partly_relevant": "General lockdown activity changes without separating home working, or home-working studies with limited activity outcomes.",
+    "grade_0_not_relevant": "Mental-health effects or infection outcomes without physical-activity information."
+  },
+  "DRAFT-44": {
+    "query_id": "DRAFT-44",
+    "question": "Did people change what they ate during lockdown?",
+    "information_need": "Whether eating habits changed during lockdown.",
+    "grade_2_fully_relevant": "Diet, food choice, meal patterns, snacking or nutritional intake changes during restrictions, including no change.",
+    "grade_1_partly_relevant": "Food purchasing/access or broad lifestyle changes without clear eating-behaviour findings.",
+    "grade_0_not_relevant": "Vitamin/drug treatment of COVID or household affordability alone without useful dietary-behaviour information."
+  },
+  "DRAFT-45": {
+    "query_id": "DRAFT-45",
+    "question": "Could families still afford enough food during lockdown?",
+    "information_need": "Whether households could afford/access sufficient food during lockdown.",
+    "grade_2_fully_relevant": "Household food insecurity, food affordability, access barriers or adequacy during restrictions.",
+    "grade_1_partly_relevant": "Income/employment/supply disruption with limited food-security outcomes.",
+    "grade_0_not_relevant": "Food preferences alone, clinical feeding or supplement treatment without household food-access relevance."
+  },
+  "DRAFT-46": {
+    "query_id": "DRAFT-46",
+    "question": "How did COVID affect the supply of donated blood?",
+    "information_need": "How the pandemic affected blood donation availability and blood-service supplies.",
+    "grade_2_fully_relevant": "Donation/collection changes, blood-stock shortages, supply disruption or strategies/outcomes maintaining supply during COVID.",
+    "grade_1_partly_relevant": "Transfusion demand or blood-service management with limited supply information.",
+    "grade_0_not_relevant": "Only whether blood transmits the virus, or unrelated clinical blood measurements."
+  },
+  "DRAFT-47": {
+    "query_id": "DRAFT-47",
+    "question": "How did dialysis centres keep regular treatments going during COVID?",
+    "information_need": "How maintenance dialysis centres kept regular treatment available during COVID.",
+    "grade_2_fully_relevant": "Scheduling, transport, access, service adaptations or continuity/outcomes of ongoing maintenance dialysis during the pandemic.",
+    "grade_1_partly_relevant": "Infection risk or centre guidance with limited continuity/access detail.",
+    "grade_0_not_relevant": "Timing of acute dialysis for new kidney failure without maintenance-service information."
+  },
+  "DRAFT-48": {
+    "query_id": "DRAFT-48",
+    "question": "How much extra medical waste did hospitals produce during COVID?",
+    "information_need": "How much additional healthcare waste was generated during COVID.",
+    "grade_2_fully_relevant": "Measured or projected medical-waste quantities, composition or capacity burdens explicitly addressing increased generation.",
+    "grade_1_partly_relevant": "Waste-handling guidance or qualitative concerns without useful quantity/capacity estimates.",
+    "grade_0_not_relevant": "Viral survival on surfaces or disinfectant effectiveness alone."
+  },
+  "DRAFT-49": {
+    "query_id": "DRAFT-49",
+    "question": "How did hospitals work out how much protective gear they'd need?",
+    "information_need": "How hospitals estimated protective-equipment requirements.",
+    "grade_2_fully_relevant": "PPE consumption/demand models, forecasting methods, stock planning or evaluations of requirement estimates.",
+    "grade_1_partly_relevant": "PPE shortages or procurement problems without a substantive estimation/planning method.",
+    "grade_0_not_relevant": "Mask efficacy/type comparisons or general infection prevention without supply-estimation relevance."
+  },
+  "DRAFT-50": {
+    "query_id": "DRAFT-50",
+    "question": "Did changing staff rotas help hospitals keep COVID wards running?",
+    "information_need": "Whether changing staffing schedules helped maintain COVID ward coverage.",
+    "grade_2_fully_relevant": "Rota/staff-deployment evaluations, simulations or specified staffing plans connecting schedule changes to ward cover, capacity or service continuity.",
+    "grade_1_partly_relevant": "Staff absence/headcounts or proposed schedules without a clear link to coverage effectiveness.",
+    "grade_0_not_relevant": "Burnout or other staff mental-health effects alone, or patient triage without staffing-schedule information."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "DRAFT-03": {
+    "query_id": "DRAFT-03",
+    "question": "Are saliva samples as reliable as nose swabs for PCR testing?",
+    "information_need": "Relative reliability of saliva and nasal swabs for PCR.",
+    "grade_2_fully_relevant": "Direct saliva-versus-nasal or nasopharyngeal PCR comparison, including agreement, detection rates or accuracy.",
+    "grade_1_partly_relevant": "Performance of one specimen type without a meaningful comparison, or analogous evidence from another infection.",
+    "grade_0_not_relevant": "Only testing speed, antibody assays or unrelated specimen types with no useful saliva/nasal comparison."
+  },
+  "DRAFT-11": {
+    "query_id": "DRAFT-11",
+    "question": "Does lying on your stomach help if you're awake and struggling to breathe with COVID?",
+    "information_need": "Whether prone positioning helps awake, non-intubated COVID patients with breathing difficulty.",
+    "grade_2_fully_relevant": "Outcomes, comparisons or directly applicable guidance on awake proning, including oxygenation, intubation need, feasibility and harms.",
+    "grade_1_partly_relevant": "Proning only in intubated patients, non-COVID awake-proning evidence, or limited useful positioning context.",
+    "grade_0_not_relevant": "General respiratory care with no substantive prone-positioning evidence."
+  },
+  "DRAFT-25": {
+    "query_id": "DRAFT-25",
+    "question": "Were people without COVID waiting longer to get help for a heart attack?",
+    "information_need": "Whether people without COVID experienced delays seeking or receiving heart-attack care during the pandemic.",
+    "grade_2_fully_relevant": "Heart-attack/acute-coronary-syndrome care delays during pandemic restrictions with an explicitly non-COVID population or a separately reported non-COVID subgroup. Includes delays seeking help, reaching hospital or receiving treatment.",
+    "grade_1_partly_relevant": "Changes in cardiac emergency attendance or care access without clear delay evidence or infection-status separation.",
+    "grade_0_not_relevant": "Only cardiac damage caused by COVID infection, without the care-delay question."
+  },
+  "DRAFT-35": {
+    "query_id": "DRAFT-35",
+    "question": "Should someone with asthma keep using their regular inhaler if they get COVID?",
+    "information_need": "Whether maintenance asthma inhalers should be continued when a person has COVID.",
+    "grade_2_fully_relevant": "Continuation/withdrawal decisions, maintenance-inhaler safety or guidance for people with asthma and COVID.",
+    "grade_1_partly_relevant": "Asthma/COVID risk or respiratory medication evidence without a clear maintenance-treatment decision.",
+    "grade_0_not_relevant": "Systemic steroid trials in hospitalised non-asthma populations alone, or unrelated antiviral therapy."
+  },
+  "DRAFT-45": {
+    "query_id": "DRAFT-45",
+    "question": "Could families still afford enough food during lockdown?",
+    "information_need": "Whether households could afford/access sufficient food during lockdown.",
+    "grade_2_fully_relevant": "Household food insecurity, food affordability, access barriers or adequacy during restrictions.",
+    "grade_1_partly_relevant": "Income/employment/supply disruption with limited food-security outcomes.",
+    "grade_0_not_relevant": "Food preferences alone, clinical feeding or supplement treatment without household food-access relevance."
+  }
+}

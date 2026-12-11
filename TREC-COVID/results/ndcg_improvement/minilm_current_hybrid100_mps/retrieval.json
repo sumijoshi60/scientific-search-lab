@@ -1,0 +1,415 @@
+{
+  "pool": "current_hybrid100",
+  "device": "mps",
+  "queries": 50,
+  "candidates_per_query": 100,
+  "latency_ms": {
+    "median": 1504.3133540311828,
+    "p95": 2058.033189107664,
+    "maximum": 2146.972624817863
+  },
+  "peak_rss_bytes": 431620096,
+  "timing": "Reranking only, including tokenization, compute and sorting; retrieval/database lookup/loading excluded",
+  "timings": [
+    {
+      "query_id": "1",
+      "seconds": 1.4003703331109136,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "2",
+      "seconds": 1.102248374838382,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "3",
+      "seconds": 1.6176868749316782,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "4",
+      "seconds": 0.9967889999970794,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "5",
+      "seconds": 1.8970932909287512,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "6",
+      "seconds": 1.2640806250274181,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "7",
+      "seconds": 1.9160725828260183,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "8",
+      "seconds": 1.5334077088627964,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "9",
+      "seconds": 0.9092879169620574,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "10",
+      "seconds": 1.4280686669517308,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "11",
+      "seconds": 1.3176756659522653,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "12",
+      "seconds": 1.5226904160808772,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "13",
+      "seconds": 1.130595583934337,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "14",
+      "seconds": 1.1787143328692764,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "15",
+      "seconds": 1.0873389579355717,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "16",
+      "seconds": 1.1467429581098258,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "17",
+      "seconds": 1.4904366249684244,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "18",
+      "seconds": 1.3098475001752377,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "19",
+      "seconds": 1.1474994998425245,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "20",
+      "seconds": 1.5550598339177668,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "21",
+      "seconds": 2.081273457966745,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "22",
+      "seconds": 1.6165009588003159,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "23",
+      "seconds": 1.5600916249677539,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "24",
+      "seconds": 1.6297074579633772,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "25",
+      "seconds": 1.9901604170445353,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "26",
+      "seconds": 1.192635958082974,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "27",
+      "seconds": 1.563346500042826,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "28",
+      "seconds": 1.948851166991517,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "29",
+      "seconds": 2.146972624817863,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "30",
+      "seconds": 1.5739334591198713,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "31",
+      "seconds": 1.2113462500274181,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "32",
+      "seconds": 1.7519161249510944,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "33",
+      "seconds": 1.2119658750016242,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "34",
+      "seconds": 1.1603293339721859,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "35",
+      "seconds": 1.5380595410242677,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "36",
+      "seconds": 2.007832875009626,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "37",
+      "seconds": 2.0217041249852628,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "38",
+      "seconds": 1.6939335830975324,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "39",
+      "seconds": 1.4803334588650614,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "40",
+      "seconds": 2.106122083030641,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "41",
+      "seconds": 1.5181900830939412,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "42",
+      "seconds": 1.1767017079982907,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "43",
+      "seconds": 0.998887165915221,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "44",
+      "seconds": 1.3851800840348005,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "45",
+      "seconds": 0.8796992090065032,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "46",
+      "seconds": 1.6145162910688668,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "47",
+      "seconds": 1.1340720420703292,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "48",
+      "seconds": 1.1721230829134583,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "49",
+      "seconds": 2.029628416057676,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    },
+    {
+      "query_id": "50",
+      "seconds": 1.7012802080716938,
+      "candidates": 100,
+      "unique_texts": 100,
+      "device": "mps",
+      "batch_size": 16
+    }
+  ]
+}

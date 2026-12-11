@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-8f7e0bf9552374a1d41d",
+  "title": "Dwindling blood reserves: An ominous downside of COVID-19 pandemic",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 99,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "• Transfusion therapy is vital to ensure a healthy community. Thus, a safe and reliable reserve of blood is necessary, even in the face of widespread illness. • Since the outbreak of the novel coronavirus, a decline in blood supply has been noticed as hospitals and communities have switched to more pandemic-oriented operations. • Restricted mobility secondary to isolation and quarantine seems to be the major reason causing decline in number of donors. • Misinformation regarding transmission of coronavirus through blood along with the attitude of people towards hospitals and blood banks has also contributed to diminishing blood supplies."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-46",
+      "question": "How did COVID affect the supply of donated blood?",
+      "guide": {
+        "query_id": "DRAFT-46",
+        "question": "How did COVID affect the supply of donated blood?",
+        "information_need": "How the pandemic affected blood donation availability and blood-service supplies.",
+        "grade_2_fully_relevant": "Donation/collection changes, blood-stock shortages, supply disruption or strategies/outcomes maintaining supply during COVID.",
+        "grade_1_partly_relevant": "Transfusion demand or blood-service management with limited supply information.",
+        "grade_0_not_relevant": "Only whether blood transmits the virus, or unrelated clinical blood measurements."
+      }
+    }
+  ]
+}

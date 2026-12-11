@@ -18,6 +18,12 @@ EXTENSIONS = {"BM25 + feedback": "bm25_feedback", "Hybrid — BM25 + semantic": 
 
 
 @st.cache_resource(show_spinner=False)
+def get_extension_engine():
+    from streamlit_extensions import PersistentExtensions
+    return PersistentExtensions()
+
+
+@st.cache_resource(show_spinner=False)
 def load_engine(model_name, fingerprint):
     if model_name == BM25:
         from extension_methods import load_lexical
@@ -42,17 +48,20 @@ def main():
         else:
             try:
                 with st.spinner("Searching papers…"):
-                    if model_name in EXTENSIONS:
-                        from search_extensions import search
-                        started = perf_counter()
-                        result = search(query.strip(), EXTENSIONS[model_name], top_k=top_k)
-                        result.update(returned=len(result["results"]), latency_seconds=perf_counter()-started,
-                                      timing_note="includes model loading and worker startup")
+                    request_started = perf_counter()
+                    if model_name in EXTENSIONS or model_name == BM25:
+                        result = get_extension_engine().search(query.strip(), EXTENSIONS.get(model_name,"bm25"), top_k=top_k)
                     else:
                         path = (ROOT / "results/experiments/tfidf_log_stemming/summary.json" if model_name == IMPROVED
                                 else ROOT / "results/experiments/bm25/summary.json" if model_name == BM25
                                 else ROOT / "data/index/tfidf_baseline/build_config.json")
-                        fingerprint = hashlib.sha256(path.read_bytes()).hexdigest()
+                        from extension_methods import TREC  # Also exposes the shared runtime module path.
+                        from persistent_neural_client import file_signature
+                        assets = ([path, path.parent / "model.joblib", ROOT / "data/raw/corpus.parquet"]
+                                  if model_name == IMPROVED else
+                                  [path, path.parent / "vectorizer.joblib", path.parent / "document_matrix.npz",
+                                   path.parent / "document_ids.json", ROOT / "data/raw/corpus.parquet"])
+                        fingerprint = (hashlib.sha256(path.read_bytes()).hexdigest(), file_signature(assets))
                         engine = load_engine(model_name, fingerprint)
                         if model_name == BM25:
                             started = perf_counter()
@@ -63,9 +72,10 @@ def main():
                             result = engine.search(query.strip(), top_k=top_k)
                         result["timing_note"] = "excludes model loading"
                         result.setdefault("score_kind", "Cosine similarity")
+                    result["request_latency_seconds"] = perf_counter()-request_started
                     result["display_model"] = model_name
                     st.session_state["search_result"] = result
-            except (OSError, ValueError, ImportError, subprocess.CalledProcessError) as error:
+            except (OSError, ValueError, ImportError, TimeoutError, subprocess.CalledProcessError) as error:
                 st.error("This search could not run. Try another search version; error details are available below.")
                 with st.expander("Error details"):
                     st.text(str(error))
@@ -78,7 +88,8 @@ def main():
         return
     st.subheader("Search results")
     st.write(f"Results for: {result['query']}")
-    st.caption(f"{result['returned']} papers · Search time: {result['latency_seconds'] * 1000:.1f} ms ({result.get('timing_note', 'excludes model loading')})")
+    st.caption(f"{result['returned']} papers · Search request: {result['request_latency_seconds'] * 1000:.1f} ms (includes loading on first use; excludes browser rendering)")
+    st.caption("Models load on first use and stay ready while the Streamlit server runs.")
     trace = result.get("trace")
     if trace and trace.get("added_terms"):
         with st.expander("Words added by feedback"):

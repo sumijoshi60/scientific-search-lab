@@ -1,0 +1,282 @@
+{
+  "TREC-COVID/run_publication_dedup_official50.py": {
+    "sha256": "ef11d4ff6fa3516c17837b81b82e023ab1181841b93a4e9b93b50cd4a7bce76f",
+    "stat": [
+      16777230,
+      46734182,
+      33712,
+      1796149670226609149,
+      1796149670226609149
+    ]
+  },
+  "TREC-COVID/publication_identity.py": {
+    "sha256": "3efeff349d9523c02bd602c0c6347f7cd00eedf19de50fb46b4f3a1044728a61",
+    "stat": [
+      16777230,
+      46706913,
+      16056,
+      1796146003310136737,
+      1796146003310136737
+    ]
+  },
+  "TREC-COVID/publication_dedup_search.py": {
+    "sha256": "2ba6eb83893ee8436b243f6843b22af0432f9eaf8fba0e90cc2db2eef4f9717c",
+    "stat": [
+      16777230,
+      46706843,
+      5267,
+      1796145024226229529,
+      1796145024226229529
+    ]
+  },
+  "TREC-COVID/streamlit_dedup_engine.py": {
+    "sha256": "001c9b2100ad53a51dac2012ef65c899e9cb0715599d483cbb56fa39a8939071",
+    "stat": [
+      16777230,
+      46706844,
+      11168,
+      1796146139254494198,
+      1796146139254494198
+    ]
+  },
+  "TREC-COVID/streamlit_haiku_engine.py": {
+    "sha256": "9eba300640629f382d8afc305b23323265cfcce677bd51679f7debd1f328f52d",
+    "stat": [
+      16777230,
+      46191383,
+      5776,
+      1795963998567034908,
+      1795963998567034908
+    ]
+  },
+  "TREC-COVID/streamlit_result_cache.py": {
+    "sha256": "619efb090edd47bb054c00f4651f1511af9fa649f49931b894b9d0def84828e4",
+    "stat": [
+      16777230,
+      46422167,
+      7616,
+      1796016984315045884,
+      1796016984315045884
+    ]
+  },
+  "TREC-COVID/quality_experiment_search.py": {
+    "sha256": "6d69562979ef7dc791143de4ecd5e6f72d39349747f07de40d8723507ef92c10",
+    "stat": [
+      16777230,
+      45629977,
+      4747,
+      1795963998532838559,
+      1795963998532838559
+    ]
+  },
+  "TREC-COVID/quality_model_worker.py": {
+    "sha256": "6b433d96b46959c8e28dcbdd3c6eadfd63fcaed31e8a42d056b4afad167f1401",
+    "stat": [
+      16777230,
+      45629976,
+      1741,
+      1795963998496236142,
+      1795963998496236142
+    ]
+  },
+  "TREC-COVID/quality_cross_encoder.py": {
+    "sha256": "6408942575af91539832f64aaabd306e64b794455b8e97985e092f567e417783",
+    "stat": [
+      16777230,
+      45626808,
+      2852,
+      1795620783235285778,
+      1795620783235285778
+    ]
+  },
+  "TREC-COVID/haiku_live_client.py": {
+    "sha256": "8dd6ab1d772d6c12c2cc7c5d251906864dc8a98c139cd5344eca1a72a1ae1eee",
+    "stat": [
+      16777230,
+      46191382,
+      7921,
+      1795961377526184521,
+      1795961377526184521
+    ]
+  },
+  "TREC-COVID/haiku_pilot_support.py": {
+    "sha256": "8f9ff5591c1e9392d821d4f3ed41a765bdcc3530e974efa77220a7659b46c8e2",
+    "stat": [
+      16777230,
+      45928240,
+      2541,
+      1795759269542226285,
+      1795759269542226285
+    ]
+  },
+  "TREC-COVID/haiku_relevance_prompt.py": {
+    "sha256": "851e247ed207b32f30c03d52022c247b40ada446694b862c3f1940e38fc6c83b",
+    "stat": [
+      16777230,
+      46197893,
+      1583,
+      1795932267606475201,
+      1795932267606475201
+    ]
+  },
+  "TREC-COVID/llm_consensus.py": {
+    "sha256": "e899f4b4829e146b89f85bf28140ab349ce60f03d8f258cc500fd8ea5f6a6c0d",
+    "stat": [
+      16777230,
+      45836987,
+      4193,
+      1795711498242213188,
+      1795711498242213188
+    ]
+  },
+  "TREC-COVID/claude_credentials.py": {
+    "sha256": "da30365304c82d7a6f0435be8e5c6f866fea6345837d0130de927c56af16b9d3",
+    "stat": [
+      16777230,
+      45923571,
+      5616,
+      1795758861465390043,
+      1795758861465390043
+    ]
+  },
+  "TREC-COVID/postgres_dataset.py": {
+    "sha256": "3359d330c72e40268846a2e2ef37281db9afa4bcade34261a6e5fb61d49a34d1",
+    "stat": [
+      16777230,
+      45619078,
+      1266,
+      1795617776990975616,
+      1795617776990975616
+    ]
+  },
+  "TREC-COVID/postgres_corpus_client.py": {
+    "sha256": "742b60ccb7a3fa4e013a7cd78bac54b0aa7e921e801d64cc808ab63815deb95b",
+    "stat": [
+      16777230,
+      45619081,
+      1848,
+      1795617777113324979,
+      1795617777113324979
+    ]
+  },
+  "TREC-COVID/postgres_corpus_worker.py": {
+    "sha256": "fd9f1c337487e35fdb10bd0d85802e829a700d1f240d0c75eec299ec82fc8295",
+    "stat": [
+      16777230,
+      45619080,
+      2023,
+      1795617777068024481,
+      1795617777068024481
+    ]
+  },
+  "TREC-COVID/postgres_record_worker.py": {
+    "sha256": "47644b40b028c73ad6f9ba36bb6a0aea019d25bb7a27a371fbb86864506301fc",
+    "stat": [
+      16777230,
+      45547042,
+      3585,
+      1795549689395345600,
+      1795549689395345600
+    ]
+  },
+  "TREC-COVID/persistent_neural_client.py": {
+    "sha256": "0d5be3b78343fb02a80e2e8e5699030780c330c9a45d825c35a703dfb2a8f385",
+    "stat": [
+      16777230,
+      45210084,
+      3272,
+      1795417862492690107,
+      1795417862492690107
+    ]
+  },
+  "TREC-COVID/results/publication_dedup_v1/official50_v1/protocol.json": {
+    "sha256": "e896ea27d558c71b096888a0864efd9e25769777ba52ba750941ef1df70eec8a",
+    "stat": [
+      16777230,
+      46734496,
+      26672,
+      1796149699523253377,
+      1796149699523425411
+    ]
+  },
+  "TREC-COVID/results/publication_dedup_v1/grouping_v2/groups.json": {
+    "sha256": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+    "stat": [
+      16777230,
+      46708893,
+      13603679,
+      1796146046589921711,
+      1796146046589921711
+    ]
+  },
+  "TREC-COVID/results/publication_dedup_v1/grouping_v2/manifest.json": {
+    "sha256": "ebb6ac616ace27c00dcf7883b1dbb9c41ab0b99a49ccf03e7b7bcdc50c1d6d5a",
+    "stat": [
+      16777230,
+      46708896,
+      1902,
+      1796146048356985738,
+      1796146048356985738
+    ]
+  },
+  "TREC-COVID/data/raw/qrels/test.tsv": {
+    "sha256": "10669ab7d526cb04f52079139fd88c3d467a0776441b046567f540582798982b",
+    "stat": [
+      16777230,
+      44225686,
+      980831,
+      1794816488633422646,
+      1794816488633568641
+    ]
+  },
+  "TREC-COVID/data/raw/queries.jsonl": {
+    "sha256": "78f4b76bfef251a0baf37a6cea5c4ba8376cb4536c34635709aaa4a2783b208c",
+    "stat": [
+      16777230,
+      44225684,
+      16552,
+      1794816488630361972,
+      1794816488630496925
+    ]
+  },
+  "TREC-COVID/results/download_manifest.json": {
+    "sha256": "efab591d2350f468ee728190d336527b1bb873fcc61e19752f633a5d834aa7c2",
+    "stat": [
+      16777230,
+      44225760,
+      1096,
+      1794816740047175525,
+      1794816740047175525
+    ]
+  },
+  "TREC-COVID/resource_pilots/cross_encoder_minilm/model_manifest.json": {
+    "sha256": "3f8b76ac76b672e88ccf6126410f849dd1b720ca37688550ab375a6a83df187e",
+    "stat": [
+      16777230,
+      45626626,
+      795,
+      1795620524034066041,
+      1795620524034066041
+    ]
+  },
+  "TREC-COVID/results/ndcg_improvement/selected_lexical.joblib": {
+    "sha256": "8288fdba19c190b53a30bafb02a335c31a5c67cb174468456a54268283af7a87",
+    "stat": [
+      16777230,
+      45626657,
+      158003258,
+      1795620582832295245,
+      1795620582832295245
+    ]
+  },
+  "TREC-COVID/results/ndcg_improvement/lexical_summary.json": {
+    "sha256": "09e37593708f63f00db9b2c52cce3198dbd899cbfb4d5ed45f4e320aa4ada103",
+    "stat": [
+      16777230,
+      45626774,
+      3710,
+      1795620587163850157,
+      1795620587163850157
+    ]
+  }
+}

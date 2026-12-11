@@ -1,0 +1,107 @@
+{
+  "methods": {
+    "50": {
+      "minilm_percent": 50,
+      "bm25_percent": 50,
+      "metrics": {
+        "nDCG@10": 0.7795767489410621,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9566666666666667
+      },
+      "delta_ndcg_vs_equal": 0.0,
+      "paired_exploratory": {
+        "mean_delta": 0.0,
+        "query_paired_percentile_95": [
+          0.0,
+          0.0
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 0,
+        "ties": 50,
+        "regressions": 0,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    },
+    "60": {
+      "minilm_percent": 60,
+      "bm25_percent": 40,
+      "metrics": {
+        "nDCG@10": 0.7864604699069758,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9433333333333335
+      },
+      "delta_ndcg_vs_equal": 0.00688372096591372,
+      "paired_exploratory": {
+        "mean_delta": 0.006883720965914139,
+        "query_paired_percentile_95": [
+          -0.006691165587922715,
+          0.022097575154085388
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 20,
+        "ties": 14,
+        "regressions": 16,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    },
+    "75": {
+      "minilm_percent": 75,
+      "bm25_percent": 25,
+      "metrics": {
+        "nDCG@10": 0.7793196835887796,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.915
+      },
+      "delta_ndcg_vs_equal": -0.00025706535228253724,
+      "paired_exploratory": {
+        "mean_delta": -0.00025706535228232186,
+        "query_paired_percentile_95": [
+          -0.021654077153443935,
+          0.021359474192520315
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 21,
+        "ties": 12,
+        "regressions": 17,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    },
+    "90": {
+      "minilm_percent": 90,
+      "bm25_percent": 10,
+      "metrics": {
+        "nDCG@10": 0.7670346607541358,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.8906666666666666
+      },
+      "delta_ndcg_vs_equal": -0.012542088186926259,
+      "paired_exploratory": {
+        "mean_delta": -0.01254208818692599,
+        "query_paired_percentile_95": [
+          -0.0450010357361015,
+          0.020176239090901042
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 19,
+        "ties": 8,
+        "regressions": 23,
+        "draws": 5000,
+        "seed": 20261116
+      }
+    }
+  },
+  "selected_minilm_percent": 60,
+  "control_reproduced_exactly": true,
+  "warning": "All 50 topics reused for global comparison and winner selection. Exploratory, not independent confirmation; bootstrap is unadjusted for selection and topic dependence."
+}

@@ -1,0 +1,28 @@
+{
+  "spec": {
+    "name": "positive_flat_shortnorm",
+    "fields": "title + abstract",
+    "k1": 0.9,
+    "b": 0.4
+  },
+  "dataset": {
+    "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+    "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+    "documents": 171332,
+    "revision": 1
+  },
+  "metrics": {
+    "nDCG@10": 0.6490342789857683,
+    "Recall@100": 0.12522430430349718,
+    "MRR@10": 0.8966666666666667
+  },
+  "queries": 50,
+  "documents": 171332,
+  "latency_ms": {
+    "median": 51.157333073206246,
+    "p95": 60.56035246001556,
+    "maximum": 71.6773341409862
+  },
+  "build_and_eval_seconds": 3.950421625049785,
+  "peak_rss_bytes": 820445184
+}

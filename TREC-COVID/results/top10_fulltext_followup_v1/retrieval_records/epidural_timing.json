@@ -1,0 +1,60 @@
+{
+  "paper_ids": [
+    "02890iye",
+    "1ldgkkkb"
+  ],
+  "publication_title": "The Timing of Labor Epidurals in COVID-19 Parturients: A Balance of Risk and Benefit",
+  "doi": "10.1213/ANE.0000000000004974",
+  "pmid": "32404588",
+  "authors": [
+    "Christopher J Mullington",
+    "Justin Kua",
+    "Surbhi Malhotra"
+  ],
+  "source_status": "unavailable",
+  "selected": null,
+  "identity_verified": true,
+  "identity_evidence": "Exact DOI, PMID, title and three authors agree with original2020snapshot records and PubMed/publisher/institutional metadata. Both corpus IDs retain distinct identities but represent the same publication.",
+  "version_verified": false,
+  "null_reason": "publisher_payment_required_and_no_verified_public_author_copy_found",
+  "judgments_written": 0,
+  "paid_API_calls": 0,
+  "attempts": [
+    {
+      "route": "primary_publisher_DOI_metadata",
+      "url": "https://doi.org/10.1213/ANE.0000000000004974",
+      "retrieval_method": "public web search indexed publisher page",
+      "observed": "Exact title, three authors, Anesthesia & Analgesia131(2):e131-e132,2020; publisher states Full Text Access for Subscribers.",
+      "usable_fulltext": false
+    },
+    {
+      "route": "primary_publisher_recorded_fulltext_URL",
+      "url": "https://journals.lww.com/anesthesia-analgesia/fulltext/2020/08000/the_timing_of_labor_epidurals_in_covid_19.101.aspx",
+      "retrieval_method": "public web open",
+      "http_status": 402,
+      "observed": "Payment Required. No attempts to bypass or retrieve hidden content.",
+      "usable_fulltext": false
+    },
+    {
+      "route": "author_institution_publication_record",
+      "url": "https://www.imperial.ac.uk/msk-lab/research/publications/?id=1150540&noscript=noscript&respub-t4-action=citation.html",
+      "retrieval_method": "public web search indexed institution page; ordinary open403",
+      "observed": "Bibliographic BibTeX/RIS metadata only, links to DOI; no verified author manuscript.",
+      "usable_fulltext": false
+    },
+    {
+      "route": "lawful_public_repository_discovery",
+      "queries": [
+        "\"The Timing of Labor Epidurals\" \"Mullington\" pdf",
+        "\"10.1213/ANE.0000000000004974\" site:imperial.ac.uk",
+        "\"The Timing of Labor Epidurals\" \"spiral\"",
+        "\"The Timing of Labor Epidurals\" site:spiral.imperial.ac.uk",
+        "\"The Timing of Labor Epidurals\" site:imperial.ac.uk -publications"
+      ],
+      "observed": "No matching full-text author manuscript discovered; citing publications and secondary summaries excluded.",
+      "usable_fulltext": false
+    }
+  ],
+  "source_notes": "No source body obtained. Do not grade from title, metadata, citing articles or search snippets.",
+  "source_check_utc": "2026-12-01T16:52:08.821Z"
+}

@@ -1,0 +1,23 @@
+{
+  "by_ettin_percent": {
+    "50": {
+      "samples": 1000,
+      "median_ms": 0.057854573242366314,
+      "p95_ms": 0.06658929632976651,
+      "max_ms": 0.07812515832483768
+    },
+    "60": {
+      "samples": 1000,
+      "median_ms": 0.05791650619357824,
+      "p95_ms": 0.06662727100774646,
+      "max_ms": 0.07741688750684261
+    },
+    "75": {
+      "samples": 1000,
+      "median_ms": 0.05820905789732933,
+      "p95_ms": 0.06650412688031793,
+      "max_ms": 0.07850001566112041
+    }
+  },
+  "scope": "Cached fusion only, including reconstruction/result construction. 20 rotated passes over 50 saved100-candidate inputs; no database or neural work. Not complete request latency."
+}

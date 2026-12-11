@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-b3161ff291dec16b09fd",
+  "title": "A practice of anesthesia scenario design for emergency cesarean section in patients with COVID-19 infection based on the role of standard patient",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 169,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "The new coronavirus (COVID-19) has been characterized as a world pandemic by WHO since March 11, 2020. Although it is likely that COVID-19 transmission is primarily via droplets and close contact, airborne transmission and fecal-oral route remains a possibility. The medical staff working in the operating room, such as anesthesiologists, surgeons and nurses, are at high risk of exposure to virus due to closely contacting patients. The perioperative management is under great challenge while performing surgeries for patients suffering COVID-19, including emergency cesarean section, which is one of the most common surgeries under such circumstances. How to prevent medical staff from cross-infection is an issue of great concern. In this article, we give a practice of anesthesia scenario design for emergency cesarean section in a supposed standard patient suffering COVID-19, aimed to optimize the work flow and implement the protective details through simulation of a real operation scenario, which may be useful for training and clinical practice of anesthesia management for patients suffering COVID-19 or other fulminating infectious diseases."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-21",
+      "question": "If I have COVID when I go into labour, would I need a C-section?",
+      "guide": {
+        "query_id": "DRAFT-21",
+        "question": "If I have COVID when I go into labour, would I need a C-section?",
+        "information_need": "Whether maternal COVID changes the need for caesarean versus vaginal delivery.",
+        "grade_2_fully_relevant": "Delivery-mode indications, comparisons, maternal/neonatal outcomes linked to mode, or guidance directly addressing the decision.",
+        "grade_1_partly_relevant": "Pregnancy/COVID outcomes or transmission findings that inform the context but do not address delivery choice.",
+        "grade_0_not_relevant": "Only general childhood COVID outcomes or pregnancy topics unrelated to delivery mode."
+      }
+    }
+  ]
+}

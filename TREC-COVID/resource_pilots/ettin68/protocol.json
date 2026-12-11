@@ -1,0 +1,37 @@
+{
+  "model_id": "cross-encoder/ettin-reranker-68m-v1",
+  "revision": "d166fa88ddde3c42bc3ee92f7df476d941c8204a",
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "candidate_set": "Exact same five original queries and new BM25 top100, cached PostgreSQL-sourced titles/abstracts",
+  "query_text": "Original packaged query text only",
+  "labels": "No qrels read or relevance metrics calculated",
+  "devices": [
+    "cpu",
+    "mps"
+  ],
+  "batch_sizes": [
+    1,
+    4,
+    8
+  ],
+  "precision": "float32",
+  "attention": "SDPA, no CUDA FlashAttention or torch.compile requested",
+  "max_pair_tokens": 512,
+  "warmup": "Two full100 synthetic-query passes; discard scores",
+  "timed_passes": 2,
+  "sequence": "Fresh process per configuration, serial; use existing isolated .venv-ettin32 runtime unchanged",
+  "stop_limits": {
+    "process_rss_bytes": 2147483648,
+    "observed_mps_driver_bytes": 2147483648,
+    "configuration_wall_seconds": 300
+  },
+  "scope": "Five-query resource pilot only; no full50 evaluation or app changes",
+  "matched_control": "Then test unchanged Ettin32 on CPU batch4 and MPS batch8, same five inputs and two repeats, in separate serial processes",
+  "download_policy": "Pinned modular model files only; no alternative exports or remote code"
+}

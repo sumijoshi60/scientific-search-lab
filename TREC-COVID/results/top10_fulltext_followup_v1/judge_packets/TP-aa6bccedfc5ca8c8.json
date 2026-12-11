@@ -1,0 +1,123 @@
+{
+  "packet_id": "TP-aa6bccedfc5ca8c8",
+  "title": "COVID‐19 and access to labour epidural analgesia in UK hospitals",
+  "completeness": {
+    "substantive_body": true,
+    "has_body": true,
+    "body_word_count": 538,
+    "body_character_count": 3411,
+    "abstract_only": false,
+    "placeholder_only": false,
+    "table_count": 1,
+    "missing_table_ids": [
+      "TABREF0"
+    ],
+    "table_caption_only_ids": [
+      "TABREF0"
+    ],
+    "missing_referenced_object_ids": [],
+    "figures": [],
+    "figure_graphics_fetched": false,
+    "supplementary_files_fetched": false,
+    "excluded_body_sections": [],
+    "bib_entry_count": 2,
+    "back_matter_paragraph_count": 0,
+    "evidence_excludes_bib_entries_and_back_matter": true,
+    "source_is_machine_extracted_PMC_or_PDF_text": true
+  },
+  "publication_history": [
+    {
+      "context": "publication",
+      "attributes": {
+        "source": "original_CORD19_metadata"
+      },
+      "year": "2020",
+      "month": "",
+      "day": "",
+      "text": "2020-05-26"
+    }
+  ],
+  "versions": [
+    {
+      "attributes": {
+        "source": "original_CORD19_release"
+      },
+      "value": "2020-07-16"
+    }
+  ],
+  "blocks": [
+    {
+      "locator": "/body_text/0",
+      "kind": "paragraph",
+      "section_path": [],
+      "text": "Even before coronavirus disease 2019 (COVID‐19) had a significant impact on public health in the UK, there were media reports that access to epidural analgesia for women during labour was being restricted in some National Health Service (NHS) hospitals [1]. To determine whether the crisis management of COVID‐19 in NHS hospitals was having an adverse effect on the availability of labour epidural analgesia, the Obstetric Anaesthetists’ Association (OAA) surveyed consultant anaesthetists who are service leads for obstetric anaesthesia in their hospital. The link to an online survey was posted on a WhatsApp group, created for consultant service leads for obstetric anaesthesia to share information about COVID‐19 disease, and was also emailed to all 209 consultants who the OAA believed to be service leads. The survey comprised questions about the size and location of the participants’ hospitals and details regarding labour epidural availability since the start of the COVID‐19 crisis.",
+      "cite_spans": [],
+      "ref_spans": []
+    },
+    {
+      "locator": "/body_text/1",
+      "kind": "paragraph",
+      "section_path": [],
+      "text": "There were 198 (95%) responses to the survey. Geographical locations and sizes of the participants’ hospitals are shown in Table 1. No restriction in access to labour epidural analgesia during the COVID‐19 crisis was reported by 182 (92%) of participants. Six (3%) reported a restriction in access to labour epidural analgesia; three stated it was due to anaesthetist availability; two stated that it was due to personal protective equipment availability; one stated it was due to delivery unit management; and one attributed it to equipment/drug availability issues. The other 10 (5%) participants either did not know or did not have a labour epidural analgesia service in their hospital.",
+      "cite_spans": [],
+      "ref_spans": [
+        {
+          "start": 129,
+          "end": 130,
+          "mention": "1",
+          "ref_id": "TABREF0"
+        }
+      ]
+    },
+    {
+      "locator": "/body_text/2",
+      "kind": "paragraph",
+      "section_path": [],
+      "text": "A total of 168 (85%) participants reported that monthly data were routinely collected on the number of epidurals provided for labour analgesia in their hospital. This subset of participants was asked to compare the number of epidurals in the past month during the COVID‐19 crisis with the monthly average for their hospital. Eighty‐nine (53%) of this subset reported that the number of monthly epidurals was similar (± 10%), 10 (6%) reported that the number had increased by > 10%, 5 (3%) that it was less by > 10% and 64 (38%) did not know. We are unable to confirm that all participants worked in different hospitals, as participation in the survey was anonymous, and we did not collect data on hospital identity.",
+      "cite_spans": [],
+      "ref_spans": []
+    },
+    {
+      "locator": "/body_text/3",
+      "kind": "paragraph",
+      "section_path": [],
+      "text": "The results show that very few participants identified that women’s access to labour epidural analgesia has been restricted due to COVID‐19 disease. This view represents that of the anaesthetist and may not be the views of women or midwives whose perspectives are currently being researched by other surveys [2]. The Care Quality Commission has recently started collecting national data in England on anaesthetic response times to labour epidural requests, and this may also provide information on the impact of COVID‐19 disease in maternity units.",
+      "cite_spans": [],
+      "ref_spans": []
+    },
+    {
+      "locator": "/body_text/4",
+      "kind": "paragraph",
+      "section_path": [],
+      "text": "In addition to the well‐established analgesic benefits of labour epidurals, they also play an essential part in safety in maternity units; enabling rapid anaesthesia for intrapartum caesarean section and, therefore, reducing the need for general anaesthesia. Until further data become available, this snapshot survey provides reassurance that COVID‐19 disease is not having a widespread adverse impact on the delivery of epidural analgesia to labouring women.",
+      "cite_spans": [],
+      "ref_spans": []
+    },
+    {
+      "locator": "/ref_entries/TABREF0",
+      "kind": "table_caption",
+      "source_id": "TABREF0",
+      "section_path": [
+        "Table captions"
+      ],
+      "text": "Table 1: Number (proportion) of survey participants categorised by geographical location and size (annual number of deliveries) of their hospital.",
+      "rows": [],
+      "table_content_available": false,
+      "raw_latex_present": false
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-22",
+      "question": "Can someone with COVID still have an epidural during labour?",
+      "guide": {
+        "query_id": "DRAFT-22",
+        "question": "Can someone with COVID still have an epidural during labour?",
+        "information_need": "Whether epidural labour analgesia is feasible and safe during maternal COVID.",
+        "grade_2_fully_relevant": "Labour epidural/neuraxial analgesia with COVID-specific safety, contraindications, feasibility or guidance.",
+        "grade_1_partly_relevant": "Broader obstetric anaesthesia or non-obstetric COVID neuraxial evidence with useful indirect information.",
+        "grade_0_not_relevant": "Antiviral treatment, non-anaesthetic delivery topics, or general COVID care with no useful neuraxial content."
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-2a0f717309202ea4f0fb",
+  "title": "Acute peritoneal dialysis in the treatment of COVID-19-related acute kidney injury",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 178,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "The kidney is not typically the main target of severe acute respiratory syndrome coronavirus 2, but surprisingly, acute kidney injury (AKI) may occur in 4–23% of cases, whereas the dialysis management of AKI from coronavirus 2019 has not gained much attention. The severity of the pandemic has resulted in significant shortages in medical supplies, including respirators, ventilators and personal protective equipment. Peritoneal dialysis (PD) remains available and has been used in clinical practice for AKI for >70 years; however, it has been used on only a limited basis and therefore experience and knowledge of its use has gradually vanished, leaving a considerable gap. The turning point came in 2007, with a series of sequential publications providing solid evidence that PD is a viable option. As there was an availability constraint and a capacity limit of equipment/supplies in many countries, hemodialysis and convective therapies became alternatives. However, even these therapies are not available in many countries and their capacity is being pushed to the limit in many cities. Evidence-based PD experience lends support for the use of PD now."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-47",
+      "question": "How did dialysis centres keep regular treatments going during COVID?",
+      "guide": {
+        "query_id": "DRAFT-47",
+        "question": "How did dialysis centres keep regular treatments going during COVID?",
+        "information_need": "How maintenance dialysis centres kept regular treatment available during COVID.",
+        "grade_2_fully_relevant": "Scheduling, transport, access, service adaptations or continuity/outcomes of ongoing maintenance dialysis during the pandemic.",
+        "grade_1_partly_relevant": "Infection risk or centre guidance with limited continuity/access detail.",
+        "grade_0_not_relevant": "Timing of acute dialysis for new kidney failure without maintenance-service information."
+      }
+    }
+  ]
+}

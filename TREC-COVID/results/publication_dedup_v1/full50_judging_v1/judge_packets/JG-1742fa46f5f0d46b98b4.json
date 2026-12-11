@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-1742fa46f5f0d46b98b4",
+  "title": "Empfehlungen für ECMO bei COVID-19-Patienten: Consensus Paper zur Extrakorporalen Membranoxygenierung der Medizinischen Universität Wien",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 116,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "The pandemic from the SARS-CoV‑2 Virus is currently challenging health care systems all over the world. Maintaining appropriate staffing and resources in healthcare facilities is essential to guarantee a safe work environment for healthcare personnel and safe patient care. Extracorporeal membrane oxygenation (ECMO) represents a valuable therapeutic option in patients with severe heart or lung failure. Although only a limited proportion of COVID-19 patients develops respiratory or circulatory failure that is refractory to conventional therapies, it is of utmost importance to clearly define criteria for the use of ECMOs in this steadily growing patient population. The ECMO working group of the Medical University of Vienna has established the following recommendations for ECMO support in COVID-19 patients."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-18",
+      "question": "How do hospitals safely move a COVID patient on ECMO to another hospital?",
+      "guide": {
+        "query_id": "DRAFT-18",
+        "question": "How do hospitals safely move a COVID patient on ECMO to another hospital?",
+        "information_need": "How to transfer a patient already receiving ECMO between hospitals during COVID.",
+        "grade_2_fully_relevant": "Transport planning, equipment, team procedures, monitoring, feasibility or adverse events for such transfers.",
+        "grade_1_partly_relevant": "General ECMO retrieval/transport evidence without COVID, or COVID ECMO discussion with limited transport information.",
+        "grade_0_not_relevant": "Only ECMO allocation, indications or efficacy without anything useful about transfer."
+      }
+    }
+  ]
+}

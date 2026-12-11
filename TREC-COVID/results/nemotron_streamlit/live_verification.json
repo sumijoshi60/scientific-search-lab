@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "actual_model_applied": true,
+  "query_id": "9",
+  "query": "how has COVID-19 affected Canada",
+  "baseline_ids_scores_exact": true,
+  "top20_membership_valid": true,
+  "trace": {
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "status": "reranked",
+    "fallback": false,
+    "api_calls": 1,
+    "retried": false,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true
+      }
+    ],
+    "reported_cost": 0,
+    "free_only": true,
+    "free_quota_before": 19,
+    "reason": null,
+    "seconds": 2.0165896250400692
+  },
+  "observed_ids": [
+    "54obt430",
+    "ieobv7q8",
+    "vwwt70mo",
+    "9hbgn66l",
+    "nw3a0qco",
+    "4v3d86h3",
+    "ulav1vcf",
+    "scjui91o",
+    "4kojv5pv",
+    "fbq90100",
+    "lz0chxab",
+    "p7ig5rw2",
+    "el11o2cg",
+    "xzoleks8",
+    "bvujapf5",
+    "cxoom0tu",
+    "kgifmjvb",
+    "wmfcey6f",
+    "qy66ih4m",
+    "u8hogdyf"
+  ],
+  "observed_ids_match_saved_evaluation": false,
+  "timing_seconds": 7.896904333960265,
+  "note": "One real Streamlit submission, no full50 rerun. API order may vary; live query-text-seeded labels differ from benchmark query-ID labels."
+}

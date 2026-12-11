@@ -1,0 +1,1264 @@
+{
+  "status": "draft_for_user_review",
+  "count": 50,
+  "origin": "AI-authored natural-language candidates; not collected human queries",
+  "reference": "TREC-COVID/data/raw/queries.jsonl",
+  "reference_sha256": "78f4b76bfef251a0baf37a6cea5c4ba8376cb4536c34635709aaa4a2783b208c",
+  "review_method": "Manual intent comparison with all official texts and narratives; lexical TF-IDF unigram/bigram screening is supplementary and does not establish semantic independence.",
+  "limitations": [
+    "Adjacent subjects and overlapping relevant papers remain possible, especially broad topics4/11/13/17/21/38.",
+    "No corpus retrieval, answerability check, evaluation or relevance grading performed.",
+    "Human review is required before declaring a held-out blind-test set."
+  ],
+  "queries": [
+    {
+      "query_id": "DRAFT-01",
+      "text": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+      "intent": "PCR false-negative diagnostic accuracy",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6,
+        8
+      ],
+      "why_not_a_rewording": "Accuracy of an available test, rather than faster tests or undercounting caused by unavailable testing.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "27",
+          "similarity": 0.055563418045415494
+        },
+        {
+          "old_topic_id": "16",
+          "similarity": 0.04593440611548759
+        },
+        {
+          "old_topic_id": "11",
+          "similarity": 0.039823681740752716
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-02",
+      "text": "How soon after exposure is a PCR test likely to pick COVID up?",
+      "intent": "Timing of PCR detectability after exposure",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6,
+        12,
+        26
+      ],
+      "why_not_a_rewording": "Test sensitivity by timing, not rapid assay development, quarantine duration or first symptoms.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "6",
+          "similarity": 0.04897666815000863
+        },
+        {
+          "old_topic_id": "24",
+          "similarity": 0.042641469166888976
+        },
+        {
+          "old_topic_id": "23",
+          "similarity": 0.04264146916688897
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-03",
+      "text": "Are saliva samples as reliable as nose swabs for PCR testing?",
+      "intent": "PCR specimen comparison",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6
+      ],
+      "why_not_a_rewording": "Sampling accuracy rather than time to diagnosis.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "6",
+          "similarity": 0.05620139086770425
+        },
+        {
+          "old_topic_id": "8",
+          "similarity": 0.0471999929056285
+        },
+        {
+          "old_topic_id": "5",
+          "similarity": 0.023867063268866336
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-04",
+      "text": "Can a swab I collect myself work as well as one taken by a nurse?",
+      "intent": "Self-collected versus clinician-collected specimens",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6
+      ],
+      "why_not_a_rewording": "Collection procedure and reliability, not development of rapid tests.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "50",
+          "similarity": 0.0348225919061092
+        },
+        {
+          "old_topic_id": "13",
+          "similarity": 0.0
+        },
+        {
+          "old_topic_id": "23",
+          "similarity": 0.0
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-05",
+      "text": "If a lab tests several people's samples together, can it miss infections?",
+      "intent": "Sensitivity loss from pooled PCR samples",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6,
+        8
+      ],
+      "why_not_a_rewording": "Pooling accuracy tradeoff, not testing availability or incidence estimation.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "7",
+          "similarity": 0.06678791100428653
+        },
+        {
+          "old_topic_id": "9",
+          "similarity": 0.047897643740590176
+        },
+        {
+          "old_topic_id": "44",
+          "similarity": 0.04395564895894242
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-06",
+      "text": "Can a chest CT tell COVID apart from other kinds of pneumonia?",
+      "intent": "CT differential diagnostic specificity",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6,
+        31
+      ],
+      "why_not_a_rewording": "Diagnostic discrimination from other pneumonias, not rapid tests or the required direct comparison with seasonal influenza.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "24",
+          "similarity": 0.04652556910815957
+        },
+        {
+          "old_topic_id": "23",
+          "similarity": 0.04652556910815956
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.00815373540352817
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-07",
+      "text": "My PCR report has a Ct number. What does that actually measure?",
+      "intent": "Interpretation and measurement of PCR cycle threshold",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        25
+      ],
+      "why_not_a_rewording": "Meaning of a laboratory measurement, not its ability to predict severe or fatal disease.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "7",
+          "similarity": 0.04085125998805596
+        },
+        {
+          "old_topic_id": "14",
+          "similarity": 0.03474927877772258
+        },
+        {
+          "old_topic_id": "16",
+          "similarity": 0.026749502314639104
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-08",
+      "text": "Why would two labs get different PCR results from the same sample?",
+      "intent": "Inter-laboratory PCR reproducibility",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6
+      ],
+      "why_not_a_rewording": "Laboratory agreement and standardization rather than rapid testing.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "21",
+          "similarity": 0.06680645739150706
+        },
+        {
+          "old_topic_id": "2",
+          "similarity": 0.06018547809925686
+        },
+        {
+          "old_topic_id": "17",
+          "similarity": 0.039808678733070445
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-09",
+      "text": "How do labs stop one sample contaminating another during COVID testing?",
+      "intent": "Laboratory sample-contamination quality control",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6,
+        13
+      ],
+      "why_not_a_rewording": "Analytical contamination and false results, not routes by which people acquire infection.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "6",
+          "similarity": 0.07097762788107369
+        },
+        {
+          "old_topic_id": "8",
+          "similarity": 0.06105719045953417
+        },
+        {
+          "old_topic_id": "5",
+          "similarity": 0.030142092733955777
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-10",
+      "text": "How do researchers check whether a COVID test is accurate if PCR can miss cases too?",
+      "intent": "Imperfect reference standards in diagnostic evaluation",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6
+      ],
+      "why_not_a_rewording": "How accuracy studies define their reference, not which rapid tests exist.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "6",
+          "similarity": 0.045349387960885716
+        },
+        {
+          "old_topic_id": "39",
+          "similarity": 0.0328062821576056
+        },
+        {
+          "old_topic_id": "38",
+          "similarity": 0.030098791796203863
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-11",
+      "text": "Does lying on your stomach help if you're awake and struggling to breathe with COVID?",
+      "intent": "Awake prone positioning as respiratory support",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11,
+        17,
+        38
+      ],
+      "why_not_a_rewording": "Effect of a care procedure, not allocation priority, trial availability or inflammatory mechanisms.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "13",
+          "similarity": 0.027054314824592723
+        },
+        {
+          "old_topic_id": "7",
+          "similarity": 0.026701908217429952
+        },
+        {
+          "old_topic_id": "16",
+          "similarity": 0.025204667109324196
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-12",
+      "text": "When is high-flow oxygen useful instead of a breathing machine for COVID?",
+      "intent": "High-flow oxygen versus invasive respiratory support",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11
+      ],
+      "why_not_a_rewording": "Respiratory support effectiveness and use, not rationing or prioritizing patients.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "4",
+          "similarity": 0.007318113742241835
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.006668084854832756
+        },
+        {
+          "old_topic_id": "42",
+          "similarity": 0.006500113419617949
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-13",
+      "text": "For someone with COVID on a ventilator, does using lower pressure help protect their lungs?",
+      "intent": "Lung-protective ventilation settings",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        4,
+        11,
+        38
+      ],
+      "why_not_a_rewording": "Ventilator-setting intervention, not mechanisms of death, triage or inflammation.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "36",
+          "similarity": 0.03233669385745348
+        },
+        {
+          "old_topic_id": "13",
+          "similarity": 0.025775796400533596
+        },
+        {
+          "old_topic_id": "7",
+          "similarity": 0.02544004363742265
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-14",
+      "text": "How do doctors know when a COVID patient is ready to come off a ventilator?",
+      "intent": "Ventilator liberation readiness",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11,
+        34
+      ],
+      "why_not_a_rewording": "Acute weaning criteria, not admission/triage priorities or longer-term post-recovery complications.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "35",
+          "similarity": 0.02821811881840627
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.008377782281948578
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.007633628708021991
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-15",
+      "text": "Can starting physio in ICU help someone with COVID get off the ventilator sooner?",
+      "intent": "Early ICU mobilization and ventilator duration",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        34
+      ],
+      "why_not_a_rewording": "An intervention during critical illness, not health outcomes after recovery.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "7",
+          "similarity": 0.028984086153749204
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.00827361111095778
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.0075387105047718264
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-16",
+      "text": "Should tube feeding start early for someone in ICU with COVID?",
+      "intent": "Timing of enteral nutrition in critical care",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        38,
+        42
+      ],
+      "why_not_a_rewording": "Nutrition delivery strategy, not vitamin supplementation or inflammatory mechanisms.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "26",
+          "similarity": 0.06599614792621145
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.008861613834003447
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.008074484092097912
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-17",
+      "text": "When should dialysis start if a COVID patient's kidneys are failing?",
+      "intent": "Timing of renal replacement therapy",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11,
+        25
+      ],
+      "why_not_a_rewording": "Treatment timing, not prioritization or predicting severe disease with biomarkers.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "35",
+          "similarity": 0.031059956581104976
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.009221506068417993
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.008402409024969535
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-18",
+      "text": "How do hospitals safely move a COVID patient on ECMO to another hospital?",
+      "intent": "Interhospital ECMO transport procedures",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11
+      ],
+      "why_not_a_rewording": "Transport logistics and safety, not rationing or deciding who receives treatment.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "11",
+          "similarity": 0.04522224364302805
+        },
+        {
+          "old_topic_id": "12",
+          "similarity": 0.036219016757182386
+        },
+        {
+          "old_topic_id": "16",
+          "similarity": 0.03508066563671914
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-19",
+      "text": "Can bedside ultrasound help doctors follow lung changes in someone with COVID?",
+      "intent": "Bedside lung-imaging monitoring",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6,
+        25
+      ],
+      "why_not_a_rewording": "Monitoring a hospitalized patient's lungs, not rapid diagnosis or biomarker-based prognosis.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "2",
+          "similarity": 0.05115985764397292
+        },
+        {
+          "old_topic_id": "7",
+          "similarity": 0.026684963982613046
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.007617318459892054
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-20",
+      "text": "Does a video laryngoscope make it easier to intubate a COVID patient?",
+      "intent": "Airway-device comparison for intubation",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11,
+        13
+      ],
+      "why_not_a_rewording": "Procedural device performance, not patient prioritization or a general inventory of transmission routes.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "13",
+          "similarity": 0.027490490931625446
+        },
+        {
+          "old_topic_id": "35",
+          "similarity": 0.026086915685599624
+        },
+        {
+          "old_topic_id": "16",
+          "similarity": 0.025611022755367294
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-21",
+      "text": "If I have COVID when I go into labour, would I need a C-section?",
+      "intent": "Choice of delivery method during maternal infection",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        13,
+        47
+      ],
+      "why_not_a_rewording": "Obstetric management decision, not identifying transmission routes or outcomes among children who contract infection.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "4",
+          "similarity": 0.01162769283761024
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.010594867098002253
+        },
+        {
+          "old_topic_id": "42",
+          "similarity": 0.010327978617860646
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-22",
+      "text": "Can someone with COVID still have an epidural during labour?",
+      "intent": "Labour analgesia with maternal infection",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11
+      ],
+      "why_not_a_rewording": "Obstetric anaesthesia, not general COVID triage priorities.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "4",
+          "similarity": 0.013881025194611183
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.01264804799841549
+        },
+        {
+          "old_topic_id": "42",
+          "similarity": 0.012329439159264342
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-23",
+      "text": "Does COVID in pregnancy mean the baby needs extra monitoring before birth?",
+      "intent": "Antenatal fetal surveillance with maternal infection",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        47
+      ],
+      "why_not_a_rewording": "Prenatal monitoring before birth, not outcomes of children known to contract COVID.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "13",
+          "similarity": 0.024912238879640284
+        },
+        {
+          "old_topic_id": "16",
+          "similarity": 0.023209040479506927
+        },
+        {
+          "old_topic_id": "42",
+          "similarity": 0.020967708681169622
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-24",
+      "text": "How did hospitals decide which non-urgent operations to postpone during COVID?",
+      "intent": "Deferral of elective non-COVID operations",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11
+      ],
+      "why_not_a_rewording": "Scheduling non-COVID care, not prioritizing infected patients by demographics or clinical tests.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "10",
+          "similarity": 0.04093489631733838
+        },
+        {
+          "old_topic_id": "12",
+          "similarity": 0.030007098066233934
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.00774204087170663
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-25",
+      "text": "Were people without COVID waiting longer to get help for a heart attack?",
+      "intent": "Delayed emergency cardiac care during the pandemic",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        22
+      ],
+      "why_not_a_rewording": "Access to care in people without COVID, not cardiac complications caused by infection.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "22",
+          "similarity": 0.052857139081254174
+        },
+        {
+          "old_topic_id": "34",
+          "similarity": 0.05016047433548304
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.03642296409216058
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-26",
+      "text": "Did cancer treatment get delayed because of COVID restrictions?",
+      "intent": "Cancer-service disruption",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        10,
+        12
+      ],
+      "why_not_a_rewording": "Access to oncology care, not effects of distancing on transmission or quarantine practice.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "46",
+          "similarity": 0.05527715756029469
+        },
+        {
+          "old_topic_id": "30",
+          "similarity": 0.04725383236986184
+        },
+        {
+          "old_topic_id": "42",
+          "similarity": 0.03594158927881817
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-27",
+      "text": "Could children still get their usual vaccinations during lockdown?",
+      "intent": "Continuity of routine childhood immunization",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        33,
+        47,
+        48
+      ],
+      "why_not_a_rewording": "Non-COVID vaccines and access to services, not COVID vaccine candidates, infection outcomes or reopening schools.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "47",
+          "similarity": 0.1192826359014112
+        },
+        {
+          "old_topic_id": "50",
+          "similarity": 0.0
+        },
+        {
+          "old_topic_id": "12",
+          "similarity": 0.0
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-28",
+      "text": "Were people missing TB diagnosis or treatment during the pandemic?",
+      "intent": "Disruption of tuberculosis services",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        8,
+        31
+      ],
+      "why_not_a_rewording": "TB care access rather than COVID underreporting or comparisons with influenza.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "43",
+          "similarity": 0.06335554668856906
+        },
+        {
+          "old_topic_id": "46",
+          "similarity": 0.048193825023188114
+        },
+        {
+          "old_topic_id": "48",
+          "similarity": 0.039090234140397945
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-29",
+      "text": "How well did routine GP appointments by video work during lockdown?",
+      "intent": "Telemedicine quality for routine primary care",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        12
+      ],
+      "why_not_a_rewording": "Delivery of ordinary care, not quarantine activities or duration.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "50",
+          "similarity": 0.030095162403064292
+        },
+        {
+          "old_topic_id": "13",
+          "similarity": 0.0
+        },
+        {
+          "old_topic_id": "23",
+          "similarity": 0.0
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-30",
+      "text": "Did people have trouble getting contraception during lockdown?",
+      "intent": "Access to contraception services",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        43,
+        45
+      ],
+      "why_not_a_rewording": "Service access rather than violence or psychiatric outcomes.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "4",
+          "similarity": 0.030295255177992222
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.0276042897583851
+        },
+        {
+          "old_topic_id": "13",
+          "similarity": 0.027420741648174016
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-31",
+      "text": "Can COVID damage kidneys that were healthy before the infection?",
+      "intent": "Acute kidney injury without pre-existing kidney disease",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        4,
+        22,
+        34,
+        38
+      ],
+      "why_not_a_rewording": "Specific acute renal complication; not heart complications, mechanisms of death or post-recovery outcomes. Adjacent to broad pathogenesis but not the same question.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "18",
+          "similarity": 0.06309238057998388
+        },
+        {
+          "old_topic_id": "49",
+          "similarity": 0.05587091579129054
+        },
+        {
+          "old_topic_id": "26",
+          "similarity": 0.041522874970038995
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-32",
+      "text": "Can COVID cause liver problems before someone has received any treatment?",
+      "intent": "Acute liver involvement before medication exposure",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        34,
+        38
+      ],
+      "why_not_a_rewording": "Early hepatic involvement distinguished from treatment toxicity, not longer-term recovery or inflammatory mechanisms generally.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "46",
+          "similarity": 0.05342417177383581
+        },
+        {
+          "old_topic_id": "30",
+          "similarity": 0.04566980230027014
+        },
+        {
+          "old_topic_id": "42",
+          "similarity": 0.03473676513416586
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-33",
+      "text": "Can COVID trigger a stroke in someone who was otherwise healthy?",
+      "intent": "Acute cerebrovascular events without prior illness",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        4,
+        22,
+        38
+      ],
+      "why_not_a_rewording": "Brain-specific clinical events, not cardiac complications, mortality mechanisms or inflammatory pathways generally.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "4",
+          "similarity": 0.01129063863126558
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.010287751613364267
+        },
+        {
+          "old_topic_id": "42",
+          "similarity": 0.010028599481792662
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-34",
+      "text": "How do doctors treat blood clots in COVID patients without causing too much bleeding?",
+      "intent": "Anticoagulation benefit and bleeding tradeoff",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        4,
+        38
+      ],
+      "why_not_a_rewording": "Treatment balance, not explaining death or inflammatory mechanisms.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "21",
+          "similarity": 0.037020069549707275
+        },
+        {
+          "old_topic_id": "11",
+          "similarity": 0.03478514268792709
+        },
+        {
+          "old_topic_id": "20",
+          "similarity": 0.03399883356825429
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-35",
+      "text": "Should someone with asthma keep using their regular inhaler if they get COVID?",
+      "intent": "Continuation of maintenance asthma treatment",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        20,
+        38
+      ],
+      "why_not_a_rewording": "Management of established asthma medication, not ACE inhibitors or experimental anti-inflammatory treatment mechanisms.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "36",
+          "similarity": 0.04419534792903356
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.009925086165823107
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.009043493866899252
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-36",
+      "text": "Do transplant patients need changes to their anti-rejection medicines if they get COVID?",
+      "intent": "Adjustment of transplant immunosuppression",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        3,
+        20,
+        49
+      ],
+      "why_not_a_rewording": "Maintenance medication management, not immunity after infection or ACE-inhibitor risk.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "2",
+          "similarity": 0.052353792661107824
+        },
+        {
+          "old_topic_id": "38",
+          "similarity": 0.037572385531625466
+        },
+        {
+          "old_topic_id": "11",
+          "similarity": 0.03522553393528755
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-37",
+      "text": "Should people with HIV keep taking their usual medicines while being treated for COVID?",
+      "intent": "Continuation and compatibility of HIV treatment",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        29
+      ],
+      "why_not_a_rewording": "Managing existing HIV therapy, not discovering repurposed drugs from protein interactions.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "20",
+          "similarity": 0.060334832535757735
+        },
+        {
+          "old_topic_id": "30",
+          "similarity": 0.05504622823946265
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.036313721536873206
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-38",
+      "text": "Can someone be treated for TB and COVID at the same time?",
+      "intent": "Co-management of active TB and COVID",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        29,
+        31
+      ],
+      "why_not_a_rewording": "Concurrent treatment of two infections, not target-based repurposing or comparisons with seasonal influenza.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "30",
+          "similarity": 0.07764247722842259
+        },
+        {
+          "old_topic_id": "49",
+          "similarity": 0.0451840307590367
+        },
+        {
+          "old_topic_id": "16",
+          "similarity": 0.04439805844004437
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-39",
+      "text": "How do doctors tell dengue apart from COVID when the symptoms look alike?",
+      "intent": "Differential diagnosis of dengue and COVID",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        6,
+        7,
+        26,
+        31
+      ],
+      "why_not_a_rewording": "Distinguishing two specific illnesses, not faster testing, antibody-test availability, initial symptom inventories or comparison with influenza.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "26",
+          "similarity": 0.07388254706169504
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.04664763743821308
+        },
+        {
+          "old_topic_id": "9",
+          "similarity": 0.03539584568629355
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-40",
+      "text": "Do COVID patients need antibiotics if there's no sign of a bacterial infection?",
+      "intent": "Antibiotic stewardship in COVID care",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        5,
+        17,
+        29
+      ],
+      "why_not_a_rewording": "Prescribing antibiotics without bacterial evidence, not animal antiviral studies, trial availability or protein-based repurposing.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "26",
+          "similarity": 0.06313752345333012
+        },
+        {
+          "old_topic_id": "18",
+          "similarity": 0.05281289203351674
+        },
+        {
+          "old_topic_id": "49",
+          "similarity": 0.04676800298822845
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-41",
+      "text": "Did air pollution drop when cities went into lockdown?",
+      "intent": "Air-quality effects of lockdown",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        2,
+        10
+      ],
+      "why_not_a_rewording": "Environmental outcome of restrictions, not effects of weather on viral viability or distancing on transmission.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "50",
+          "similarity": 0.0
+        },
+        {
+          "old_topic_id": "13",
+          "similarity": 0.0
+        },
+        {
+          "old_topic_id": "23",
+          "similarity": 0.0
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-42",
+      "text": "Did road accidents go down during lockdown?",
+      "intent": "Road-traffic injuries during restrictions",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        10,
+        43
+      ],
+      "why_not_a_rewording": "Unintentional traffic injury, not transmission or violence/crime.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "50",
+          "similarity": 0.0
+        },
+        {
+          "old_topic_id": "13",
+          "similarity": 0.0
+        },
+        {
+          "old_topic_id": "23",
+          "similarity": 0.0
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-43",
+      "text": "Did working from home change how much people moved or exercised?",
+      "intent": "Physical-activity changes with home working",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        10,
+        45
+      ],
+      "why_not_a_rewording": "Activity behaviour, not infection transmission or psychiatric outcomes.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "12",
+          "similarity": 0.042467241801399665
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.027038670826536864
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.02463697037018267
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-44",
+      "text": "Did people change what they ate during lockdown?",
+      "intent": "Dietary behaviour during restrictions",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        38,
+        42,
+        45
+      ],
+      "why_not_a_rewording": "Food habits rather than vitamin treatment or mental-health outcomes.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "4",
+          "similarity": 0.03468128307108079
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.031600730261620365
+        },
+        {
+          "old_topic_id": "13",
+          "similarity": 0.031390608777909716
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-45",
+      "text": "Could families still afford enough food during lockdown?",
+      "intent": "Household food insecurity and affordability",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        41,
+        45
+      ],
+      "why_not_a_rewording": "Food access without requiring a particular racial group or psychiatric outcome.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "48",
+          "similarity": 0.03914249461856944
+        },
+        {
+          "old_topic_id": "50",
+          "similarity": 0.0
+        },
+        {
+          "old_topic_id": "12",
+          "similarity": 0.0
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-46",
+      "text": "How did COVID affect the supply of donated blood?",
+      "intent": "Availability of blood donations and transfusion stocks",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        13
+      ],
+      "why_not_a_rewording": "Supply disruption, not whether blood transmits infection.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "21",
+          "similarity": 0.04358809465051694
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.009063330006481334
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.008258282896277553
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-47",
+      "text": "How did dialysis centres keep regular treatments going during COVID?",
+      "intent": "Continuity of maintenance dialysis services",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11,
+        12
+      ],
+      "why_not_a_rewording": "Routine ongoing care, not acute treatment prioritization or quarantine duration.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "4",
+          "similarity": 0.008232055598507794
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.007500846146145763
+        },
+        {
+          "old_topic_id": "42",
+          "similarity": 0.007311897157054778
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-48",
+      "text": "How much extra medical waste did hospitals produce during COVID?",
+      "intent": "Hospital waste generation",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        15,
+        16,
+        19
+      ],
+      "why_not_a_rewording": "Waste quantities and workload, not viability on discarded materials or disinfectant effectiveness.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "12",
+          "similarity": 0.03272316748252484
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.008442805750233108
+        },
+        {
+          "old_topic_id": "27",
+          "similarity": 0.007692876489533507
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-49",
+      "text": "How did hospitals work out how much protective gear they'd need?",
+      "intent": "Forecasting PPE supply requirements",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11,
+        18,
+        44
+      ],
+      "why_not_a_rewording": "Inventory planning, not triage priorities, best mask type or mask efficacy.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "50",
+          "similarity": 0.03387995843672261
+        },
+        {
+          "old_topic_id": "12",
+          "similarity": 0.03161898238250772
+        },
+        {
+          "old_topic_id": "2",
+          "similarity": 0.0
+        }
+      ]
+    },
+    {
+      "query_id": "DRAFT-50",
+      "text": "Did changing staff rotas help hospitals keep COVID wards running?",
+      "intent": "Workforce scheduling and service continuity",
+      "review": "Retain: different information need",
+      "closest_topics_reviewed": [
+        11,
+        45
+      ],
+      "why_not_a_rewording": "Staff deployment rather than patient rationing or staff mental-health outcomes.",
+      "lexical_screen_top3": [
+        {
+          "old_topic_id": "12",
+          "similarity": 0.027933139499231138
+        },
+        {
+          "old_topic_id": "7",
+          "similarity": 0.025247345350238235
+        },
+        {
+          "old_topic_id": "4",
+          "similarity": 0.0072069450768210246
+        }
+      ]
+    }
+  ]
+}

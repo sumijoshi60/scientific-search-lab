@@ -1,0 +1,26 @@
+{
+  "method": "bm25_inverted",
+  "metrics": {
+    "nDCG@10": 0.5755442346549012,
+    "Recall@100": 0.09371444233134371,
+    "MRR@10": 0.758
+  },
+  "queries": 50,
+  "corpus_documents": 171332,
+  "ranking_rows": 5000,
+  "queries_with_no_results": 0,
+  "queries_returning_under_100": 0,
+  "queries_without_relevant_top10": 1,
+  "client_latency": {
+    "n": 150,
+    "mean_ms": 58.425708687864244,
+    "median_ms": 58.976291911676526,
+    "p95_ms": 64.16220893152058,
+    "max_ms": 194.72991698421538,
+    "under_1500_ms": 150
+  },
+  "server_execution_latency": null,
+  "evaluator": "Existing ir_measures pytrec_eval nDCG/Recall and msmarco RR; library/direct arithmetic checks passed",
+  "ignored_minus1_assessments": 2,
+  "ranking_stable_all_rounds": true
+}

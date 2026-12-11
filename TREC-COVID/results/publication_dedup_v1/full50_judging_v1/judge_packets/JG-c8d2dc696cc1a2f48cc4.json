@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-c8d2dc696cc1a2f48cc4",
+  "title": "Coronavirus Disease 19 Infection Does Not Result in Acute Kidney Injury: An Analysis of 116 Hospitalized Patients from Wuhan, China",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 308,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "BACKGROUND: Whether the patients with coronavirus disease 19 (COVID-19) infected by severe acute respiratory syndrome (SARS)-CoV-2 would commonly develop acute kidney injury (AKI) is an important issue worthy of clinical attention. This study aimed to explore the effects of SARS-CoV-2 infection on renal function through analyzing the clinical data of 116 hospitalized COVID-19-confirmed patients. METHODS: One hundred sixteen COVID-19-confirmed patients enrolled in this study were hospitalized in the Department of Infectious Diseases, Renmin Hospital of Wuhan University from January 14 to February 13, 2020. The recorded information includes demographic data, medical history, contact history, potential comorbidities, symptoms, signs, laboratory test results, chest computer tomography scans, and treatment measures. SARS-CoV-2 RNA in 53 urine sediments of enrolled patients was detected by real-time reverse transcription-polymerase chain reaction. RESULTS: Twelve (10.8%) patients showed mild increase of blood urea nitrogen or creatinine (<26 µmol/L within 48 h), and 8 (7.2%) patients showed trace or 1+ albuminuria in 111 COVID-19-confirmed patients without chronic kidney disease (CKD). All these patients did not meet the diagnostic criteria of AKI. In addition, 5 patients with CKD who were undergone regular continuous renal replacement therapy (CRRT) before admission were confirmed infection of SARS-CoV-2 and diagnosed as COVID-19. In addition to therapy for COVID-19, CRRT was also applied 3 times weekly during hospitalization for these 5 patients with CKD. In the course of treatment, the renal function indicators showed stable state in all 5 patients with CKD, without exacerbation of CKD, and pulmonary inflammation was gradually absorbed. All 5 patients with CKD were survived. Moreover, SARS-CoV-2 RNA in urine sediments was positive only in 3 patients from 48 cases without CKD, and 1 patient had a positive for SARS-CoV-2 open reading frame 1ab from 5 cases with CKD. CONCLUSION: AKI was uncommon in COVID-19. SARS-CoV-2 infection does not result in AKI, or aggravate CKD in the COVID-19 patients."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-31",
+      "question": "Can COVID damage kidneys that were healthy before the infection?",
+      "guide": {
+        "query_id": "DRAFT-31",
+        "question": "Can COVID damage kidneys that were healthy before the infection?",
+        "information_need": "Whether acute kidney damage occurs in infected people without pre-existing kidney disease.",
+        "grade_2_fully_relevant": "New kidney injury in COVID patients whose prior kidney health is explicitly described or separated in analysis. Evidence against an increased risk can also be fully relevant.",
+        "grade_1_partly_relevant": "General COVID kidney injury where baseline kidney status is unclear, or mechanisms without the requested population detail.",
+        "grade_0_not_relevant": "Only chronic dialysis service operations or unrelated complications."
+      }
+    }
+  ]
+}

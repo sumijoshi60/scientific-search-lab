@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "targeted_pairs": 5,
+  "verified_source_paper_bindings": 3,
+  "masked_source_packets": 2,
+  "assigned_packet_judgments_complete": true,
+  "source_audits": [
+    {
+      "paper_id": "rxr07ivt",
+      "source_identity_verified": true,
+      "version_basis": "Exact recorded original 2020-07-16 snapshot object; no later-version substitution.",
+      "original_identifiers_preserved": true,
+      "raw_source_kind": "original_snapshot_JSON_bytes",
+      "raw_source_sha256": "3b1b56a4d7c22d3970b440bc19dd2d227aeac3314e22748246ff2cb71cccb49a",
+      "source_sha256": "aa6bccedfc5ca8c86504d2576ead031f48d7e4f629b85b223277afb263122b05",
+      "source_record_sha256": "fc8df58fcd8e1c80e8fe9891cf62c22182e7056f42b16636e55869c8d87c069c",
+      "judgment_sha256": "2878e9586b4732277929f3297d5fecbc8a220ea3fd8be8e9f1fcd433860e24da",
+      "judgment_quote_exact_and_short": true
+    },
+    {
+      "paper_id": "72fu0keb",
+      "source_identity_verified": true,
+      "version_basis": "Text identifies the original 2020 publication with no explicit revision notice. The 2025 download footer is not a revision date. Binary identity to the 2020 snapshot is not claimed.",
+      "original_identifiers_preserved": true,
+      "raw_source_kind": "complete_primary_PDF_web_extracted_text_not_PDF_binary",
+      "raw_source_sha256": "f459558a100e705aa67117be23360da777d51fbd882961976b49945b4a1cfef7",
+      "source_sha256": "9b44efe67a4901ed71cc2cb4f80f61131e06c2b68b437ac4a271c2e1865d258a",
+      "source_record_sha256": "b467a211676178a913386c04cdca176a58f917e72a75029d6e95d1d98a209ecb",
+      "judgment_sha256": "0e572a24679f28fe2a13abd13f4b7c35e96afc81f01877bf4dfdbf6f030d6da2",
+      "judgment_quote_exact_and_short": true
+    },
+    {
+      "paper_id": "p0f5lrpb",
+      "source_identity_verified": true,
+      "version_basis": "Text identifies the original 2020 publication with no explicit revision notice. The 2025 download footer is not a revision date. Binary identity to the 2020 snapshot is not claimed.",
+      "original_identifiers_preserved": true,
+      "raw_source_kind": "complete_primary_PDF_web_extracted_text_not_PDF_binary",
+      "raw_source_sha256": "f459558a100e705aa67117be23360da777d51fbd882961976b49945b4a1cfef7",
+      "source_sha256": "9b44efe67a4901ed71cc2cb4f80f61131e06c2b68b437ac4a271c2e1865d258a",
+      "source_record_sha256": "c0928be63ab65044f4a9c418bda005f43e54c58ec6eabfd5a5f0cdd9f57e8336",
+      "judgment_sha256": "0e572a24679f28fe2a13abd13f4b7c35e96afc81f01877bf4dfdbf6f030d6da2",
+      "judgment_quote_exact_and_short": true
+    }
+  ],
+  "paid_API_calls": 0,
+  "rawPDF_binary_identity_claimed_for_BMJ": false,
+  "search_rankings_or_settings_changed": false
+}

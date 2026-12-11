@@ -1,0 +1,214 @@
+{
+  "paper_id": "72fu0keb",
+  "query_id": "DRAFT-25",
+  "status": "accessible",
+  "usable_for_judging": true,
+  "original_title": "Covid-19: NHS leaders braced for longer waiting times as service deals with fallout",
+  "original_identifiers": {
+    "pmcids": [],
+    "pmids": [],
+    "dois": []
+  },
+  "parsed_source_path": "TREC-COVID/results/top10_fulltext_followup_v1/sources/nhs_waiting/parsed_source_v2.json",
+  "parsed_source_sha256": "9b44efe67a4901ed71cc2cb4f80f61131e06c2b68b437ac4a271c2e1865d258a",
+  "source_url": "https://www.bmj.com/content/bmj/370/bmj.m2639.full.pdf",
+  "identity_verified": true,
+  "version_verified": true,
+  "identity_basis": "Complete primary-publisher one-page PDF web extraction has exact original title, DOI, author and 1 July 2020 date; duplicate target identities corroborated by frozen author/DOI alias metadata.",
+  "version_basis": "Text identifies the original 2020 publication with no explicit revision notice. The 2025 download footer is not a revision date. Binary identity to the 2020 snapshot is not claimed.",
+  "source_completeness": {
+    "substantive_body": true,
+    "source_reported_pages": 1,
+    "all_reported_pdf_text_lines_preserved": 46,
+    "all_body_paragraphs_in_reported_one_page_included": true,
+    "body_paragraphs": 11,
+    "body_word_count": 509,
+    "references_excluded": true,
+    "copyright_and_license_preserved_in_raw_text": true,
+    "raw_pdf_bytes_available": false,
+    "visual_page_verification_available": false,
+    "limitation": "Complete primary-PDF text was returned by web open; direct PDF byte download and later screenshot were unsuccessful. Not byte-identical2020snapshot proof."
+  },
+  "raw_source_kind": "complete_primary_PDF_web_extracted_text_not_PDF_binary",
+  "raw_source_path": "TREC-COVID/results/top10_fulltext_followup_v1/sources/nhs_waiting/primary_pdf_web_text.txt",
+  "raw_source_sha256": "f459558a100e705aa67117be23360da777d51fbd882961976b49945b4a1cfef7",
+  "group_record_path": "retrieval_records/group_nhs_waiting_v2.json",
+  "group_record_sha256": "c6345ee806c015c16541598a5d8684e409fcd4f3a957dfbc856797dc952967ba",
+  "frozen_target_snapshot_metadata": {
+    "paper_id": "72fu0keb",
+    "original_title": "Covid-19: NHS leaders braced for longer waiting times as service deals with fallout",
+    "title_verified": true,
+    "snapshot_rows": [
+      {
+        "cord_uid": "72fu0keb",
+        "sha": "",
+        "source_x": "WHO",
+        "title": "Covid-19: NHS leaders braced for longer waiting times as service deals with fallout",
+        "doi": "",
+        "pmcid": "",
+        "pubmed_id": "",
+        "license": "unk",
+        "abstract": "",
+        "publish_time": "2020",
+        "authors": "Iacobucci, Gareth",
+        "journal": "BMJ",
+        "mag_id": "",
+        "who_covidence_id": "#623610",
+        "arxiv_id": "",
+        "pdf_json_files": "",
+        "pmc_json_files": "",
+        "url": "",
+        "s2_id": "220267640"
+      }
+    ],
+    "original_snapshot_uid_present": true
+  },
+  "frozen_identifier_binding": {
+    "paper_id": "72fu0keb",
+    "title": "Covid-19: NHS leaders braced for longer waiting times as service deals with fallout",
+    "original_identifiers": {
+      "pmcids": [],
+      "pmids": [],
+      "dois": []
+    },
+    "original_identifiers_normalized": {
+      "pmcids": [],
+      "pmids": [],
+      "dois": []
+    },
+    "own_snapshot_identifiers": {
+      "pmcids": [],
+      "pmids": [],
+      "dois": []
+    },
+    "accepted_alias_identifiers": {
+      "pmcids": [],
+      "pmids": [
+        "32611540"
+      ],
+      "dois": [
+        "10.1136/bmj.m2639"
+      ]
+    },
+    "supplemental_identifiers": {
+      "pmcids": [],
+      "pmids": [
+        "32611540"
+      ],
+      "dois": [
+        "10.1136/bmj.m2639"
+      ]
+    },
+    "resolved_identifiers": {
+      "pmcids": [],
+      "pmids": [
+        "32611540"
+      ],
+      "dois": [
+        "10.1136/bmj.m2639"
+      ]
+    },
+    "direct_pmcids": [],
+    "methods": [
+      "specific_exact_local_title_alias_with_snapshot_author_corroboration"
+    ],
+    "own_uid_evidence": [
+      {
+        "cord_uid": "72fu0keb",
+        "title": "Covid-19: NHS leaders braced for longer waiting times as service deals with fallout",
+        "authors": "Iacobucci, Gareth",
+        "identifiers": {
+          "pmcids": [],
+          "pmids": [],
+          "dois": []
+        },
+        "csv_row_number": 128851,
+        "row_sha256": "3466468219d5e74a772c47f83f6419250d4eb660bcfd6ab0379784b6878ccf56",
+        "publish_time": "2020",
+        "source_x": "WHO",
+        "pdf_json_files": "",
+        "pmc_json_files": ""
+      }
+    ],
+    "accepted_aliases": [
+      {
+        "alias_paper_id": "p0f5lrpb",
+        "title": "Covid-19: NHS leaders braced for longer waiting times as service deals with fallout.",
+        "original_alias_identifiers": {
+          "pmcids": [],
+          "pmids": [
+            "32611540"
+          ],
+          "dois": [
+            "10.1136/bmj.m2639"
+          ]
+        },
+        "snapshot_evidence": [
+          {
+            "cord_uid": "p0f5lrpb",
+            "title": "Covid-19: NHS leaders braced for longer waiting times as service deals with fallout.",
+            "authors": "Iacobucci, Gareth",
+            "identifiers": {
+              "pmcids": [],
+              "pmids": [
+                "32611540"
+              ],
+              "dois": [
+                "10.1136/bmj.m2639"
+              ]
+            },
+            "csv_row_number": 64622,
+            "row_sha256": "bf083f596b84114e09ecc82ec821ecf36795403e960bab3e2244d9c36210a986",
+            "publish_time": "2020-07-01",
+            "source_x": "Medline",
+            "pdf_json_files": "",
+            "pmc_json_files": ""
+          }
+        ],
+        "snapshot_identifiers": {
+          "pmcids": [],
+          "pmids": [
+            "32611540"
+          ],
+          "dois": [
+            "10.1136/bmj.m2639"
+          ]
+        },
+        "author_corroboration": {
+          "corroborated": true,
+          "shared_person_surname_first_initial": [
+            {
+              "surname": "iacobucci",
+              "first_initial": "g"
+            }
+          ],
+          "normalized_exact_author_strings": [
+            "iacobuccigareth"
+          ],
+          "explicit_corporate_variant_matches": [],
+          "target_snapshot_authors": [
+            "Iacobucci, Gareth"
+          ],
+          "alias_snapshot_authors": [
+            "Iacobucci, Gareth"
+          ]
+        },
+        "identifiers": {
+          "pmcids": [],
+          "pmids": [
+            "32611540"
+          ],
+          "dois": [
+            "10.1136/bmj.m2639"
+          ]
+        },
+        "method": "specific_exact_local_title_alias_with_snapshot_author_corroboration"
+      }
+    ],
+    "rejected_aliases": [],
+    "conflicts": [],
+    "status": "supported"
+  },
+  "source_and_rank_masked_judging": true,
+  "paid_API_calls": 0
+}

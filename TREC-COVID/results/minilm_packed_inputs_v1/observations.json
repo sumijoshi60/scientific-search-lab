@@ -1,0 +1,86 @@
+{
+  "paired_gain_percent": 4.967305913425668,
+  "paired_mean_seconds_saved": 0.12070231239777085,
+  "paired_median_gain_percent": 1.4002590496460132,
+  "faster_pairs": 6,
+  "slower_pairs": 4,
+  "paired_comparisons": [
+    {
+      "query_id": "1",
+      "repeat": 1,
+      "current_seconds": 2.681960582965985,
+      "packed_seconds": 2.763141541974619,
+      "seconds_saved": -0.08118095900863409
+    },
+    {
+      "query_id": "12",
+      "repeat": 1,
+      "current_seconds": 2.4659594581462443,
+      "packed_seconds": 2.007663334021345,
+      "seconds_saved": 0.4582961241248995
+    },
+    {
+      "query_id": "25",
+      "repeat": 1,
+      "current_seconds": 3.319832499837503,
+      "packed_seconds": 2.3722707501146942,
+      "seconds_saved": 0.9475617497228086
+    },
+    {
+      "query_id": "38",
+      "repeat": 1,
+      "current_seconds": 3.0152665830682963,
+      "packed_seconds": 2.587668958120048,
+      "seconds_saved": 0.42759762494824827
+    },
+    {
+      "query_id": "50",
+      "repeat": 1,
+      "current_seconds": 2.5573167079128325,
+      "packed_seconds": 2.9423806669656187,
+      "seconds_saved": -0.38506395905278623
+    },
+    {
+      "query_id": "1",
+      "repeat": 2,
+      "current_seconds": 2.051204957999289,
+      "packed_seconds": 1.8224305829498917,
+      "seconds_saved": 0.22877437504939735
+    },
+    {
+      "query_id": "12",
+      "repeat": 2,
+      "current_seconds": 2.070617333985865,
+      "packed_seconds": 1.8652794158551842,
+      "seconds_saved": 0.20533791813068092
+    },
+    {
+      "query_id": "25",
+      "repeat": 2,
+      "current_seconds": 2.1263455839361995,
+      "packed_seconds": 2.0786850838921964,
+      "seconds_saved": 0.04766050004400313
+    },
+    {
+      "query_id": "38",
+      "repeat": 2,
+      "current_seconds": 1.9970052500721067,
+      "packed_seconds": 2.15573012502864,
+      "seconds_saved": -0.1587248749565333
+    },
+    {
+      "query_id": "50",
+      "repeat": 2,
+      "current_seconds": 2.013842541957274,
+      "packed_seconds": 2.4970779169816524,
+      "seconds_saved": -0.4832353750243783
+    }
+  ],
+  "packed_stage_means": {
+    "preparation_seconds": 0.11609859138261527,
+    "input_transfer_seconds": 0.000885525019839406,
+    "view_setup_seconds": 0.0001290792366489768,
+    "forward_submission_seconds": 2.157404408603907,
+    "score_collection_seconds": 0.029815541510470212
+  }
+}

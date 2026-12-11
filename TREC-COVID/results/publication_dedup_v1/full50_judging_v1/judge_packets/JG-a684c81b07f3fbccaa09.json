@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-a684c81b07f3fbccaa09",
+  "title": "Clotting Factors in COVID-19: Epidemiological Association and Prognostic Values in Different Clinical Presentations in an Italian Cohort",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 265,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Introduction: A novel highly pathogenic human coronavirus able to induce severe acute respiratory syndrome (SARS) has been recently recognized as the cause of the coronavirus disease 2019 (COVID-19) outbreak, which has spread rapidly from China to other countries. Little is known about laboratory prognostic markers in COVID-19 patients. The aim of our study was to describe the basic clotting parameters in COVID-19 patients and their prognostic role in different clinical forms of the disease. Material and Methods: We enrolled 67 COVID-19 patients admitted to the Emergency Department. A cohort of 67 age- and sex-matched non-COVID-19 patients with acute respiratory illness was used as a control group. For all patients, platelet count (PLT), prothrombin time (PT), activated thromboplastin time (aPTT), C-reactive protein (PCR), fibrinogen, and D-dimer were determined. The COVID-19 population was divided in two groups according to the presence or absence of SARS. The clotting factors values were compared between the groups. Results: At admission, the COVID-19 patients showed statistically significant increased levels of fibrinogen (601.5 (480–747) vs. 455 (352.5–588.5) mg/dL; p = 0.0000064), and a higher percentage of patients had fibrinogen levels >400 mg/dL (86% vs.58%; p = 0.0054) compared to the control group. The levels of fibrinogen were higher in COVID-19 patients with SARS compared to those without SARS (747 (600.0–834.0) vs. 567 (472.5–644.50); p = 0.0003). Conclusion: Fibrinogen seems to increase early in COVID-19 patients and may be used as a risk stratification marker for the early detection of a subgroup of COVID-19 patient at increased risk to develop SARS, who might benefit from a different and thorough clinical surveillance and treatment."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-34",
+      "question": "How do doctors treat blood clots in COVID patients without causing too much bleeding?",
+      "guide": {
+        "query_id": "DRAFT-34",
+        "question": "How do doctors treat blood clots in COVID patients without causing too much bleeding?",
+        "information_need": "How anticoagulant treatment balances clot prevention/treatment with bleeding risk in COVID.",
+        "grade_2_fully_relevant": "Anticoagulation strategy, dose/intensity, selection or monitoring explicitly addressing thrombotic and bleeding tradeoffs.",
+        "grade_1_partly_relevant": "Clot burden or anticoagulation discussion without a clear bleeding/treatment-balance assessment.",
+        "grade_0_not_relevant": "Only explanations of death or inflammation without useful clot-treatment information."
+      }
+    }
+  ]
+}

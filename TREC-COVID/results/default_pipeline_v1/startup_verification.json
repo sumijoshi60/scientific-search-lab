@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "default_label": "BM25 + MiniLM + Haiku (top 20)",
+  "Compare_off": true,
+  "legacy_options_available": true,
+  "real_PostgreSQL_and_MPS_preparation": true,
+  "worker": {
+    "pid": 12836,
+    "loaded": true,
+    "kind": "minilm",
+    "device": "mps",
+    "batch_size": 8
+  },
+  "paid_API_calls_on_open": 0,
+  "searches_on_open": 0,
+  "spending_reservation_on_open": "0"
+}

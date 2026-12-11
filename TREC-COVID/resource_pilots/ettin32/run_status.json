@@ -1,0 +1,38 @@
+[
+  {
+    "device": "cpu",
+    "batch_size": 1,
+    "returncode": 0,
+    "process_wall_seconds": 33.18809558311477
+  },
+  {
+    "device": "cpu",
+    "batch_size": 4,
+    "returncode": 0,
+    "process_wall_seconds": 28.369274915894493
+  },
+  {
+    "device": "cpu",
+    "batch_size": 8,
+    "returncode": 0,
+    "process_wall_seconds": 29.068107374943793
+  },
+  {
+    "device": "mps",
+    "batch_size": 1,
+    "returncode": 0,
+    "process_wall_seconds": 32.10359212500043
+  },
+  {
+    "device": "mps",
+    "batch_size": 4,
+    "returncode": 0,
+    "process_wall_seconds": 25.52870091679506
+  },
+  {
+    "device": "mps",
+    "batch_size": 8,
+    "returncode": 0,
+    "process_wall_seconds": 24.337063082959503
+  }
+]

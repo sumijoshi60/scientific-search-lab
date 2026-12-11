@@ -1,0 +1,515 @@
+[
+  {
+    "query_id": "1",
+    "query": "what is the origin of COVID-19",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.6572128768711382,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.6794771050858173,
+        "RR@10": 1.0
+      },
+      "MiniLM + Sonnet": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.6526174419698505,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.4607020564154558,
+        "RR@10": 0.5
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.6636532980006349,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "4dtk1kyh",
+        "title": "Origin of Novel Coronavirus (COVID-19): A Computational Biology Study using Artificial Intelligence",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 1,
+          "MiniLM + Haiku": 1,
+          "MiniLM + Sonnet": 1,
+          "Ettin-68M / BM25": 9,
+          "Ettin fusion + Nemotron": 3
+        }
+      },
+      {
+        "document_id": "dv9m19yk",
+        "title": "[What is the origin of SARS-CoV-2?]",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 11,
+          "MiniLM + Haiku": 8,
+          "MiniLM + Sonnet": 2,
+          "Ettin-68M / BM25": 3,
+          "Ettin fusion + Nemotron": 1
+        }
+      },
+      {
+        "document_id": "utsr0zv7",
+        "title": "The Human Coronavirus Disease COVID-19: Its Origin, Characteristics, and Insights into Potential Drugs and Its Mechanisms",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 4,
+          "MiniLM + Haiku": 4,
+          "MiniLM + Sonnet": 3,
+          "Ettin-68M / BM25": 7,
+          "Ettin fusion + Nemotron": 4
+        }
+      },
+      {
+        "document_id": "1c47w4q5",
+        "title": "Origin, Potential Therapeutic Targets and Treatment for Coronavirus Disease (COVID-19)",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 12,
+          "MiniLM + Haiku": 3,
+          "MiniLM + Sonnet": 4,
+          "Ettin-68M / BM25": 8,
+          "Ettin fusion + Nemotron": 5
+        }
+      },
+      {
+        "document_id": "1mjaycee",
+        "title": "COVID-19 infection: Origin, transmission, and characteristics of human coronaviruses",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 3,
+          "MiniLM + Haiku": 2,
+          "MiniLM + Sonnet": 5,
+          "Ettin-68M / BM25": 2,
+          "Ettin fusion + Nemotron": 6
+        }
+      },
+      {
+        "document_id": "3ll2tlzr",
+        "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19)",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 9,
+          "MiniLM + Haiku": 5,
+          "MiniLM + Sonnet": 9,
+          "Ettin-68M / BM25": 5,
+          "Ettin fusion + Nemotron": 7
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "12",
+    "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.20679114512713856,
+        "RR@10": 0.25
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.4738520152089774,
+        "RR@10": 1.0
+      },
+      "MiniLM + Sonnet": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.4770832296357739,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.344286265747593,
+        "RR@10": 0.25
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.5452393946378882,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "hdbbgee2",
+        "title": "Addressing the Gaps in Preparation for Quarantine",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 8,
+          "MiniLM + Haiku": 3,
+          "MiniLM + Sonnet": 1,
+          "Ettin-68M / BM25": 8,
+          "Ettin fusion + Nemotron": 3
+        }
+      },
+      {
+        "document_id": "nyan7jnt",
+        "title": "The psychological impact of quarantine and how to reduce it: rapid review of the evidence",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 12,
+          "MiniLM + Haiku": 6,
+          "MiniLM + Sonnet": 2,
+          "Ettin-68M / BM25": 11,
+          "Ettin fusion + Nemotron": 1
+        }
+      },
+      {
+        "document_id": "k6qbxrg6",
+        "title": "Monitoring and Management of Home-Quarantined Patients With COVID-19 Using a WeChat-Based Telemedicine System: Retrospective Cohort Study",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 5,
+          "MiniLM + Haiku": 5,
+          "MiniLM + Sonnet": 3,
+          "Ettin-68M / BM25": 39,
+          "Ettin fusion + Nemotron": 39
+        }
+      },
+      {
+        "document_id": "iphuh7wp",
+        "title": "Achieving Safe, Effective, and Compassionate Quarantine or Isolation of Older Adults With Dementia in Nursing Homes",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 15,
+          "MiniLM + Haiku": 1,
+          "MiniLM + Sonnet": 4,
+          "Ettin-68M / BM25": 9,
+          "Ettin fusion + Nemotron": 5
+        }
+      },
+      {
+        "document_id": "q03884i9",
+        "title": "Achieving Safe, Effective and Compassionate Quarantine or Isolation of Older Adults with Dementia in Nursing Homes.",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 16,
+          "MiniLM + Haiku": 2,
+          "MiniLM + Sonnet": 5,
+          "Ettin-68M / BM25": 12,
+          "Ettin fusion + Nemotron": 6
+        }
+      },
+      {
+        "document_id": "8z3l5k4l",
+        "title": "2018 AAHA Infection Control, Prevention, and Biosecurity Guidelines.",
+        "judgment": 0,
+        "ranks": {
+          "MiniLM": 6,
+          "MiniLM + Haiku": 4,
+          "MiniLM + Sonnet": 7,
+          "Ettin-68M / BM25": 13,
+          "Ettin fusion + Nemotron": 14
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "25",
+    "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 0.830266028814591,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 0.9633180389503199,
+        "RR@10": 1.0
+      },
+      "MiniLM + Sonnet": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 0.9681896059005243,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "9k8r18x7",
+        "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 1,
+          "MiniLM + Haiku": 1,
+          "MiniLM + Sonnet": 1,
+          "Ettin-68M / BM25": 1,
+          "Ettin fusion + Nemotron": 3
+        }
+      },
+      {
+        "document_id": "t996fbad",
+        "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 2,
+          "MiniLM + Haiku": 2,
+          "MiniLM + Sonnet": 2,
+          "Ettin-68M / BM25": 2,
+          "Ettin fusion + Nemotron": 4
+        }
+      },
+      {
+        "document_id": "pd70i3d8",
+        "title": "Neutrophil-to-Lymphocyte Ratio Predicts Severe Illness Patients with 2019 Novel Coronavirus in the Early Stage",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 3,
+          "MiniLM + Haiku": 3,
+          "MiniLM + Sonnet": 3,
+          "Ettin-68M / BM25": 3,
+          "Ettin fusion + Nemotron": 1
+        }
+      },
+      {
+        "document_id": "wesk2dhi",
+        "title": "Using IL-2R/lymphocytes for predicting the clinical progression of patients with COVID-19",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 4,
+          "MiniLM + Haiku": 4,
+          "MiniLM + Sonnet": 4,
+          "Ettin-68M / BM25": 9,
+          "Ettin fusion + Nemotron": 6
+        }
+      },
+      {
+        "document_id": "7dy95eta",
+        "title": "Using IL‐2R/lymphocytes for predicting the clinical progression of patients with COVID‐19",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 5,
+          "MiniLM + Haiku": 5,
+          "MiniLM + Sonnet": 5,
+          "Ettin-68M / BM25": 19,
+          "Ettin fusion + Nemotron": 7
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "38",
+    "query": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM + Sonnet": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 0.9681896059005243,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "iaatjew2",
+        "title": "The pathogenesis and treatment of the `Cytokine Storm' in COVID-19",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 5,
+          "MiniLM + Haiku": 5,
+          "MiniLM + Sonnet": 1,
+          "Ettin-68M / BM25": 8,
+          "Ettin fusion + Nemotron": 7
+        }
+      },
+      {
+        "document_id": "fqlv35vo",
+        "title": "The pathogenesis and treatment of the `Cytokine Storm' in COVID-19",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 7,
+          "MiniLM + Haiku": 6,
+          "MiniLM + Sonnet": 2,
+          "Ettin-68M / BM25": 4,
+          "Ettin fusion + Nemotron": 6
+        }
+      },
+      {
+        "document_id": "oj0zthe9",
+        "title": "COVID-19: a collision of complement, coagulation and inflammatory pathways",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 8,
+          "MiniLM + Haiku": 3,
+          "MiniLM + Sonnet": 3,
+          "Ettin-68M / BM25": 7,
+          "Ettin fusion + Nemotron": 8
+        }
+      },
+      {
+        "document_id": "gkjb1y83",
+        "title": "COVID‐19: a collision of complement, coagulation and inflammatory pathways",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 12,
+          "MiniLM + Haiku": 4,
+          "MiniLM + Sonnet": 4,
+          "Ettin-68M / BM25": 14,
+          "Ettin fusion + Nemotron": 9
+        }
+      },
+      {
+        "document_id": "xm0n9iu4",
+        "title": "A Dynamic Immune Response Shapes COVID-19 Progression",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 3,
+          "MiniLM + Haiku": 1,
+          "MiniLM + Sonnet": 5,
+          "Ettin-68M / BM25": 2,
+          "Ettin fusion + Nemotron": 2
+        }
+      },
+      {
+        "document_id": "uxehz43v",
+        "title": "A dynamic immune response shapes COVID-19 progression",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 4,
+          "MiniLM + Haiku": 2,
+          "MiniLM + Sonnet": 6,
+          "Ettin-68M / BM25": 1,
+          "Ettin fusion + Nemotron": 3
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "50",
+    "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.5956477953759407,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.6227346469545847,
+        "RR@10": 1.0
+      },
+      "MiniLM + Sonnet": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.6205309158214581,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.6524893343503063,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.650990191731575,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "1v0f2dtx",
+        "title": "SARS-CoV-2 mRNA Vaccine Development Enabled by Prototype Pathogen Preparedness",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 2,
+          "MiniLM + Haiku": 1,
+          "MiniLM + Sonnet": 1,
+          "Ettin-68M / BM25": 1,
+          "Ettin fusion + Nemotron": 1
+        }
+      },
+      {
+        "document_id": "xbze5s3c",
+        "title": "An Evidence Based Perspective on mRNA-SARS-CoV-2 Vaccine Development",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 1,
+          "MiniLM + Haiku": 2,
+          "MiniLM + Sonnet": 2,
+          "Ettin-68M / BM25": 2,
+          "Ettin fusion + Nemotron": 2
+        }
+      },
+      {
+        "document_id": "q77da2y3",
+        "title": "Designing a novel mRNA vaccine against SARS-CoV-2: An immunoinformatics approach",
+        "judgment": 2,
+        "ranks": {
+          "MiniLM": 3,
+          "MiniLM + Haiku": 4,
+          "MiniLM + Sonnet": 3,
+          "Ettin-68M / BM25": 4,
+          "Ettin fusion + Nemotron": 4
+        }
+      },
+      {
+        "document_id": "ptvsie6m",
+        "title": "A single dose SARS-CoV-2 simulating particle vaccine induces potent neutralizing activities",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 4,
+          "MiniLM + Haiku": 3,
+          "MiniLM + Sonnet": 4,
+          "Ettin-68M / BM25": 9,
+          "Ettin fusion + Nemotron": 3
+        }
+      },
+      {
+        "document_id": "0yqyclxk",
+        "title": "Epitope-based chimeric peptide vaccine design against S, M and E proteins of SARS-CoV-2 etiologic agent of global pandemic COVID-19: an in silico approach",
+        "judgment": 0,
+        "ranks": {
+          "MiniLM": 10,
+          "MiniLM + Haiku": 9,
+          "MiniLM + Sonnet": 5,
+          "Ettin-68M / BM25": 86,
+          "Ettin fusion + Nemotron": 86
+        }
+      },
+      {
+        "document_id": "qq22z25y",
+        "title": "A SARS-CoV-2 Vaccination Strategy Focused on Population-Scale Immunity",
+        "judgment": 1,
+        "ranks": {
+          "MiniLM": 5,
+          "MiniLM + Haiku": 5,
+          "MiniLM + Sonnet": 6,
+          "Ettin-68M / BM25": 3,
+          "Ettin fusion + Nemotron": 5
+        }
+      }
+    ]
+  }
+]

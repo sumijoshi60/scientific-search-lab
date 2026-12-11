@@ -1,0 +1,38 @@
+{
+  "main": "pg_or",
+  "comparisons": [
+    "pg_and",
+    "bm25_inverted"
+  ],
+  "corpus_documents": 171332,
+  "query_source": "data/raw/queries.jsonl text field; all 50 previously used topics",
+  "judgments": "Supplied qrels/test.tsv; grade >=1 relevant for Recall/MRR; exclude -1 assessment sentinel",
+  "postgres": {
+    "database": "search_bench_eng31_full",
+    "text": "title + space + abstract; preserve every record including empty text",
+    "configuration": "english",
+    "index": "stored tsvector + shared GIN",
+    "main_rule": "OR of distinct normalized lexemes",
+    "strict_rule": "plainto_tsquery english AND",
+    "ranking": "ts_rank_cd normalization 0, no title boost; descending score then paper_id COLLATE C",
+    "persistent_connection": true,
+    "automatic_prepared_statements": false
+  },
+  "metrics": [
+    "nDCG@10",
+    "Recall@100",
+    "MRR@10"
+  ],
+  "ranking_depth": 100,
+  "latency_rounds": 3,
+  "query_order": "Numeric query ID within each round; no immediate repeated query",
+  "latency_boundary": "Persistent PG connection execute+fetch+assemble vs retained indexed BM25 search; both return top100 title/abstract records, exclude initial connection/model loading. PG EXPLAIN server timings run separately.",
+  "quality_limit": "Exploratory comparison on reused TREC-COVID topics, not an independent final test; settings fixed before evaluation; no post-result tuning",
+  "source_sha256": {
+    "TREC-COVID/postgres_search.py": "a84f48b646e4b65cef5582fe4cbc7f1315c85ac3f0962858cefd48e92203c8d1",
+    "TREC-COVID/postgres_full_schema.sql": "4ac1d155d559916004918b0ceca7d07907ae79d9f7273de5d1022294eb1cd7f5",
+    "TREC-COVID/build_postgres_full.py": "df889058cc46c689021111ba7c1bd5950cd482b0200d4a3a514bf873d5d4473e",
+    "TREC-COVID/benchmark_postgres_full.py": "a3f7d35c74d9ab3a08eeb50261530c4787f8c133f90d58ff2353e06d9f23ed75",
+    "TREC-COVID/test_postgres_full.py": "94e9db384bfc69dcf9eef874aab2b08c66b91f0fe2685f5e53daa2877bdc5125"
+  }
+}

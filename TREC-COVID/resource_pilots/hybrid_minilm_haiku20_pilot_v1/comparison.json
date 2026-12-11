@@ -1,0 +1,131 @@
+{
+  "status": "complete",
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "metrics": {
+    "Hybrid + MiniLM + Haiku20": {
+      "nDCG@10": 0.6127323240978564,
+      "Recall@100": 0.06371386485042288,
+      "MRR@10": 1.0
+    },
+    "BM25 + MiniLM + Haiku20": {
+      "nDCG@10": 0.7478763612399397,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "Hybrid + MiniLM": {
+      "nDCG@10": 0.5164063799076919,
+      "Recall@100": 0.06371386485042288,
+      "MRR@10": 0.8400000000000001
+    },
+    "Hybrid + Haiku100": {
+      "nDCG@10": 0.6015124301215584,
+      "Recall@100": 0.06371386485042288,
+      "MRR@10": 1.0
+    },
+    "Hybrid + TinyBERT100": {
+      "nDCG@10": 0.5890147885116306,
+      "Recall@100": 0.06371386485042288,
+      "MRR@10": 1.0
+    },
+    "Ettin fusion + Nemotron20": {
+      "nDCG@10": 0.7719765768740195,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    }
+  },
+  "latency": {
+    "Hybrid + MiniLM + Haiku20": {
+      "mean_seconds": 6.333197016874328,
+      "median_seconds": 6.504805166972801,
+      "max_seconds": 6.938067500013858,
+      "historical": false
+    },
+    "BM25 + MiniLM + Haiku20": {
+      "mean_seconds": 4.761605149786919,
+      "median_seconds": 4.815235582878813,
+      "max_seconds": 5.224114875076339,
+      "historical": true
+    },
+    "Hybrid + MiniLM": {
+      "mean_seconds": 4.181060300022364,
+      "median_seconds": 4.463417292106897,
+      "max_seconds": 4.6939418751280755,
+      "historical": false
+    },
+    "Hybrid + Haiku100": {
+      "mean_seconds": 6.88809554176405,
+      "median_seconds": 8.310028542065993,
+      "max_seconds": 8.670724249910563,
+      "historical": true
+    },
+    "Hybrid + TinyBERT100": {
+      "mean_seconds": 1.230624441569671,
+      "median_seconds": 0.9084915409330279,
+      "max_seconds": 2.757515874924138,
+      "historical": true
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_seconds": 6.715257183136418,
+      "median_seconds": 6.8627516659908,
+      "max_seconds": 8.451158374780789,
+      "historical": true
+    }
+  },
+  "comparisons": {
+    "BM25 + MiniLM + Haiku20": {
+      "mean_ndcg_delta": -0.1351440371420835,
+      "wins": 1,
+      "ties": 1,
+      "losses": 3
+    },
+    "Hybrid + MiniLM": {
+      "mean_ndcg_delta": 0.09632594419016442,
+      "wins": 3,
+      "ties": 1,
+      "losses": 1
+    },
+    "Hybrid + Haiku100": {
+      "mean_ndcg_delta": 0.01121989397629793,
+      "wins": 2,
+      "ties": 1,
+      "losses": 2
+    },
+    "Hybrid + TinyBERT100": {
+      "mean_ndcg_delta": 0.02371753558622571,
+      "wins": 4,
+      "ties": 0,
+      "losses": 1
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_ndcg_delta": -0.15924425277616328,
+      "wins": 1,
+      "ties": 1,
+      "losses": 3
+    }
+  },
+  "estimated_api_cost_usd": {
+    "Hybrid + MiniLM + Haiku20": "0.0051477",
+    "BM25 + MiniLM + Haiku20": "0.0056857",
+    "Hybrid + MiniLM": "0",
+    "Hybrid + Haiku100": "0.0344766",
+    "Hybrid + TinyBERT100": "0",
+    "Ettin fusion + Nemotron20": "0"
+  },
+  "generation_calls": 5,
+  "retries": 0,
+  "fallbacks": 0,
+  "usage": {
+    "input_tokens": 49727,
+    "output_tokens": 350
+  },
+  "llm_stage_mean_seconds": 2.1452525997534395,
+  "counter_mean_seconds": 0.4708248082082719,
+  "fresh_bm25_minilm_mean_seconds": 2.401309524755925,
+  "scope": "Same five reused exploratory topics. Same MiniLM and Haiku20 settings, different retrieval pools. New hybrid cascade timings fresh; complete BM25/MiniLM/Haiku comparator historical, not a measured same-session speedup. Include token counter/retry/fallback; exclude loading,warmup,browser. Cost estimates, Console billing authoritative."
+}

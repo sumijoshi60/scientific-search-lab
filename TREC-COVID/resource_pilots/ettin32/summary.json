@@ -1,0 +1,152 @@
+{
+  "configurations": {
+    "cpu_batch1": {
+      "median_seconds": 2.300468896050006,
+      "mean_seconds": 2.3729826167225836,
+      "p95_seconds": 2.7054013209068213,
+      "max_seconds": 2.7850455830339342,
+      "requests": 10,
+      "above_1_5_seconds": 10,
+      "peak_rss_mib": 527.15625,
+      "observed_mps_current_peak_mib": 0.0,
+      "observed_mps_driver_peak_mib": 0.0
+    },
+    "cpu_batch4": {
+      "median_seconds": 2.0048988334601745,
+      "mean_seconds": 2.0222773251356556,
+      "p95_seconds": 2.2932647109613753,
+      "max_seconds": 2.360433042049408,
+      "requests": 10,
+      "above_1_5_seconds": 10,
+      "peak_rss_mib": 543.53125,
+      "observed_mps_current_peak_mib": 0.0,
+      "observed_mps_driver_peak_mib": 0.0
+    },
+    "cpu_batch8": {
+      "median_seconds": 2.072389812092297,
+      "mean_seconds": 2.096308816410601,
+      "p95_seconds": 2.3231244289432653,
+      "max_seconds": 2.32315154094249,
+      "requests": 10,
+      "above_1_5_seconds": 10,
+      "peak_rss_mib": 621.953125,
+      "observed_mps_current_peak_mib": 0.0,
+      "observed_mps_driver_peak_mib": 0.0
+    },
+    "mps_batch1": {
+      "median_seconds": 2.192342479364015,
+      "mean_seconds": 2.209879495878704,
+      "p95_seconds": 2.4063777018222026,
+      "max_seconds": 2.423632707912475,
+      "requests": 10,
+      "above_1_5_seconds": 10,
+      "peak_rss_mib": 486.734375,
+      "observed_mps_current_peak_mib": 123.933349609375,
+      "observed_mps_driver_peak_mib": 1056.625
+    },
+    "mps_batch4": {
+      "median_seconds": 1.6997449579648674,
+      "mean_seconds": 1.7040074459742756,
+      "p95_seconds": 1.9265378878568298,
+      "max_seconds": 1.949468499980867,
+      "requests": 10,
+      "above_1_5_seconds": 10,
+      "peak_rss_mib": 487.96875,
+      "observed_mps_current_peak_mib": 128.48681640625,
+      "observed_mps_driver_peak_mib": 1064.625
+    },
+    "mps_batch8": {
+      "median_seconds": 1.6158161669736728,
+      "mean_seconds": 1.5984320376766845,
+      "p95_seconds": 1.7218163273995741,
+      "max_seconds": 1.722312959143892,
+      "requests": 10,
+      "above_1_5_seconds": 9,
+      "peak_rss_mib": 600.703125,
+      "observed_mps_current_peak_mib": 134.560546875,
+      "observed_mps_driver_peak_mib": 1064.625
+    }
+  },
+  "consistency": {
+    "cpu_batch1": {
+      "max_abs_score_difference_vs_cpu_batch1": 0.0,
+      "top10_orders_different_vs_cpu_batch1": 0,
+      "top100_orders_different_vs_cpu_batch1": 0,
+      "repeated_query_top10_changes": 0,
+      "candidate_membership_preserved": true
+    },
+    "cpu_batch4": {
+      "max_abs_score_difference_vs_cpu_batch1": 3.337860107421875e-06,
+      "top10_orders_different_vs_cpu_batch1": 0,
+      "top100_orders_different_vs_cpu_batch1": 0,
+      "repeated_query_top10_changes": 0,
+      "candidate_membership_preserved": true
+    },
+    "cpu_batch8": {
+      "max_abs_score_difference_vs_cpu_batch1": 3.337860107421875e-06,
+      "top10_orders_different_vs_cpu_batch1": 0,
+      "top100_orders_different_vs_cpu_batch1": 0,
+      "repeated_query_top10_changes": 0,
+      "candidate_membership_preserved": true
+    },
+    "mps_batch1": {
+      "max_abs_score_difference_vs_cpu_batch1": 5.245208740234375e-06,
+      "top10_orders_different_vs_cpu_batch1": 0,
+      "top100_orders_different_vs_cpu_batch1": 0,
+      "repeated_query_top10_changes": 0,
+      "candidate_membership_preserved": true
+    },
+    "mps_batch4": {
+      "max_abs_score_difference_vs_cpu_batch1": 5.4836273193359375e-06,
+      "top10_orders_different_vs_cpu_batch1": 0,
+      "top100_orders_different_vs_cpu_batch1": 0,
+      "repeated_query_top10_changes": 0,
+      "candidate_membership_preserved": true
+    },
+    "mps_batch8": {
+      "max_abs_score_difference_vs_cpu_batch1": 5.4836273193359375e-06,
+      "top10_orders_different_vs_cpu_batch1": 0,
+      "top100_orders_different_vs_cpu_batch1": 0,
+      "repeated_query_top10_changes": 0,
+      "candidate_membership_preserved": true
+    }
+  },
+  "fastest_observed_configuration": "mps_batch8",
+  "matched_minilm_controls": {
+    "cpu": {
+      "median_seconds": 1.8889153330819681,
+      "mean_seconds": 1.8895610125968232,
+      "p95_seconds": 2.061552952369675,
+      "max_seconds": 2.0944383339956403,
+      "requests": 10,
+      "above_1_5_seconds": 10,
+      "peak_rss_mib": 799.390625,
+      "observed_mps_current_peak_mib": 0.0,
+      "observed_mps_driver_peak_mib": 0.0
+    },
+    "mps": {
+      "median_seconds": 1.3971182295354083,
+      "mean_seconds": 1.411692954110913,
+      "p95_seconds": 1.5030264663160777,
+      "max_seconds": 1.529182791011408,
+      "requests": 10,
+      "above_1_5_seconds": 1,
+      "peak_rss_mib": 402.421875,
+      "observed_mps_current_peak_mib": 87.13134765625,
+      "observed_mps_driver_peak_mib": 1056.625
+    }
+  },
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "unique_queries": 5,
+  "timed_passes": 2,
+  "full_evaluation_run": false,
+  "quality_metrics_calculated": false,
+  "latency_caution": "Reranking-only, ten timed calls per configuration on five topics, not a 50-query end-to-end latency study. p95 is descriptive only. Separate serial runs do not control thermal or background-load variation.",
+  "memory_caution": "OS peak RSS and observed MPS current/driver allocations overlap on unified memory. Do not add them or call them whole-app RAM. MPS is sampled after forward passes, not continuous peak profiling."
+}

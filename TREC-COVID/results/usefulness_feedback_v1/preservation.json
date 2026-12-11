@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "ranking_models_clients_cache_implementation_and_evaluations_unchanged": true,
+  "protected_files": 72,
+  "automated_tests_passed": 16,
+  "default_feedback_database_ready": true,
+  "feedback_database": "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/.feedback/usefulness.sqlite3",
+  "existing_feedback_events": 0,
+  "columns": [
+    "id",
+    "created_utc",
+    "session_id",
+    "query",
+    "paper_id",
+    "label",
+    "search_model",
+    "display_model",
+    "displayed_rank",
+    "result_context",
+    "cached_result"
+  ],
+  "test_votes_saved_only_to_temporary_databases": true,
+  "no_live_search_or_API_calls": true
+}

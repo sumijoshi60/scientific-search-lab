@@ -1,0 +1,15 @@
+{
+  "method": "tinybert",
+  "query": "what is the effect of dexamethasone on COVID-19 patients",
+  "compare_unused": true,
+  "rankings_unchanged": true,
+  "postgres": {
+    "app_test_seconds": 0.7735745841637254,
+    "request_seconds": 0.7411177910398692
+  },
+  "files": {
+    "app_test_seconds": 0.7624160000123084,
+    "request_seconds": 0.7308979998342693
+  },
+  "timing_limit": "One illustrative request per store, not a benchmark; AppTest excludes browser paint."
+}

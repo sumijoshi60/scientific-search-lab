@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-bf7887aa95001f9ff379",
+  "title": "COVID-19 and Stroke: Casual or Causal Role?",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 213,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "BACKGROUND: The COVID-19 outbreak is currently the major public health concern worldwide. This infection, caused by the novel coronavirus Sars Cov2, primarily affects respiratory system, but there is increasing evidence of neurologic involvement and cerebrovascular accidents. CASE REPORT: We present a case of stroke in a 62-year-old COVID-19-positive patient, with multiple vascular risk factors. The patient arrived 1 h after onset of symptoms, was treated with recombinant tissue plasminogen activator (rtPA) with improvement of neurologic deficits, and later developed right foot arterial ischemia (recanalized by balloon catheter angioplasty) and left arm superficial venous thrombosis. A control computed tomography (CT) scan 7 days after onset showed hemorrhagic transformation of ischemic lesion without mass effect. However, respiratory and neurologic conditions improved so that the patient was discharged to rehabilitation. DISCUSSION: Until now, few cases of stroke in COVID-19 have been described, mainly in severe forms. This patient had ischemic injuries in different sites as well as venous thrombosis; hence, we speculate that Sars Cov2 could have a direct role in promoting vascular accidents since its receptor ACE2 is a surface protein also expressed by endothelial cells. This case suggests that COVID-19 can favor strokes and in general vascular complications, even in milder cases, and the presence of preexisting risk factors could play a determinant role."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-33",
+      "question": "Can COVID trigger a stroke in someone who was otherwise healthy?",
+      "guide": {
+        "query_id": "DRAFT-33",
+        "question": "Can COVID trigger a stroke in someone who was otherwise healthy?",
+        "information_need": "Whether stroke occurs during COVID in people previously described as otherwise healthy.",
+        "grade_2_fully_relevant": "COVID-associated stroke cases or analyses explicitly addressing prior health/risk status, including evidence against the proposed association.",
+        "grade_1_partly_relevant": "General COVID stroke studies with unclear prior health or mixed risk groups.",
+        "grade_0_not_relevant": "Only cardiac injury, general mortality or inflammatory mechanisms without useful stroke evidence."
+      }
+    }
+  ]
+}

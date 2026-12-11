@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-305e7a5828a0252959d9",
+  "title": "Transformation of a large multi-speciality hospital into a dedicated COVID-19 centre during the coronavirus pandemic",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 284,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "INTRODUCTION: The article describes the process of converting a large multi-specialized hospital into one dedicated to COVID-19 patients, and present established standards of work organization in all the wards and training system of the medical and supporting staff. The several weeks pandemic of the COVID-19 disease has forced the healthcare systems of numerous countries to adjust their resources to the care of the growing number of COVID-19 patients. Managers were presented with the challenge of protecting the healthcare workers from transmission of the disease within medical institutions, and issues concerning the physical and psychological depletion of personnel. MATERIAL AND METHODS: Based on analyses of the structure and work processes in Central Clinical Hospital (CCH) reconstructive strategic plan was developed. It included: division of existing wards into observation and isolation wards; installing locks; weekly plan for supplying personal protection equipment (PPE); designating new access to the hospital and communication routes; training of medical and supporting staff. The plan was implemented from the first days of conversion of the hospital. RESULTS: The wards of the CCH were converted for observation and isolation, and each one was fitted with sanitary locks. There was a big improvement in the supply of PPE for the medical staff. Separation of the 'dirty' and 'clean' parts of the CCH were attained, and widespread intensive training not only protected personnel against infections, but also diminished unrest which was discernable at the beginning of conversion. CONCLUSIONS: The transformation efforts will ultimately be appraised at the end of the epidemic, but the data looks encouraging. Two weeks after conversion, the testing of hospital Staff was started and by the end of April, 459 tests were had been conducted, of which only 11 were positive."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-50",
+      "question": "Did changing staff rotas help hospitals keep COVID wards running?",
+      "guide": {
+        "query_id": "DRAFT-50",
+        "question": "Did changing staff rotas help hospitals keep COVID wards running?",
+        "information_need": "Whether changing staffing schedules helped maintain COVID ward coverage.",
+        "grade_2_fully_relevant": "Rota/staff-deployment evaluations, simulations or specified staffing plans connecting schedule changes to ward cover, capacity or service continuity.",
+        "grade_1_partly_relevant": "Staff absence/headcounts or proposed schedules without a clear link to coverage effectiveness.",
+        "grade_0_not_relevant": "Burnout or other staff mental-health effects alone, or patient triage without staffing-schedule information."
+      }
+    }
+  ]
+}

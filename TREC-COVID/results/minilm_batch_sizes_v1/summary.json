@@ -1,0 +1,78 @@
+{
+  "queries_per_batch": 50,
+  "paid_calls": 0,
+  "batches": {
+    "16": {
+      "mean_seconds": 2.164444911777973,
+      "median_seconds": 2.176996082998812,
+      "p95_seconds": 2.5661842963076196,
+      "memory": {
+        "peak_rss_bytes": 456720384,
+        "observed_mps_tensor_peak_bytes": 91363840,
+        "observed_mps_driver_peak_bytes": 1107951616
+      },
+      "metrics": {
+        "nDCG@10": 0.7592823005785374,
+        "Recall@100": 0.12302372576460044,
+        "RR@10": 0.8723333333333335
+      },
+      "saved_order_mismatches": 0,
+      "max_score_delta_vs_saved": 0.0,
+      "exact_score_query_matches": 50,
+      "max_absolute_score_delta_vs16": 0.0,
+      "all100_order_mismatches": 0,
+      "top20_order_mismatches": 0,
+      "top20_membership_mismatches": 0,
+      "top10_order_mismatches": 0
+    },
+    "8": {
+      "mean_seconds": 2.0563908358477057,
+      "median_seconds": 2.0533724171109498,
+      "p95_seconds": 2.3851928874151778,
+      "memory": {
+        "peak_rss_bytes": 435896320,
+        "observed_mps_tensor_peak_bytes": 91265536,
+        "observed_mps_driver_peak_bytes": 1107951616
+      },
+      "metrics": {
+        "nDCG@10": 0.7592823005785374,
+        "Recall@100": 0.12302372576460044,
+        "RR@10": 0.8723333333333335
+      },
+      "saved_order_mismatches": 0,
+      "max_score_delta_vs_saved": 1.9073486328125e-06,
+      "exact_score_query_matches": 0,
+      "max_absolute_score_delta_vs16": 1.9073486328125e-06,
+      "all100_order_mismatches": 0,
+      "top20_order_mismatches": 0,
+      "top20_membership_mismatches": 0,
+      "top10_order_mismatches": 0
+    },
+    "32": {
+      "mean_seconds": 3.577951920814812,
+      "median_seconds": 3.5040890419622883,
+      "p95_seconds": 5.240942762233317,
+      "memory": {
+        "peak_rss_bytes": 436682752,
+        "observed_mps_tensor_peak_bytes": 91560448,
+        "observed_mps_driver_peak_bytes": 1107951616
+      },
+      "metrics": {
+        "nDCG@10": 0.7592823005785374,
+        "Recall@100": 0.12302372576460044,
+        "RR@10": 0.8723333333333335
+      },
+      "saved_order_mismatches": 0,
+      "max_score_delta_vs_saved": 0.0,
+      "exact_score_query_matches": 50,
+      "max_absolute_score_delta_vs16": 0.0,
+      "all100_order_mismatches": 0,
+      "top20_order_mismatches": 0,
+      "top20_membership_mismatches": 0,
+      "top10_order_mismatches": 0
+    }
+  },
+  "production_and_saved_evaluations_unchanged": true,
+  "streamlit_changed": false,
+  "scope": "Isolated reranker on frozen original BM25 candidates; not a new live Haiku evaluation."
+}

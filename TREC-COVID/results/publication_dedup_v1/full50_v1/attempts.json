@@ -1,0 +1,3802 @@
+[
+  {
+    "token": "DRAFT-01_reference_1",
+    "query_id": "DRAFT-01",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:21.030714+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-01_reference_1.json",
+    "payload_sha256": "17dfe21262566f5fe673c58b9eae94dde1eaa57e13adcb74d92d72d58a7009d0",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-01_reference_candidates.json",
+    "candidate_sha256": "44c08c80529df7600de3f55029518946ee594b2a4f2983385a47197c01dfc74c",
+    "completed_utc": "2026-12-01T18:04:22.897331+00:00",
+    "native_seconds": 1.8635221670847386,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-01_reference_1.json",
+    "response_sha256": "b4dd619e463ed823310a94de2073b425ef2817082d654f1adfe7495ca0537aec",
+    "usage": {
+      "input_tokens": 9322,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0009672"
+  },
+  {
+    "token": "DRAFT-01_deduplicated_1",
+    "query_id": "DRAFT-01",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:25.390223+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-01_deduplicated_1.json",
+    "payload_sha256": "af269d5f19615d7c5ae36aa81816ec51fc76b8601c45fb6ec084b9226624b3c6",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-01_deduplicated_candidates.json",
+    "candidate_sha256": "94cd89017562e910c9c58dfcd44daee4c4f93704c0e7a7bba38f80fc252e1459",
+    "completed_utc": "2026-12-01T18:04:26.710081+00:00",
+    "native_seconds": 1.3161608749069273,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-01_deduplicated_1.json",
+    "response_sha256": "50054f125ce8cddca754227c010fced195c584ada340010339e8999dafc15172",
+    "usage": {
+      "input_tokens": 10746,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011096"
+  },
+  {
+    "token": "DRAFT-02_deduplicated_1",
+    "query_id": "DRAFT-02",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:29.524987+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-02_deduplicated_1.json",
+    "payload_sha256": "be692e26cac678bc8e1aaf9a31cec1896ddb0410b52345a29aa0566ee9e986f9",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-02_deduplicated_candidates.json",
+    "candidate_sha256": "c6d43d6d56a1ee62aace3c13f2247013d30bfc65b54dc856afe5e980358296b9",
+    "completed_utc": "2026-12-01T18:04:30.615083+00:00",
+    "native_seconds": 1.0885893749073148,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-02_deduplicated_1.json",
+    "response_sha256": "2f671d73075a3bd3ef9719b785e40e1466adcf492abddd2a739610ce4b1870c8",
+    "usage": {
+      "input_tokens": 11342,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011692"
+  },
+  {
+    "token": "DRAFT-02_reference_1",
+    "query_id": "DRAFT-02",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:33.454617+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-02_reference_1.json",
+    "payload_sha256": "2392905f552f0b202e47bcdef0eab9dbe3b544e4f0242f4908b8cbcfc14874f4",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-02_reference_candidates.json",
+    "candidate_sha256": "97ba19f16fc35f029fffdf5a562af7b40fbcf9a99ad078458aab4dcd9b14ebc8",
+    "completed_utc": "2026-12-01T18:04:34.601205+00:00",
+    "native_seconds": 1.1438712500967085,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-02_reference_1.json",
+    "response_sha256": "f545e563c7c99aacd9f589aff39ca85d90cafeb535d1ef42b4a44fab6917171a",
+    "usage": {
+      "input_tokens": 11283,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011633"
+  },
+  {
+    "token": "DRAFT-03_reference_1",
+    "query_id": "DRAFT-03",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:37.745370+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-03_reference_1.json",
+    "payload_sha256": "cb6ed1681b7c235e024107e7fa6cec7a17a81b5301d523ff094ac530c7958298",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-03_reference_candidates.json",
+    "candidate_sha256": "43909fb860b85e32bc9141154ee80534e27ce2c575f78ef76f68b22eaa123363",
+    "completed_utc": "2026-12-01T18:04:38.818868+00:00",
+    "native_seconds": 1.0707089169882238,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-03_reference_1.json",
+    "response_sha256": "856bd7f0d31eab7b6a65fd52edcd4baaf90313e7311878bc5048d45030d7d38a",
+    "usage": {
+      "input_tokens": 10718,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011068"
+  },
+  {
+    "token": "DRAFT-03_deduplicated_1",
+    "query_id": "DRAFT-03",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:41.414835+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-03_deduplicated_1.json",
+    "payload_sha256": "f3357a648f5ff356e4951743c21cba0b83386f54312b44ee1f0b393ce52d4b51",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-03_deduplicated_candidates.json",
+    "candidate_sha256": "f6d6d14e6a9686b79754a59406277285e8a2f92a5988b60667a39b70a59a085f",
+    "completed_utc": "2026-12-01T18:04:42.466573+00:00",
+    "native_seconds": 1.048465957865119,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-03_deduplicated_1.json",
+    "response_sha256": "5360226f92cf1b29c4f325df6100af075ef2f1a2f4ec1979a46841e36f33ea46",
+    "usage": {
+      "input_tokens": 11599,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011949"
+  },
+  {
+    "token": "DRAFT-04_deduplicated_1",
+    "query_id": "DRAFT-04",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:45.369211+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-04_deduplicated_1.json",
+    "payload_sha256": "46c5ba29ed25ca87e074abbb4e3739f7292e06a5902c1052e58cccbe47d50bc3",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-04_deduplicated_candidates.json",
+    "candidate_sha256": "5caadfb4a396d0657b695d040699bf00150780c1b1454ed941de6cfc2b0860e0",
+    "completed_utc": "2026-12-01T18:04:46.675494+00:00",
+    "native_seconds": 1.3032531251665205,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-04_deduplicated_1.json",
+    "response_sha256": "2fd1cb253f3dbf1a0e77f455af6d7181c24b235883cc7c26b8d9806052e2171f",
+    "usage": {
+      "input_tokens": 12846,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013196"
+  },
+  {
+    "token": "DRAFT-04_reference_1",
+    "query_id": "DRAFT-04",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:49.646815+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-04_reference_1.json",
+    "payload_sha256": "2a1f7a80c1f3778158ecc6240b425e5d032be5c1b825300c74dbaa7be01e5848",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-04_reference_candidates.json",
+    "candidate_sha256": "5215f1b38b1edcde0e0bae40448bc2589a3ff50fa5e49d578d285a66f095ed22",
+    "completed_utc": "2026-12-01T18:04:50.983596+00:00",
+    "native_seconds": 1.3344039160292596,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-04_reference_1.json",
+    "response_sha256": "f33943b66d8073b6d52cdbb2b34ce84ddf13cb0f05531ca1ffbea82e3005124b",
+    "usage": {
+      "input_tokens": 12327,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012677"
+  },
+  {
+    "token": "DRAFT-05_reference_1",
+    "query_id": "DRAFT-05",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:54.099345+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-05_reference_1.json",
+    "payload_sha256": "c72558b66a684dab25eccc7f7bcdb289a45331593c990f9b6167df85637242fa",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-05_reference_candidates.json",
+    "candidate_sha256": "9044e657cda01a603eb890fff26395bce3ee00becba7ff46481948a1734ef6c0",
+    "completed_utc": "2026-12-01T18:04:55.369913+00:00",
+    "native_seconds": 1.2670002919621766,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-05_reference_1.json",
+    "response_sha256": "8db27d73ecf2ac500fedf68b9a4c0059d0878b4352dc854b85dbbdfcd28d3845",
+    "usage": {
+      "input_tokens": 13710,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0014060"
+  },
+  {
+    "token": "DRAFT-05_deduplicated_1",
+    "query_id": "DRAFT-05",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:04:57.971115+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-05_deduplicated_1.json",
+    "payload_sha256": "a7fd78a0a0de5ec57c6ad6f964f2dadff179340ee3b22b83313cafcdb581f9b4",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-05_deduplicated_candidates.json",
+    "candidate_sha256": "6a63f9a24915f8187d15fadb7552052564ffaec0f7691b4d34a7a8b5ffa6c9d4",
+    "completed_utc": "2026-12-01T18:04:59.365059+00:00",
+    "native_seconds": 1.389496291987598,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-05_deduplicated_1.json",
+    "response_sha256": "74744adfb78908a1d0f69492a993ccd6397acd5ff2801b1d87ce6ac63f1caacb",
+    "usage": {
+      "input_tokens": 13390,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013740"
+  },
+  {
+    "token": "DRAFT-06_deduplicated_1",
+    "query_id": "DRAFT-06",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:02.304499+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-06_deduplicated_1.json",
+    "payload_sha256": "3b760a832d84b50a4d6d9c4901c815b8e83020b1201a419f5e3ed7a8fc379d42",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-06_deduplicated_candidates.json",
+    "candidate_sha256": "6446cc83d3278ef8c597716093f276ddd88ee957cb0078bbb81a56f6b2c04871",
+    "completed_utc": "2026-12-01T18:05:03.670920+00:00",
+    "native_seconds": 1.3622709170449525,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-06_deduplicated_1.json",
+    "response_sha256": "af901c5708427a8b3bcd1c5e8a3433b41640d960ab12393f077635c92bc7b199",
+    "usage": {
+      "input_tokens": 13694,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0014044"
+  },
+  {
+    "token": "DRAFT-06_reference_1",
+    "query_id": "DRAFT-06",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:06.607151+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-06_reference_1.json",
+    "payload_sha256": "42ef29f27585adedaa023468d4518ff468ccb4e1d756ab70b97acd571b14edfe",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-06_reference_candidates.json",
+    "candidate_sha256": "e5aa575519b0aa6a9b4e223b10b114b0a249c2cd7282ebb9ce1c665aae4b64cc",
+    "completed_utc": "2026-12-01T18:05:07.657667+00:00",
+    "native_seconds": 1.048007832840085,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-06_reference_1.json",
+    "response_sha256": "df0f7a35f5538a78ad0dd5aa5755be186be072406f9956e7bd6161f342ba3a1f",
+    "usage": {
+      "input_tokens": 14039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0014389"
+  },
+  {
+    "token": "DRAFT-07_reference_1",
+    "query_id": "DRAFT-07",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:10.641884+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-07_reference_1.json",
+    "payload_sha256": "04a20f6afae0d3a552d5f37962054bc8064b7ae744d982888561c6107a9427a6",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-07_reference_candidates.json",
+    "candidate_sha256": "236d9c2fb689d16ebe53f255cddb4a8ec0ebcce04361da4562b810e779254287",
+    "completed_utc": "2026-12-01T18:05:11.747255+00:00",
+    "native_seconds": 1.1006649578921497,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-07_reference_1.json",
+    "response_sha256": "21cd7a048c385b4895f4f5257a103aa55776cf79bc6da0c5a6035f0fa3da3bee",
+    "usage": {
+      "input_tokens": 13975,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0014325"
+  },
+  {
+    "token": "DRAFT-07_deduplicated_1",
+    "query_id": "DRAFT-07",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:15.271390+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-07_deduplicated_1.json",
+    "payload_sha256": "b5b7612691068d667bbef6f13cfe4ae408bbcce8221bb27e4f2bf040aef74f58",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-07_deduplicated_candidates.json",
+    "candidate_sha256": "317d2f47601696d699a1520e0502ea88653263fa621d61288c0047d067de5071",
+    "completed_utc": "2026-12-01T18:05:17.078364+00:00",
+    "native_seconds": 1.8027865840122104,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-07_deduplicated_1.json",
+    "response_sha256": "e112959c1300f013a6daf5b2b0ce3a28195576c896775f7fc133af5e7bb9307c",
+    "usage": {
+      "input_tokens": 14364,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0014714"
+  },
+  {
+    "token": "DRAFT-08_deduplicated_1",
+    "query_id": "DRAFT-08",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:20.055378+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-08_deduplicated_1.json",
+    "payload_sha256": "ffc719a4f48aa2f4297185e22f526818245400b0de1256b7ec7c79d6d3c6a31e",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-08_deduplicated_candidates.json",
+    "candidate_sha256": "436a15b9c7a774b244fb73232eca382203639aa549e0d7be9b56f51969a905df",
+    "completed_utc": "2026-12-01T18:05:21.581362+00:00",
+    "native_seconds": 1.5217595829162747,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-08_deduplicated_1.json",
+    "response_sha256": "c9c2be6fb5c0493023726f782c67bef496e99016a1a06e27650e986155875fa5",
+    "usage": {
+      "input_tokens": 12067,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012417"
+  },
+  {
+    "token": "DRAFT-08_reference_1",
+    "query_id": "DRAFT-08",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:24.381597+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-08_reference_1.json",
+    "payload_sha256": "4c3943181837d0d02702f5d1109b43187238330de25c558b4d51d279f38f100e",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-08_reference_candidates.json",
+    "candidate_sha256": "779964f9a1e8e3e4c06be9ee05ca9b1d7a6d56a82ce75ed4a76bc3ad76318487",
+    "completed_utc": "2026-12-01T18:05:26.261439+00:00",
+    "native_seconds": 1.8743521659635007,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-08_reference_1.json",
+    "response_sha256": "d4fda21901fdf5dfd50388c7c334fbd4de839d2e79bf55d3ac50f116c028539a",
+    "usage": {
+      "input_tokens": 12120,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012470"
+  },
+  {
+    "token": "DRAFT-09_reference_1",
+    "query_id": "DRAFT-09",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:28.767510+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-09_reference_1.json",
+    "payload_sha256": "fbeb2ea61303fc3e1e35ee98c7bc0cd60813f0c52a966c5fdbdd37aea2621400",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-09_reference_candidates.json",
+    "candidate_sha256": "f61d9ec4411a72c57f6da841ae3ee8fe0bdb9340e3886fe2fc8cb03fe0704a90",
+    "completed_utc": "2026-12-01T18:05:29.828372+00:00",
+    "native_seconds": 1.0544070000760257,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-09_reference_1.json",
+    "response_sha256": "05dbc175917596f2843f601aee6435d97c8352d74d1eb6781e3fe5236302bccf",
+    "usage": {
+      "input_tokens": 11886,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012236"
+  },
+  {
+    "token": "DRAFT-09_deduplicated_1",
+    "query_id": "DRAFT-09",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:32.404373+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-09_deduplicated_1.json",
+    "payload_sha256": "cb1aae026cdf03294bdd2902b496790a20aa1753cd8f5ba50738267ca55e472f",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-09_deduplicated_candidates.json",
+    "candidate_sha256": "b5d9c6cd09e29bb676334a0956c5971eedd450e71032c77731488771a1ee7298",
+    "completed_utc": "2026-12-01T18:05:34.394775+00:00",
+    "native_seconds": 1.982477999990806,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-09_deduplicated_1.json",
+    "response_sha256": "4dbc7c6fbc4af573cc6681157fc4f69733012d79cbdd436e3eb73f266b0e2c60",
+    "usage": {
+      "input_tokens": 11356,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011706"
+  },
+  {
+    "token": "DRAFT-10_deduplicated_1",
+    "query_id": "DRAFT-10",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:37.161341+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-10_deduplicated_1.json",
+    "payload_sha256": "267c54d77ab5a424e812bc2cc0866fa72f67d03999012c30cf8ccbb432168b8a",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-10_deduplicated_candidates.json",
+    "candidate_sha256": "9005f024e2b3094eb63ab07ec69fa211daa34178215e01781449be49fdd0812a",
+    "completed_utc": "2026-12-01T18:05:38.198426+00:00",
+    "native_seconds": 1.0321907501202077,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-10_deduplicated_1.json",
+    "response_sha256": "0de8a92ac2b88b4e76f78fb0b1d12a4e979672ebe69ebe0aa8998a9720e4d6b0",
+    "usage": {
+      "input_tokens": 12224,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012574"
+  },
+  {
+    "token": "DRAFT-10_reference_1",
+    "query_id": "DRAFT-10",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:40.789009+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-10_reference_1.json",
+    "payload_sha256": "2539d4c076fbbf14334bec2398c325511839f2a5168e426c7f14cf5b4f4dfec5",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-10_reference_candidates.json",
+    "candidate_sha256": "05918e2cb74eb1f95c48015323f240264c24c7c020c44a164b40b9b93c05e645",
+    "completed_utc": "2026-12-01T18:05:41.951816+00:00",
+    "native_seconds": 1.156738999998197,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-10_reference_1.json",
+    "response_sha256": "4c2252da15faf8197ca603bdf05c8b4c85f2fa042582f9951483acf1f181ae0f",
+    "usage": {
+      "input_tokens": 12597,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012947"
+  },
+  {
+    "token": "DRAFT-11_reference_1",
+    "query_id": "DRAFT-11",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:44.586377+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-11_reference_1.json",
+    "payload_sha256": "d98e5ea75c6cf60f1b7a2d51c8015747d02b51ce524a4f6beb6421c1c4a784e9",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-11_reference_candidates.json",
+    "candidate_sha256": "59b6a9f1cfb2bd556b9b9092b723a1259e03baeb7ba0d53e3467e4fed92adbb8",
+    "completed_utc": "2026-12-01T18:05:45.695704+00:00",
+    "native_seconds": 1.1037659579887986,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-11_reference_1.json",
+    "response_sha256": "a323bc36da1a1344d89c4b2d3ee0a12b26926461de8bd28a90e80d571a805c71",
+    "usage": {
+      "input_tokens": 9801,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010151"
+  },
+  {
+    "token": "DRAFT-11_deduplicated_1",
+    "query_id": "DRAFT-11",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:48.487592+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-11_deduplicated_1.json",
+    "payload_sha256": "66303c7d657363d8d96e39adcf49260c85276e7c3b58daeecf1f61b23458d0e9",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-11_deduplicated_candidates.json",
+    "candidate_sha256": "e1540e84009dcc1518e48e0534537036ab549c7fd83ecd7bc21504100fc1d634",
+    "completed_utc": "2026-12-01T18:05:49.569023+00:00",
+    "native_seconds": 1.0777100829873234,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-11_deduplicated_1.json",
+    "response_sha256": "817c684986f5227d00163bfed9f2538f737c676f20b9dcd72b935c16e3a05ce6",
+    "usage": {
+      "input_tokens": 8322,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0008672"
+  },
+  {
+    "token": "DRAFT-12_deduplicated_1",
+    "query_id": "DRAFT-12",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:52.762333+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-12_deduplicated_1.json",
+    "payload_sha256": "b1670aa14dd39b48e8afb39ab545f0c9dffbc7a74a8a824137a68b1c81b89b36",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-12_deduplicated_candidates.json",
+    "candidate_sha256": "53949a05fdb98ac05fdc5cb6d98e6fdea875f7b43ae1499c42313472854cc5f0",
+    "completed_utc": "2026-12-01T18:05:54.793447+00:00",
+    "native_seconds": 2.0264221250545233,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-12_deduplicated_1.json",
+    "response_sha256": "ea187a055a981d403a1e9bcc7dda8752bf168de28bbe99aa8ce19864da9fa170",
+    "usage": {
+      "input_tokens": 13431,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013781"
+  },
+  {
+    "token": "DRAFT-12_reference_1",
+    "query_id": "DRAFT-12",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:05:58.222578+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-12_reference_1.json",
+    "payload_sha256": "e076bb11789d8c11a9ae71a56a634703de9301aaafc98c66fe1cafc2cbab7eb7",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-12_reference_candidates.json",
+    "candidate_sha256": "eacf4b05889702530f767d2e6e1e5d8ac3e1b2464d174c32078664e7866fddbd",
+    "completed_utc": "2026-12-01T18:06:00.138926+00:00",
+    "native_seconds": 1.9119993748608977,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-12_reference_1.json",
+    "response_sha256": "a8282e80d172cc66405c615201f5c64bb6b4845fc13e7dfaf5a16d5b66115533",
+    "usage": {
+      "input_tokens": 12620,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012970"
+  },
+  {
+    "token": "DRAFT-13_reference_1",
+    "query_id": "DRAFT-13",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:03.429954+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-13_reference_1.json",
+    "payload_sha256": "3c3da07e0b4c76da1b3b206df46fd29182c24187413b217af656136ca0c1b7a6",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-13_reference_candidates.json",
+    "candidate_sha256": "d40bfb9da267f25e771d36e41e5226e61e46b51d4b6b3df7fe4fd218ff4ac49b",
+    "completed_utc": "2026-12-01T18:06:04.697607+00:00",
+    "native_seconds": 1.2626657921355218,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-13_reference_1.json",
+    "response_sha256": "f7616e3414224148af7c785a8f031c05c14ebbfc9c9ce46e7ffaf9cf678e3cd1",
+    "usage": {
+      "input_tokens": 15314,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0015664"
+  },
+  {
+    "token": "DRAFT-13_deduplicated_1",
+    "query_id": "DRAFT-13",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:08.667642+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-13_deduplicated_1.json",
+    "payload_sha256": "e2cffb7b257c3936ce00639f916ddd1c613696ae8d7be2bcbc662801676b0bfa",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-13_deduplicated_candidates.json",
+    "candidate_sha256": "b8e342aa612daa8e6ac2ffa1d835df6b1d513d8ce0cf8c013f451d24b2f52e8d",
+    "completed_utc": "2026-12-01T18:06:10.181723+00:00",
+    "native_seconds": 1.5037549580447376,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-13_deduplicated_1.json",
+    "response_sha256": "f6f94d19685bac4c8052432b17c775e1cdfa81853a757b5e8fb500ca9ec63738",
+    "usage": {
+      "input_tokens": 14661,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0015011"
+  },
+  {
+    "token": "DRAFT-14_deduplicated_1",
+    "query_id": "DRAFT-14",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:13.538145+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-14_deduplicated_1.json",
+    "payload_sha256": "1cffcce8d9b63dca1375da5f89cdcae7227d09a516ed72ac6689d618192a69a6",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-14_deduplicated_candidates.json",
+    "candidate_sha256": "4c4e0d0ba5fcc961de357f6da7364c743479bf9e080450d226e84746c07c6d28",
+    "completed_utc": "2026-12-01T18:06:14.642249+00:00",
+    "native_seconds": 1.099955040961504,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-14_deduplicated_1.json",
+    "response_sha256": "67474511aa66ca6fb356110b74ed8b20019c08c4550b2c329b93c9bb8dec3c83",
+    "usage": {
+      "input_tokens": 11191,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011541"
+  },
+  {
+    "token": "DRAFT-14_reference_1",
+    "query_id": "DRAFT-14",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:17.339964+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-14_reference_1.json",
+    "payload_sha256": "029586028b9f69cea40dd432655486e39bda46c325f468f012b045eada4d8ce9",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-14_reference_candidates.json",
+    "candidate_sha256": "9b64309d184b4bbcb03448ca2260ba5e219b4a98184cf3a1a232aaa9ea5b1da3",
+    "completed_utc": "2026-12-01T18:06:18.431618+00:00",
+    "native_seconds": 1.0870229171123356,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-14_reference_1.json",
+    "response_sha256": "a4ed82e0d8cdb20438e68d41a49e8f9d15232d51352208fe492f262e267168b3",
+    "usage": {
+      "input_tokens": 12254,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012604"
+  },
+  {
+    "token": "DRAFT-15_reference_1",
+    "query_id": "DRAFT-15",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:21.561302+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-15_reference_1.json",
+    "payload_sha256": "5d82c1823aa536ff657768e87042ec983775733d6c79b43f7c0a6ac2398aefb0",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-15_reference_candidates.json",
+    "candidate_sha256": "d355c3424a99ea0258df9c19b8e09d45cc1f2fe980f3f2d350a8ef9ac16da4ca",
+    "completed_utc": "2026-12-01T18:06:22.877027+00:00",
+    "native_seconds": 1.3106400829274207,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-15_reference_1.json",
+    "response_sha256": "60b6fdbc4f0d6b90f0e9142da6de73753313f07237b61e65a962071adf737a4c",
+    "usage": {
+      "input_tokens": 14714,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0015064"
+  },
+  {
+    "token": "DRAFT-15_deduplicated_1",
+    "query_id": "DRAFT-15",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:25.839089+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-15_deduplicated_1.json",
+    "payload_sha256": "49645282cbec37dc1a0b6b4ffc1d05d1cac4c027144eb54e5bc51e03c0034997",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-15_deduplicated_candidates.json",
+    "candidate_sha256": "1e5975999200143046380aa3f392182315e3ec941181c99f1fbc709549ff816d",
+    "completed_utc": "2026-12-01T18:06:27.204555+00:00",
+    "native_seconds": 1.3598040000069886,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-15_deduplicated_1.json",
+    "response_sha256": "ffc50beb6b21049f7c48f2df4661975546a84eecdd05fbb644f039ab2f4f9d8f",
+    "usage": {
+      "input_tokens": 13351,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013701"
+  },
+  {
+    "token": "DRAFT-16_deduplicated_1",
+    "query_id": "DRAFT-16",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:30.177919+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-16_deduplicated_1.json",
+    "payload_sha256": "2f6272f649712b71152965742ae41ba40326b746bc5c9a6d74289c90eecc7d5e",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-16_deduplicated_candidates.json",
+    "candidate_sha256": "520d4bb9d38940ce0147c9b3dda357b9903cc960b19512b67eff94c7e6126065",
+    "completed_utc": "2026-12-01T18:06:31.466457+00:00",
+    "native_seconds": 1.2823976669460535,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-16_deduplicated_1.json",
+    "response_sha256": "762aecb84e0c0863b3bbc63566c4a0e028007e4ff9fd3bc11dc0f145636228f5",
+    "usage": {
+      "input_tokens": 13270,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013620"
+  },
+  {
+    "token": "DRAFT-16_reference_1",
+    "query_id": "DRAFT-16",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:34.675004+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-16_reference_1.json",
+    "payload_sha256": "be39b653a467b610aec20a4dde42fa594d4ce03dfe2f59774da0dae1939cc6d6",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-16_reference_candidates.json",
+    "candidate_sha256": "87f378cf339c0a0780601aea77b6c0713887d802a8fbeee51be92341c6c2a7f9",
+    "completed_utc": "2026-12-01T18:06:36.033899+00:00",
+    "native_seconds": 1.3558173750061542,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-16_reference_1.json",
+    "response_sha256": "c42c9b3c542e54b1b46435c41292a6c4dd435e95163a5d19a74efe2fa12c14de",
+    "usage": {
+      "input_tokens": 13130,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013480"
+  },
+  {
+    "token": "DRAFT-17_reference_1",
+    "query_id": "DRAFT-17",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:38.792926+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-17_reference_1.json",
+    "payload_sha256": "5dfc3b94037fd647c2ae700b6a15f8dd4db700dcb2cfbbc87b58275927d4beef",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-17_reference_candidates.json",
+    "candidate_sha256": "895e7d3312ea756447bc46b3ba6d9e9204e5131a79571e40eef6e7a34e2aec96",
+    "completed_utc": "2026-12-01T18:06:40.082991+00:00",
+    "native_seconds": 1.2852360408287495,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-17_reference_1.json",
+    "response_sha256": "73c9c79b880fdf8dab0ffcd39e8069af1821c4353e85ab7a6556e9a7c679990f",
+    "usage": {
+      "input_tokens": 11434,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011784"
+  },
+  {
+    "token": "DRAFT-17_deduplicated_1",
+    "query_id": "DRAFT-17",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:43.355047+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-17_deduplicated_1.json",
+    "payload_sha256": "2f8810c3bc9efa37a3b18ee950bd22052f3b578b7311e53682d989f6ac80531d",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-17_deduplicated_candidates.json",
+    "candidate_sha256": "e6a749ead765d2abbbac0fc0ee8ac7d852eeb346f0cc41ac673b7bee0e264744",
+    "completed_utc": "2026-12-01T18:06:44.446405+00:00",
+    "native_seconds": 1.0860822089016438,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-17_deduplicated_1.json",
+    "response_sha256": "698b1eefbe3b2f26ec49d4893a0b5beceeacbe3383b9aae1e5fbd7cbfd825b3a",
+    "usage": {
+      "input_tokens": 12373,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012723"
+  },
+  {
+    "token": "DRAFT-18_deduplicated_1",
+    "query_id": "DRAFT-18",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:47.776994+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-18_deduplicated_1.json",
+    "payload_sha256": "0d469ad4c99c6fee128ba7ab94db14cbe4ccc632b37f535846468486fcec29f0",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-18_deduplicated_candidates.json",
+    "candidate_sha256": "3cafe996831a771534a633cd93027901cf4f93be0e614d15aaa74bb06947a8ee",
+    "completed_utc": "2026-12-01T18:06:49.063745+00:00",
+    "native_seconds": 1.2805655840784311,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-18_deduplicated_1.json",
+    "response_sha256": "681c3db502ccd4c22978ec0be681551d141d58a35484bc34a58455dde10b9e89",
+    "usage": {
+      "input_tokens": 12450,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012800"
+  },
+  {
+    "token": "DRAFT-18_reference_1",
+    "query_id": "DRAFT-18",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:51.832226+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-18_reference_1.json",
+    "payload_sha256": "1f14b6623aae0d01ac52777d5de1c0be495d37d9a31d866bdd3f7c2cd771cefc",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-18_reference_candidates.json",
+    "candidate_sha256": "ca06be3b701bc2524a33e99ea19cb5990042601455d63017aa9d95301c64927d",
+    "completed_utc": "2026-12-01T18:06:52.801989+00:00",
+    "native_seconds": 0.9642862498294562,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-18_reference_1.json",
+    "response_sha256": "de88df718857d8a01533d63ef6fc7a0086f8e4a4335530d27c727956ee2c723f",
+    "usage": {
+      "input_tokens": 12991,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013341"
+  },
+  {
+    "token": "DRAFT-19_reference_1",
+    "query_id": "DRAFT-19",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:55.314414+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-19_reference_1.json",
+    "payload_sha256": "628f0f76c9469370d743d5f00fe0f9cc31bcd093e6bab834194d0c22fe477b24",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-19_reference_candidates.json",
+    "candidate_sha256": "e96d556913d07bc90d9ab4965f1c1afba90d31e57d46601c3a5757762a86d430",
+    "completed_utc": "2026-12-01T18:06:56.380513+00:00",
+    "native_seconds": 1.059823458082974,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-19_reference_1.json",
+    "response_sha256": "d325911676111e31e9ae57b79fee6ff5ea5a11c98506f7b86d174a7c827a65a6",
+    "usage": {
+      "input_tokens": 10656,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011006"
+  },
+  {
+    "token": "DRAFT-19_deduplicated_1",
+    "query_id": "DRAFT-19",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:06:58.965985+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-19_deduplicated_1.json",
+    "payload_sha256": "27bbc5932d2e361c97cc357d3f652a288811b06c2c05ebc830e0ab37001d5cfe",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-19_deduplicated_candidates.json",
+    "candidate_sha256": "2b0c3824cec7915ea778ba72eb20a9b7e65293ade9142d006816bdca815da0c0",
+    "completed_utc": "2026-12-01T18:07:00.076704+00:00",
+    "native_seconds": 1.1015448339749128,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-19_deduplicated_1.json",
+    "response_sha256": "b4386d0c770a0996d4595229b6a32336d2149a4202c98b281d1244c62523d3b3",
+    "usage": {
+      "input_tokens": 10444,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010794"
+  },
+  {
+    "token": "DRAFT-20_deduplicated_1",
+    "query_id": "DRAFT-20",
+    "mode": "deduplicated",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:03.190068+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-20_deduplicated_1.json",
+    "payload_sha256": "355adcd7ad7f5e7e330146af62adf804b8bd6d15fbdb6cde0a9916631a2d6558",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-20_deduplicated_candidates.json",
+    "candidate_sha256": "23ee37b43c433d12b5a83fa13c3c8738be6556dccbd38d1cd0dc9d5024dd76c3",
+    "completed_utc": "2026-12-01T18:07:04.379996+00:00",
+    "native_seconds": 1.1846414171159267,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-20_deduplicated_1.json",
+    "response_sha256": "b879d0b2e1ea1fb3e332df36999ef4b6371647604f2edbb607e8ab1e841eea50",
+    "usage": {
+      "input_tokens": 16735,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0017085"
+  },
+  {
+    "token": "DRAFT-20_reference_1",
+    "query_id": "DRAFT-20",
+    "mode": "reference",
+    "batch": 0,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:07.320658+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-20_reference_1.json",
+    "payload_sha256": "355adcd7ad7f5e7e330146af62adf804b8bd6d15fbdb6cde0a9916631a2d6558",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-20_reference_candidates.json",
+    "candidate_sha256": "b2f5dd6889881b27276e0aa9ff9184a56c20da5df0fd9e30ae5e34bf76c2666d",
+    "completed_utc": "2026-12-01T18:07:08.399226+00:00",
+    "native_seconds": 1.0721588330343366,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-20_reference_1.json",
+    "response_sha256": "e3fa9208bef6a72669c5149e530247ac17da5f3dfff6ee49c79f805baa91f02a",
+    "usage": {
+      "input_tokens": 16735,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0017085"
+  },
+  {
+    "token": "DRAFT-21_reference_1",
+    "query_id": "DRAFT-21",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:11.918348+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-21_reference_1.json",
+    "payload_sha256": "6be63c5b541fa2b5e0fcb5e2a0c36d66efae0037b8303b7347328dd08f4e2164",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-21_reference_candidates.json",
+    "candidate_sha256": "b39829eba97616867e3f08c76ebd874748fead2baba9c38e837504f694ebc621",
+    "completed_utc": "2026-12-01T18:07:13.331308+00:00",
+    "native_seconds": 1.4049340409692377,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-21_reference_1.json",
+    "response_sha256": "5e7b941f1ee95dd4b5fb0cde6f6f3a2f4ac1da397b3e7c9d7fbace22c7888314",
+    "usage": {
+      "input_tokens": 11904,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012254"
+  },
+  {
+    "token": "DRAFT-21_deduplicated_1",
+    "query_id": "DRAFT-21",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:16.247974+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-21_deduplicated_1.json",
+    "payload_sha256": "8c15bb3504af7e963889ef0b0f3b252eee463e70f4c79e815a2380378106e6b9",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-21_deduplicated_candidates.json",
+    "candidate_sha256": "203fd7005a8f68bf6711645fc3537acc4e999d94e31f007fb8efed10f96d49a7",
+    "completed_utc": "2026-12-01T18:07:17.263194+00:00",
+    "native_seconds": 1.0096620409749448,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-21_deduplicated_1.json",
+    "response_sha256": "1ba83446b1daad25a98654e9cf4c5a6418226768bbc3ee19f9a258027ec650bd",
+    "usage": {
+      "input_tokens": 11009,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011359"
+  },
+  {
+    "token": "DRAFT-22_deduplicated_1",
+    "query_id": "DRAFT-22",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:19.769176+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-22_deduplicated_1.json",
+    "payload_sha256": "661dbcb5cd331a72d14b3afc6a8cff160b4561a5c3554b8863fde3a717847d4f",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-22_deduplicated_candidates.json",
+    "candidate_sha256": "8a6b7d5015dac271e7f9c21542634bfd715831f7c608b6eef575338793fd0c09",
+    "completed_utc": "2026-12-01T18:07:20.814127+00:00",
+    "native_seconds": 1.0384072919841856,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-22_deduplicated_1.json",
+    "response_sha256": "2c9d84094ddcd91397e14b6280621fe5fdfc8d29d0b51a0916ebfd84afb57531",
+    "usage": {
+      "input_tokens": 9781,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010131"
+  },
+  {
+    "token": "DRAFT-22_reference_1",
+    "query_id": "DRAFT-22",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:23.474850+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-22_reference_1.json",
+    "payload_sha256": "97dfdb02941d70e822edd5e8f448a6988b4179fa01d5b6b3f9ab2603be2724f3",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-22_reference_candidates.json",
+    "candidate_sha256": "921f112ed9d654da31bec70511be5487c41552cfc51b4cb3cce01300bd7b6088",
+    "completed_utc": "2026-12-01T18:07:24.889574+00:00",
+    "native_seconds": 1.407328916946426,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-22_reference_1.json",
+    "response_sha256": "8e03a2e925e85b68b64b48e8dd5dcf676efba2511da012ea9f22b20f1437e99a",
+    "usage": {
+      "input_tokens": 10313,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010663"
+  },
+  {
+    "token": "DRAFT-23_reference_1",
+    "query_id": "DRAFT-23",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:27.738658+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-23_reference_1.json",
+    "payload_sha256": "54e20dd7711aa085fb83e4de28fb7f25668f9d54fdff3a18f2200e4847602a7c",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-23_reference_candidates.json",
+    "candidate_sha256": "14059034a3c83c8da880ff5ddf7375b55b9017c6672efa5d5cdb59782b22ae68",
+    "completed_utc": "2026-12-01T18:07:29.152353+00:00",
+    "native_seconds": 1.4063552499283105,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-23_reference_1.json",
+    "response_sha256": "68cfd5b73d7e4cb86511a8e81c624809c31435f0926b37ba48664906d612887f",
+    "usage": {
+      "input_tokens": 11426,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011776"
+  },
+  {
+    "token": "DRAFT-23_deduplicated_1",
+    "query_id": "DRAFT-23",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:32.010828+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-23_deduplicated_1.json",
+    "payload_sha256": "9fa2eb0c99a4f29c636436a8eccfb941ac98082c5092c0ff2ae561117b3331d4",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-23_deduplicated_candidates.json",
+    "candidate_sha256": "093c70fcd8b5f4893ba23ff66be92df6398743f714fb686822fcc383c7834ddd",
+    "completed_utc": "2026-12-01T18:07:33.095748+00:00",
+    "native_seconds": 1.0794015410356224,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-23_deduplicated_1.json",
+    "response_sha256": "daf116909e38044268a3481e360f8d224e33a7e5b8ec50874f59899eab1567b2",
+    "usage": {
+      "input_tokens": 12333,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012683"
+  },
+  {
+    "token": "DRAFT-24_deduplicated_1",
+    "query_id": "DRAFT-24",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:36.562469+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-24_deduplicated_1.json",
+    "payload_sha256": "5bf828e0cc0b18aa30fc7cb217a633cb97f30e5fb19269648c252ca8e9a45ce8",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-24_deduplicated_candidates.json",
+    "candidate_sha256": "57cdabfaace20232e4e95132883c85e7661cbee3d01d56b03560ad7628b4d745",
+    "completed_utc": "2026-12-01T18:07:37.996567+00:00",
+    "native_seconds": 1.4306913330219686,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-24_deduplicated_1.json",
+    "response_sha256": "01a501b5e523b7656ac288ae92f1b5889c3cca756762890cdeefe42e866d9bdf",
+    "usage": {
+      "input_tokens": 11109,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011459"
+  },
+  {
+    "token": "DRAFT-24_reference_1",
+    "query_id": "DRAFT-24",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:40.675108+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-24_reference_1.json",
+    "payload_sha256": "8e45d745ac2f526d131e789b3c4ce7855ccab89ce8525c3b1c69c28ef321c710",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-24_reference_candidates.json",
+    "candidate_sha256": "98f1ccfbde16b3b5046b04f8e476ce8b14c6749e1bbce73f1fc827d98e2db625",
+    "completed_utc": "2026-12-01T18:07:41.773395+00:00",
+    "native_seconds": 1.0916989580728114,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-24_reference_1.json",
+    "response_sha256": "be46c66fbf537d166b3144576af79bc74d2d0cee8d7e2836049b5b41c55ac305",
+    "usage": {
+      "input_tokens": 10536,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010886"
+  },
+  {
+    "token": "DRAFT-25_reference_1",
+    "query_id": "DRAFT-25",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:44.243931+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-25_reference_1.json",
+    "payload_sha256": "ca18ca017dddb0c41bd3f5b7aa2f36be6faf3cb9dcf04e2d4de596ca7b4e320b",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-25_reference_candidates.json",
+    "candidate_sha256": "5f5201277b7a3ac83a703209779bb3798df456a49c5ece2233f0f24354edc68a",
+    "completed_utc": "2026-12-01T18:07:45.362576+00:00",
+    "native_seconds": 1.1109726671129465,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-25_reference_1.json",
+    "response_sha256": "e5af4005343928eaa7196e343ecad2b6ea4ccefbb383214e4ec7b55037b8458c",
+    "usage": {
+      "input_tokens": 9996,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010346"
+  },
+  {
+    "token": "DRAFT-25_deduplicated_1",
+    "query_id": "DRAFT-25",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:48.053769+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-25_deduplicated_1.json",
+    "payload_sha256": "e3ec13b6b71e881ab39b47e0d0a3fe5391e0095e53f3eda84d5a424e774f5ecf",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-25_deduplicated_candidates.json",
+    "candidate_sha256": "45f2f23b8f2c778b659626deeb4e4307184bb145610cdbdbd5fd833c5e0a744c",
+    "completed_utc": "2026-12-01T18:07:49.437751+00:00",
+    "native_seconds": 1.3769449160899967,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-25_deduplicated_1.json",
+    "response_sha256": "2b148c11f51d0e27f7386b81eaba03d0d061a41788a82ce5ef5eeab6500e8bb2",
+    "usage": {
+      "input_tokens": 10409,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010759"
+  },
+  {
+    "token": "DRAFT-26_deduplicated_1",
+    "query_id": "DRAFT-26",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:52.049307+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-26_deduplicated_1.json",
+    "payload_sha256": "a2d69706291c23dccb3a6e2e681bd8c3ccaaf8cc727de2d49166498f8b751a1d",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-26_deduplicated_candidates.json",
+    "candidate_sha256": "87be3b469c91f32bfd7fe36f868815c65b830cb0e29f47b0d7651f6cbfacbdcc",
+    "completed_utc": "2026-12-01T18:07:53.025830+00:00",
+    "native_seconds": 0.9705795000772923,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-26_deduplicated_1.json",
+    "response_sha256": "fec21c05dd07aa1357d0a4ccd034ad0d947a483e2fc22ccc98b2326c6333398b",
+    "usage": {
+      "input_tokens": 9795,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010145"
+  },
+  {
+    "token": "DRAFT-26_reference_1",
+    "query_id": "DRAFT-26",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:07:56.126115+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-26_reference_1.json",
+    "payload_sha256": "bb5541dc81fb7ab9aa1f880707f008f0ff766f5f3f4c6c34dee4ce22b05c8d90",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-26_reference_candidates.json",
+    "candidate_sha256": "6facdbe2c672c5f3619949ae307fed790400b973f76b1490a63a1c278daedfbc",
+    "completed_utc": "2026-12-01T18:07:57.304672+00:00",
+    "native_seconds": 1.169393541989848,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-26_reference_1.json",
+    "response_sha256": "e7f5ee1aa3c1bce99d96bb879914cb23aa41ef54d55af33388390b689325849d",
+    "usage": {
+      "input_tokens": 9957,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010307"
+  },
+  {
+    "token": "DRAFT-27_reference_1",
+    "query_id": "DRAFT-27",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:00.100767+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-27_reference_1.json",
+    "payload_sha256": "8f0f0d1ccc4d558eab6860c11e509a3cf6cf5fd9e8fd574a3c67aac19a091aa2",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-27_reference_candidates.json",
+    "candidate_sha256": "3abbfb98e79bd04a9c7c45801a877e63016c4474cf9d14ec0c41e392bbc4e8e7",
+    "completed_utc": "2026-12-01T18:08:01.459327+00:00",
+    "native_seconds": 1.3530408339574933,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-27_reference_1.json",
+    "response_sha256": "694328ec596823e2a0ecbfe1a32dae61b14ce45982da9da57628abbf2810fafb",
+    "usage": {
+      "input_tokens": 15662,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0016012"
+  },
+  {
+    "token": "DRAFT-27_deduplicated_1",
+    "query_id": "DRAFT-27",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:04.668556+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-27_deduplicated_1.json",
+    "payload_sha256": "2327a9d4ba4b38961dfd957f2f367c215276f9e077da963e9050f2156cbd1792",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-27_deduplicated_candidates.json",
+    "candidate_sha256": "07245cf91861e5ca0e4e0b809b4a9c5ac5350bcec85f864fab3f73d3a0a58a5e",
+    "completed_utc": "2026-12-01T18:08:05.784485+00:00",
+    "native_seconds": 1.1090112919919193,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-27_deduplicated_1.json",
+    "response_sha256": "49496f0f5c57711b9ffba62f0f0c76979e0dd55172c21ec22131d88174ab01c4",
+    "usage": {
+      "input_tokens": 14937,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0015287"
+  },
+  {
+    "token": "DRAFT-28_deduplicated_1",
+    "query_id": "DRAFT-28",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:08.517578+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-28_deduplicated_1.json",
+    "payload_sha256": "10ff51d59aa2e36e496df24de2dadae409e844a3f93d30c840dd8543edfa7f53",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-28_deduplicated_candidates.json",
+    "candidate_sha256": "ce646af5f6533836d4fd213f38cf58d078987a23146a19e75775e0c861d123ec",
+    "completed_utc": "2026-12-01T18:08:09.900237+00:00",
+    "native_seconds": 1.3750625420361757,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-28_deduplicated_1.json",
+    "response_sha256": "fc7a34cee2c52bbad4fbfef977cb8cf839de14280e71214b9f823207f05710c5",
+    "usage": {
+      "input_tokens": 13367,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013717"
+  },
+  {
+    "token": "DRAFT-28_reference_1",
+    "query_id": "DRAFT-28",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:12.426778+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-28_reference_1.json",
+    "payload_sha256": "8ffa8224785c771fc1f22033f24778dd2524a6c2931680ea517a7b87a2eda959",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-28_reference_candidates.json",
+    "candidate_sha256": "573ec52243747c92469f2c2fc0253427826cb068903e69a6cff0571c276ae331",
+    "completed_utc": "2026-12-01T18:08:13.385733+00:00",
+    "native_seconds": 0.9521687501110137,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-28_reference_1.json",
+    "response_sha256": "e8c9573bd92c89b9e50123d18756f2212db2cb22af7b20dabd6346d34f033fec",
+    "usage": {
+      "input_tokens": 13454,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013804"
+  },
+  {
+    "token": "DRAFT-29_reference_1",
+    "query_id": "DRAFT-29",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:16.213381+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-29_reference_1.json",
+    "payload_sha256": "8a521357408a8fdf841c6a22ad00ff55cfbbd7e067541a605409667f386a9a96",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-29_reference_candidates.json",
+    "candidate_sha256": "f0e3dd804813f0d0664e79e5f0c163a9fa745021e7877ca054e78231b99ed0ed",
+    "completed_utc": "2026-12-01T18:08:17.162679+00:00",
+    "native_seconds": 0.9417795001063496,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-29_reference_1.json",
+    "response_sha256": "4f4cb223b8d8bc193f2dbd2ee34b4441802c4cbe6ac657dfa394ada7207b89e5",
+    "usage": {
+      "input_tokens": 12823,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013173"
+  },
+  {
+    "token": "DRAFT-29_deduplicated_1",
+    "query_id": "DRAFT-29",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:19.795349+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-29_deduplicated_1.json",
+    "payload_sha256": "b51ae8dec260fbdc143b934b44a42b943e1d919d83498cc0c579c7c3da31d002",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-29_deduplicated_candidates.json",
+    "candidate_sha256": "6b91aa524832a5f2d0d637c77d582d6598ebc5ff3af9ee7e33c0fd614b8ebfe0",
+    "completed_utc": "2026-12-01T18:08:21.114383+00:00",
+    "native_seconds": 1.3114217079710215,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-29_deduplicated_1.json",
+    "response_sha256": "54548a707f379aecbe29813ac4ef7d0c2ad56c7a91aaf0f761dc181b18c98726",
+    "usage": {
+      "input_tokens": 13150,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013500"
+  },
+  {
+    "token": "DRAFT-30_deduplicated_1",
+    "query_id": "DRAFT-30",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:23.674195+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-30_deduplicated_1.json",
+    "payload_sha256": "9d2a1445a8ba361dee45030bb31f223a4ce6c071c5d72c5b68117c150c7f0d14",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-30_deduplicated_candidates.json",
+    "candidate_sha256": "b2f178643e0ef6beaa07e8c88f513a70700f8072eb46655565f7fb0cc4920280",
+    "completed_utc": "2026-12-01T18:08:24.658394+00:00",
+    "native_seconds": 0.9778926251456141,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-30_deduplicated_1.json",
+    "response_sha256": "2ab0c74b3670b06507ada2718d5397db638fbe950c8efd5146fd9b82da29e468",
+    "usage": {
+      "input_tokens": 13211,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013561"
+  },
+  {
+    "token": "DRAFT-30_reference_1",
+    "query_id": "DRAFT-30",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:27.043139+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-30_reference_1.json",
+    "payload_sha256": "7b58628e344e213082144a3178087ecf1c784e1da3027d0293206d7c79fb2094",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-30_reference_candidates.json",
+    "candidate_sha256": "5155d259705d48369bd07d5d3a669f1530f97ca2f3658ec21e5870870d8fd4c7",
+    "completed_utc": "2026-12-01T18:08:28.376906+00:00",
+    "native_seconds": 1.3261930418666452,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-30_reference_1.json",
+    "response_sha256": "582f352d9306ee4af84b3970fec72d3442b7b54d7bf1d90ac3abace6894c772e",
+    "usage": {
+      "input_tokens": 13314,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013664"
+  },
+  {
+    "token": "DRAFT-31_reference_1",
+    "query_id": "DRAFT-31",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:30.938743+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-31_reference_1.json",
+    "payload_sha256": "8c2884bafdc0cc9fab7e42d16d6087b14a1102ef165d9f0eb003ad85e3cf2204",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-31_reference_candidates.json",
+    "candidate_sha256": "1e604af0fcc1d8abdf5a4f5f79d12c2264886794136fd9a856a22841903843f6",
+    "completed_utc": "2026-12-01T18:08:32.100567+00:00",
+    "native_seconds": 1.1532497920561582,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-31_reference_1.json",
+    "response_sha256": "0b720a712e18b6249e591b446a634bf23082bd4d4428028a8a0513d00e39a195",
+    "usage": {
+      "input_tokens": 10689,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011039"
+  },
+  {
+    "token": "DRAFT-31_deduplicated_1",
+    "query_id": "DRAFT-31",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:34.706523+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-31_deduplicated_1.json",
+    "payload_sha256": "427fcbd01a236b26bda62ee3128f743fb8068ad7a3e8ba8da154c1e3848ee12f",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-31_deduplicated_candidates.json",
+    "candidate_sha256": "9e95be00535bd6f6e71f35d17378157747807954ed6b5ad8a5605a0fe0910efa",
+    "completed_utc": "2026-12-01T18:08:36.071357+00:00",
+    "native_seconds": 1.3566845830064267,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-31_deduplicated_1.json",
+    "response_sha256": "c450e39b4af00fc43432316e85d016da55f25b6c2b11292d0904e11c9cff16db",
+    "usage": {
+      "input_tokens": 11189,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011539"
+  },
+  {
+    "token": "DRAFT-32_deduplicated_1",
+    "query_id": "DRAFT-32",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:38.657838+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-32_deduplicated_1.json",
+    "payload_sha256": "ee8469741c462cc74f4e71bcf7b4b4bcec39f7f8e2504e8fdb75c23b037b73e9",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-32_deduplicated_candidates.json",
+    "candidate_sha256": "cd699f4257c6c12d728af8fa8c6f0f0bc1eabfebf50920987129719ce36ca46c",
+    "completed_utc": "2026-12-01T18:08:40.005149+00:00",
+    "native_seconds": 1.3397721250075847,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-32_deduplicated_1.json",
+    "response_sha256": "32067d0bb08c6cc167e8af6258647e3d54d170553c01bf4fd5bda0bccd3f53a1",
+    "usage": {
+      "input_tokens": 11203,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011553"
+  },
+  {
+    "token": "DRAFT-32_reference_1",
+    "query_id": "DRAFT-32",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:42.383191+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-32_reference_1.json",
+    "payload_sha256": "adc5ec3e11bcbc5f7949ef59872150c98ba9c8353e7479fb7811f03c0b40a54b",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-32_reference_candidates.json",
+    "candidate_sha256": "0e292fcf9de18a5aa05a32e6acf15dfd20cb38d88a5678c0cff312ac8ff262cc",
+    "completed_utc": "2026-12-01T18:08:43.759172+00:00",
+    "native_seconds": 1.3678170831408352,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-32_reference_1.json",
+    "response_sha256": "0b470422cc34cac67dcaa09d317542481c7c0814cbcaa917530dbdd364431254",
+    "usage": {
+      "input_tokens": 10704,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011054"
+  },
+  {
+    "token": "DRAFT-33_reference_1",
+    "query_id": "DRAFT-33",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:46.554699+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-33_reference_1.json",
+    "payload_sha256": "478471c9b35d8592a9ef0eb6295ae71a6b0e845a21a4a593e5f600f6d8acf7e7",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-33_reference_candidates.json",
+    "candidate_sha256": "c8cbbd74937cf3a9738205edca28ebe881167111577504c7dfe29a7f43b4ab97",
+    "completed_utc": "2026-12-01T18:08:47.659821+00:00",
+    "native_seconds": 1.100802332861349,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-33_reference_1.json",
+    "response_sha256": "50f8b837c65cdac6ac4b09a043ef3913dae2977468b0ed6a7473e653328b189b",
+    "usage": {
+      "input_tokens": 9770,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010120"
+  },
+  {
+    "token": "DRAFT-33_deduplicated_1",
+    "query_id": "DRAFT-33",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:50.291445+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-33_deduplicated_1.json",
+    "payload_sha256": "86acf1c84e27341d1d15ee7fe1869c07f78c512302085f922b8500f2c040373f",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-33_deduplicated_candidates.json",
+    "candidate_sha256": "7cd2fe7197e1305f5b924eb651e7442ec524a568e21b793ad79ba15780f34ee7",
+    "completed_utc": "2026-12-01T18:08:51.631296+00:00",
+    "native_seconds": 1.3320165830664337,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-33_deduplicated_1.json",
+    "response_sha256": "c1fc87d374b79c83d4da9003f8fb8e9010fd90f96b01b6538fafe0142242dd61",
+    "usage": {
+      "input_tokens": 9292,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0009642"
+  },
+  {
+    "token": "DRAFT-34_deduplicated_1",
+    "query_id": "DRAFT-34",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:54.713020+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-34_deduplicated_1.json",
+    "payload_sha256": "bf029633421410fc510caa0b1d56ab5cf19878daf7ede42bd5a92833fc6479ba",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-34_deduplicated_candidates.json",
+    "candidate_sha256": "757d69217165439cf6046014effe1092393b9257427a625596aa3a0a2f714269",
+    "completed_utc": "2026-12-01T18:08:56.026556+00:00",
+    "native_seconds": 1.3069833749905229,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-34_deduplicated_1.json",
+    "response_sha256": "22a5360632b36c6c68fac5372ca2985c3c0652d49b395b35bf3a78bf0a007fbe",
+    "usage": {
+      "input_tokens": 11827,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012177"
+  },
+  {
+    "token": "DRAFT-34_reference_1",
+    "query_id": "DRAFT-34",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:08:59.097656+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-34_reference_1.json",
+    "payload_sha256": "e1f50e97654a502a7ceb2b42e84e13ede4bf7c2f85b13fe4b1febeb8d1f7d82b",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-34_reference_candidates.json",
+    "candidate_sha256": "7a2bc570bea9ca4da1d48eeabbf25f133fe7761ec9e2f7601ce46fe4bf9a6bc3",
+    "completed_utc": "2026-12-01T18:09:00.355597+00:00",
+    "native_seconds": 1.2499667920637876,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-34_reference_1.json",
+    "response_sha256": "6ed92efc9f8812cfe0bad4962fef08adf067e53123a3e2079cc90715f8382aa0",
+    "usage": {
+      "input_tokens": 12998,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013348"
+  },
+  {
+    "token": "DRAFT-35_reference_1",
+    "query_id": "DRAFT-35",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:03.130072+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-35_reference_1.json",
+    "payload_sha256": "9d361dabd87c20821aabea9430e8eea2a38c89b8525289c1b18e30b466aa25b4",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-35_reference_candidates.json",
+    "candidate_sha256": "b9a3441a135047d320de54844a36d706452904af014dd346f505b990484c42c8",
+    "completed_utc": "2026-12-01T18:09:04.275053+00:00",
+    "native_seconds": 1.1360694591421634,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-35_reference_1.json",
+    "response_sha256": "f617b6b5b1b86dc2e2757eedacf44d5b21f539cdc94789a1c6e65629b893531e",
+    "usage": {
+      "input_tokens": 10241,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010591"
+  },
+  {
+    "token": "DRAFT-35_deduplicated_1",
+    "query_id": "DRAFT-35",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:06.962409+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-35_deduplicated_1.json",
+    "payload_sha256": "e0a0ebd0ed76044168a6fb69ebd6779c130c887dde445edd28257e7c1e075b15",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-35_deduplicated_candidates.json",
+    "candidate_sha256": "0db99fbc1b2b643b51041c4ce9bbe9cc13e0952f9824e26ba6f4b31a01886f09",
+    "completed_utc": "2026-12-01T18:09:08.719403+00:00",
+    "native_seconds": 1.753283874830231,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-35_deduplicated_1.json",
+    "response_sha256": "7f001ed57346faf2d9531c2cd9dcf73ef059f17699ae7ae3e73482a14fed4b48",
+    "usage": {
+      "input_tokens": 11740,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012090"
+  },
+  {
+    "token": "DRAFT-36_deduplicated_1",
+    "query_id": "DRAFT-36",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:11.411262+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-36_deduplicated_1.json",
+    "payload_sha256": "d1f3992e78979ed496fec9094fa969c55413487e8bddba76b7007a69671cce51",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-36_deduplicated_candidates.json",
+    "candidate_sha256": "6e81fd5bec1101ec1811a98138a40d3aa7b824d123aa40275368a8b4f51bcc0d",
+    "completed_utc": "2026-12-01T18:09:12.397737+00:00",
+    "native_seconds": 0.9788809169549495,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-36_deduplicated_1.json",
+    "response_sha256": "505e1cbb031733c3fdeb8b1d51fe92fc200a681ea9045f0ca3967fbbc04ea67e",
+    "usage": {
+      "input_tokens": 11066,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011416"
+  },
+  {
+    "token": "DRAFT-36_reference_1",
+    "query_id": "DRAFT-36",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:15.033555+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-36_reference_1.json",
+    "payload_sha256": "47d615e080ddff87625dafafa04f47434ee6a12288cd2d3df0bfc019b906df96",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-36_reference_candidates.json",
+    "candidate_sha256": "44474f5986b7826eb98b0521076d7128cef842894df7124455481e78bbfa2665",
+    "completed_utc": "2026-12-01T18:09:16.213195+00:00",
+    "native_seconds": 1.1718106670305133,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-36_reference_1.json",
+    "response_sha256": "986e4ed312e08bbb59dc2bbda6bf52654fa4aa118321a650642c1055d5d2fc93",
+    "usage": {
+      "input_tokens": 10943,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011293"
+  },
+  {
+    "token": "DRAFT-37_reference_1",
+    "query_id": "DRAFT-37",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:18.860625+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-37_reference_1.json",
+    "payload_sha256": "814c40ef320b993b77dc767dd4965d9c2a2418d2489060149dddc685d69eef8f",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-37_reference_candidates.json",
+    "candidate_sha256": "ca0f3c3640638f131a0219a6c1cda110c02b67aaebc6f90214d1e88aac972bde",
+    "completed_utc": "2026-12-01T18:09:19.994229+00:00",
+    "native_seconds": 1.1294785419013351,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-37_reference_1.json",
+    "response_sha256": "f514910efceaa65ccc609f3754556b0644beee8e7b67622013da15d2260f9b62",
+    "usage": {
+      "input_tokens": 12660,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013010"
+  },
+  {
+    "token": "DRAFT-37_deduplicated_1",
+    "query_id": "DRAFT-37",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:22.585848+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-37_deduplicated_1.json",
+    "payload_sha256": "20b8aa9938546ca6b8f543d1281208ca91701cb9e824075e7965139c4b7007bd",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-37_deduplicated_candidates.json",
+    "candidate_sha256": "f83db1652ba0e9e1498d8245db0b957d42a6903472c117102d417be589254028",
+    "completed_utc": "2026-12-01T18:09:23.812917+00:00",
+    "native_seconds": 1.2179930000565946,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-37_deduplicated_1.json",
+    "response_sha256": "a48ccb081887f538c78354a13b7d93c63f9483bdd77cf634d7dffa57e960552a",
+    "usage": {
+      "input_tokens": 12473,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012823"
+  },
+  {
+    "token": "DRAFT-38_deduplicated_1",
+    "query_id": "DRAFT-38",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:26.472524+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-38_deduplicated_1.json",
+    "payload_sha256": "8ec621996420f5fe5d034b61768cdeb992d7d3be0063ae00cfc4f5ad2da4794c",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-38_deduplicated_candidates.json",
+    "candidate_sha256": "d1168ac1cd7b05065d94e86683ad65cb1d2209c1378c9e978dda2d895cc2bdd8",
+    "completed_utc": "2026-12-01T18:09:27.562566+00:00",
+    "native_seconds": 1.0849127077963203,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-38_deduplicated_1.json",
+    "response_sha256": "1d30bc4751002382fdaafc8a53e14c07de7ce6b20aecee607f552ba739623754",
+    "usage": {
+      "input_tokens": 11229,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011579"
+  },
+  {
+    "token": "DRAFT-38_reference_1",
+    "query_id": "DRAFT-38",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:30.185948+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-38_reference_1.json",
+    "payload_sha256": "3978857a7844e63fb0a79aba82cb9a7985b86a753ab0771e43cfa4a0da5b0be5",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-38_reference_candidates.json",
+    "candidate_sha256": "bc7bd043925c77b2fbfd790da8c7fbf7780a89ec74f5f85dd3172161bef15824",
+    "completed_utc": "2026-12-01T18:09:31.255258+00:00",
+    "native_seconds": 1.0611969998572022,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-38_reference_1.json",
+    "response_sha256": "686178a6ee9852ff6c314fec8d791c93ca53019355d7fe859c0cb5a925da87d7",
+    "usage": {
+      "input_tokens": 8940,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0009290"
+  },
+  {
+    "token": "DRAFT-39_reference_1",
+    "query_id": "DRAFT-39",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:34.420546+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-39_reference_1.json",
+    "payload_sha256": "7e0759bfb2c9486b6110eb1b80216a428c91b2a28e625d533d9bb43d102524be",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-39_reference_candidates.json",
+    "candidate_sha256": "9ea24375cf58e95082f6d619b964c4351254ee98af04760f7fd36a4b348b749d",
+    "completed_utc": "2026-12-01T18:09:35.566968+00:00",
+    "native_seconds": 1.1425936659798026,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-39_reference_1.json",
+    "response_sha256": "7824a78997a01f692a57e06946971c883695ee4d444233866686740faae5ffc3",
+    "usage": {
+      "input_tokens": 9700,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010050"
+  },
+  {
+    "token": "DRAFT-39_deduplicated_1",
+    "query_id": "DRAFT-39",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:37.967058+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-39_deduplicated_1.json",
+    "payload_sha256": "71245071001175bdf353ce1a2be49a734dff5103a4fd919e74fb03393dc884d9",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-39_deduplicated_candidates.json",
+    "candidate_sha256": "021467d8de611b07b3397bd3bd8730f432a45c73b79ccf02380a2e9651971dca",
+    "completed_utc": "2026-12-01T18:09:39.483529+00:00",
+    "native_seconds": 1.5067924580071121,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-39_deduplicated_1.json",
+    "response_sha256": "7edfd2d7bdc8d58ab4543126037d0b10106d22513340564d0c9b827bf35c1d90",
+    "usage": {
+      "input_tokens": 10626,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010976"
+  },
+  {
+    "token": "DRAFT-40_deduplicated_1",
+    "query_id": "DRAFT-40",
+    "mode": "deduplicated",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:42.427324+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-40_deduplicated_1.json",
+    "payload_sha256": "9fa974b7ef05007ac9457a5289c487ed16163e9f6da140893b32f88fa5021021",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-40_deduplicated_candidates.json",
+    "candidate_sha256": "4c3fae63b9524971797976f86fc3de53d49d67c67dd8a04b3bd50b6de9476199",
+    "completed_utc": "2026-12-01T18:09:43.537755+00:00",
+    "native_seconds": 1.1009566669818014,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-40_deduplicated_1.json",
+    "response_sha256": "e3a1f68a3e0d3a566e046ec5c50f1d0935c6120dc8f9f7570acbb8f5766ee284",
+    "usage": {
+      "input_tokens": 15487,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0015837"
+  },
+  {
+    "token": "DRAFT-40_reference_1",
+    "query_id": "DRAFT-40",
+    "mode": "reference",
+    "batch": 1,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:46.466916+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-40_reference_1.json",
+    "payload_sha256": "258fa2d517868db91aab2672435fbb2f8fb246634d43526ed26cb9d677c4a260",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-40_reference_candidates.json",
+    "candidate_sha256": "7317a9cea35dabdc17f747bdf2fbc98236d57c238b889477ab5aaac8608259b0",
+    "completed_utc": "2026-12-01T18:09:47.606872+00:00",
+    "native_seconds": 1.1339832919184119,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-40_reference_1.json",
+    "response_sha256": "15ded88920ef95eaf8c023b0079441e36c627eef7783497ca88107ca2311ac03",
+    "usage": {
+      "input_tokens": 16700,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0017050"
+  },
+  {
+    "token": "DRAFT-41_reference_1",
+    "query_id": "DRAFT-41",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:50.698346+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-41_reference_1.json",
+    "payload_sha256": "0e1044670a8794b376da88e28cc267f2486b0312afd52b1ab8fd87060ab31f29",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-41_reference_candidates.json",
+    "candidate_sha256": "1eb221c8e4a4c034180fbe69c1138dd58439dad64dcf12ae4a1d71b912b967b9",
+    "completed_utc": "2026-12-01T18:09:51.936337+00:00",
+    "native_seconds": 1.2288029580377042,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-41_reference_1.json",
+    "response_sha256": "c31b6c296e55cedb37046971007ce792a537ff21be304cc9b56ecc0a8580be28",
+    "usage": {
+      "input_tokens": 12152,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012502"
+  },
+  {
+    "token": "DRAFT-41_deduplicated_1",
+    "query_id": "DRAFT-41",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:54.698869+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-41_deduplicated_1.json",
+    "payload_sha256": "7428c1d4c667116bd7bedcc9e6d5409bfbcdf7f09438440e55d6fde4f1c18cb4",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-41_deduplicated_candidates.json",
+    "candidate_sha256": "ac6cfec0b9f6c0ffafc524933c2777250342458124205422f7a39eddf83fd901",
+    "completed_utc": "2026-12-01T18:09:55.984521+00:00",
+    "native_seconds": 1.2772883749566972,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-41_deduplicated_1.json",
+    "response_sha256": "4135215122d63a6bbb5ee2a2d5cc027cbe2b3de36fa7cdf9f5287e92487681ec",
+    "usage": {
+      "input_tokens": 12149,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012499"
+  },
+  {
+    "token": "DRAFT-42_deduplicated_1",
+    "query_id": "DRAFT-42",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:09:58.590342+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-42_deduplicated_1.json",
+    "payload_sha256": "6711873ac79bc55e29441be7f9d3aa5c1d001916d1e1d2a17fcf62d439fa9b75",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-42_deduplicated_candidates.json",
+    "candidate_sha256": "9600309576072351de94e69b29d58770ffd65ae14fae00e58213679e754ada53",
+    "completed_utc": "2026-12-01T18:10:00.024648+00:00",
+    "native_seconds": 1.4248631671071053,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-42_deduplicated_1.json",
+    "response_sha256": "750f026c37262a7ddd79013809c9d28dae7ce0f78137059a28cd8b7a8e1e6fba",
+    "usage": {
+      "input_tokens": 11718,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012068"
+  },
+  {
+    "token": "DRAFT-42_reference_1",
+    "query_id": "DRAFT-42",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:02.585144+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-42_reference_1.json",
+    "payload_sha256": "10975bfc7b8f0cb67e71d831df0370afbe4f4ca06f18848ce83a8752d3ccc449",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-42_reference_candidates.json",
+    "candidate_sha256": "4f5d73d558aca51547d3f096fe66dee6febe73cfa32aba2382e8ed57c4918571",
+    "completed_utc": "2026-12-01T18:10:03.998055+00:00",
+    "native_seconds": 1.404089624993503,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-42_reference_1.json",
+    "response_sha256": "4876095a50c8db34ce93b6397868b021654774fb4c26f8ee6b91f776fdfeaabf",
+    "usage": {
+      "input_tokens": 11063,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011413"
+  },
+  {
+    "token": "DRAFT-43_reference_1",
+    "query_id": "DRAFT-43",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:06.678662+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-43_reference_1.json",
+    "payload_sha256": "f777ec4ea12b554aa104331a4cec0faa4ff69ce7e4b0c0cc765fe423448043c8",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-43_reference_candidates.json",
+    "candidate_sha256": "4c99830c6a3d9bf9e93b1a828e1596bc2da4556bed8585ed181b0dab063efe73",
+    "completed_utc": "2026-12-01T18:10:08.120798+00:00",
+    "native_seconds": 1.4375286248978227,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-43_reference_1.json",
+    "response_sha256": "d1ee09bf0ff2911c4852b81cc0167a6d6733129f86f910090954e0508f080a50",
+    "usage": {
+      "input_tokens": 8971,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0009321"
+  },
+  {
+    "token": "DRAFT-43_deduplicated_1",
+    "query_id": "DRAFT-43",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:10.808742+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-43_deduplicated_1.json",
+    "payload_sha256": "a066dacf55bd22e1aa5a4cc3dee58996d325480f19b162d0bf91515d53a13f02",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-43_deduplicated_candidates.json",
+    "candidate_sha256": "3c84cf265be8d8fbe0f7445b935f24def2ea6809118d86306fa139aad35ad417",
+    "completed_utc": "2026-12-01T18:10:11.757572+00:00",
+    "native_seconds": 0.9403931249398738,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-43_deduplicated_1.json",
+    "response_sha256": "7549bfcf7527b617b3bec6efda76842710400e3dad115f1e12a96bb7bbab8a23",
+    "usage": {
+      "input_tokens": 9303,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0009653"
+  },
+  {
+    "token": "DRAFT-44_deduplicated_1",
+    "query_id": "DRAFT-44",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:14.241544+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-44_deduplicated_1.json",
+    "payload_sha256": "28eef632eb774aac895e7e36641077e1b4872efeb5439e78983c736a3f3f35df",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-44_deduplicated_candidates.json",
+    "candidate_sha256": "92e5be087ba5c45a85fa98bfb4b9ebe33c2605dded941f4d5e27a16c999e6469",
+    "completed_utc": "2026-12-01T18:10:15.210774+00:00",
+    "native_seconds": 0.9604800420347601,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-44_deduplicated_1.json",
+    "response_sha256": "c6f88432b3a51d5e9f7193ed536f995bc04229c706827c9636d5b5f4ce7ea147",
+    "usage": {
+      "input_tokens": 13333,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013683"
+  },
+  {
+    "token": "DRAFT-44_reference_1",
+    "query_id": "DRAFT-44",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:17.829236+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-44_reference_1.json",
+    "payload_sha256": "e56df5dfff129bf676ec8bcc04e61d8347127e5c2c6eb8983eb0e43e8d0fffb5",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-44_reference_candidates.json",
+    "candidate_sha256": "4ed75b29520be2b3af31e16df1af1c8de9dc6405b49394765e638dd786a68f55",
+    "completed_utc": "2026-12-01T18:10:19.161169+00:00",
+    "native_seconds": 1.3220896660350263,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-44_reference_1.json",
+    "response_sha256": "e39035406288240f871b918877e2ae19e624f327f7315560e36e391c71986329",
+    "usage": {
+      "input_tokens": 13947,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0014297"
+  },
+  {
+    "token": "DRAFT-45_reference_1",
+    "query_id": "DRAFT-45",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:21.476622+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-45_reference_1.json",
+    "payload_sha256": "587d8be0fc31664a3555dfd674e32bf2d9e0c78c8b1989c01b0df79ba46fe59e",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-45_reference_candidates.json",
+    "candidate_sha256": "109d8d29f574c667f8af2bdb15001146bdf18c116e9cf61c98de13c646196ad5",
+    "completed_utc": "2026-12-01T18:10:22.830277+00:00",
+    "native_seconds": 1.3435556669719517,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-45_reference_1.json",
+    "response_sha256": "78bdefe9490c9a634c450653cdc1fc2d0eec8ab3a6c6729fd1f09675fe74aa45",
+    "usage": {
+      "input_tokens": 12574,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012924"
+  },
+  {
+    "token": "DRAFT-45_deduplicated_1",
+    "query_id": "DRAFT-45",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:25.304749+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-45_deduplicated_1.json",
+    "payload_sha256": "af2b37c933135c0634f69e16b1c1e82eef68954e000f0bf840525443eb8c3d3a",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-45_deduplicated_candidates.json",
+    "candidate_sha256": "78dd02d47845ef148722d569e6ee226b5a446c734473e0809ac33edaaebbc426",
+    "completed_utc": "2026-12-01T18:10:26.324327+00:00",
+    "native_seconds": 1.0156071670353413,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-45_deduplicated_1.json",
+    "response_sha256": "41e172302a16e6e51d8563d87efe77a079749bdc6435cc8a3aebd59ab54fb28f",
+    "usage": {
+      "input_tokens": 12392,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012742"
+  },
+  {
+    "token": "DRAFT-46_deduplicated_1",
+    "query_id": "DRAFT-46",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:28.779672+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-46_deduplicated_1.json",
+    "payload_sha256": "322bab2317fb798297d2bf02c92a44f426e3618f1a07bc35be860cb8abc9de39",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-46_deduplicated_candidates.json",
+    "candidate_sha256": "3abeb7b4cf4867baac0f296bd0eb3ddd0d035d212b94ed415d40c7354ed1eac5",
+    "completed_utc": "2026-12-01T18:10:30.134647+00:00",
+    "native_seconds": 1.3500687500927597,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-46_deduplicated_1.json",
+    "response_sha256": "73ce95f967652cd2eee087713128534a6456b496ddbfb16653f54a1f8c9586bc",
+    "usage": {
+      "input_tokens": 10568,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010918"
+  },
+  {
+    "token": "DRAFT-46_reference_1",
+    "query_id": "DRAFT-46",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:32.923864+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-46_reference_1.json",
+    "payload_sha256": "4312174aab3f701776b108661c5a374219d0acfa24c660e8fa8a25baa0139496",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-46_reference_candidates.json",
+    "candidate_sha256": "a5e68356ba99c1487014c39cfb759c84f56d6a6ab10b1ba1f2687edcb8bb0cfe",
+    "completed_utc": "2026-12-01T18:10:33.898792+00:00",
+    "native_seconds": 0.9702532920055091,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-46_reference_1.json",
+    "response_sha256": "8370b9ae95d7373a21232d6900d23a89310e2b28dee4f01c4758405b5e72d458",
+    "usage": {
+      "input_tokens": 11761,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012111"
+  },
+  {
+    "token": "DRAFT-47_reference_1",
+    "query_id": "DRAFT-47",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:36.496068+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-47_reference_1.json",
+    "payload_sha256": "c6bbcd5ae39f88bc0257fd38e7574dc985744082950450f3980efe552055a358",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-47_reference_candidates.json",
+    "candidate_sha256": "524c7eda6f57f23f20a50422c96ff36e25ba4ff7b6883f669d27a58581d9455b",
+    "completed_utc": "2026-12-01T18:10:37.818506+00:00",
+    "native_seconds": 1.3168731660116464,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-47_reference_1.json",
+    "response_sha256": "6021c2a0ea12c3acae3f96140d19c7b4697923ff34a24f88853ec0fd28b26d74",
+    "usage": {
+      "input_tokens": 12552,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012902"
+  },
+  {
+    "token": "DRAFT-47_deduplicated_1",
+    "query_id": "DRAFT-47",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:40.895907+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-47_deduplicated_1.json",
+    "payload_sha256": "a05be43b3f1cd373a292e8ca7ff3523d9ee3bd626071d5cefde5204cb5436e58",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-47_deduplicated_candidates.json",
+    "candidate_sha256": "61d96677172f4278542dcbd960aa1d7750b436bce840baafc8ac8f1c05bf5a5d",
+    "completed_utc": "2026-12-01T18:10:42.086079+00:00",
+    "native_seconds": 1.1810608748346567,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-47_deduplicated_1.json",
+    "response_sha256": "0a0c415997b3a71040896109fc3f633b4e34082fc48a2b6b7297dfc563cb6add",
+    "usage": {
+      "input_tokens": 13394,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013744"
+  },
+  {
+    "token": "DRAFT-48_deduplicated_1",
+    "query_id": "DRAFT-48",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:44.772030+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-48_deduplicated_1.json",
+    "payload_sha256": "980c72d8e08ca75294c023ac06c0945245f14df47a37367b81940ac11ccd0a27",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-48_deduplicated_candidates.json",
+    "candidate_sha256": "54a2fd2d37949df69c728f6878e9408ad5614b21516cc08250c765520761f1d4",
+    "completed_utc": "2026-12-01T18:10:46.137276+00:00",
+    "native_seconds": 1.3559402918908745,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-48_deduplicated_1.json",
+    "response_sha256": "dc5f6350cc3f302b0a9396cd15b09505be75947c637dbf555577d1c29bb23b59",
+    "usage": {
+      "input_tokens": 10804,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011154"
+  },
+  {
+    "token": "DRAFT-48_reference_1",
+    "query_id": "DRAFT-48",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:49.190284+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-48_reference_1.json",
+    "payload_sha256": "1200ecb14e3be889217b129aa9ccf9250efc2a3dfecf8c3ee594c844f190d770",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-48_reference_candidates.json",
+    "candidate_sha256": "c2253084badcb7f82fb3bd5f21882a7d7f4993db574594cdca5f1621c42b062c",
+    "completed_utc": "2026-12-01T18:10:50.687485+00:00",
+    "native_seconds": 1.4875475000590086,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-48_reference_1.json",
+    "response_sha256": "9668097d57769ee5473c03738cf650f7571d7518dd0ad4b596d16ebf2c5324c2",
+    "usage": {
+      "input_tokens": 10544,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0010894"
+  },
+  {
+    "token": "DRAFT-49_reference_1",
+    "query_id": "DRAFT-49",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:53.438145+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-49_reference_1.json",
+    "payload_sha256": "3b5c0f312dc7f1ea1f69ab1b95907c4cfab2a3b3097ed9fea228dac2a245e7cd",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-49_reference_candidates.json",
+    "candidate_sha256": "24605ace27c15e7286ffbe6ea170e15a8e28091846ec97a700cb654dbc554409",
+    "completed_utc": "2026-12-01T18:10:54.803881+00:00",
+    "native_seconds": 1.3545695829670876,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-49_reference_1.json",
+    "response_sha256": "23b575a225ad6d9da64ca26b8fc74ca9268aed7500b620b9d7d58ccc73a6a363",
+    "usage": {
+      "input_tokens": 12757,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013107"
+  },
+  {
+    "token": "DRAFT-49_deduplicated_1",
+    "query_id": "DRAFT-49",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:10:57.660172+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-49_deduplicated_1.json",
+    "payload_sha256": "3e83dad40d2fd905e067007977bd40432b4893d6371f6519e4e0b92ea80fc655",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-49_deduplicated_candidates.json",
+    "candidate_sha256": "353b4d3f67aee47ffc387891a75f859e9d798f7414246236a29c2b70c10c2de7",
+    "completed_utc": "2026-12-01T18:10:58.727839+00:00",
+    "native_seconds": 1.0585916668642312,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-49_deduplicated_1.json",
+    "response_sha256": "67ca9660bac278047b7da88db999ce0260d29ad5839ff411c89b71a3a9a87fc9",
+    "usage": {
+      "input_tokens": 13266,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0013616"
+  },
+  {
+    "token": "DRAFT-50_deduplicated_1",
+    "query_id": "DRAFT-50",
+    "mode": "deduplicated",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:11:01.627457+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-50_deduplicated_1.json",
+    "payload_sha256": "b0c6f97de100fe6980cfc8c9077f6ccda9f6d8745b2d2d5a4cd704ccc6c13424",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-50_deduplicated_candidates.json",
+    "candidate_sha256": "d3921f77ff5328da469f72980da6198100bb5b2ec5498ddfedf96be0bed37c0b",
+    "completed_utc": "2026-12-01T18:11:02.829157+00:00",
+    "native_seconds": 1.1925106670241803,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-50_deduplicated_1.json",
+    "response_sha256": "9355a44c88e1635ade269c405618226c187dd8838a5da1e5cc8bc0c56c14d027",
+    "usage": {
+      "input_tokens": 11984,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0012334"
+  },
+  {
+    "token": "DRAFT-50_reference_1",
+    "query_id": "DRAFT-50",
+    "mode": "reference",
+    "batch": 2,
+    "attempt": 1,
+    "started_utc": "2026-12-01T18:11:05.720179+00:00",
+    "status": "response",
+    "usage_verified": true,
+    "reservation_USD": "0.0055120",
+    "payload_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-50_reference_1.json",
+    "payload_sha256": "08b4474fe952917b16d156a07136befc4c42670213267d75abc0a21b80e014e9",
+    "candidate_checkpoint": "TREC-COVID/results/publication_dedup_v1/full50_v1/payloads/DRAFT-50_reference_candidates.json",
+    "candidate_sha256": "ea1fd8878844b2da00ae29d9340799cf75ac7144537a050b5c8db16ee1084019",
+    "completed_utc": "2026-12-01T18:11:07.016331+00:00",
+    "native_seconds": 1.2867350839078426,
+    "response_path": "TREC-COVID/results/publication_dedup_v1/full50_v1/responses/DRAFT-50_reference_1.json",
+    "response_sha256": "74ae37e139a859213a288997ab435a321f3b358c12c243e7b20a994ef55ed712",
+    "usage": {
+      "input_tokens": 11310,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5",
+    "billing_unknown": false,
+    "verified_usage_cost_USD": "0.0011660"
+  }
+]

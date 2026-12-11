@@ -1,0 +1,569 @@
+[
+  {
+    "query_id": "19",
+    "query": "what type of hand sanitizer is needed to destroy Covid-19?",
+    "metrics": {
+      "Ettin32 + Haiku20: clearer prompt": {
+        "Recall@100": 0.1891891891891892,
+        "nDCG@10": 0.7868449598286217,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20: clearer prompt": {
+        "Recall@100": 0.1891891891891892,
+        "nDCG@10": 0.547074727403661,
+        "RR@10": 1.0
+      },
+      "Ettin32 alone": {
+        "Recall@100": 0.1891891891891892,
+        "nDCG@10": 0.5010895291650416,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.1891891891891892,
+        "nDCG@10": 0.3957543579996276,
+        "RR@10": 0.3333333333333333
+      },
+      "Ettin68/BM25 + Nemotron20": {
+        "Recall@100": 0.1891891891891892,
+        "nDCG@10": 0.7868449598286217,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "y777xosr",
+        "title": "Hand Sanitizers: A Review of Ingredients, Mechanisms of Action, Modes of Delivery, and Efficacy Against Coronaviruses",
+        "judgment": 2,
+        "minilm_rank": 9,
+        "ettin_rank": 3,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 1,
+          "MiniLM + Haiku20: clearer prompt": 1,
+          "Ettin32 alone": 3,
+          "MiniLM alone": 9,
+          "Ettin68/BM25 + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "d26y5291",
+        "title": "Hand Sanitizers: A Review on Formulation Aspects, Adverse Effects, and Regulations",
+        "judgment": 1,
+        "minilm_rank": 62,
+        "ettin_rank": 14,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 2,
+          "MiniLM + Haiku20: clearer prompt": 62,
+          "Ettin32 alone": 14,
+          "MiniLM alone": 62,
+          "Ettin68/BM25 + Nemotron20": 2
+        }
+      },
+      {
+        "document_id": "i0ll585x",
+        "title": "Hand Sanitizers: A Review on Formulation Aspects, Adverse Effects, and Regulations",
+        "judgment": 2,
+        "minilm_rank": 61,
+        "ettin_rank": 15,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 3,
+          "MiniLM + Haiku20: clearer prompt": 61,
+          "Ettin32 alone": 15,
+          "MiniLM alone": 61,
+          "Ettin68/BM25 + Nemotron20": 3
+        }
+      },
+      {
+        "document_id": "rv2akbj8",
+        "title": "Hand sanitisers amid CoViD-19: A critical review of alcohol-based products on the market and formulation approaches to respond to increasing demand",
+        "judgment": 2,
+        "minilm_rank": 30,
+        "ettin_rank": 11,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 4,
+          "MiniLM + Haiku20: clearer prompt": 30,
+          "Ettin32 alone": 11,
+          "MiniLM alone": 30,
+          "Ettin68/BM25 + Nemotron20": 5
+        }
+      },
+      {
+        "document_id": "d6v5mkj7",
+        "title": "Hand sanitisers amid CoViD-19: A critical review of alcohol-based products on the market and formulation approaches to respond to increasing demand.",
+        "judgment": 2,
+        "minilm_rank": 26,
+        "ettin_rank": 12,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 5,
+          "MiniLM + Haiku20: clearer prompt": 26,
+          "Ettin32 alone": 12,
+          "MiniLM alone": 26,
+          "Ettin68/BM25 + Nemotron20": 4
+        }
+      },
+      {
+        "document_id": "0qfoc553",
+        "title": "Synergistic effects of anionic surfactants on coronavirus (SARS-CoV-2) virucidal efficiency of sanitizing fluids to fight COVID-19",
+        "judgment": 0,
+        "minilm_rank": 15,
+        "ettin_rank": 32,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 32,
+          "MiniLM + Haiku20: clearer prompt": 2,
+          "Ettin32 alone": 32,
+          "MiniLM alone": 15,
+          "Ettin68/BM25 + Nemotron20": 23
+        }
+      },
+      {
+        "document_id": "uhhk4t7f",
+        "title": "The pandemic of COVID-19 and its implications for the purity and authenticity of alcohol-based hand sanitizers: The health risks associated with falsified sanitizers and recommendations for regulatory and public health bodies",
+        "judgment": 1,
+        "minilm_rank": 5,
+        "ettin_rank": 7,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 9,
+          "MiniLM + Haiku20: clearer prompt": 3,
+          "Ettin32 alone": 7,
+          "MiniLM alone": 5,
+          "Ettin68/BM25 + Nemotron20": 6
+        }
+      },
+      {
+        "document_id": "20ipkh78",
+        "title": "The pandemic of COVID-19 and its implications for the purity and authenticity of alcohol-based hand sanitizers: The health risks associated with falsified sanitizers and recommendations for regulatory and public health bodies",
+        "judgment": 1,
+        "minilm_rank": 7,
+        "ettin_rank": 6,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 8,
+          "MiniLM + Haiku20: clearer prompt": 4,
+          "Ettin32 alone": 6,
+          "MiniLM alone": 7,
+          "Ettin68/BM25 + Nemotron20": 7
+        }
+      },
+      {
+        "document_id": "eevs62xf",
+        "title": "COVID-19 and frequent use of hand sanitizers; human health and environmental hazards by exposure pathways",
+        "judgment": 1,
+        "minilm_rank": 3,
+        "ettin_rank": 2,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 7,
+          "MiniLM + Haiku20: clearer prompt": 5,
+          "Ettin32 alone": 2,
+          "MiniLM alone": 3,
+          "Ettin68/BM25 + Nemotron20": 8
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "46",
+    "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+    "metrics": {
+      "Ettin32 + Haiku20: clearer prompt": {
+        "Recall@100": 0.17032967032967034,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20: clearer prompt": {
+        "Recall@100": 0.17032967032967034,
+        "nDCG@10": 0.8354093773782707,
+        "RR@10": 1.0
+      },
+      "Ettin32 alone": {
+        "Recall@100": 0.17032967032967034,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.17032967032967034,
+        "nDCG@10": 0.30920225641185084,
+        "RR@10": 0.3333333333333333
+      },
+      "Ettin68/BM25 + Nemotron20": {
+        "Recall@100": 0.17032967032967034,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "ocguwlam",
+        "title": "Effect of Dexamethasone in Hospitalized Patients with COVID-19: Preliminary Report",
+        "judgment": 2,
+        "minilm_rank": 18,
+        "ettin_rank": 3,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 1,
+          "MiniLM + Haiku20: clearer prompt": 1,
+          "Ettin32 alone": 3,
+          "MiniLM alone": 18,
+          "Ettin68/BM25 + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "07tdrd4w",
+        "title": "Systematic and Statistical Review of Coronavirus Disease 19 Treatment Trials",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "ettin_rank": 14,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 2,
+          "MiniLM + Haiku20: clearer prompt": 7,
+          "Ettin32 alone": 14,
+          "MiniLM alone": 12,
+          "Ettin68/BM25 + Nemotron20": 6
+        }
+      },
+      {
+        "document_id": "fqh77aaa",
+        "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients",
+        "judgment": 2,
+        "minilm_rank": 7,
+        "ettin_rank": 4,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 3,
+          "MiniLM + Haiku20: clearer prompt": 3,
+          "Ettin32 alone": 4,
+          "MiniLM alone": 7,
+          "Ettin68/BM25 + Nemotron20": 7
+        }
+      },
+      {
+        "document_id": "ztd7awzv",
+        "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients.",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "ettin_rank": 7,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 4,
+          "MiniLM + Haiku20: clearer prompt": 2,
+          "Ettin32 alone": 7,
+          "MiniLM alone": 3,
+          "Ettin68/BM25 + Nemotron20": 8
+        }
+      },
+      {
+        "document_id": "hswuwtod",
+        "title": "Role of corticosteroid in the management of COVID-19: A systemic review and a Clinician's perspective",
+        "judgment": 2,
+        "minilm_rank": 16,
+        "ettin_rank": 9,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 5,
+          "MiniLM + Haiku20: clearer prompt": 6,
+          "Ettin32 alone": 9,
+          "MiniLM alone": 16,
+          "Ettin68/BM25 + Nemotron20": 2
+        }
+      },
+      {
+        "document_id": "m2b836k8",
+        "title": "A critical evaluation of glucocorticoids in the treatment of severe COVID-19",
+        "judgment": 2,
+        "minilm_rank": 6,
+        "ettin_rank": 5,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 7,
+          "MiniLM + Haiku20: clearer prompt": 4,
+          "Ettin32 alone": 5,
+          "MiniLM alone": 6,
+          "Ettin68/BM25 + Nemotron20": 4
+        }
+      },
+      {
+        "document_id": "zi86r481",
+        "title": "Role of corticosteroid in the management of COVID-19: A systemic review and a Clinician’s perspective",
+        "judgment": 2,
+        "minilm_rank": 15,
+        "ettin_rank": 10,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 6,
+          "MiniLM + Haiku20: clearer prompt": 5,
+          "Ettin32 alone": 10,
+          "MiniLM alone": 15,
+          "Ettin68/BM25 + Nemotron20": 3
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "50",
+    "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+    "metrics": {
+      "Ettin32 + Haiku20: clearer prompt": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.46805177406030973,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20: clearer prompt": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.6268085570218439,
+        "RR@10": 1.0
+      },
+      "Ettin32 alone": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.6720797142733247,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.5956477953759407,
+        "RR@10": 1.0
+      },
+      "Ettin68/BM25 + Nemotron20": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.650990191731575,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "1v0f2dtx",
+        "title": "SARS-CoV-2 mRNA Vaccine Development Enabled by Prototype Pathogen Preparedness",
+        "judgment": 2,
+        "minilm_rank": 2,
+        "ettin_rank": 1,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 1,
+          "MiniLM + Haiku20: clearer prompt": 2,
+          "Ettin32 alone": 1,
+          "MiniLM alone": 2,
+          "Ettin68/BM25 + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "xbze5s3c",
+        "title": "An Evidence Based Perspective on mRNA-SARS-CoV-2 Vaccine Development",
+        "judgment": 2,
+        "minilm_rank": 1,
+        "ettin_rank": 2,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 2,
+          "MiniLM + Haiku20: clearer prompt": 1,
+          "Ettin32 alone": 2,
+          "MiniLM alone": 1,
+          "Ettin68/BM25 + Nemotron20": 2
+        }
+      },
+      {
+        "document_id": "w9zyshzb",
+        "title": "DNA vaccine protection against SARS-CoV-2 in rhesus macaques",
+        "judgment": 0,
+        "minilm_rank": 37,
+        "ettin_rank": 9,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 3,
+          "MiniLM + Haiku20: clearer prompt": 37,
+          "Ettin32 alone": 9,
+          "MiniLM alone": 37,
+          "Ettin68/BM25 + Nemotron20": 43
+        }
+      },
+      {
+        "document_id": "pfjq2m42",
+        "title": "DNA vaccine protection against SARS-CoV-2 in rhesus macaques",
+        "judgment": 0,
+        "minilm_rank": 34,
+        "ettin_rank": 10,
+        "newly_exposed_to_haiku": true,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 4,
+          "MiniLM + Haiku20: clearer prompt": 34,
+          "Ettin32 alone": 10,
+          "MiniLM alone": 34,
+          "Ettin68/BM25 + Nemotron20": 38
+        }
+      },
+      {
+        "document_id": "ptvsie6m",
+        "title": "A single dose SARS-CoV-2 simulating particle vaccine induces potent neutralizing activities",
+        "judgment": 1,
+        "minilm_rank": 4,
+        "ettin_rank": 5,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 5,
+          "MiniLM + Haiku20: clearer prompt": 4,
+          "Ettin32 alone": 5,
+          "MiniLM alone": 4,
+          "Ettin68/BM25 + Nemotron20": 3
+        }
+      },
+      {
+        "document_id": "q77da2y3",
+        "title": "Designing a novel mRNA vaccine against SARS-CoV-2: An immunoinformatics approach",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "ettin_rank": 3,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 14,
+          "MiniLM + Haiku20: clearer prompt": 3,
+          "Ettin32 alone": 3,
+          "MiniLM alone": 3,
+          "Ettin68/BM25 + Nemotron20": 4
+        }
+      },
+      {
+        "document_id": "qq22z25y",
+        "title": "A SARS-CoV-2 Vaccination Strategy Focused on Population-Scale Immunity",
+        "judgment": 1,
+        "minilm_rank": 5,
+        "ettin_rank": 4,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 16,
+          "MiniLM + Haiku20: clearer prompt": 5,
+          "Ettin32 alone": 4,
+          "MiniLM alone": 5,
+          "Ettin68/BM25 + Nemotron20": 5
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "24",
+    "query": "what kinds of complications related to COVID-19 are associated with diabetes",
+    "metrics": {
+      "Ettin32 + Haiku20: clearer prompt": {
+        "Recall@100": 0.1905940594059406,
+        "nDCG@10": 0.8604981162620305,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku20: clearer prompt": {
+        "Recall@100": 0.1905940594059406,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "Ettin32 alone": {
+        "Recall@100": 0.1905940594059406,
+        "nDCG@10": 0.913406683325887,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.1905940594059406,
+        "nDCG@10": 0.7042095631539148,
+        "RR@10": 0.5
+      },
+      "Ettin68/BM25 + Nemotron20": {
+        "Recall@100": 0.1905940594059406,
+        "nDCG@10": 0.9100342589944143,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "ibpyqrq4",
+        "title": "Diabetes increases the mortality of patients with COVID-19: a meta-analysis",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "ettin_rank": 7,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 1,
+          "MiniLM + Haiku20: clearer prompt": 2,
+          "Ettin32 alone": 7,
+          "MiniLM alone": 3,
+          "Ettin68/BM25 + Nemotron20": 7
+        }
+      },
+      {
+        "document_id": "f0lo04qq",
+        "title": "Diabetes increases the mortality of patients with COVID-19: a meta-analysis",
+        "judgment": 2,
+        "minilm_rank": 2,
+        "ettin_rank": 8,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 2,
+          "MiniLM + Haiku20: clearer prompt": 1,
+          "Ettin32 alone": 8,
+          "MiniLM alone": 2,
+          "Ettin68/BM25 + Nemotron20": 8
+        }
+      },
+      {
+        "document_id": "8ydwzl4z",
+        "title": "Association of diabetes mellitus with disease severity and prognosis in COVID-19: A retrospective cohort study",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "ettin_rank": 11,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 3,
+          "MiniLM + Haiku20: clearer prompt": 3,
+          "Ettin32 alone": 11,
+          "MiniLM alone": 12,
+          "Ettin68/BM25 + Nemotron20": 23
+        }
+      },
+      {
+        "document_id": "c2jm0g88",
+        "title": "Association of Diabetes Mellitus with Disease Severity and Prognosis in COVID-19: A Retrospective Cohort Study",
+        "judgment": 2,
+        "minilm_rank": 14,
+        "ettin_rank": 15,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 4,
+          "MiniLM + Haiku20: clearer prompt": 4,
+          "Ettin32 alone": 15,
+          "MiniLM alone": 14,
+          "Ettin68/BM25 + Nemotron20": 26
+        }
+      },
+      {
+        "document_id": "lfdeowsl",
+        "title": "COVID-19 in diabetic patients: Related risks and specifics of management",
+        "judgment": 2,
+        "minilm_rank": 8,
+        "ettin_rank": 3,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 5,
+          "MiniLM + Haiku20: clearer prompt": 10,
+          "Ettin32 alone": 3,
+          "MiniLM alone": 8,
+          "Ettin68/BM25 + Nemotron20": 3
+        }
+      },
+      {
+        "document_id": "z4p2z2qy",
+        "title": "Clinical Characteristics and Outcome in Patients with Combined Diabetic Ketoacidosis and Hyperosmolar Hyperglycemic State Associated with COVID-19: A Retrospective, Hospital-Based Observational Case Series",
+        "judgment": 2,
+        "minilm_rank": 11,
+        "ettin_rank": 49,
+        "newly_exposed_to_haiku": false,
+        "ranks": {
+          "Ettin32 + Haiku20: clearer prompt": 49,
+          "MiniLM + Haiku20: clearer prompt": 5,
+          "Ettin32 alone": 49,
+          "MiniLM alone": 11,
+          "Ettin68/BM25 + Nemotron20": 58
+        }
+      }
+    ]
+  }
+]

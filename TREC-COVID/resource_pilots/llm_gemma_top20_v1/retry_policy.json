@@ -1,0 +1,8 @@
+{
+  "reason": "Initial429 may be transient; do not switch models or pay",
+  "original_initial_requests": 10,
+  "max_total_http_attempts": 12,
+  "max_rate_limit_rejections": 3,
+  "backoff_seconds": 30,
+  "paid_fallback": false
+}

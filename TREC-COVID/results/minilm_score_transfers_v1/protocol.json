@@ -1,0 +1,26 @@
+{
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "precision": "float32",
+  "batch_size": 8,
+  "candidates": 100,
+  "max_pair_tokens": 512,
+  "workers": [
+    "per_batch",
+    "deferred",
+    "paired"
+  ],
+  "timing_design": "Isolated modes: five queries once. Primary paired timings: two repetitions, alternating mode order on one unchanged model.",
+  "score_reads": "Per-batch baseline vs one deferred torch.cat/CPU read. Same model passes and per-batch input transfers.",
+  "memory_guard": {
+    "process_rss_bytes": 2147483648,
+    "mps_driver_bytes": 3221225472
+  },
+  "API_calls": 0,
+  "streamlit_cache_revision_before": "39010833abc09c1a458a67dd84f3260e869ca6c7edcaab63bc718c6b5cd7d5c0"
+}

@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "metrics": {
+    "MiniLM": {
+      "nDCG@10": 0.6579835692377617,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 0.85
+    },
+    "MiniLM + Haiku": {
+      "nDCG@10": 0.7478763612399397,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "MiniLM + Sonnet": {
+      "nDCG@10": 0.7373221598456262,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "Ettin-68M / BM25": {
+      "nDCG@10": 0.691495531302671,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 0.75
+    },
+    "Ettin fusion + Nemotron": {
+      "nDCG@10": 0.7719765768740195,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    }
+  },
+  "latency": {
+    "MiniLM": {
+      "mean_seconds": 2.3633011834230273,
+      "median_seconds": 2.2987645419780165,
+      "max_seconds": 2.812598792137578,
+      "historical": false
+    },
+    "MiniLM + Haiku": {
+      "mean_seconds": 4.761605149786919,
+      "median_seconds": 4.815235582878813,
+      "max_seconds": 5.224114875076339,
+      "historical": true
+    },
+    "MiniLM + Sonnet": {
+      "mean_seconds": 5.182284850254655,
+      "median_seconds": 4.918048584135249,
+      "max_seconds": 6.20227220794186,
+      "historical": false
+    },
+    "Ettin-68M / BM25": {
+      "mean_seconds": 5.9243544499855485,
+      "median_seconds": 5.879086124943569,
+      "max_seconds": 6.556457458995283,
+      "historical": false
+    },
+    "Ettin fusion + Nemotron": {
+      "mean_seconds": 6.715257183136418,
+      "median_seconds": 6.8627516659908,
+      "max_seconds": 8.451158374780789,
+      "historical": true
+    }
+  },
+  "comparisons": {
+    "MiniLM": {
+      "mean_ndcg_delta": 0.07933859060786452,
+      "wins": 3,
+      "ties": 0,
+      "losses": 2
+    },
+    "MiniLM + Haiku": {
+      "mean_ndcg_delta": -0.010554201394313633,
+      "wins": 2,
+      "ties": 0,
+      "losses": 3
+    },
+    "Ettin-68M / BM25": {
+      "mean_ndcg_delta": 0.04582662854295518,
+      "wins": 2,
+      "ties": 0,
+      "losses": 3
+    },
+    "Ettin fusion + Nemotron": {
+      "mean_ndcg_delta": -0.034654417028393406,
+      "wins": 0,
+      "ties": 0,
+      "losses": 5
+    }
+  },
+  "estimated_api_cost_usd": {
+    "MiniLM": "0",
+    "MiniLM + Haiku": "0.0056857",
+    "MiniLM + Sonnet": "0.113714",
+    "Ettin-68M / BM25": "0",
+    "Ettin fusion + Nemotron": "0"
+  },
+  "sonnet_generation_calls": 5,
+  "usage": {
+    "input_tokens": 55107,
+    "output_tokens": 350
+  },
+  "sonnet_retries": 0,
+  "sonnet_fallbacks": 0,
+  "sonnet_llm_stage_mean_seconds": 2.8135218334384264,
+  "sonnet_counter_mean_seconds": 0.42938454998657105,
+  "scope": "Five reused exploratory topics only. Sonnet/MiniLM and Ettin/BM25 freshly timed; Haiku/Nemotron timings historical. Complete elapsed requests include free token count/retry/fallback, exclude preparation/browser. Same Haiku/Sonnet paper inputs, model-specific no-upfront-thinking adapters; Nemotron uses different intermediate reranker. Cost from recorded token usage and official pricing, not provider invoice."
+}

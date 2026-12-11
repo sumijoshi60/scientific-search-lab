@@ -1,0 +1,18 @@
+{
+  "worker": {
+    "pid": 9712,
+    "loads": {
+      "encoder": 1,
+      "reranker": 1,
+      "indexes": {
+        "trec": 1
+      }
+    },
+    "peak_rss_bytes": 1208451072
+  },
+  "model_loads": {
+    "postgres_bm25_inverted": 1
+  },
+  "full_file_corpus_loaded": false,
+  "seconds": 83.2292336251121
+}

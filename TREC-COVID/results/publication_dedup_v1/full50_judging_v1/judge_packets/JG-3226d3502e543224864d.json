@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-3226d3502e543224864d",
+  "title": "COVID-19: Avoiding a second tragedy in a tuberculosis burdened country",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 131,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "To the Editor Novel Coronavirus disease (COVID-19) was first notified in December 2019 from Wuhan, China. Now, it has spread rapidly and has been declared a pandemic affecting over 200 countries with widespread morbidity and mortality. It has been postulated that the most vulnerable population are the elderly, people living in crowded areas, children and immune-compromised individuals, such as people living with human immunodeficiency virus (HIV). The correlation of tuberculosis (TB), HIV and malnutrition are well documented and hence, people with tuberculosis should be considered as special population in this pandemic. TB is an ancient disease among humans recorded as far back as seventy thousand years which was declared a global public health emergency in 1993 by the World Health Organisation (WHO). India has the highest TB burden in the world."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-28",
+      "question": "Were people missing TB diagnosis or treatment during the pandemic?",
+      "guide": {
+        "query_id": "DRAFT-28",
+        "question": "Were people missing TB diagnosis or treatment during the pandemic?",
+        "information_need": "Whether pandemic disruption caused missed/delayed tuberculosis diagnosis or treatment.",
+        "grade_2_fully_relevant": "TB service access, notifications linked to detection disruption, diagnostic delays, treatment interruptions or service-continuity evidence.",
+        "grade_1_partly_relevant": "General TB/pandemic service discussion without clear access/disruption evidence.",
+        "grade_0_not_relevant": "TB/COVID clinical co-management or drug interactions without service-access information."
+      }
+    }
+  ]
+}

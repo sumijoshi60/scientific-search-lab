@@ -1,0 +1,119 @@
+{
+  "methods": {
+    "positive_flat_default": {
+      "spec": {
+        "name": "positive_flat_default",
+        "fields": "title + abstract",
+        "k1": 1.2,
+        "b": 0.75
+      },
+      "dataset": {
+        "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+        "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+        "documents": 171332,
+        "revision": 1
+      },
+      "metrics": {
+        "nDCG@10": 0.6626795854753269,
+        "Recall@100": 0.12677931287377134,
+        "MRR@10": 0.9183333333333333
+      },
+      "queries": 50,
+      "documents": 171332,
+      "latency_ms": {
+        "median": 51.21220846194774,
+        "p95": 61.19721675058826,
+        "maximum": 72.55562511272728
+      },
+      "build_and_eval_seconds": 4.029565416974947,
+      "peak_rss_bytes": 791789568
+    },
+    "positive_flat_shortnorm": {
+      "spec": {
+        "name": "positive_flat_shortnorm",
+        "fields": "title + abstract",
+        "k1": 0.9,
+        "b": 0.4
+      },
+      "dataset": {
+        "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+        "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+        "documents": 171332,
+        "revision": 1
+      },
+      "metrics": {
+        "nDCG@10": 0.6490342789857683,
+        "Recall@100": 0.12522430430349718,
+        "MRR@10": 0.8966666666666667
+      },
+      "queries": 50,
+      "documents": 171332,
+      "latency_ms": {
+        "median": 51.157333073206246,
+        "p95": 60.56035246001556,
+        "maximum": 71.6773341409862
+      },
+      "build_and_eval_seconds": 3.950421625049785,
+      "peak_rss_bytes": 820445184
+    },
+    "positive_multifield": {
+      "spec": {
+        "name": "positive_multifield",
+        "fields": "title + abstract scored separately, equal weights",
+        "k1": 0.9,
+        "b": 0.4
+      },
+      "dataset": {
+        "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+        "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+        "documents": 171332,
+        "revision": 1
+      },
+      "metrics": {
+        "nDCG@10": 0.6951179135533995,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9333333333333332
+      },
+      "queries": 50,
+      "documents": 171332,
+      "latency_ms": {
+        "median": 51.58568744082004,
+        "p95": 61.620778869837515,
+        "maximum": 72.59883405640721
+      },
+      "build_and_eval_seconds": 4.276491208933294,
+      "peak_rss_bytes": 848527360
+    },
+    "positive_titleboost": {
+      "spec": {
+        "name": "positive_titleboost",
+        "fields": "title weight 2 + abstract weight 1",
+        "k1": 0.9,
+        "b": 0.4
+      },
+      "dataset": {
+        "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+        "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+        "documents": 171332,
+        "revision": 1
+      },
+      "metrics": {
+        "nDCG@10": 0.6794406949882152,
+        "Recall@100": 0.11439391671742882,
+        "MRR@10": 0.9366666666666668
+      },
+      "queries": 50,
+      "documents": 171332,
+      "latency_ms": {
+        "median": 52.0704579539597,
+        "p95": 61.434656195342534,
+        "maximum": 73.37991683743894
+      },
+      "build_and_eval_seconds": 4.162008208921179,
+      "peak_rss_bytes": 940097536
+    }
+  },
+  "selected": "positive_multifield",
+  "total_seconds": 72.49786049989052,
+  "warning": "Global exploratory selection on reused queries, not held-out generalization"
+}

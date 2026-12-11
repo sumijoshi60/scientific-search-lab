@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "queries": 5,
+  "searches": 10,
+  "paid_generations": 10,
+  "maximum_reservation_usd": "0.055120",
+  "global_generations_including_first_pilot": 20,
+  "global_maximum_reservation_usd": "0.110240",
+  "one_shared_minilm_worker": true,
+  "all_new_rankings_have100_unique_publications": true,
+  "settings_frozen": true,
+  "query_order": [
+    "DRAFT-01",
+    "DRAFT-12",
+    "DRAFT-22",
+    "DRAFT-25",
+    "DRAFT-50"
+  ],
+  "alternating_mode_order": true,
+  "complete_result_cache_used": false,
+  "Compare_used": false
+}

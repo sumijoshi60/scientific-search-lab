@@ -1,0 +1,6252 @@
+{
+  "query_count": 50,
+  "interval_type": "exact missing-label completion bounds, not confidence intervals",
+  "queries": [
+    {
+      "query_id": "DRAFT-01",
+      "query": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.8562761817653991,
+          "ndcg_max": 0.8562761817653991,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 43,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.9652843890316114,
+          "ndcg_max": 0.9652843890316114,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 43,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.8583837417513669,
+          "ndcg_max": 0.8583837417513669,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 43,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.1090082072662122,
+          "ndcg_max": 0.1090082072662122,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.10690064728024445,
+          "ndcg_max": -0.10690064728024445,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0021075599859677495,
+          "ndcg_max": 0.0021075599859677495,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0009672",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 9322,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.12625270802527666,
+          "minilm": 2.002979459008202,
+          "haiku": 4.080877624917775,
+          "minilm_incremental": 1.9451939999125898,
+          "haiku_incremental": 2.0778981659095734,
+          "raw_haiku_cumulative": 4.086844251025468,
+          "raw_haiku_incremental": 2.083864792017266,
+          "checkpoint_wrapper_overhead_removed": 0.0059666261076927185,
+          "native_generation_seconds": 1.6337007079273462
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.856276181765399,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.9652843890316114,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.858383741751367,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-02",
+      "query": "How soon after exposure is a PCR test likely to pick COVID up?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.37807320251751814,
+          "ndcg_max": 0.6197455190844248,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.3345627769090863,
+          "ndcg_max": 0.5484223173215799,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.46818960590052405,
+          "ndcg_max": 0.7674662166126623,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.07132320176284489,
+          "ndcg_max": -0.04351042560843189,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.13362682899143782,
+          "ndcg_max": 0.2190438992910825,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.09011640338300594,
+          "ndcg_max": 0.14772069752823763,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011633",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 11283,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.11985050002112985,
+          "minilm": 2.32862679194659,
+          "haiku": 4.1625737498980016,
+          "minilm_incremental": 2.27422787505202,
+          "haiku_incremental": 1.8339469579514116,
+          "raw_haiku_cumulative": 4.168021667050198,
+          "raw_haiku_incremental": 1.8393948751036078,
+          "checkpoint_wrapper_overhead_removed": 0.005447917152196169,
+          "native_generation_seconds": 1.5100079579278827
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.6197455190844249,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.54842231732158,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.7674662166126626,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-03",
+      "query": "Are saliva samples as reliable as nose swabs for PCR testing?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.8137046229445886,
+          "ndcg_max": 0.8137046229445886,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 40,
+          "pool_unknown": 2,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.8029924018094933,
+          "ndcg_max": 0.8029924018094933,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 40,
+          "pool_unknown": 2,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.9003468832049409,
+          "ndcg_max": 0.9003468832049409,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 40,
+          "pool_unknown": 2,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.010712221135095361,
+          "ndcg_max": -0.010712221135095361,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 2,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0973544813954477,
+          "ndcg_max": 0.0973544813954477,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 2,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.08664226026035234,
+          "ndcg_max": 0.08664226026035234,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 2,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011068",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 10718,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.08736387500539422,
+          "minilm": 2.4491681249346584,
+          "haiku": 4.772673000115901,
+          "minilm_incremental": 2.413102166960016,
+          "haiku_incremental": 2.323504875181243,
+          "raw_haiku_cumulative": 4.779698416125029,
+          "raw_haiku_incremental": 2.330530291190371,
+          "checkpoint_wrapper_overhead_removed": 0.007025416009128094,
+          "native_generation_seconds": 2.007588292006403
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.8137046229445886,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.8029924018094934,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.900346883204941,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-04",
+      "query": "Can a swab I collect myself work as well as one taken by a nurse?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.3290981673115031,
+          "ndcg_max": 0.37895472082588455,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 43,
+          "pool_unknown": 3,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.6829565543099425,
+          "ndcg_max": 0.7864206977784832,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 43,
+          "pool_unknown": 3,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.6637380675635698,
+          "ndcg_max": 0.7642907165052236,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 43,
+          "pool_unknown": 3,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.3538583869984393,
+          "ndcg_max": 0.4074659769525987,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 3,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.02212998127325965,
+          "ndcg_max": -0.019218486746372717,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 3,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.33463990025206664,
+          "ndcg_max": 0.385335995679339,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 3,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012677",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12327,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.07079658308066428,
+          "minilm": 2.6998883748892695,
+          "haiku": 4.349812708795071,
+          "minilm_incremental": 2.6676116657909006,
+          "haiku_incremental": 1.6499243339058012,
+          "raw_haiku_cumulative": 4.356548332842067,
+          "raw_haiku_incremental": 1.6566599579527974,
+          "checkpoint_wrapper_overhead_removed": 0.006735624046996236,
+          "native_generation_seconds": 1.3280982919968665
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.37895472082588455,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.7864206977784833,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.7642907165052236,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-05",
+      "query": "If a lab tests several people's samples together, can it miss infections?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.04192140603820588,
+          "ndcg_max": 0.04945293352886476,
+          "mrr_min": 0.16666666666666666,
+          "mrr_max": 0.16666666666666666,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 3,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.24262687112818615,
+          "ndcg_max": 0.2862167962420789,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 3,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.43456816511034885,
+          "ndcg_max": 0.5126419319852219,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 3,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.20070546508998025,
+          "ndcg_max": 0.2367638627132141,
+          "mrr_min": 0.33333333333333337,
+          "mrr_max": 0.33333333333333337,
+          "unknown_union": 0,
+          "outside_unknown": 3,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.1919412939821627,
+          "ndcg_max": 0.22642513574314305,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 3,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.39264675907214297,
+          "ndcg_max": 0.4631889984563572,
+          "mrr_min": 0.8333333333333334,
+          "mrr_max": 0.8333333333333334,
+          "unknown_union": 0,
+          "outside_unknown": 3,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0014060",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 13710,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.11165795801207423,
+          "minilm": 2.1779025001451373,
+          "haiku": 3.863402666291222,
+          "minilm_incremental": 2.1245461250655353,
+          "haiku_incremental": 1.6855001661460847,
+          "raw_haiku_cumulative": 3.867932500084862,
+          "raw_haiku_incremental": 1.6900299999397248,
+          "checkpoint_wrapper_overhead_removed": 0.004529833793640137,
+          "native_generation_seconds": 1.3578835411462933
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.04945293352886477,
+          "mrr_at10": 0.16666666666666666
+        },
+        "minilm": {
+          "ndcg_at10": 0.2862167962420789,
+          "mrr_at10": 0.5
+        },
+        "haiku": {
+          "ndcg_at10": 0.512641931985222,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-06",
+      "query": "Can a chest CT tell COVID apart from other kinds of pneumonia?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.9003468832049409,
+          "ndcg_max": 0.9003468832049409,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 53,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.9652843890316114,
+          "ndcg_max": 0.9652843890316114,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 53,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 1.0,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 53,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.06493750582667038,
+          "ndcg_max": 0.06493750582667038,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.034715610968388634,
+          "ndcg_max": 0.034715610968388634,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.099653116795059,
+          "ndcg_max": 0.099653116795059,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0014389",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 14039,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.08102954202331603,
+          "minilm": 2.5396291248034686,
+          "haiku": 4.168936957838014,
+          "minilm_incremental": 2.494140040827915,
+          "haiku_incremental": 1.6293078330345452,
+          "raw_haiku_cumulative": 4.174758207751438,
+          "raw_haiku_incremental": 1.6351290829479694,
+          "checkpoint_wrapper_overhead_removed": 0.0058212499134242535,
+          "native_generation_seconds": 1.3205159581266344
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.900346883204941,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.9652843890316114,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-07",
+      "query": "My PCR report has a Ct number. What does that actually measure?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 37,
+          "pool_unknown": 1,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 37,
+          "pool_unknown": 1,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 37,
+          "pool_unknown": 1,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 1,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 1,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 1,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0014325",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 13975,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.08160608285106719,
+          "minilm": 2.337480624904856,
+          "haiku": 3.887710373615846,
+          "minilm_incremental": 2.2928178750444204,
+          "haiku_incremental": 1.55022974871099,
+          "raw_haiku_cumulative": 3.8933490407653153,
+          "raw_haiku_incremental": 1.5558684158604592,
+          "checkpoint_wrapper_overhead_removed": 0.005638667149469256,
+          "native_generation_seconds": 1.23365083290264
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.0,
+          "mrr_at10": 0.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.0,
+          "mrr_at10": 0.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.0,
+          "mrr_at10": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-08",
+      "query": "Why would two labs get different PCR results from the same sample?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.3276787514680361,
+          "ndcg_max": 0.3276787514680361,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 0,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.4243899502804889,
+          "ndcg_max": 0.4243899502804889,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 0,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.6866697073951563,
+          "ndcg_max": 0.6866697073951563,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 0,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.09671119881245281,
+          "ndcg_max": 0.09671119881245281,
+          "mrr_min": -0.5,
+          "mrr_max": -0.5,
+          "unknown_union": 0,
+          "outside_unknown": 0,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.26227975711466744,
+          "ndcg_max": 0.26227975711466744,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 0,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.35899095592712027,
+          "ndcg_max": 0.35899095592712027,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 0,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012470",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12120,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.0906714170705527,
+          "minilm": 2.218621749896556,
+          "haiku": 4.37164962477982,
+          "minilm_incremental": 2.1668457500636578,
+          "haiku_incremental": 2.1530278748832643,
+          "raw_haiku_cumulative": 4.378248875029385,
+          "raw_haiku_incremental": 2.159627125132829,
+          "checkpoint_wrapper_overhead_removed": 0.006599250249564648,
+          "native_generation_seconds": 1.8433797918260098
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.32767875146803604,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.42438995028048887,
+          "mrr_at10": 0.5
+        },
+        "haiku": {
+          "ndcg_at10": 0.6866697073951561,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-09",
+      "query": "How do labs stop one sample contaminating another during COVID testing?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.06943122193677727,
+          "ndcg_max": 0.15048880767085435,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.15176219107803537,
+          "ndcg_max": 0.32893719205527194,
+          "mrr_min": 0.16666666666666666,
+          "mrr_max": 0.16666666666666666,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.3589542101716347,
+          "ndcg_max": 0.7780158492147935,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0823309691412581,
+          "ndcg_max": 0.1784483843844176,
+          "mrr_min": -0.33333333333333337,
+          "mrr_max": -0.33333333333333337,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.20719201909359933,
+          "ndcg_max": 0.44907865715952155,
+          "mrr_min": 0.8333333333333334,
+          "mrr_max": 0.8333333333333334,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.28952298823485745,
+          "ndcg_max": 0.6275270415439392,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012236",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 11886,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.07795129180885851,
+          "minilm": 2.099148750072345,
+          "haiku": 3.6861922082025558,
+          "minilm_incremental": 2.0474469161126763,
+          "haiku_incremental": 1.5870434581302106,
+          "raw_haiku_cumulative": 3.694299542112276,
+          "raw_haiku_incremental": 1.5951507920399308,
+          "checkpoint_wrapper_overhead_removed": 0.008107333909720182,
+          "native_generation_seconds": 1.275464333128184
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.15048880767085435,
+          "mrr_at10": 0.5
+        },
+        "minilm": {
+          "ndcg_at10": 0.32893719205527194,
+          "mrr_at10": 0.16666666666666666
+        },
+        "haiku": {
+          "ndcg_at10": 0.7780158492147935,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-10",
+      "query": "How do researchers check whether a COVID test is accurate if PCR can miss cases too?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.5136171662560816,
+          "ndcg_max": 0.5136171662560816,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 7,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.7835316716725461,
+          "ndcg_max": 0.7835316716725461,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 7,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.8751679856486053,
+          "ndcg_max": 0.8751679856486053,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 7,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.26991450541646456,
+          "ndcg_max": 0.26991450541646456,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 7,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.09163631397605922,
+          "ndcg_max": 0.09163631397605922,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 7,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.36155081939252376,
+          "ndcg_max": 0.36155081939252376,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 7,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012947",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12597,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.08797912509180605,
+          "minilm": 2.334206833038479,
+          "haiku": 4.144601666834205,
+          "minilm_incremental": 2.274964125128463,
+          "haiku_incremental": 1.8103948337957263,
+          "raw_haiku_cumulative": 4.152209083084017,
+          "raw_haiku_incremental": 1.818002250045538,
+          "checkpoint_wrapper_overhead_removed": 0.007607416249811649,
+          "native_generation_seconds": 1.4931743338238448
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.5136171662560816,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.7835316716725462,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.8751679856486053,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-11",
+      "query": "Does lying on your stomach help if you're awake and struggling to breathe with COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.06625422345438903,
+          "ndcg_max": 0.06625422345438903,
+          "mrr_min": 0.1111111111111111,
+          "mrr_max": 0.1111111111111111,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 56,
+          "pool_unknown": 20,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.8006937664098819,
+          "ndcg_max": 0.8006937664098819,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 56,
+          "pool_unknown": 20,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 1.0,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 56,
+          "pool_unknown": 20,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.7344395429554929,
+          "ndcg_max": 0.7344395429554929,
+          "mrr_min": 0.8888888888888888,
+          "mrr_max": 0.8888888888888888,
+          "unknown_union": 0,
+          "outside_unknown": 20,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.199306233590118,
+          "ndcg_max": 0.199306233590118,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 20,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.933745776545611,
+          "ndcg_max": 0.933745776545611,
+          "mrr_min": 0.8888888888888888,
+          "mrr_max": 0.8888888888888888,
+          "unknown_union": 0,
+          "outside_unknown": 20,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0010151",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 9801,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09404987492598593,
+          "minilm": 2.1912970831617713,
+          "haiku": 3.870333582162857,
+          "minilm_incremental": 2.1459201250690967,
+          "haiku_incremental": 1.6790364990010858,
+          "raw_haiku_cumulative": 3.8758720410987735,
+          "raw_haiku_incremental": 1.6845749579370022,
+          "checkpoint_wrapper_overhead_removed": 0.005538458935916424,
+          "native_generation_seconds": 1.35309770796448
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.06625422345438903,
+          "mrr_at10": 0.1111111111111111
+        },
+        "minilm": {
+          "ndcg_at10": 0.800693766409882,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-12",
+      "query": "When is high-flow oxygen useful instead of a breathing machine for COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.49646479573941604,
+          "ndcg_max": 0.49646479573941604,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.8899541168509599,
+          "ndcg_max": 0.8899541168509599,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.9305687780632227,
+          "ndcg_max": 0.9305687780632227,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.3934893211115438,
+          "ndcg_max": 0.3934893211115438,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.040614661212262815,
+          "ndcg_max": 0.040614661212262815,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.43410398232380665,
+          "ndcg_max": 0.43410398232380665,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012970",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12620,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.11223604204133153,
+          "minilm": 2.775419916957617,
+          "haiku": 4.903317125979811,
+          "minilm_incremental": 2.7074014169629663,
+          "haiku_incremental": 2.127897209022194,
+          "raw_haiku_cumulative": 4.911594250937924,
+          "raw_haiku_incremental": 2.136174333980307,
+          "checkpoint_wrapper_overhead_removed": 0.008277124958112836,
+          "native_generation_seconds": 1.806631000014022
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.49646479573941604,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.8899541168509599,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.9305687780632227,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-13",
+      "query": "For someone with COVID on a ventilator, does using lower pressure help protect their lungs?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.4608008655106623,
+          "ndcg_max": 0.6273666933118048,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 53,
+          "pool_unknown": 8,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.5782158439876627,
+          "ndcg_max": 0.7872236994629533,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 53,
+          "pool_unknown": 8,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.6152369048803585,
+          "ndcg_max": 0.8376267743994699,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 53,
+          "pool_unknown": 8,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.11741497847700032,
+          "ndcg_max": 0.15985700615114837,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 8,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.037021060892695884,
+          "ndcg_max": 0.050403074936516544,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 8,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.1544360393696962,
+          "ndcg_max": 0.2102600810876649,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 8,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0015664",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 15314,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.11124424985609949,
+          "minilm": 2.8834227919578552,
+          "haiku": 4.478578249691054,
+          "minilm_incremental": 2.8140572081319988,
+          "haiku_incremental": 1.595155457733199,
+          "raw_haiku_cumulative": 4.487276291940361,
+          "raw_haiku_incremental": 1.603853499982506,
+          "checkpoint_wrapper_overhead_removed": 0.008698042249307036,
+          "native_generation_seconds": 1.2598867078777403
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.6273666933118051,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.7872236994629535,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.83762677439947,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-14",
+      "query": "How do doctors know when a COVID patient is ready to come off a ventilator?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.3264124926853131,
+          "ndcg_max": 0.5350622005682274,
+          "mrr_min": 0.3333333333333333,
+          "mrr_max": 0.3333333333333333,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.40151557640328733,
+          "ndcg_max": 0.6581727497785493,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.3264124926853131,
+          "ndcg_max": 0.5350622005682274,
+          "mrr_min": 0.3333333333333333,
+          "mrr_max": 0.3333333333333333,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.07510308371797424,
+          "ndcg_max": 0.12311054921032198,
+          "mrr_min": 0.6666666666666667,
+          "mrr_max": 0.6666666666666667,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.40151557640328733,
+          "ndcg_max": 0.6581727497785493,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012604",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12254,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09645612491294742,
+          "minilm": 2.2301344589795917,
+          "haiku": 3.833566834917292,
+          "minilm_incremental": 2.1740106670185924,
+          "haiku_incremental": 1.6034323759377003,
+          "raw_haiku_cumulative": 3.8409737930633128,
+          "raw_haiku_incremental": 1.610839334083721,
+          "checkpoint_wrapper_overhead_removed": 0.00740695814602077,
+          "native_generation_seconds": 1.263914791867137
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.0,
+          "mrr_at10": 0.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.5350622005682275,
+          "mrr_at10": 0.3333333333333333
+        },
+        "haiku": {
+          "ndcg_at10": 0.6581727497785496,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-15",
+      "query": "Can starting physio in ICU help someone with COVID get off the ventilator sooner?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.17947710508581735,
+          "ndcg_max": 0.5531464700081437,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.2345000466603374,
+          "ndcg_max": 0.7227265726449519,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.17947710508581735,
+          "ndcg_max": 0.5531464700081437,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.05502294157452004,
+          "ndcg_max": 0.16958010263680806,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.2345000466603374,
+          "ndcg_max": 0.7227265726449519,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0015064",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 14714,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.06954395794309676,
+          "minilm": 2.8971318751573563,
+          "haiku": 4.77728895819746,
+          "minilm_incremental": 2.850525417132303,
+          "haiku_incremental": 1.8801570830401033,
+          "raw_haiku_cumulative": 4.787311332998797,
+          "raw_haiku_incremental": 1.890179457841441,
+          "checkpoint_wrapper_overhead_removed": 0.010022374801337719,
+          "native_generation_seconds": 1.5318807500880212
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.0,
+          "mrr_at10": 0.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.5531464700081437,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.7227265726449519,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-16",
+      "query": "Should tube feeding start early for someone in ICU with COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.28848531235202957,
+          "ndcg_max": 0.6630893635181904,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 18,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.20175078577324013,
+          "ndcg_max": 0.46372828840737135,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 18,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.29826885928866137,
+          "ndcg_max": 0.6855770453286432,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 18,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.19936107511081896,
+          "ndcg_max": -0.08673452657878941,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 18,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.09651807351542124,
+          "ndcg_max": 0.22184875692127182,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 18,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.009783546936631839,
+          "ndcg_max": 0.02248768181045286,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 18,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0013480",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 13130,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09651883319020271,
+          "minilm": 2.71073737507686,
+          "haiku": 4.201487834332511,
+          "minilm_incremental": 2.662443917011842,
+          "haiku_incremental": 1.4907504592556506,
+          "raw_haiku_cumulative": 4.212255667196587,
+          "raw_haiku_incremental": 1.5015182921197265,
+          "checkpoint_wrapper_overhead_removed": 0.010767832864075899,
+          "native_generation_seconds": 1.1606051670387387
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.6630893635181904,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.46372828840737135,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.6855770453286433,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-17",
+      "query": "When should dialysis start if a COVID patient's kidneys are failing?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.21128749918529321,
+          "ndcg_max": 0.2876616552251917,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 51,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.38720975494862503,
+          "ndcg_max": 0.5271745818250254,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 51,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.5752314630854449,
+          "ndcg_max": 0.7831605534961323,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 51,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.17592225576333181,
+          "ndcg_max": 0.2395129265998337,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.1880217081368199,
+          "ndcg_max": 0.255985971671107,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.3639439639001517,
+          "ndcg_max": 0.4954988982709407,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011784",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 11434,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.08988420804962516,
+          "minilm": 2.328515499830246,
+          "haiku": 4.23286750074476,
+          "minilm_incremental": 2.2683450838085264,
+          "haiku_incremental": 1.904352000914514,
+          "raw_haiku_cumulative": 4.24252637475729,
+          "raw_haiku_incremental": 1.914010874927044,
+          "checkpoint_wrapper_overhead_removed": 0.00965887401252985,
+          "native_generation_seconds": 1.4968665840569884
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.28766165522519177,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.5271745818250254,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.7831605534961326,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-18",
+      "query": "How do hospitals safely move a COVID patient on ECMO to another hospital?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.34699903983720054,
+          "ndcg_max": 0.5952317028399632,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 7,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.1330971611916964,
+          "ndcg_max": 0.22831086200257897,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 7,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.3521565810646759,
+          "ndcg_max": 0.6040787937389401,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 7,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.36692084083738413,
+          "ndcg_max": -0.21390187864550414,
+          "mrr_min": -0.5,
+          "mrr_max": -0.5,
+          "unknown_union": 0,
+          "outside_unknown": 7,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.21905941987297953,
+          "ndcg_max": 0.37576793173636125,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 7,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.005157541227475366,
+          "ndcg_max": 0.008847090898977061,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 7,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0013341",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12991,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09833379206247628,
+          "minilm": 2.5122399998363107,
+          "haiku": 4.114472999703139,
+          "minilm_incremental": 2.4517139999661595,
+          "haiku_incremental": 1.6022329998668283,
+          "raw_haiku_cumulative": 4.122595916735008,
+          "raw_haiku_incremental": 1.6103559168986976,
+          "checkpoint_wrapper_overhead_removed": 0.008122917031869292,
+          "native_generation_seconds": 1.23284991690889
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.5952317028399632,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.22831086200257902,
+          "mrr_at10": 0.5
+        },
+        "haiku": {
+          "ndcg_at10": 0.6040787937389404,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-19",
+      "query": "Can bedside ultrasound help doctors follow lung changes in someone with COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.9526058178152246,
+          "ndcg_max": 0.9526058178152246,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 16,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.8568270051237653,
+          "ndcg_max": 0.8568270051237653,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 16,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.9305687780632227,
+          "ndcg_max": 0.9305687780632227,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 16,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.09577881269145921,
+          "ndcg_max": -0.09577881269145921,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 16,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.07374177293945733,
+          "ndcg_max": 0.07374177293945733,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 16,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.022037039752001882,
+          "ndcg_max": -0.022037039752001882,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 16,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011006",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 10656,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.07398516591638327,
+          "minilm": 2.1387697500176728,
+          "haiku": 3.5856550422031432,
+          "minilm_incremental": 2.083774082828313,
+          "haiku_incremental": 1.4468852921854705,
+          "raw_haiku_cumulative": 3.590553792193532,
+          "raw_haiku_incremental": 1.4517840421758592,
+          "checkpoint_wrapper_overhead_removed": 0.004898749990388751,
+          "native_generation_seconds": 1.1020089997909963
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.9526058178152246,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.8568270051237654,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.9305687780632227,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-20",
+      "query": "Does a video laryngoscope make it easier to intubate a COVID patient?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.6394726825628562,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 34,
+          "pool_unknown": 4,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.6394726825628562,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 34,
+          "pool_unknown": 4,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.6394726825628562,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 34,
+          "pool_unknown": 4,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 4,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 4,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 4,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0017085",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 16735,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.0790214161388576,
+          "minilm": 2.7819488330278546,
+          "haiku": 4.759972041007131,
+          "minilm_incremental": 2.7206900420133024,
+          "haiku_incremental": 1.9780232079792768,
+          "raw_haiku_cumulative": 4.768254457972944,
+          "raw_haiku_incremental": 1.9863056249450892,
+          "checkpoint_wrapper_overhead_removed": 0.008282416965812445,
+          "native_generation_seconds": 1.6353431660681963
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-21",
+      "query": "If I have COVID when I go into labour, would I need a C-section?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 20,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.6254317812960001,
+          "ndcg_max": 0.7585903389231081,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 20,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.7710211527434394,
+          "ndcg_max": 0.9351766492654758,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 20,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.6254317812960001,
+          "ndcg_max": 0.7585903389231081,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "unknown_union": 0,
+          "outside_unknown": 20,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.14558937144743936,
+          "ndcg_max": 0.1765863103423677,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 20,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.7710211527434394,
+          "ndcg_max": 0.9351766492654758,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "unknown_union": 0,
+          "outside_unknown": 20,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012254",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 11904,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.10360274999402463,
+          "minilm": 2.4691678748931736,
+          "haiku": 4.045123916584998,
+          "minilm_incremental": 2.417777125025168,
+          "haiku_incremental": 1.5759560416918248,
+          "raw_haiku_cumulative": 4.056362874805927,
+          "raw_haiku_incremental": 1.5871949999127537,
+          "checkpoint_wrapper_overhead_removed": 0.011238958220928907,
+          "native_generation_seconds": 1.2496343748643994
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.0,
+          "mrr_at10": 0.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.7585903389231083,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.935176649265476,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-22",
+      "query": "Can someone with COVID still have an epidural during labour?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.32109336333445043,
+          "ndcg_max": 0.5263429722318186,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 20,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.22494368818638272,
+          "ndcg_max": 0.7272599778852843,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 7,
+          "unknown_at10": 3,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 20,
+          "ndcg_assignment_groups": 10
+        },
+        "haiku": {
+          "ndcg_min": 0.36241552275708266,
+          "ndcg_max": 0.7802636216633825,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 7,
+          "unknown_at10": 3,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 55,
+          "pool_unknown": 20,
+          "ndcg_assignment_groups": 10
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.15761056308051077,
+          "ndcg_max": 0.3165991090760626,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 3,
+          "outside_unknown": 17,
+          "ndcg_assignments": 27,
+          "mrr_assignments": 8,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.020937317997802556,
+          "ndcg_max": 0.2253467130391473,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 3,
+          "outside_unknown": 17,
+          "ndcg_assignments": 27,
+          "mrr_assignments": 8,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.04132215942263224,
+          "ndcg_max": 0.3433767948875153,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 3,
+          "outside_unknown": 17,
+          "ndcg_assignments": 27,
+          "mrr_assignments": 8,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0010663",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 10313,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.05842933291569352,
+          "minilm": 2.059012332931161,
+          "haiku": 3.500701041193679,
+          "minilm_incremental": 2.017547749914229,
+          "haiku_incremental": 1.441688708262518,
+          "raw_haiku_cumulative": 3.505557958036661,
+          "raw_haiku_incremental": 1.4465456251055002,
+          "checkpoint_wrapper_overhead_removed": 0.004856916842982173,
+          "native_generation_seconds": 1.1287969581317157
+        }
+      },
+      "secondary_conditional_reference": null
+    },
+    {
+      "query_id": "DRAFT-23",
+      "query": "Does COVID in pregnancy mean the baby needs extra monitoring before birth?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.22788931809151902,
+          "ndcg_max": 0.3353892520966351,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 9,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.3878955004512314,
+          "ndcg_max": 0.5708735401794598,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 9,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.4467162200440941,
+          "ndcg_max": 0.6574411657147363,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 9,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.16000618235971237,
+          "ndcg_max": 0.2354842880828247,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 9,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0588207195928627,
+          "ndcg_max": 0.08656762553527642,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 9,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.21882690195257506,
+          "ndcg_max": 0.32205191361810115,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 9,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011776",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 11426,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09298804216086864,
+          "minilm": 2.369215582963079,
+          "haiku": 4.0564367501065135,
+          "minilm_incremental": 2.3151314170099795,
+          "haiku_incremental": 1.6872211671434343,
+          "raw_haiku_cumulative": 4.064393415814266,
+          "raw_haiku_incremental": 1.6951778328511864,
+          "checkpoint_wrapper_overhead_removed": 0.007956665707752109,
+          "native_generation_seconds": 1.3742673341184855
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.33538925209663517,
+          "mrr_at10": 0.5
+        },
+        "minilm": {
+          "ndcg_at10": 0.57087354017946,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.6574411657147363,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-24",
+      "query": "How did hospitals decide which non-urgent operations to postpone during COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.5884891531447304,
+          "ndcg_max": 0.5884891531447304,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.7523117738512459,
+          "ndcg_max": 0.7523117738512459,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.860759705286348,
+          "ndcg_max": 0.860759705286348,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.1638226207065155,
+          "ndcg_max": 0.1638226207065155,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.10844793143510226,
+          "ndcg_max": 0.10844793143510226,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.2722705521416177,
+          "ndcg_max": 0.2722705521416177,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0010886",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 10536,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.0918784998357296,
+          "minilm": 2.5528238341212273,
+          "haiku": 4.029725876171142,
+          "minilm_incremental": 2.497465583961457,
+          "haiku_incremental": 1.4769020420499146,
+          "raw_haiku_cumulative": 4.03909108415246,
+          "raw_haiku_incremental": 1.4862672500312328,
+          "checkpoint_wrapper_overhead_removed": 0.009365207981318235,
+          "native_generation_seconds": 1.1624096250161529
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.5884891531447305,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.7523117738512459,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.860759705286348,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-25",
+      "query": "Were people without COVID waiting longer to get help for a heart attack?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.06943122193677727,
+          "ndcg_max": 0.2960819109658652,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 53,
+          "pool_unknown": 22,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.11004588314904008,
+          "ndcg_max": 0.7227265726449519,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 8,
+          "unknown_at10": 2,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 53,
+          "pool_unknown": 22,
+          "ndcg_assignment_groups": 6
+        },
+        "haiku": {
+          "ndcg_min": 0.22687128727059275,
+          "ndcg_max": 0.9674679834891693,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 8,
+          "unknown_at10": 2,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 53,
+          "pool_unknown": 22,
+          "ndcg_assignment_groups": 6
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.040614661212262815,
+          "ndcg_max": 0.5745154706993483,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 2,
+          "outside_unknown": 20,
+          "ndcg_assignments": 9,
+          "mrr_assignments": 4,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.03145846371925436,
+          "ndcg_max": 0.49818925746641285,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 2,
+          "outside_unknown": 20,
+          "ndcg_assignments": 9,
+          "mrr_assignments": 4,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.15744006533381547,
+          "ndcg_max": 0.7372449353281585,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 2,
+          "outside_unknown": 20,
+          "ndcg_assignments": 9,
+          "mrr_assignments": 4,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0010346",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 9996,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.11067345808260143,
+          "minilm": 2.1622101250104606,
+          "haiku": 3.8442677499260753,
+          "minilm_incremental": 2.11227491684258,
+          "haiku_incremental": 1.6820576249156147,
+          "raw_haiku_cumulative": 3.855930667137727,
+          "raw_haiku_incremental": 1.6937205421272665,
+          "checkpoint_wrapper_overhead_removed": 0.011662917211651802,
+          "native_generation_seconds": 1.349579666974023
+        }
+      },
+      "secondary_conditional_reference": null
+    },
+    {
+      "query_id": "DRAFT-26",
+      "query": "Did cancer treatment get delayed because of COVID restrictions?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.9102614474570914,
+          "ndcg_max": 0.9102614474570914,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 19,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.7731287127294072,
+          "ndcg_max": 0.7731287127294072,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 19,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.910034258994414,
+          "ndcg_max": 0.910034258994414,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 19,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.13713273472768406,
+          "ndcg_max": -0.13713273472768406,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 19,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.13690554626500684,
+          "ndcg_max": 0.13690554626500684,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 19,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.00022718846267720717,
+          "ndcg_max": -0.00022718846267720717,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 19,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0010307",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 9957,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.084296208107844,
+          "minilm": 2.42412674985826,
+          "haiku": 3.915319040650502,
+          "minilm_incremental": 2.3702666668687016,
+          "haiku_incremental": 1.4911922907922417,
+          "raw_haiku_cumulative": 3.926109332824126,
+          "raw_haiku_incremental": 1.5019825829658657,
+          "checkpoint_wrapper_overhead_removed": 0.010790292173624039,
+          "native_generation_seconds": 1.1492277078796178
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.9102614474570914,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.7731287127294073,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.9100342589944143,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-27",
+      "query": "Could children still get their usual vaccinations during lockdown?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.0942220760638577,
+          "ndcg_max": 0.33424620450682646,
+          "mrr_min": 0.3333333333333333,
+          "mrr_max": 0.3333333333333333,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.25535820062483505,
+          "ndcg_max": 0.9058653015743079,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0942220760638577,
+          "ndcg_max": 0.33424620450682646,
+          "mrr_min": 0.3333333333333333,
+          "mrr_max": 0.3333333333333333,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.16113612456097734,
+          "ndcg_max": 0.5716190970674814,
+          "mrr_min": 0.6666666666666667,
+          "mrr_max": 0.6666666666666667,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.25535820062483505,
+          "ndcg_max": 0.9058653015743079,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0016012",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 15662,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.07221037498675287,
+          "minilm": 2.4255639580078423,
+          "haiku": 4.4522387909237295,
+          "minilm_incremental": 2.3960665001068264,
+          "haiku_incremental": 2.0266748329158872,
+          "raw_haiku_cumulative": 4.463759958045557,
+          "raw_haiku_incremental": 2.038196000037715,
+          "checkpoint_wrapper_overhead_removed": 0.011521167121827602,
+          "native_generation_seconds": 1.6938532078638673
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.0,
+          "mrr_at10": 0.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.33424620450682646,
+          "mrr_at10": 0.3333333333333333
+        },
+        "haiku": {
+          "ndcg_at10": 0.9058653015743079,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-28",
+      "query": "Were people missing TB diagnosis or treatment during the pandemic?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.1893916693379677,
+          "ndcg_max": 0.47306892418347235,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 57,
+          "pool_unknown": 16,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.03181039409947586,
+          "ndcg_max": 0.07945707943276742,
+          "mrr_min": 0.1,
+          "mrr_max": 0.1,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 57,
+          "pool_unknown": 16,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.2345000466603374,
+          "ndcg_max": 0.5857421563596757,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 57,
+          "pool_unknown": 16,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.39361184475070493,
+          "ndcg_max": -0.15758127523849183,
+          "mrr_min": -0.4,
+          "mrr_max": -0.4,
+          "unknown_union": 0,
+          "outside_unknown": 16,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.20268965256086152,
+          "ndcg_max": 0.5062850769269083,
+          "mrr_min": 0.9,
+          "mrr_max": 0.9,
+          "unknown_union": 0,
+          "outside_unknown": 16,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.045108377322369705,
+          "ndcg_max": 0.11267323217620341,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 16,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0013804",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 13454,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.07577554206363857,
+          "minilm": 2.43913449998945,
+          "haiku": 3.933380456874147,
+          "minilm_incremental": 2.394629375077784,
+          "haiku_incremental": 1.494245956884697,
+          "raw_haiku_cumulative": 3.945483291056007,
+          "raw_haiku_incremental": 1.5063487910665572,
+          "checkpoint_wrapper_overhead_removed": 0.01210283418186009,
+          "native_generation_seconds": 1.1342445409391075
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.47306892418347235,
+          "mrr_at10": 0.5
+        },
+        "minilm": {
+          "ndcg_at10": 0.07945707943276742,
+          "mrr_at10": 0.1
+        },
+        "haiku": {
+          "ndcg_at10": 0.5857421563596757,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-29",
+      "query": "How well did routine GP appointments by video work during lockdown?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.16584683654460355,
+          "ndcg_max": 0.3316936730892071,
+          "mrr_min": 0.25,
+          "mrr_max": 0.25,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 11,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.5,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 11,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.5,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 11,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.3341531634553964,
+          "ndcg_max": 0.6683063269107928,
+          "mrr_min": 0.75,
+          "mrr_max": 0.75,
+          "unknown_union": 0,
+          "outside_unknown": 11,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 11,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.3341531634553964,
+          "ndcg_max": 0.6683063269107928,
+          "mrr_min": 0.75,
+          "mrr_max": 0.75,
+          "unknown_union": 0,
+          "outside_unknown": 11,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0013173",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12823,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.07631862512789667,
+          "minilm": 2.701881167013198,
+          "haiku": 4.365981708979234,
+          "minilm_incremental": 2.6687465000431985,
+          "haiku_incremental": 1.664100541966036,
+          "raw_haiku_cumulative": 4.370122167048976,
+          "raw_haiku_incremental": 1.6682410000357777,
+          "checkpoint_wrapper_overhead_removed": 0.004140458069741726,
+          "native_generation_seconds": 1.3008627919480205
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.3316936730892071,
+          "mrr_at10": 0.25
+        },
+        "minilm": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-30",
+      "query": "Did people have trouble getting contraception during lockdown?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.48882922182497546,
+          "ndcg_max": 0.6720873970026143,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.3589542101716347,
+          "ndcg_max": 0.4935232796777481,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.3589542101716347,
+          "ndcg_max": 0.4935232796777481,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.17856411732486627,
+          "ndcg_max": -0.12987501165334076,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.17856411732486627,
+          "ndcg_max": -0.12987501165334076,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0013664",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 13314,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.06526475003920496,
+          "minilm": 2.0106252499390393,
+          "haiku": 3.580089082941413,
+          "minilm_incremental": 1.9745297499466687,
+          "haiku_incremental": 1.5694638330023736,
+          "raw_haiku_cumulative": 3.591436790768057,
+          "raw_haiku_incremental": 1.5808115408290178,
+          "checkpoint_wrapper_overhead_removed": 0.011347707826644182,
+          "native_generation_seconds": 1.2137080000247806
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.6720873970026143,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.4935232796777481,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.4935232796777481,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-31",
+      "query": "Can COVID damage kidneys that were healthy before the infection?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.40034688320494094,
+          "ndcg_max": 0.8006937664098819,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 19,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.39136964357388504,
+          "ndcg_max": 0.9216017310213246,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 9,
+          "unknown_at10": 1,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 19,
+          "ndcg_assignment_groups": 3
+        },
+        "haiku": {
+          "ndcg_min": 0.5,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 19,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.017954479262111855,
+          "ndcg_max": 0.2129105495672469,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 1,
+          "outside_unknown": 18,
+          "ndcg_assignments": 3,
+          "mrr_assignments": 2,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.049557071496626456,
+          "ndcg_max": 0.21726071285222986,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 1,
+          "outside_unknown": 18,
+          "ndcg_assignments": 3,
+          "mrr_assignments": 2,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.099653116795059,
+          "ndcg_max": 0.199306233590118,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 19,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011039",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 10689,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09101737500168383,
+          "minilm": 2.303077874938026,
+          "haiku": 3.8214344582520425,
+          "minilm_incremental": 2.245881208917126,
+          "haiku_incremental": 1.5183565833140165,
+          "raw_haiku_cumulative": 3.8324997080489993,
+          "raw_haiku_incremental": 1.5294218331109732,
+          "checkpoint_wrapper_overhead_removed": 0.011065249796956778,
+          "native_generation_seconds": 1.2129183751530945
+        }
+      },
+      "secondary_conditional_reference": null
+    },
+    {
+      "query_id": "DRAFT-32",
+      "query": "Can COVID cause liver problems before someone has received any treatment?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.11004588314904008,
+          "ndcg_max": 0.14074267220463052,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.6486554432829301,
+          "ndcg_max": 0.8295948727502678,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.7144199045168832,
+          "ndcg_max": 0.9137040256354216,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 10,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.53860956013389,
+          "ndcg_max": 0.6888522005456372,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.06576446123395312,
+          "ndcg_max": 0.08410915288515391,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.6043740213678431,
+          "ndcg_max": 0.7729613534307912,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 10,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011054",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 10704,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.11265845806337893,
+          "minilm": 2.1324984170496464,
+          "haiku": 3.779453500872478,
+          "minilm_incremental": 1.9883286249823868,
+          "haiku_incremental": 1.6469550838228315,
+          "raw_haiku_cumulative": 3.79143987596035,
+          "raw_haiku_incremental": 1.6589414589107037,
+          "checkpoint_wrapper_overhead_removed": 0.011986375087872148,
+          "native_generation_seconds": 1.3273848749231547
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.14074267220463055,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.8295948727502679,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.9137040256354216,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-33",
+      "query": "Can COVID trigger a stroke in someone who was otherwise healthy?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.24796946023497324,
+          "ndcg_max": 0.3376030557961889,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 16,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.55502294157452,
+          "ndcg_max": 0.7556472516211904,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 16,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.5868333356739959,
+          "ndcg_max": 0.7989561584675724,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 16,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.3070534813395468,
+          "ndcg_max": 0.41804419582500146,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 16,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.03181039409947586,
+          "ndcg_max": 0.0433089068463821,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 16,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.33886387543902263,
+          "ndcg_max": 0.4613531026713835,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 16,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0010120",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 9770,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.06704120780341327,
+          "minilm": 2.4136232919991016,
+          "haiku": 4.0614471670705825,
+          "minilm_incremental": 2.3667218340560794,
+          "haiku_incremental": 1.6478238750714809,
+          "raw_haiku_cumulative": 4.0722415840718895,
+          "raw_haiku_incremental": 1.6586182920727879,
+          "checkpoint_wrapper_overhead_removed": 0.01079441700130701,
+          "native_generation_seconds": 1.3298510829918087
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.3376030557961889,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.7556472516211905,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.7989561584675725,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-34",
+      "query": "How do doctors treat blood clots in COVID patients without causing too much bleeding?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.11233168801144577,
+          "ndcg_max": 0.12013281327335883,
+          "mrr_min": 0.25,
+          "mrr_max": 0.25,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 57,
+          "pool_unknown": 9,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.549662597137321,
+          "ndcg_max": 0.587835145311081,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 57,
+          "pool_unknown": 9,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.8318545280557851,
+          "ndcg_max": 0.8896245258892684,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 57,
+          "pool_unknown": 9,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.4373309091258753,
+          "ndcg_max": 0.46770233203772227,
+          "mrr_min": 0.75,
+          "mrr_max": 0.75,
+          "unknown_union": 0,
+          "outside_unknown": 9,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.282191930918464,
+          "ndcg_max": 0.3017893805781873,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 9,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.7195228400443393,
+          "ndcg_max": 0.7694917126159095,
+          "mrr_min": 0.75,
+          "mrr_max": 0.75,
+          "unknown_union": 0,
+          "outside_unknown": 9,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0013348",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12998,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.11994591704569757,
+          "minilm": 2.675770999863744,
+          "haiku": 4.211209208006039,
+          "minilm_incremental": 2.6095450839493424,
+          "haiku_incremental": 1.5354382081422955,
+          "raw_haiku_cumulative": 4.221143041970208,
+          "raw_haiku_incremental": 1.5453720421064645,
+          "checkpoint_wrapper_overhead_removed": 0.009933833964169025,
+          "native_generation_seconds": 1.2260444578714669
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.1201328132733588,
+          "mrr_at10": 0.25
+        },
+        "minilm": {
+          "ndcg_at10": 0.5878351453110809,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.8896245258892682,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-35",
+      "query": "Should someone with asthma keep using their regular inhaler if they get COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.30982086636824513,
+          "ndcg_max": 0.30982086636824513,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 15,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.7429068178711254,
+          "ndcg_max": 0.8529527010201655,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 9,
+          "unknown_at10": 1,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 15,
+          "ndcg_assignment_groups": 3
+        },
+        "haiku": {
+          "ndcg_min": 0.8708351245050764,
+          "ndcg_max": 0.8708351245050764,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 15,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.4330859515028804,
+          "ndcg_max": 0.5431318346519204,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 1,
+          "outside_unknown": 14,
+          "ndcg_assignments": 3,
+          "mrr_assignments": 2,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.017882423484910846,
+          "ndcg_max": 0.12792830663395094,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 1,
+          "outside_unknown": 14,
+          "ndcg_assignments": 3,
+          "mrr_assignments": 2,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.5610142581368313,
+          "ndcg_max": 0.5610142581368313,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 15,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0010591",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 10241,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.10386687493883073,
+          "minilm": 2.2378630831371993,
+          "haiku": 3.941479042172432,
+          "minilm_incremental": 2.176171958213672,
+          "haiku_incremental": 1.7036159590352327,
+          "raw_haiku_cumulative": 3.9519583752844483,
+          "raw_haiku_incremental": 1.714095292147249,
+          "checkpoint_wrapper_overhead_removed": 0.01047933311201632,
+          "native_generation_seconds": 1.3796683750115335
+        }
+      },
+      "secondary_conditional_reference": null
+    },
+    {
+      "query_id": "DRAFT-36",
+      "query": "Do transplant patients need changes to their anti-rejection medicines if they get COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.1782570042119768,
+          "ndcg_max": 0.1782570042119768,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 2,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.8439754613891096,
+          "ndcg_max": 0.8439754613891096,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 2,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 1.0,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 2,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.6657184571771327,
+          "ndcg_max": 0.6657184571771327,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 2,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.15602453861089033,
+          "ndcg_max": 0.15602453861089033,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 2,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.8217429957880231,
+          "ndcg_max": 0.8217429957880231,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 2,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011293",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 10943,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09572962508536875,
+          "minilm": 2.1496763329487294,
+          "haiku": 3.6783834157977253,
+          "minilm_incremental": 2.087306249886751,
+          "haiku_incremental": 1.528707082848996,
+          "raw_haiku_cumulative": 3.6923904169816524,
+          "raw_haiku_incremental": 1.542714084032923,
+          "checkpoint_wrapper_overhead_removed": 0.01400700118392706,
+          "native_generation_seconds": 1.2007918329909444
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.1782570042119768,
+          "mrr_at10": 0.5
+        },
+        "minilm": {
+          "ndcg_at10": 0.8439754613891097,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-37",
+      "query": "Should people with HIV keep taking their usual medicines while being treated for COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.4350624941733296,
+          "ndcg_max": 0.7131635606285038,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 45,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.6100458831490401,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 45,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.5347156109683886,
+          "ndcg_max": 0.8765170386991242,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 45,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.17498338897571045,
+          "ndcg_max": 0.28683643937149617,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.12348296130087569,
+          "ndcg_max": -0.07533027218065144,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.099653116795059,
+          "ndcg_max": 0.16335347807062045,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0013010",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12660,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.08310070796869695,
+          "minilm": 2.4268660410307348,
+          "haiku": 3.996424790006131,
+          "minilm_incremental": 2.3723536250181496,
+          "haiku_incremental": 1.5695587489753962,
+          "raw_haiku_cumulative": 4.007866873871535,
+          "raw_haiku_incremental": 1.5810008328408003,
+          "checkpoint_wrapper_overhead_removed": 0.011442083865404129,
+          "native_generation_seconds": 1.2511780830100179
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.7131635606285041,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.8765170386991245,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-38",
+      "query": "Can someone be treated for TB and COVID at the same time?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.1244541635112973,
+          "ndcg_max": 0.20400787375019783,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 15,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.265131554972309,
+          "ndcg_max": 0.5155062179316411,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 9,
+          "unknown_at10": 1,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 15,
+          "ndcg_assignment_groups": 3
+        },
+        "haiku": {
+          "ndcg_min": 0.4286024279819313,
+          "ndcg_max": 0.7627039242193163,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 9,
+          "unknown_at10": 1,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 15,
+          "ndcg_assignment_groups": 3
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.14067739146101169,
+          "ndcg_max": 0.33234454466881813,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 1,
+          "outside_unknown": 14,
+          "ndcg_assignments": 3,
+          "mrr_assignments": 2,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.15169167746736134,
+          "ndcg_max": 0.26796488186395123,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 1,
+          "outside_unknown": 14,
+          "ndcg_assignments": 3,
+          "mrr_assignments": 2,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.304148264470634,
+          "ndcg_max": 0.5586960504691184,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 1,
+          "outside_unknown": 14,
+          "ndcg_assignments": 3,
+          "mrr_assignments": 2,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0009290",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 8940,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.08477075002156198,
+          "minilm": 2.1300209159962833,
+          "haiku": 3.7178898327983916,
+          "minilm_incremental": 2.0762989160139114,
+          "haiku_incremental": 1.5878689168021083,
+          "raw_haiku_cumulative": 3.7303132489323616,
+          "raw_haiku_incremental": 1.6002923329360783,
+          "checkpoint_wrapper_overhead_removed": 0.012423416133970022,
+          "native_generation_seconds": 1.2782679998781532
+        }
+      },
+      "secondary_conditional_reference": null
+    },
+    {
+      "query_id": "DRAFT-39",
+      "query": "How do doctors tell dengue apart from COVID when the symptoms look alike?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.21856432819481636,
+          "ndcg_max": 0.26509811742895445,
+          "mrr_min": 0.3333333333333333,
+          "mrr_max": 0.3333333333333333,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 46,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.5586296441792191,
+          "ndcg_max": 0.677565585542014,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 46,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.8086419805807409,
+          "ndcg_max": 0.9808071998597057,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 46,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.34006531598440276,
+          "ndcg_max": 0.41246746811305957,
+          "mrr_min": 0.6666666666666667,
+          "mrr_max": 0.6666666666666667,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.25001233640152176,
+          "ndcg_max": 0.30324161431769164,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.5900776523859245,
+          "ndcg_max": 0.7157090824307512,
+          "mrr_min": 0.6666666666666667,
+          "mrr_max": 0.6666666666666667,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0010050",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 9700,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.0712271670345217,
+          "minilm": 2.0565605419687927,
+          "haiku": 3.829667333746329,
+          "minilm_incremental": 2.0110377080272883,
+          "haiku_incremental": 1.7731067917775363,
+          "raw_haiku_cumulative": 3.8404530419502407,
+          "raw_haiku_incremental": 1.783892499981448,
+          "checkpoint_wrapper_overhead_removed": 0.010785708203911781,
+          "native_generation_seconds": 1.4605309169273823
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.26509811742895445,
+          "mrr_at10": 0.3333333333333333
+        },
+        "minilm": {
+          "ndcg_at10": 0.6775655855420141,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.9808071998597058,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-40",
+      "query": "Do COVID patients need antibiotics if there's no sign of a bacterial infection?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.6010686435179842,
+          "ndcg_max": 0.6010686435179842,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 11,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.9227128302108009,
+          "ndcg_max": 0.9227128302108009,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 11,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.8261853042226358,
+          "ndcg_max": 0.8261853042226358,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 11,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.3216441866928167,
+          "ndcg_max": 0.3216441866928167,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 11,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.09652752598816496,
+          "ndcg_max": -0.09652752598816496,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 11,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.2251166607046517,
+          "ndcg_max": 0.2251166607046517,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 11,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0017050",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 16700,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09605354117229581,
+          "minilm": 2.5650852089747787,
+          "haiku": 4.350351791828871,
+          "minilm_incremental": 2.4918846250511706,
+          "haiku_incremental": 1.7852665828540921,
+          "raw_haiku_cumulative": 4.360607458977029,
+          "raw_haiku_incremental": 1.79552225000225,
+          "checkpoint_wrapper_overhead_removed": 0.010255667148157954,
+          "native_generation_seconds": 1.4522736249491572
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.6010686435179841,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.9227128302108009,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.8261853042226359,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-41",
+      "query": "Did air pollution drop when cities went into lockdown?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 1.0,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 40,
+          "pool_unknown": 4,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 1.0,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 40,
+          "pool_unknown": 4,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 1.0,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 40,
+          "pool_unknown": 4,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 4,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 4,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.0,
+          "ndcg_max": 0.0,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 4,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012502",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12152,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09941829205490649,
+          "minilm": 2.4404310409445316,
+          "haiku": 4.057659666053951,
+          "minilm_incremental": 2.403963916003704,
+          "haiku_incremental": 1.6172286251094192,
+          "raw_haiku_cumulative": 4.068177124019712,
+          "raw_haiku_incremental": 1.6277460830751806,
+          "checkpoint_wrapper_overhead_removed": 0.010517457965761423,
+          "native_generation_seconds": 1.2849375421646982
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-42",
+      "query": "Did road accidents go down during lockdown?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.5388856921828065,
+          "ndcg_max": 0.5985311908500748,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.7535425129209637,
+          "ndcg_max": 0.9641437888231621,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 8,
+          "unknown_at10": 2,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 6
+        },
+        "haiku": {
+          "ndcg_min": 0.9003468832049409,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 47,
+          "pool_unknown": 14,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.21465682073815723,
+          "ndcg_max": 0.40755271523734027,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 2,
+          "outside_unknown": 12,
+          "ndcg_assignments": 9,
+          "mrr_assignments": 4,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.03421552093237214,
+          "ndcg_max": 0.16305312210489542,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 2,
+          "outside_unknown": 12,
+          "ndcg_assignments": 9,
+          "mrr_assignments": 4,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.3614611910221345,
+          "ndcg_max": 0.4014688091499253,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 14,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011413",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 11063,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.04826683411374688,
+          "minilm": 2.0942863752134144,
+          "haiku": 3.6951201672200114,
+          "minilm_incremental": 2.0683598332107067,
+          "haiku_incremental": 1.600833792006597,
+          "raw_haiku_cumulative": 3.7078047923278064,
+          "raw_haiku_incremental": 1.613518417114392,
+          "checkpoint_wrapper_overhead_removed": 0.012684625107795,
+          "native_generation_seconds": 1.2917587079573423
+        }
+      },
+      "secondary_conditional_reference": null
+    },
+    {
+      "query_id": "DRAFT-43",
+      "query": "Did working from home change how much people moved or exercised?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.27123218029447377,
+          "ndcg_max": 0.5072380780124417,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 40,
+          "pool_unknown": 8,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.11447561831635053,
+          "ndcg_max": 0.21408371436984164,
+          "mrr_min": 0.16666666666666666,
+          "mrr_max": 0.16666666666666666,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 40,
+          "pool_unknown": 8,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.4758794852732014,
+          "ndcg_max": 0.8899541168509599,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 40,
+          "pool_unknown": 8,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.29315436364260006,
+          "ndcg_max": -0.15675656197812324,
+          "mrr_min": -0.33333333333333337,
+          "mrr_max": -0.33333333333333337,
+          "unknown_union": 0,
+          "outside_unknown": 8,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.36140386695685084,
+          "ndcg_max": 0.6758704024811182,
+          "mrr_min": 0.8333333333333334,
+          "mrr_max": 0.8333333333333334,
+          "unknown_union": 0,
+          "outside_unknown": 8,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.2046473049787276,
+          "ndcg_max": 0.3827160388385182,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 8,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0009321",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 8971,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.07203708309680223,
+          "minilm": 2.351772999856621,
+          "haiku": 3.8200680827721953,
+          "minilm_incremental": 2.315996624995023,
+          "haiku_incremental": 1.4682950829155743,
+          "raw_haiku_cumulative": 3.8322738327551633,
+          "raw_haiku_incremental": 1.4805008328985423,
+          "checkpoint_wrapper_overhead_removed": 0.012205749982967973,
+          "native_generation_seconds": 1.1507712500169873
+        }
+      },
+      "secondary_conditional_reference": null
+    },
+    {
+      "query_id": "DRAFT-44",
+      "query": "Did people change what they ate during lockdown?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.033127111727194514,
+          "ndcg_max": 0.038356439954197026,
+          "mrr_min": 0.1111111111111111,
+          "mrr_max": 0.1111111111111111,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.7850610347383431,
+          "ndcg_max": 0.9089879820280725,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.7346378785005517,
+          "ndcg_max": 0.8506052053929382,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 54,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.7519339230111486,
+          "ndcg_max": 0.8706315420738755,
+          "mrr_min": 0.8888888888888888,
+          "mrr_max": 0.8888888888888888,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.05838277663513438,
+          "ndcg_max": -0.050423156237791325,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.7015107667733572,
+          "ndcg_max": 0.8122487654387411,
+          "mrr_min": 0.8888888888888888,
+          "mrr_max": 0.8888888888888888,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0014297",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 13947,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.05047341692261398,
+          "minilm": 2.414912541862577,
+          "haiku": 3.848281957907602,
+          "minilm_incremental": 2.3825139589607716,
+          "haiku_incremental": 1.433369416045025,
+          "raw_haiku_cumulative": 3.8535314998589456,
+          "raw_haiku_incremental": 1.4386189579963684,
+          "checkpoint_wrapper_overhead_removed": 0.005249541951343417,
+          "native_generation_seconds": 1.1071774999145418
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.038356439954197026,
+          "mrr_at10": 0.1111111111111111
+        },
+        "minilm": {
+          "ndcg_at10": 0.9089879820280726,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.8506052053929384,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-45",
+      "query": "Could families still afford enough food during lockdown?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.6083109016450007,
+          "ndcg_max": 0.6083109016450007,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 11,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.6746597540800214,
+          "ndcg_max": 0.6746597540800214,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 11,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.9321572773044168,
+          "ndcg_max": 0.9321572773044168,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 50,
+          "pool_unknown": 11,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.06634885243502077,
+          "ndcg_max": 0.06634885243502077,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 11,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.2574975232243954,
+          "ndcg_max": 0.2574975232243954,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 11,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.32384637565941615,
+          "ndcg_max": 0.32384637565941615,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 11,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012924",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12574,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.07411141600459814,
+          "minilm": 2.018919500056654,
+          "haiku": 3.5026647499762475,
+          "minilm_incremental": 1.992885084124282,
+          "haiku_incremental": 1.4837452499195933,
+          "raw_haiku_cumulative": 3.5126365839969367,
+          "raw_haiku_incremental": 1.4937170839402825,
+          "checkpoint_wrapper_overhead_removed": 0.00997183402068913,
+          "native_generation_seconds": 1.143125707982108
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.6083109016450007,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.6746597540800213,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.9321572773044168,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-46",
+      "query": "How did COVID affect the supply of donated blood?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.8409421369006527,
+          "ndcg_max": 0.8409421369006527,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 17,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.968189605900524,
+          "ndcg_max": 0.968189605900524,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 17,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 1.0,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 17,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.12724746899987144,
+          "ndcg_max": 0.12724746899987144,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 17,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.03181039409947586,
+          "ndcg_max": 0.03181039409947586,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 17,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.1590578630993473,
+          "ndcg_max": 0.1590578630993473,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 17,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012111",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 11761,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.08128312486223876,
+          "minilm": 2.3760338330175728,
+          "haiku": 4.1117062494158745,
+          "minilm_incremental": 2.3258147910237312,
+          "haiku_incremental": 1.7356724163983017,
+          "raw_haiku_cumulative": 4.123441458214074,
+          "raw_haiku_incremental": 1.7474076251965016,
+          "checkpoint_wrapper_overhead_removed": 0.011735208798199892,
+          "native_generation_seconds": 1.4152190831955522
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.8409421369006527,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.9681896059005243,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-47",
+      "query": "How did dialysis centres keep regular treatments going during COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.6351561920572347,
+          "ndcg_max": 0.6560245928962115,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.8672197714777464,
+          "ndcg_max": 0.8957127469584178,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.799988375845374,
+          "ndcg_max": 0.8262724273943178,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 49,
+          "pool_unknown": 12,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.23206357942051162,
+          "ndcg_max": 0.2396881540622063,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.06944031956410002,
+          "ndcg_max": -0.06723139563237245,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.1648321837881392,
+          "ndcg_max": 0.17024783449810632,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 12,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0012902",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12552,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09935020795091987,
+          "minilm": 2.318651166977361,
+          "haiku": 3.769554707687348,
+          "minilm_incremental": 2.2645987919531763,
+          "haiku_incremental": 1.4509035407099873,
+          "raw_haiku_cumulative": 3.7789122508838773,
+          "raw_haiku_incremental": 1.4602610839065164,
+          "checkpoint_wrapper_overhead_removed": 0.00935754319652915,
+          "native_generation_seconds": 1.1334582909476012
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.6560245928962115,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.8957127469584177,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.8262724273943176,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-48",
+      "query": "How much extra medical waste did hospitals produce during COVID?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.46818960590052405,
+          "ndcg_max": 0.9363792118010481,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.5,
+          "ndcg_max": 1.0,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.44497705842547997,
+          "ndcg_max": 0.8899541168509599,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 48,
+          "pool_unknown": 13,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.03181039409947586,
+          "ndcg_max": 0.06362078819895171,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.11004588314904008,
+          "ndcg_max": -0.05502294157452004,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.04642509495008837,
+          "ndcg_max": -0.023212547475044185,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 13,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0010894",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 10544,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.0785550840664655,
+          "minilm": 2.2609595840331167,
+          "haiku": 3.997140208957717,
+          "minilm_incremental": 2.207733000162989,
+          "haiku_incremental": 1.7361806249246001,
+          "raw_haiku_cumulative": 4.009330376051366,
+          "raw_haiku_incremental": 1.7483707920182496,
+          "checkpoint_wrapper_overhead_removed": 0.012190167093649507,
+          "native_generation_seconds": 1.3945935000665486
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.9363792118010483,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 1.0,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.8899541168509599,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-49",
+      "query": "How did hospitals work out how much protective gear they'd need?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.1919412939821627,
+          "ndcg_max": 0.2641400331850027,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 6,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.4802573264920172,
+          "ndcg_max": 0.6609061735758167,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 6,
+          "ndcg_assignment_groups": 1
+        },
+        "haiku": {
+          "ndcg_min": 0.5615037165834564,
+          "ndcg_max": 0.7727134023887514,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 6,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.28831603250985444,
+          "ndcg_max": 0.396766140390814,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 6,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.08124639009143925,
+          "ndcg_max": 0.11180722881293471,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 6,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.36956242260129374,
+          "ndcg_max": 0.5085733692037487,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 0,
+          "outside_unknown": 6,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0013107",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 12757,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.09493758296594024,
+          "minilm": 2.2570180410984904,
+          "haiku": 4.175254458328709,
+          "minilm_incremental": 2.2143049160949886,
+          "haiku_incremental": 1.9182364172302186,
+          "raw_haiku_cumulative": 4.1897142911329865,
+          "raw_haiku_incremental": 1.9326962500344962,
+          "checkpoint_wrapper_overhead_removed": 0.01445983280427754,
+          "native_generation_seconds": 1.5766088750679046
+        }
+      },
+      "secondary_conditional_reference": {
+        "bm25": {
+          "ndcg_at10": 0.26414003318500273,
+          "mrr_at10": 1.0
+        },
+        "minilm": {
+          "ndcg_at10": 0.6609061735758168,
+          "mrr_at10": 1.0
+        },
+        "haiku": {
+          "ndcg_at10": 0.7727134023887515,
+          "mrr_at10": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "DRAFT-50",
+      "query": "Did changing staff rotas help hospitals keep COVID wards running?",
+      "stages": {
+        "bm25": {
+          "ndcg_min": 0.2037999497002249,
+          "ndcg_max": 0.3340731497903324,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 18,
+          "ndcg_assignment_groups": 1
+        },
+        "minilm": {
+          "ndcg_min": 0.4670140981774818,
+          "ndcg_max": 0.9334235959390282,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 8,
+          "unknown_at10": 2,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 18,
+          "ndcg_assignment_groups": 6
+        },
+        "haiku": {
+          "ndcg_min": 0.4206542138110723,
+          "ndcg_max": 0.6895452054190856,
+          "mrr_min": 1.0,
+          "mrr_max": 1.0,
+          "judged_at10": 10,
+          "unknown_at10": 0,
+          "ranked_at_cutoff": 10,
+          "cutoff": 10,
+          "pool_size": 52,
+          "pool_unknown": 18,
+          "ndcg_assignment_groups": 1
+        }
+      },
+      "paired_deltas": {
+        "minilm_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.2632141484772569,
+          "ndcg_max": 0.6372339908268138,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 2,
+          "outside_unknown": 16,
+          "ndcg_assignments": 9,
+          "mrr_assignments": 4,
+          "cutoff": 10
+        },
+        "haiku_minus_minilm": {
+          "direction": "b_minus_a",
+          "ndcg_min": -0.3419933504798845,
+          "ndcg_max": -0.04635988436640944,
+          "mrr_min": 0.0,
+          "mrr_max": 0.0,
+          "unknown_union": 2,
+          "outside_unknown": 16,
+          "ndcg_assignments": 9,
+          "mrr_assignments": 4,
+          "cutoff": 10
+        },
+        "haiku_minus_bm25": {
+          "direction": "b_minus_a",
+          "ndcg_min": 0.21685426411084746,
+          "ndcg_max": 0.3554720556287532,
+          "mrr_min": 0.5,
+          "mrr_max": 0.5,
+          "unknown_union": 0,
+          "outside_unknown": 18,
+          "ndcg_assignments": 1,
+          "mrr_assignments": 1,
+          "cutoff": 10
+        }
+      },
+      "audit": {
+        "known_usage_cost_USD": "0.0011660",
+        "unknown_cost": false,
+        "reserved_USD": "0.005512",
+        "generations": 1,
+        "retried": false,
+        "fallback": false,
+        "failed_attempts": 0,
+        "invalid_ranking_responses": 0,
+        "verified_usage_responses": 1,
+        "observed_input_tokens": 11310,
+        "observed_output_tokens": 70,
+        "response_validation": [
+          {
+            "attempt": 1,
+            "valid": true
+          }
+        ],
+        "timing_seconds": {
+          "bm25": 0.08412812487222254,
+          "minilm": 2.211359166074544,
+          "haiku": 3.7104243331123143,
+          "minilm_incremental": 2.156920666107908,
+          "haiku_incremental": 1.4990651670377702,
+          "raw_haiku_cumulative": 3.7226426659617573,
+          "raw_haiku_incremental": 1.511283499887213,
+          "checkpoint_wrapper_overhead_removed": 0.012218332849442959,
+          "native_generation_seconds": 1.1808918330352753
+        }
+      },
+      "secondary_conditional_reference": null
+    }
+  ]
+}

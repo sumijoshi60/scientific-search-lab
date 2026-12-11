@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-529a50e3edeb5c40a38b",
+  "title": "Elective surgery cancellations due to the COVID‐19 pandemic: global predictive modelling to inform surgical recovery plans",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 258,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "BACKGROUND: The COVID‐19 pandemic has disrupted routine hospital services globally. This study estimated the total number of adult elective operations that would be cancelled worldwide during the 12 weeks of peak disruption due to COVID‐19. METHODS: A global expert‐response study was conducted to elicit projections for the proportion of elective surgery that would be cancelled or postponed during the 12 weeks of peak disruption. A Bayesian beta‐regression model was used to estimate 12‐week cancellation rates for 190 countries. Elective surgical case‐mix data, stratified by specialty and indication (cancer versus benign surgery), was determined. This case‐mix was applied to country‐level surgical volumes. The 12‐week cancellation rates were then applied to these figures to calculate total cancelled operations. RESULTS: The best estimate was that 28,404,603 operations would be cancelled or postponed during the peak 12 weeks of disruption due to COVID‐19 (2,367,050 operations per week). Most would be operations for benign disease (90.2%, 25,638,922/28,404,603). The overall 12‐week cancellation rate would be 72.3%. Globally, 81.7% (25,638,921/31,378,062) of benign surgery, 37.7% (2,324,069/6,162,311) of cancer surgery, and 25.4% (441,611/1,735,483) of elective Caesarean sections would be cancelled or postponed. If countries increase their normal surgical volume by 20% post‐pandemic, it would take a median 45 weeks to clear the backlog of operations resulting from COVID‐19 disruption. CONCLUSIONS: A very large number of operations will be cancelled or postponed due to disruption caused by COVID‐19. Governments should mitigate against this major burden on patients by developing recovery plans and implementing strategies to safely restore surgical activity. This article is protected by copyright. All rights reserved."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-24",
+      "question": "How did hospitals decide which non-urgent operations to postpone during COVID?",
+      "guide": {
+        "query_id": "DRAFT-24",
+        "question": "How did hospitals decide which non-urgent operations to postpone during COVID?",
+        "information_need": "How hospitals prioritised deferring or continuing non-urgent operations during the pandemic.",
+        "grade_2_fully_relevant": "Elective-surgery postponement criteria, prioritisation frameworks, scheduling decisions or evaluations of those decisions.",
+        "grade_1_partly_relevant": "Cancellation volumes, service disruption or operative guidance without clear deferral criteria.",
+        "grade_0_not_relevant": "Only prioritising infected patients for ICU care or routine clinical triage unrelated to planned surgery."
+      }
+    }
+  ]
+}

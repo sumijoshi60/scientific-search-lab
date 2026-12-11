@@ -1,0 +1,80 @@
+{
+  "status": "research_and_local_resource_check_only",
+  "weights_downloaded": false,
+  "models_run": false,
+  "applications_changed": false,
+  "hardware": {
+    "chip": "Apple M1",
+    "unified_memory_bytes": 8589934592,
+    "cpu_cores": 8,
+    "disk_free_approx_GiB": 11,
+    "swap_used_at_check_MiB": 4771.56,
+    "note": "Point-in-time snapshot; occupied swap does not by itself establish current critical memory pressure."
+  },
+  "installed_neural_environment": {
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "sentence_transformers": "5.7.0"
+  },
+  "recommended_first_pilot": "cross-encoder/ettin-reranker-32m-v1",
+  "candidates": [
+    {
+      "model": "cross-encoder/ettin-reranker-32m-v1",
+      "backbone_safetensors_approx_MB": 128,
+      "head_and_tokenizer_additional": true,
+      "assessment": "Plausible small local candidate; actual MPS memory, compatibility and speed unmeasured."
+    },
+    {
+      "model": "cross-encoder/ettin-reranker-68m-v1",
+      "backbone_safetensors_approx_MB": 273,
+      "head_and_tokenizer_additional": true,
+      "assessment": "Second option if 32M resource pilot works."
+    },
+    {
+      "model": "cross-encoder/ms-marco-MiniLM-L12-v2",
+      "backbone_safetensors_approx_MB": 133,
+      "assessment": "Small but published legacy benchmark gains over L6 are negligible."
+    },
+    {
+      "model": "BAAI/bge-reranker-base",
+      "backbone_safetensors_approx_MB": 1110,
+      "assessment": "Larger memory/storage burden; not first choice for this 8GB machine."
+    }
+  ],
+  "runtime_memory": "Not measured for proposed models. Approximate 1\u20132 GiB trial-process planning allowance is a budget, not a measured requirement or total system/GPU memory estimate. Current MiniLM pilot process peaked at 764706816 bytes.",
+  "compatibility": "Ettin uses modular CrossEncoder and ModernBERT. Installed Sentence Transformers includes the modular source layout and installed Transformers includes ModernBERT, but model configuration was serialized with Transformers 5.7.0 versus installed 4.57.6. Do not assume numerical compatibility. Verify using an isolated worker/environment; do not upgrade the working neural environment in place.",
+  "speed": "No measured M1 speed for Ettin; published NVIDIA/FlashAttention throughput is not a Mac prediction. Current MiniLM complete warmed request median varies from ~1.49 to ~2.19 seconds across separate local runs.",
+  "proposed_pilot": {
+    "queries": [
+      "1",
+      "12",
+      "25",
+      "38",
+      "50"
+    ],
+    "candidate_set": "Same fixed new BM25 top100",
+    "candidate_batches": [
+      1,
+      4,
+      8
+    ],
+    "input_cap": 512,
+    "devices": "CPU and MPS if supported, without CUDA FlashAttention or torch.compile assumptions",
+    "checks": [
+      "Cold preparation vs warmed reranking time",
+      "Process RSS, MPS allocation and system swap trend",
+      "Finite scores, complete candidate IDs, CPU/MPS rank/score agreement",
+      "Do not run the full 50-topic quality comparison before reviewing the resource pilot"
+    ]
+  },
+  "quality_caution": "Published cross-benchmark superiority does not guarantee TREC-COVID improvement; same 50 queries remain exploratory.",
+  "sources": {
+    "ettin_release": "https://huggingface.co/blog/ettin-reranker",
+    "ettin32": "https://huggingface.co/cross-encoder/ettin-reranker-32m-v1",
+    "ettin32_files": "https://huggingface.co/cross-encoder/ettin-reranker-32m-v1/tree/main",
+    "ettin68_files": "https://huggingface.co/cross-encoder/ettin-reranker-68m-v1/tree/main",
+    "ettin_config": "https://huggingface.co/cross-encoder/ettin-reranker-32m-v1/blob/main/config.json",
+    "legacy_comparison": "https://sbert.net/docs/cross_encoder/pretrained_models.html",
+    "bge_files": "https://huggingface.co/BAAI/bge-reranker-base/tree/main"
+  }
+}

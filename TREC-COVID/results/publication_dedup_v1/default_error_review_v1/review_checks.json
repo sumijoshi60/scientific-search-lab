@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checks": 6535,
+  "raw_qrels_and_direct_stage_math_verified": true,
+  "opaque_response_mappings_verified": 5,
+  "report_witnesses_verified": 15,
+  "candidate_miss_BNT162b1_verified": true,
+  "representatives_checked": 500,
+  "empty_retained_with_nonempty_alias": 0,
+  "protected_files_unchanged": 6440,
+  "source_response_sha256": {
+    "TREC-COVID/results/publication_dedup_v1/official50_v1/responses/21_deduplicated_1.json": "9a201546c234a9b867570e4c462c208cee8cf4de96942dfeaa5c5d2f4f9f2958",
+    "TREC-COVID/results/publication_dedup_v1/official50_v1/responses/50_deduplicated_1.json": "d9cff39edb99d8d31eab0157a35ddc124253881c68fd588f60702478203c3188",
+    "TREC-COVID/results/publication_dedup_v1/official50_v1/responses/11_deduplicated_1.json": "8cf6340e2cf0a948ebcdfbdea67114a82d09801849d1f1ba6a42f4633b901cee",
+    "TREC-COVID/results/publication_dedup_v1/official50_v1/responses/31_deduplicated_1.json": "8036300174cd231f462d029073f913f326ab904108682bf7758843a4c472d588",
+    "TREC-COVID/results/publication_dedup_v1/official50_v1/responses/1_deduplicated_1.json": "d7dae820bc151827c721b06f0d9396e9a2db6794be69cb9b9542dc36616130c6"
+  },
+  "report_sha256": "d2a87544d8847b882058423e789c2940a355c25cc770f67d0d24c9b2279f6d8b",
+  "new_model_calls": 0,
+  "new_paid_API_calls": 0,
+  "settings_changed": false,
+  "conflicts_resolved": 0
+}

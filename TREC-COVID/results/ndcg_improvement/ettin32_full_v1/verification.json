@@ -1,0 +1,21 @@
+{
+  "protected_preexisting_files": 253,
+  "changed": [],
+  "all_preexisting_files_unchanged": true,
+  "routes": 3,
+  "complete_warmed_requests": 150,
+  "rankings_saved": 150,
+  "papers_per_ranking": 100,
+  "candidate_membership_checks_passed": true,
+  "finite_score_and_sequential_rank_checks_passed": true,
+  "controls_exact_ids_order_scores": true,
+  "pilot_reproduction": {
+    "pilot_queries": 5,
+    "pilot_repeats": 2,
+    "top100_order_changes": 0,
+    "max_abs_score_difference": 0,
+    "check": "Fresh PostgreSQL-fed complete engine versus cached-input resource pilot"
+  },
+  "metric_validation": "Established ir_measures providers cross-checked with direct arithmetic on every query",
+  "apps_changed": false
+}

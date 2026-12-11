@@ -1,0 +1,46 @@
+{
+  "source_sha256": {
+    "TREC-COVID/benchmark_quality_baseline.py": "c8a1d9afa8e7db34da377ca488ee6e087cd59abcf90952708d7c032adc08b85f",
+    "TREC-COVID/benchmark_quality_search.py": "6ba4e38b457017ac7c353f6deefa149fc8b84db0305a1f1dd1f5b37876a96d4b",
+    "TREC-COVID/download_quality_minilm.py": "9a6ea51d6227f813c95eda08d1464af8a7dcebdcf98aaf7a72ca1d5f56dcc425",
+    "TREC-COVID/evaluate_quality_improvements.py": "1bdffcc2a72c3c32d84566fa54d974f175446c1cef6b9cf82fae30d82d973601",
+    "TREC-COVID/fuse_quality_ensemble.py": "5fa842b869afaa1393e3bb6fd3d9a099a523a06ddffe1a2fad521ec0e4c44d22",
+    "TREC-COVID/fuse_quality_ranks.py": "284a50483f0d4d9f4ec5c85402df2949cc40b36a1788656315bd6d402f44e499",
+    "TREC-COVID/pilot_quality_minilm.py": "fee90646fdaea1d4a9a7264760bd4d4604da2ac0a667a62f6918e1def9a7840a",
+    "TREC-COVID/prepare_quality_candidates.py": "18dc4b9d017b990fd96b1ccfa2a09b50e0a4457359173f0872cf6ea51dbfcf63",
+    "TREC-COVID/quality_cross_encoder.py": "6408942575af91539832f64aaabd306e64b794455b8e97985e092f567e417783",
+    "TREC-COVID/quality_experiment_search.py": "acb6259dbbb642bc7e7ce651b7574ec584f0882bbeddddaf03b0d50564163c4a",
+    "TREC-COVID/quality_lexical.py": "fc4eeccd95b4914752db5c447895ddb03a083b2ad5b8c66ebba8e070b46a5a25",
+    "TREC-COVID/quality_model_worker.py": "8395d85244d6a3457db2b8c218b3cbbc216f109ee4da34d6b1da62bb9987a4c1",
+    "TREC-COVID/run_quality_lexical.py": "ebab32ae53feeb7e23113dcc76ab600edf0aeb7a21253348f1eeb2fcbbebfdb3",
+    "TREC-COVID/run_quality_minilm.py": "18b339fb0f808b793c77ad24e60bdec3f8007ffe4bbfa147fc3432cbd4de4670",
+    "TREC-COVID/run_quality_tinybert.py": "cab3fc4b249afebee78dec32c07fd1ba3af651c73afc61f0daee7b6827375793",
+    "TREC-COVID/search_quality_experiment.py": "1ed81f64296121f815eca5bde45a104bcf7367f62771bf47b5d6b4d34d473c71",
+    "TREC-COVID/test_quality_cross_encoder.py": "1f7e6a807e0edaffdfe1fbc04c0d69e1f7c27a04a4fcc07dbc0b1ba0a98f5017",
+    "TREC-COVID/test_quality_lexical.py": "9e8a2c415f64cd2b30cd0049b949be4b96545e8f6cc39d37b4b65c03507df841"
+  },
+  "main_environment": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "snowballstemmer": "3.1.1",
+    "ir_measures": "0.4.3"
+  },
+  "neural_environment": {
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "safetensors": "0.8.0"
+  },
+  "new_index_sha256": "8288fdba19c190b53a30bafb02a335c31a5c67cb174468456a54268283af7a87",
+  "model_manifest_sha256": "3f8b76ac76b672e88ccf6126410f849dd1b720ca37688550ab375a6a83df187e",
+  "results_sha256": {
+    "TREC-COVID/results/ndcg_improvement/protocol.json": "6c2e722d6ecd7cc8e7c6f748c903cba74586522e327bf4cb9d89212b059ac1e1",
+    "TREC-COVID/results/ndcg_improvement/evaluation.json": "a4385c75406393553ba86c0379598ee83df6b2413d8fbe84bf6fe39f117eb9ce",
+    "TREC-COVID/results/ndcg_improvement/live_benchmark.json": "b9f3435b5a0ac8271e5f60c7385f5325030f1237d2f71717d1c3b13879ff203f",
+    "TREC-COVID/results/ndcg_improvement/baseline_live.json": "a67b8847675348eabe74f223d2848b4385879e953e1bdb83717d56a7cdc29c65",
+    "TREC-COVID/results/ndcg_improvement/examples.json": "2105479b2d2ca69557f1bf56e9e84365a9dcf0e1e67cd7e567050603fc1dff1d",
+    "TREC-COVID/results/ndcg_improvement/REPORT.md": "46caa8907ab07c215f463697259139aa588cc0384837a5d637433bf38a9179ce",
+    "TREC-COVID/results/ndcg_improvement/preservation.json": "1c3e7d26613daa47a59cd67377db20bb84d7b4ccb8182631f6fb3dc29f910884"
+  }
+}

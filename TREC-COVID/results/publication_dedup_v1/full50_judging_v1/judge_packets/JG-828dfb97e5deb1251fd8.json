@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-828dfb97e5deb1251fd8",
+  "title": "Accuracy of comprehensive PCR analysis of nasopharyngeal and oropharyngeal swabs for CT-scan-confirmed pneumonia in elderly patients: a prospective cohort study",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 247,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Abstract Objectives We aimed to assess the accuracy of PCR detection of viruses and bacteria on nasopharyngeal and oropharyngeal swabs (NPS) for the diagnosis of pneumonia in elderly individuals. Methods We included consecutive hospitalized elderly individuals suspected of having pneumonia. At inclusion, NPS were collected from all participants and tested by PCR for the presence of viral and bacterial respiratory pathogens (index test, defined as comprehensive molecular testing). Routine diagnostic tests (blood and sputum culture, urine antigen detection) were also performed. The reference standard was the presence of pneumonia on a low-dose CT scan as assessed by two independent expert radiologists. Results The diagnosis of pneumonia was confirmed in 127 of 199 (64%) included patients (mean age 83 years, community-acquired pneumonia in 105 (83%)). A pathogen was identified by comprehensive molecular testing in 114 patients (57%) and by routine methods in 22 (11%). Comprehensive molecular testing was positive for viruses in 62 patients (31%) and for bacteria in 73 (37%). The sensitivity and specificity were 61% (95% CI 53%–69%) and 50% (95% CI 39%–61%) for comprehensive molecular testing, and 14% (95% CI 82%–21%) and 94% (95% CI 86%–98%) for routine testing, respectively. Positive likelihood ratio was 2.55 for routine methods and 1.23 for comprehensive molecular testing. Conclusion Comprehensive molecular testing of NPS increases the number of pathogens detected compared with routine methods, but results are poorly predictive of the presence of pneumonia. Hence, comprehensive molecular testing is unlikely to impact clinical decision-making (NCT02467192). Clinical Trials Registration NCT02467192."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-07",
+      "question": "My PCR report has a Ct number. What does that actually measure?",
+      "guide": {
+        "query_id": "DRAFT-07",
+        "question": "My PCR report has a Ct number. What does that actually measure?",
+        "information_need": "What the PCR cycle-threshold number measures and how it should be interpreted.",
+        "grade_2_fully_relevant": "Explanation of Ct measurement, its relationship to detected nucleic acid, assay dependence or interpretation limits. A general PCR methods paper can qualify without a COVID cohort.",
+        "grade_1_partly_relevant": "COVID studies using Ct substantively but explaining its measurement or interpretation only partly.",
+        "grade_0_not_relevant": "A bare Ct mention, a non-PCR score, or prognosis claims that provide no explanation of the measurement."
+      }
+    }
+  ]
+}

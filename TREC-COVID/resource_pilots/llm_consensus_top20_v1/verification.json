@@ -1,0 +1,71 @@
+{
+  "queries": 5,
+  "methods_checked": 6,
+  "all_rankings_have100_distinct_original_candidates": true,
+  "unchanged_tail21to100": true,
+  "exact_fraction_fusion_checked": true,
+  "fallback_included_in_all5_query_means": true,
+  "library_and_direct_metrics_agree": true,
+  "protected_files_checked": 222,
+  "changed_existing_files": [],
+  "no_labels_in_requests": true,
+  "free_model_costs_all_zero": true,
+  "streamlit_unchanged": true,
+  "full50_not_run": true,
+  "pair_checks": [
+    {
+      "query_id": "1",
+      "pair": "main",
+      "fallback": false
+    },
+    {
+      "query_id": "1",
+      "pair": "diagnostic",
+      "fallback": false
+    },
+    {
+      "query_id": "12",
+      "pair": "main",
+      "fallback": false
+    },
+    {
+      "query_id": "12",
+      "pair": "diagnostic",
+      "fallback": false
+    },
+    {
+      "query_id": "25",
+      "pair": "main",
+      "fallback": false
+    },
+    {
+      "query_id": "25",
+      "pair": "diagnostic",
+      "fallback": false
+    },
+    {
+      "query_id": "38",
+      "pair": "main",
+      "fallback": false
+    },
+    {
+      "query_id": "38",
+      "pair": "diagnostic",
+      "fallback": false
+    },
+    {
+      "query_id": "50",
+      "pair": "main",
+      "fallback": false
+    },
+    {
+      "query_id": "50",
+      "pair": "diagnostic",
+      "fallback": false
+    }
+  ],
+  "transmitted_schema_and_all_four_permutations_verified": true,
+  "offline_failure_injection_tests_passed": 7,
+  "live_retry_path_exercised": false,
+  "live_fallback_path_exercised": false
+}

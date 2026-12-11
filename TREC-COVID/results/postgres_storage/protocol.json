@@ -1,0 +1,24 @@
+{
+  "purpose": "PostgreSQL record storage with frozen local retrieval and reranking; no relevance tuning",
+  "documents": 171332,
+  "official_queries": 50,
+  "queries_previously_reused": true,
+  "candidate_depth_per_hybrid_component": 1000,
+  "rrf_k": 60,
+  "tinybert_candidates": 100,
+  "timed_results": 10,
+  "verified_results": 100,
+  "compare_used_in_timing": false,
+  "driver_lock": "results/postgres_full/requirements-postgres-lock.txt",
+  "corpus_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+  "source_sha256": {
+    "TREC-COVID/streamlit_postgres_engine.py": "ebd161cb8096c528f4a503a640fb8fecf6bee40cf89329f6f36d6d5f10b97d59",
+    "TREC-COVID/postgres_record_client.py": "04566d867123e872874710892da6e67460b9a8f337b8c2a29c554b3d7d19346a",
+    "TREC-COVID/postgres_record_worker.py": "47644b40b028c73ad6f9ba36bb6a0aea019d25bb7a27a371fbb86864506301fc",
+    "TREC-COVID/prepare_postgres_storage.py": "4d5a90a17fbebd9f2b9406309248e73598a6d763f6113bd41c3f6ebbc5f30976",
+    "TREC-COVID/verify_postgres_storage.py": "b5944e91a6398ecd1b733c77db750cf8bbc80b9527c7afb211aa933fdf1322a9",
+    "TREC-COVID/test_postgres_storage.py": "c016852a403c2655e3c3f96b29b2c1c086386756b6287a37106aeda1edef8fab",
+    "TREC-COVID/report_postgres_storage.py": "da6221a5146b9c6124eca0ad1172162edd47698daac80f66274eb532bfba7a17",
+    "TREC-COVID/app.py": "745a5f6b4fc1054caeb06c6b4086758270f6b97d1126a51829d609770502135f"
+  }
+}

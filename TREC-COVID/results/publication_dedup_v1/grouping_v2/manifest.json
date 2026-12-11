@@ -1,0 +1,33 @@
+{
+  "format_version": 1,
+  "groups_sha256": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+  "dataset": {
+    "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+    "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+    "documents": 171332,
+    "revision": 1
+  },
+  "corpus_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+  "metadata_sha256": "bd93215b369d586169b119a7f51a6cf4c61485c68fa8a88ae99abe181393c16b",
+  "metadata_release": "2020-07-16",
+  "mapping_recipe_sha256": {
+    "build_publication_groups.py": "0c3ab40aba3d6eeffa3f9dfdb84c31c3d795c1e07a10be0f0d5bd4e0e8026f44",
+    "publication_identity.py": "3efeff349d9523c02bd602c0c6347f7cd00eedf19de50fb46b4f3a1044728a61"
+  },
+  "corpus_documents": 171332,
+  "publication_groups": 151666,
+  "non_singleton_groups": 19448,
+  "records_in_non_singleton_groups": 39114,
+  "redundant_record_count": 19666,
+  "group_size_counts": {
+    "2": 19230,
+    "3": 218
+  },
+  "member_evidence_path": "member_evidence.json",
+  "member_evidence_sha256": "088efaac016217f78b3d12a3930d5c11addc0fcd8424d9585188bfe25195d547",
+  "representative_policy": "Completeness-ranked representative is audit only; runtime retains highest-ranked original candidate from each group.",
+  "matching_policy": "V1 exact rules preserved. Limited bilingual full-title/segment or explicit coronavirus disease2019 acronym expansion additionally requires a shared single recorded S2 work ID and identical corroborated author/year. S2 is auxiliary, never an authoritative publication ID or sufficient alone. Whole-component publication ID/version/S2/author/year conflicts reject new merges. No arbitrary substring or fuzzy title grouping.",
+  "title_variant_group_count": 686,
+  "qrels_queries_rankings_or_feedback_read": false,
+  "original_data_modified": false
+}

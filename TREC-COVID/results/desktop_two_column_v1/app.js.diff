@@ -1,0 +1,11 @@
+--- previous/app.js
++++ current/app.js
+@@ -192,7 +192,7 @@
+ 
+   root.querySelector('.cp-form').addEventListener('submit',startSearch);
+   query.addEventListener('input',updateQueryContext);
+-  root.querySelector('.cp-example-button').addEventListener('click',()=>{query.value=example;query.focus();error.hidden=true;query.removeAttribute('aria-invalid');});
++  root.querySelectorAll('.cp-example-button').forEach(button=>button.addEventListener('click',()=>{query.value=button.dataset.exampleQuery||example;query.focus();error.hidden=true;query.removeAttribute('aria-invalid');}));
+   root.querySelector('.cp-brand').addEventListener('click',()=>{
+     if (state.loading) return;
+     state.result=null;state.reading=null;query.value='';error.hidden=true;render();query.focus();window.scrollTo({top:0});

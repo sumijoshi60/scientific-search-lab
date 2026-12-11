@@ -1,0 +1,89 @@
+{
+  "before_batch16": {
+    "queries": 5,
+    "mean_seconds": 4.755755275255069,
+    "median_seconds": 5.009349667001516,
+    "fastest_seconds": 3.9933453330304474,
+    "slowest_seconds": 5.258631084114313,
+    "mean_local_seconds": 2.2771883168723432,
+    "mean_access_seconds": 0.0006841750349849462,
+    "mean_counter_seconds": 0.33228305843658745,
+    "mean_generation_seconds": 2.1442600252106785,
+    "api_calls": 5,
+    "retries": 0,
+    "fallbacks": 0,
+    "invalid_outputs": 0,
+    "metrics": {
+      "nDCG@10": 0.738725197753017,
+      "Recall@100": 0.07982165531960113,
+      "RR@10": 1.0
+    },
+    "known_cost_usd": "0.0058127",
+    "unknown_cost_queries": 0
+  },
+  "after_batch8": {
+    "queries": 5,
+    "mean_seconds": 4.375420949794352,
+    "median_seconds": 4.262870833044872,
+    "fastest_seconds": 4.047035583062097,
+    "slowest_seconds": 4.844172083074227,
+    "mean_local_seconds": 2.128997091623023,
+    "mean_access_seconds": 0.00049231699667871,
+    "mean_counter_seconds": 0.3756593085825443,
+    "mean_generation_seconds": 1.8686480165459216,
+    "api_calls": 5,
+    "retries": 0,
+    "fallbacks": 0,
+    "invalid_outputs": 0,
+    "metrics": {
+      "nDCG@10": 0.7219049794883465,
+      "Recall@100": 0.07982165531960113,
+      "RR@10": 1.0
+    },
+    "known_cost_usd": "0.0058127",
+    "unknown_cost_queries": 0
+  },
+  "per_query": [
+    {
+      "query_id": "1",
+      "before_seconds": 4.502580292057246,
+      "after_seconds": 4.1184550418984145,
+      "seconds_saved": 0.3841252501588315,
+      "final_ranking_identical": false
+    },
+    {
+      "query_id": "12",
+      "before_seconds": 3.9933453330304474,
+      "after_seconds": 4.047035583062097,
+      "seconds_saved": -0.053690250031650066,
+      "final_ranking_identical": false
+    },
+    {
+      "query_id": "25",
+      "before_seconds": 5.014870000071824,
+      "after_seconds": 4.844172083074227,
+      "seconds_saved": 0.17069791699759662,
+      "final_ranking_identical": false
+    },
+    {
+      "query_id": "38",
+      "before_seconds": 5.009349667001516,
+      "after_seconds": 4.262870833044872,
+      "seconds_saved": 0.7464788339566439,
+      "final_ranking_identical": false
+    },
+    {
+      "query_id": "50",
+      "before_seconds": 5.258631084114313,
+      "after_seconds": 4.60457120789215,
+      "seconds_saved": 0.6540598762221634,
+      "final_ranking_identical": false
+    }
+  ],
+  "settings_unchanged": true,
+  "Compare_disabled": true,
+  "protected_files_unchanged": true,
+  "paid_calls_during_prepare": 0,
+  "attempts_recorded": 5,
+  "scope": "Same five queries and warmed actual Streamlit engine; historical batch16 comparison, not interleaved A/B. Engine response time excludes browser rendering and initial loading. No extra API warm-up."
+}

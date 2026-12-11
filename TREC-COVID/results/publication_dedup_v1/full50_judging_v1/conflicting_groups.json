@@ -1,0 +1,75 @@
+[
+  {
+    "target_key": "DRAFT-39|pub:a04ebc963e70336cfcfbdb0c",
+    "query_id": "DRAFT-39",
+    "publication_group": "pub:a04ebc963e70336cfcfbdb0c",
+    "returned_paper_ids": [
+      "0oiq44gl"
+    ],
+    "eligibility_positions": [
+      {
+        "paper_id": "0oiq44gl",
+        "variant": "reference",
+        "view": "raw_top10",
+        "rank": 5
+      },
+      {
+        "paper_id": "0oiq44gl",
+        "variant": "reference",
+        "view": "stable_collapsed_top10",
+        "rank": 3
+      },
+      {
+        "paper_id": "0oiq44gl",
+        "variant": "deduplicated",
+        "view": "raw_top10",
+        "rank": 2
+      },
+      {
+        "paper_id": "0oiq44gl",
+        "variant": "deduplicated",
+        "view": "stable_collapsed_top10",
+        "rank": 2
+      }
+    ],
+    "publication_alias_ids": [
+      "0oiq44gl",
+      "xb9iz785"
+    ],
+    "known_alias_rows": [
+      {
+        "query_id": "DRAFT-39",
+        "packet_id": "DRAFT-39-P011",
+        "grade": 2,
+        "status": "graded",
+        "evidence_excerpt": "dengue NS1, IgM, and IgG tests should be used to distinguish those with atypical symptoms",
+        "rationale": "Explicitly compares overlapping dengue/COVID presentations and recommends SARS-CoV-2 PCR alongside dengue antigen/antibody testing to avoid diagnostic confusion.",
+        "uncertainty": "Commentary synthesises cited cases; cited-case descriptions and test performance are not independently validated here.",
+        "assessor_type": "AI",
+        "human_validated": false,
+        "evidence_scope": "verified_full_text",
+        "assessment_source": "judgments/DRAFT-39.json",
+        "paper_id": "xb9iz785",
+        "source_path": "TREC-COVID/results/fulltext_judging_v1/sources/parsed_78288ec9357ab6a2c123cb72a82b3a9e0d678e5ec50f1cdc2b354a0057e507b7.json",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai%3Apubmedcentral.nih.gov%3A7218187&metadataPrefix=pmc",
+        "source_sha256": "ee90b6b3b712b32a5cd99b01dd679dfcc2dbc781666ecc1b3cf106914160d3a5",
+        "source_locator": "/article/body/p[1]"
+      },
+      {
+        "query_id": "DRAFT-39",
+        "packet_id": "DRAFT-39-P034",
+        "grade": 1,
+        "status": "graded",
+        "evidence_excerpt": "patients shared the same symptoms",
+        "rationale": "Alerts to dengue/COVID overlap but provides no distinguishing reasoning/test details.",
+        "uncertainty": "",
+        "assessor_type": "AI",
+        "human_validated": false,
+        "evidence_scope": "title_and_abstract",
+        "assessment_source": "judgments/DRAFT-39.json",
+        "paper_id": "0oiq44gl"
+      }
+    ],
+    "reason": "Existing known alias grades disagree; no automatic regrading."
+  }
+]

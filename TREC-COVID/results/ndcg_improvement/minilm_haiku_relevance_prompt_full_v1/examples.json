@@ -1,0 +1,390 @@
+[
+  {
+    "query_id": "21",
+    "query": "what are the mortality rates overall and in specific populations",
+    "metrics": {
+      "MiniLM + Haiku: clearer relevance prompt": {
+        "Recall@100": 0.09206349206349207,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku: original prompt": {
+        "Recall@100": 0.09206349206349207,
+        "nDCG@10": 0.8572048559638628,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.09206349206349207,
+        "nDCG@10": 0.6028078051365983,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.09206349206349207,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "eet3v4cs",
+        "title": "Global, regional, and national under-5 mortality, adult mortality, age-specific mortality, and life expectancy, 1970-2016: a systematic analysis for the Global Burden of Disease Study 2016.",
+        "judgment": 2,
+        "minilm_rank": 1,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 1,
+          "MiniLM + Haiku: original prompt": 1,
+          "MiniLM alone": 1,
+          "Ettin fusion + Nemotron20": 14
+        }
+      },
+      {
+        "document_id": "0o3wjvpx",
+        "title": "EXCESS MORTALITY FROM COVID-19. WEEKLY EXCESS DEATH RATES BY AGE AND SEX FOR SWEDEN.",
+        "judgment": 2,
+        "minilm_rank": 15,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 2,
+          "MiniLM + Haiku: original prompt": 9,
+          "MiniLM alone": 15,
+          "Ettin fusion + Nemotron20": 8
+        }
+      },
+      {
+        "document_id": "t9qdiz7n",
+        "title": "How Large Was the Mortality Increase Directly and Indirectly Caused by the COVID-19 Epidemic? An Analysis on All-Causes Mortality Data in Italy",
+        "judgment": 2,
+        "minilm_rank": 19,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 3,
+          "MiniLM + Haiku: original prompt": 3,
+          "MiniLM alone": 19,
+          "Ettin fusion + Nemotron20": 6
+        }
+      },
+      {
+        "document_id": "ekxz577j",
+        "title": "How Large Was the Mortality Increase Directly and Indirectly Caused by the COVID-19 Epidemic? An Analysis on All-Causes Mortality Data in Italy",
+        "judgment": 2,
+        "minilm_rank": 20,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 4,
+          "MiniLM + Haiku: original prompt": 2,
+          "MiniLM alone": 20,
+          "Ettin fusion + Nemotron20": 5
+        }
+      },
+      {
+        "document_id": "qsk9lmsc",
+        "title": "Estimating excess 1-year mortality associated with the COVID-19 pandemic according to underlying conditions and age: a population-based cohort study",
+        "judgment": 2,
+        "minilm_rank": 10,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 5,
+          "MiniLM + Haiku: original prompt": 4,
+          "MiniLM alone": 10,
+          "Ettin fusion + Nemotron20": 43
+        }
+      },
+      {
+        "document_id": "ml4fpf2o",
+        "title": "Estimating excess 1-year mortality associated with the COVID-19 pandemic according to underlying conditions and age: a population-based cohort study",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 6,
+          "MiniLM + Haiku: original prompt": 5,
+          "MiniLM alone": 12,
+          "Ettin fusion + Nemotron20": 46
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "9",
+    "query": "how has COVID-19 affected Canada",
+    "metrics": {
+      "MiniLM + Haiku: clearer relevance prompt": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.6172839611614819,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku: original prompt": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.5388856921828065,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.15457433957839825,
+        "RR@10": 0.2
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.20418848167539266,
+        "nDCG@10": 0.6029875921795632,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "h6g65f9w",
+        "title": "Estimation of COVID-19-induced depletion of hospital resources in Ontario, Canada",
+        "judgment": 1,
+        "minilm_rank": 11,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 1,
+          "MiniLM + Haiku: original prompt": 1,
+          "MiniLM alone": 11,
+          "Ettin fusion + Nemotron20": 35
+        }
+      },
+      {
+        "document_id": "u2upcaod",
+        "title": "Potential magnitude of COVID-19-induced healthcare resource depletion in Ontario, Canada",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 2,
+          "MiniLM + Haiku: original prompt": 3,
+          "MiniLM alone": 12,
+          "Ettin fusion + Nemotron20": 30
+        }
+      },
+      {
+        "document_id": "gpxxdebo",
+        "title": "Estimation of COVID-19-induced depletion of hospital resources in Ontario, Canada.",
+        "judgment": 2,
+        "minilm_rank": 14,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 3,
+          "MiniLM + Haiku: original prompt": 2,
+          "MiniLM alone": 14,
+          "Ettin fusion + Nemotron20": 40
+        }
+      },
+      {
+        "document_id": "ieobv7q8",
+        "title": "COVID-19 in Canada: Predictions for the future and control lessons from Asia",
+        "judgment": 2,
+        "minilm_rank": 5,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 4,
+          "MiniLM + Haiku: original prompt": 12,
+          "MiniLM alone": 5,
+          "Ettin fusion + Nemotron20": 2
+        }
+      },
+      {
+        "document_id": "54obt430",
+        "title": "Assessing the burden of COVID-19 in Canada",
+        "judgment": 2,
+        "minilm_rank": 8,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 5,
+          "MiniLM + Haiku: original prompt": 5,
+          "MiniLM alone": 8,
+          "Ettin fusion + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "el11o2cg",
+        "title": "COVID-19 Pandemic: Global Impact and Potential Implications for Cardiovascular Disease in Canada",
+        "judgment": 2,
+        "minilm_rank": 13,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 6,
+          "MiniLM + Haiku: original prompt": 4,
+          "MiniLM alone": 13,
+          "Ettin fusion + Nemotron20": 19
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "43",
+    "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+    "metrics": {
+      "MiniLM + Haiku: clearer relevance prompt": {
+        "Recall@100": 0.24110671936758893,
+        "nDCG@10": 0.8701249883466593,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku: original prompt": {
+        "Recall@100": 0.24110671936758893,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.24110671936758893,
+        "nDCG@10": 0.8136152663221259,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.24110671936758893,
+        "nDCG@10": 0.8899541168509599,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "ypzpui37",
+        "title": "Home is not always a haven: The domestic violence crisis amid the COVID-19 pandemic",
+        "judgment": 2,
+        "minilm_rank": 16,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 1,
+          "MiniLM + Haiku: original prompt": 1,
+          "MiniLM alone": 16,
+          "Ettin fusion + Nemotron20": 25
+        }
+      },
+      {
+        "document_id": "er50rvxw",
+        "title": "Domestic violence amid COVID-19.",
+        "judgment": 2,
+        "minilm_rank": 17,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 2,
+          "MiniLM + Haiku: original prompt": 2,
+          "MiniLM alone": 17,
+          "Ettin fusion + Nemotron20": 11
+        }
+      },
+      {
+        "document_id": "ekajojon",
+        "title": "When Stay-at-Home Orders Leave Victims Unsafe at Home: Exploring the Risk and Consequences of Intimate Partner Violence during the COVID-19 Pandemic",
+        "judgment": 2,
+        "minilm_rank": 1,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 3,
+          "MiniLM + Haiku: original prompt": 3,
+          "MiniLM alone": 1,
+          "Ettin fusion + Nemotron20": 9
+        }
+      },
+      {
+        "document_id": "miem1poh",
+        "title": "The impact of the Covid-19 pandemic on domestic violence: The dark side of home isolation during quarantine.",
+        "judgment": 2,
+        "minilm_rank": 2,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 4,
+          "MiniLM + Haiku: original prompt": 4,
+          "MiniLM alone": 2,
+          "Ettin fusion + Nemotron20": 6
+        }
+      },
+      {
+        "document_id": "onxosato",
+        "title": "The impact of the Covid-19 pandemic on domestic violence: The dark side of home isolation during quarantine",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 5,
+          "MiniLM + Haiku: original prompt": 5,
+          "MiniLM alone": 3,
+          "Ettin fusion + Nemotron20": 7
+        }
+      }
+    ]
+  },
+  {
+    "query_id": "29",
+    "query": "which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?",
+    "metrics": {
+      "MiniLM + Haiku: clearer relevance prompt": {
+        "Recall@100": 0.09271523178807947,
+        "nDCG@10": 0.793584067764911,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku: original prompt": {
+        "Recall@100": 0.09271523178807947,
+        "nDCG@10": 0.8716131363261199,
+        "RR@10": 1.0
+      },
+      "MiniLM alone": {
+        "Recall@100": 0.09271523178807947,
+        "nDCG@10": 0.8889850296162729,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron20": {
+        "Recall@100": 0.09271523178807947,
+        "nDCG@10": 0.8500474841512529,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "38d6gb7o",
+        "title": "A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing",
+        "judgment": 2,
+        "minilm_rank": 1,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 1,
+          "MiniLM + Haiku: original prompt": 1,
+          "MiniLM alone": 1,
+          "Ettin fusion + Nemotron20": 3
+        }
+      },
+      {
+        "document_id": "eje3i558",
+        "title": "A SARS-CoV-2 protein interaction map reveals targets for drug repurposing.",
+        "judgment": 1,
+        "minilm_rank": 4,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 2,
+          "MiniLM + Haiku: original prompt": 3,
+          "MiniLM alone": 4,
+          "Ettin fusion + Nemotron20": 2
+        }
+      },
+      {
+        "document_id": "7qd8z5e7",
+        "title": "A SARS-CoV-2 protein interaction map reveals targets for drug repurposing",
+        "judgment": 2,
+        "minilm_rank": 2,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 3,
+          "MiniLM + Haiku: original prompt": 2,
+          "MiniLM alone": 2,
+          "Ettin fusion + Nemotron20": 1
+        }
+      },
+      {
+        "document_id": "qrfx165d",
+        "title": "Identifying Human Interactors of SARS-CoV-2 Proteins and Drug Targets for COVID-19 using Network-Based Label Propagation",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 4,
+          "MiniLM + Haiku: original prompt": 5,
+          "MiniLM alone": 3,
+          "Ettin fusion + Nemotron20": 5
+        }
+      },
+      {
+        "document_id": "kc2r034w",
+        "title": "Computational target-based drug repurposing of elbasvir, an antiviral drug predicted to bind multiple SARS-CoV-2 proteins.",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 5,
+          "MiniLM + Haiku: original prompt": 6,
+          "MiniLM alone": 12,
+          "Ettin fusion + Nemotron20": 14
+        }
+      },
+      {
+        "document_id": "4yuw7jo3",
+        "title": "Network-based drug repurposing for novel coronavirus 2019-nCoV/SARS-CoV-2",
+        "judgment": 2,
+        "minilm_rank": 14,
+        "ranks": {
+          "MiniLM + Haiku: clearer relevance prompt": 6,
+          "MiniLM + Haiku: original prompt": 4,
+          "MiniLM alone": 14,
+          "Ettin fusion + Nemotron20": 30
+        }
+      }
+    ]
+  }
+]

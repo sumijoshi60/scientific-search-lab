@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-21576e0866a78e88b2f8",
+  "title": "COVID-19 and Asthma: Reflection During the Pandemic",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 151,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Coronavirus disease 2019 (COVID-19) is a global pandemic infectious disease caused by severe acute respiratory syndrome coronavirus-2 (SARS-CoV-2), and abnormal, overactivated innate immunity and \"cytokine storms\" have been proposed as potential pathological mechanisms for rapid COVID-19 progression. Theoretically, asthmatic patients should have increased susceptibility and severity for SARS-CoV-2 infection due to a deficient antiviral immune response and the tendency for exacerbation elicited by common respiratory viruses. However, existing studies have not shown an expected prevalence of asthmatic individuals among COVID-19 patients. Certain aspects of type 2 immune response, including type 2 cytokines (IL-4, IL-13, etc.) and accumulation of eosinophils, might provide potential protective effects against COVID-19. Furthermore, conventional therapeutics for asthma, including inhaled corticosteroids, allergen immunotherapy (AIT), and anti-IgE monoclonal antibody, might also reduce the risks of asthmatics suffering infection of the virus through alleviating inflammation or enhancing antiviral defense. The interactions between COVID-19 and asthma deserve further attention and clarification."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-35",
+      "question": "Should someone with asthma keep using their regular inhaler if they get COVID?",
+      "guide": {
+        "query_id": "DRAFT-35",
+        "question": "Should someone with asthma keep using their regular inhaler if they get COVID?",
+        "information_need": "Whether maintenance asthma inhalers should be continued when a person has COVID.",
+        "grade_2_fully_relevant": "Continuation/withdrawal decisions, maintenance-inhaler safety or guidance for people with asthma and COVID.",
+        "grade_1_partly_relevant": "Asthma/COVID risk or respiratory medication evidence without a clear maintenance-treatment decision.",
+        "grade_0_not_relevant": "Systemic steroid trials in hospitalised non-asthma populations alone, or unrelated antiviral therapy."
+      }
+    }
+  ]
+}

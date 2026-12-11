@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "query_count": 50,
+  "search_count": 100,
+  "exact_full_query_inventory": true,
+  "all_original_known_judgment_dictionaries_preserved": true,
+  "all_original_pairs_retained": true,
+  "same_before_after_publication_pools": true,
+  "all_metric_intervals_nested": true,
+  "interval_nesting_checks": 1836,
+  "protected_old_files_unchanged": 2865,
+  "rankings_or_judgments_modified": false,
+  "network_calls": 0,
+  "credential_access": false,
+  "input_sha256": {
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/publication_dedup_v1/full50_v1/input.json": "31b05175fe1e6a31666178be6b7266e37637d5d8edc646ea79c2d6c581d551ff",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/top10_fulltext_followup_v1/ai_relevance_judgments_v3.json": "5521cb86f8febe8dd887716b6086fe94982baa11c7dc0c9acc03a5312da3ac1c",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/publication_dedup_v1/full50_judging_v1/ai_relevance_judgments_v4.json": "9291fea81b3152696c8008034ebb2f42a482fbc5e06e429553839878ea6e59ad",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/publication_dedup_v1/full50_v1/protected_before.json": "5bb925fa4c7d53b738d56c1a67bc92d08b09c899e1632bd506e7bc78c42f36a8",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/publication_dedup_v1/grouping_v2/groups.json": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/publication_dedup_v1/grouping_v2/manifest.json": "ebb6ac616ace27c00dcf7883b1dbb9c41ab0b99a49ccf03e7b7bcdc50c1d6d5a",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/evaluate_publication_dedup.py": "01cc7f6170e51c9c6365dbde9384add83d7572a033258cefffea8609b1228e21",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/new_questions_stage_eval_v1/unknown_metrics.py": "dde24b6f73a222e85ecaba1f37253993b25b4462bc4c810766f7e6cfd8464063",
+    "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/results/publication_dedup_v1/full50_eval_v1/evaluate_full50.py": "90b92590c1273b3f1e2f4dc11e13ec145a27c6ee216f8783fdc25bc7596e85b6"
+  },
+  "output_sha256": {
+    "after_judging.json": "466897ea8d355c4b4d3e9525c6f05f08327fe9845ca349ee578afed965f50610",
+    "REPORT.md": "f8ef295ebe369de93e9dc4b2c322a3fd3d8ff7655b01b430ac4bc2d398b241fe",
+    "before_judging.json": "55725f0ad10f37d4244598c562a020666698253cd75bc38828b60833e4c1334f",
+    "comparison.json": "15457e4b831737f46d8cadb38b01fa65953ecdb566ea5cbe1a5245b4930786a2"
+  }
+}

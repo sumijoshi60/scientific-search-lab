@@ -1,0 +1,7 @@
+{
+  "note": "Label-aware diagnostic oracle only after inference, not an evaluated search method and never sent to models",
+  "oracle_ndcg_at10": {
+    "MiniLM top20": 0.9525833763356347,
+    "Ettin fusion top20": 0.9636197316852392
+  }
+}

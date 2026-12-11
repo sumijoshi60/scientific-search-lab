@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "groups_sha256": "7ce58cf8ec03224acf420807d0285cde6b3239d8127f755d0cc6dc91c5431618",
+  "dataset": {
+    "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+    "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+    "documents": 171332,
+    "revision": 1
+  },
+  "corpus_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+  "metadata_sha256": "bd93215b369d586169b119a7f51a6cf4c61485c68fa8a88ae99abe181393c16b",
+  "metadata_release": "2020-07-16",
+  "mapping_recipe_sha256": {
+    "build_publication_groups.py": "5e72b2e0d9e6de3aa7e51d7c4d4116887602ee152ff5cb3fa041074273b60a2c",
+    "publication_identity.py": "2dc01714d4a613be9e5afe38de6f2eedbd9dc741843b8db3ff2c692cb7cfc641"
+  },
+  "corpus_documents": 171332,
+  "publication_groups": 152352,
+  "non_singleton_groups": 18802,
+  "records_in_non_singleton_groups": 37782,
+  "redundant_record_count": 18980,
+  "group_size_counts": {
+    "2": 18624,
+    "3": 178
+  },
+  "member_evidence_path": "member_evidence.json",
+  "member_evidence_sha256": "3ba4a054f52a9a4d08a94e57446e11f489372992a102ebdb1cad412a7d32a7e4",
+  "representative_policy": "Completeness-ranked representative is audit only; runtime retains highest-ranked original candidate from each group.",
+  "matching_policy": "Coherent shared exact publication IDs plus normalized exact title, or distinctive exact title + corroborated author/year. Component-wide identifier and known preprint/journal conflicts reject merging. No fuzzy title grouping.",
+  "qrels_queries_rankings_or_feedback_read": false,
+  "original_data_modified": false
+}

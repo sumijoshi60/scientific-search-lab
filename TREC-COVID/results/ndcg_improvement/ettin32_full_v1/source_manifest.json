@@ -1,0 +1,32 @@
+{
+  "new_sources_sha256": {
+    "TREC-COVID/ettin_reranker.py": "3ad058472aae9a5f1be932b54fcc01c8b3ad9e94635c76df4213081ae6134077",
+    "TREC-COVID/ettin_model_worker.py": "7bf70db8ae5c13f3d90b9349136aeb4d07fdf60402d7ab8927c1d6b0d529a09c",
+    "TREC-COVID/ettin_quality_search.py": "61889985626998e343b96df477474f60d82514a4246bc43a6144cdcf273f066a",
+    "TREC-COVID/run_ettin_full.py": "b956d249e885930de7e32bd593afe35eadcdc6bf11d8b5bdbb7aa7ab06d53957",
+    "TREC-COVID/evaluate_ettin_full.py": "600d0f0c2ed49e112ddce6746de45bc19923e615864ff6a106f0b455ef76ebe7",
+    "TREC-COVID/search_ettin_quality.py": "6a324b0619b5ba9b231fb5cca4f58993f785a6a56274f75bf949b889929b607c"
+  },
+  "artifacts_sha256": {
+    "protected_before.json": "d9b1ce61aeaa06f2bb2de50c9d932bf0ced508e76234def85a4d20f798e564ba",
+    "REPORT.md": "76bc900027a2dcf3d0711b435f00600c1b9775219d2dadf17d673874fae7f60d",
+    "examples.json": "f6c1d4e249095650abb265a12230005dc8ccfaec0961aae30b7a61ee724d60f0",
+    "measurements.json": "49a087dedf68ca38bb1c80ecbc6fd6ded8163013b941aeb675eadef13110d5b8",
+    "measurements.partial.json": "49a087dedf68ca38bb1c80ecbc6fd6ded8163013b941aeb675eadef13110d5b8",
+    "comparison.json": "dde76f7dca4fe9f7a2544c3635bf9371932db1996dc0d9ed8411e9949aab4154",
+    "protocol.json": "09adc147ed5ed07b973780a5ffb5045ee42e1357c7ffed9bc2a087d6e8cb34ee",
+    "verification.json": "5cae198d823aba6ce0f8a76377eeb2dc876a295f0c35f484436eaebeca459f88",
+    "pilot_reproduction.json": "581f3a514b33225ce54e908a5b8b985e7ebf1b94f9d8ef71535ec07a85a669d3",
+    "completion.json": "622fcf49e835112981779ec04817dda6c2d2838a4cbfc56b7cf5ebe0c5691d0d",
+    "minilm/measurements.json": "3444ec12bc57e5c111b9646a37b23d341fe0366ae9998d7ff5f641b560c83820",
+    "minilm/rankings.tsv": "0b456c2f8b16432654fb4058ea00a257fa3b89492c608718a16772471f1847ab",
+    "minilm/evaluation.json": "5a2a06899ef97282a50ba019245064638290c07b3c1a2e7b945377ee79935e0c",
+    "ettin/measurements.json": "10cb4e3a31470de3929a3f692f12c31538fcc989c392a8e3b0db5b3a6b50a4e5",
+    "ettin/rankings.tsv": "2192a085ee7cf5d688c4a5a28778b4fdd9326b26971c04821f0332fa744955d2",
+    "ettin/evaluation.json": "22e50e6838bcba97b7ef27649de06d2e4d07bddad3f725e604b10a9ec0e2e594",
+    "best_fusion/measurements.json": "06585508e242716ff256c0b9aea60399b743efe26a8ba7de04f339b2e0671902",
+    "best_fusion/rankings.tsv": "65eb329f5779e949f17efa8b7656d72a1cb2aa7eab94c973143b7d9b1ea09a87",
+    "best_fusion/evaluation.json": "9afe7fc83b0d5f6adc83cd9d6190ac8aaf2c7924173b24e8fadd63004d9fcdcd"
+  },
+  "pilot_model_manifest_sha256": "670b8de6e0f8b12ef3a11bcfb4605501b51cf0c43bb27d8e066572028b45fed5"
+}

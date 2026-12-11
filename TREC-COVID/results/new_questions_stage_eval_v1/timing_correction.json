@@ -1,0 +1,9 @@
+{
+  "reason": "Independent audit found durable benchmark ledger/payload/response writes inside Haiku generation timing. Preserve raw times and remove wrapper instrumentation using measured native-request timings, without rerunning paid calls.",
+  "raw": "local MiniLM request_seconds + Haiku trace.seconds",
+  "corrected": "raw - trace.generation_seconds + sum(attempt.seconds for the same query)",
+  "native_attempt_seconds": "Measured around existing HaikuLiveClient._request only; elapsed sampled immediately before response/ledger writes.",
+  "scope": "Derived checkpoint-corrected warmed algorithm/backend latency; model loading/browser/checkpoint I/O excluded. Not measured end-to-end Streamlit/browser latency.",
+  "production_settings_changed": false,
+  "extra_paid_requests": 0
+}

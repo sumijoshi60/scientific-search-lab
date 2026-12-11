@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-d1548921e6aec102cb0d",
+  "title": "Temporary reduction in fine particulate matter due to ‘anthropogenic emissions switch-off’ during COVID-19 lockdown in Indian cities",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 204,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "The COVID-19 pandemic elicited a global response to limit associated mortality, with social distancing and lockdowns being imposed. In India, human activities were restricted from late March 2020. This ‘anthropogenic emissions switch-off’ presented an opportunity to investigate impacts of COVID-19 mitigation measures on ambient air quality in five Indian cities (Chennai, Delhi, Hyderabad, Kolkata, and Mumbai), using in-situ measurements from 2015 to 2020. For each year, we isolated, analysed and compared fine particulate matter (PM(2.5)) concentration data from 25 March to 11 May, to elucidate the effects of the lockdown. Like other global cities, we observed substantial reductions in PM(2.5) concentrations, from 19 to 43% (Chennai), 41–53 % (Delhi), 26–54 % (Hyderabad), 24–36 % (Kolkata), and 10–39 % (Mumbai). Generally, cities with larger traffic volumes showed greater reductions. Aerosol loading decreased by 29 % (Chennai), 11 % (Delhi), 4% (Kolkata), and 1% (Mumbai) against 2019 data. Health and related economic impact assessments indicated 630 prevented premature deaths during lockdown across all five cities, valued at 0.69 billion USD. Improvements in air quality may be considered a temporary lockdown benefit as revitalising the economy could reverse this trend. Regulatory bodies must closely monitor air quality levels, which currently offer a baseline for future mitigation plans."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-41",
+      "question": "Did air pollution drop when cities went into lockdown?",
+      "guide": {
+        "query_id": "DRAFT-41",
+        "question": "Did air pollution drop when cities went into lockdown?",
+        "information_need": "Whether lockdown changed ambient air pollution in cities.",
+        "grade_2_fully_relevant": "Measured or modelled pollution changes during restrictions, including increases, decreases or no change, with a meaningful temporal/comparison basis.",
+        "grade_1_partly_relevant": "Urban emissions/mobility/policy information without direct air-quality results.",
+        "grade_0_not_relevant": "Weather effects on viral survival/transmission or pollution-health associations without lockdown-related air-quality change."
+      }
+    }
+  ]
+}

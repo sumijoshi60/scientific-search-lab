@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "source": "Offline HTTP replay, real UI/adapter/base-response processing",
+  "cases": [
+    {
+      "query_id": "9",
+      "count": 5,
+      "compare": false,
+      "fallback": false,
+      "ids_match_saved": true
+    },
+    {
+      "query_id": "1",
+      "count": 20,
+      "compare": true,
+      "fallback": false,
+      "ids_match_saved": true
+    },
+    {
+      "query_id": "3",
+      "count": 10,
+      "compare": true,
+      "fallback": true,
+      "ids_match_saved": true
+    }
+  ],
+  "compare_shares_one_base_search": true,
+  "zero_API_on_prepare_or_legacy": true,
+  "free_quota_fallback_checked": true
+}

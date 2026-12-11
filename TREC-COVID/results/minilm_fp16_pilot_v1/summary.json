@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "queries": 5,
+  "repeats_per_query": 3,
+  "batch_size": 8,
+  "results": {
+    "fp32": {
+      "mean_seconds": 2.2560912582091985,
+      "median_seconds": 2.3055303748697042,
+      "p95_seconds": 2.4908324456075204,
+      "memory": {
+        "peak_rss_bytes": 500662272,
+        "observed_mps_tensor_peak_bytes": 91265536,
+        "observed_mps_driver_peak_bytes": 1107951616
+      },
+      "parameter_bytes": 90854404,
+      "metrics": {
+        "nDCG@10": 0.6579835692377617,
+        "Recall@100": 0.07982165531960113,
+        "RR@10": 0.85
+      },
+      "per_query_mean_seconds": {
+        "1": 2.1043613743192204,
+        "12": 2.3327465140415975,
+        "25": 2.354241222376004,
+        "38": 2.2430639302668474,
+        "50": 2.2460432500423244
+      },
+      "repeat_order_changes": 0
+    },
+    "fp16": {
+      "mean_seconds": 1.8159170777226488,
+      "median_seconds": 1.7874174169264734,
+      "p95_seconds": 1.9694620662136002,
+      "memory": {
+        "peak_rss_bytes": 594280448,
+        "observed_mps_tensor_peak_bytes": 45686272,
+        "observed_mps_driver_peak_bytes": 1091174400
+      },
+      "parameter_bytes": 45427202,
+      "metrics": {
+        "nDCG@10": 0.6579835692377617,
+        "Recall@100": 0.07982165531960113,
+        "RR@10": 0.85
+      },
+      "per_query_mean_seconds": {
+        "1": 1.7247135279079278,
+        "12": 1.769517513923347,
+        "25": 1.9689693190157413,
+        "38": 1.8601445280946791,
+        "50": 1.7562404996715486
+      },
+      "repeat_order_changes": 0
+    }
+  },
+  "comparisons": [
+    {
+      "query_id": "1",
+      "query": "what is the origin of COVID-19",
+      "top20_identical_order": true,
+      "top20_common_papers": 20,
+      "top20_matching_positions": 20,
+      "top10_identical_order": true,
+      "all100_identical_order": false,
+      "entered_top20": [],
+      "left_top20": [],
+      "max_absolute_score_difference": 0.005458831787109375,
+      "rank_changes": []
+    },
+    {
+      "query_id": "12",
+      "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+      "top20_identical_order": true,
+      "top20_common_papers": 20,
+      "top20_matching_positions": 20,
+      "top10_identical_order": true,
+      "all100_identical_order": false,
+      "entered_top20": [],
+      "left_top20": [],
+      "max_absolute_score_difference": 0.006412029266357422,
+      "rank_changes": []
+    },
+    {
+      "query_id": "25",
+      "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+      "top20_identical_order": false,
+      "top20_common_papers": 20,
+      "top20_matching_positions": 18,
+      "top10_identical_order": false,
+      "all100_identical_order": false,
+      "entered_top20": [],
+      "left_top20": [],
+      "max_absolute_score_difference": 0.004420757293701172,
+      "rank_changes": [
+        {
+          "document_id": "og92zxnf",
+          "fp32_rank": 10,
+          "fp16_rank": 11
+        },
+        {
+          "document_id": "vogum3ir",
+          "fp32_rank": 11,
+          "fp16_rank": 10
+        }
+      ]
+    },
+    {
+      "query_id": "38",
+      "query": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+      "top20_identical_order": true,
+      "top20_common_papers": 20,
+      "top20_matching_positions": 20,
+      "top10_identical_order": true,
+      "all100_identical_order": false,
+      "entered_top20": [],
+      "left_top20": [],
+      "max_absolute_score_difference": 0.006335258483886719,
+      "rank_changes": []
+    },
+    {
+      "query_id": "50",
+      "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+      "top20_identical_order": true,
+      "top20_common_papers": 20,
+      "top20_matching_positions": 20,
+      "top10_identical_order": true,
+      "all100_identical_order": false,
+      "entered_top20": [],
+      "left_top20": [],
+      "max_absolute_score_difference": 0.005666971206665039,
+      "rank_changes": []
+    }
+  ],
+  "fp32_control_matches_saved_current_batch8_exactly": true,
+  "streamlit_and_existing_cache_revision_unchanged": true,
+  "production_files_and_evaluations_unchanged": true,
+  "API_calls": 0,
+  "scope": "Five-topic warm MiniLM precision pilot, not complete search or fresh Haiku evaluation. Separate serial fresh processes; speed subject to background load and temperature."
+}

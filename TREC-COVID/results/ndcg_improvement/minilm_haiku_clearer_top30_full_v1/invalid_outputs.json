@@ -1,0 +1,17 @@
+{
+  "46": {
+    "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+    "validation": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "reason": "Expected every supplied ID exactly once; missing, duplicate or unknown IDs found"
+      },
+      {
+        "attempt": 2,
+        "valid": true
+      }
+    ],
+    "fallback": false
+  }
+}

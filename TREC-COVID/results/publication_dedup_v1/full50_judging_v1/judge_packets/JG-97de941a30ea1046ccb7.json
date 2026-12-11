@@ -1,0 +1,116 @@
+{
+  "packet_id": "JG-97de941a30ea1046ccb7",
+  "title": "Negative Nasopharyngeal and Oropharyngeal Swabs Do Not Rule Out COVID-19",
+  "evidence_scope": "verified_full_text",
+  "completeness": {
+    "has_body": true,
+    "body_word_count": 538,
+    "body_character_count": 3399,
+    "prose_character_count": 3399,
+    "substantive_body": true,
+    "abstract_only": false,
+    "placeholder_only": false,
+    "table_count": 0,
+    "missing_table_ids": [],
+    "figures": [
+      {
+        "locator": "/article/body/sec[1]/fig[1]",
+        "source_id": "F1",
+        "graphic_references": [
+          {
+            "position": "float",
+            "orientation": "portrait",
+            "{http://www.w3.org/1999/xlink}href": "JCM.00297-20-f0001.jpg"
+          }
+        ],
+        "graphics_downloaded": false
+      }
+    ],
+    "supplements": [],
+    "excluded_body_elements": {},
+    "back_reference_count": 5,
+    "figure_graphics_fetched": false,
+    "supplementary_files_fetched": false,
+    "evidence_excludes_references_and_backmatter": true
+  },
+  "publication_history": [
+    {
+      "context": "publication",
+      "attributes": {
+        "pub-type": "epreprint"
+      },
+      "year": "2020",
+      "month": "2",
+      "day": "26",
+      "text": "2622020"
+    },
+    {
+      "context": "publication",
+      "attributes": {
+        "pub-type": "epub"
+      },
+      "year": "2020",
+      "month": "4",
+      "day": "23",
+      "text": "2342020"
+    },
+    {
+      "context": "publication",
+      "attributes": {
+        "pub-type": "collection"
+      },
+      "year": "2020",
+      "month": "5",
+      "day": "",
+      "text": "52020"
+    }
+  ],
+  "blocks": [
+    {
+      "locator": "/article/body/sec[1]/p[1]",
+      "kind": "paragraph",
+      "section_path": [
+        "LETTER"
+      ],
+      "text": "Coronavirus disease 19 (COVID-19) has become the Public Health Emergency of International Concern. A diagnosis is made by the detection of a novel virus or genetically similar coronavirus by molecular assay in clinical specimens (1). Nasopharyngeal and oropharyngeal (NP/OP) samples are commonly used as a screening tool. Here, we reported a case of COVID-19 pneumonia diagnosed from bronchoalveolar lavage (BAL) fluid that initially had negative tests from NP/OP swabs."
+    },
+    {
+      "locator": "/article/body/sec[1]/p[2]",
+      "kind": "paragraph",
+      "section_path": [
+        "LETTER"
+      ],
+      "text": "On 21 January 2020, a 28-year-old previously healthy Chinese man presented to Maharaj Nakorn Chiang Mai Hospital, Chiang Mai, Thailand, with a 3-day history of high-grade fever and malaise. He also complained of rhinorrhea and cough, which had already resolved. He traveled from Jinzhou, China, to Chiang Mai on 15 January 2020 by trains and airplanes, with a brief transit in Wuhan, China. After his full itinerary was identified, his case was reported to the local government health agency as a patient under investigation for COVID-19. He was admitted to an airborne infection isolation room, and NP/OP swabs were obtained. The specimens were sent to two reference laboratories (the Thai Red Cross Emerging Infectious Diseases Health Sciences Center, Faculty of Medicine, Chulalongkorn University, and the Department of Medical Sciences, Ministry of Public Health) and tested negative for severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) by a real-time reverse transcriptase PCR (RT-PCR) assay (1). His chest radiograph on hospital day 3 did not reveal any infiltration. He continued to be febrile without other respiratory symptoms. On hospital day 5, the NP/OP swabs were repeated and were again reported as negative for SARS-CoV-2. On hospital day 7, he developed nonproductive cough. The chest radiograph revealed bilateral lower lung infiltrates with prominence on the right (Fig. 1), which was compatible with viral pneumonia. Bronchoscopy and BAL were performed on hospital day 8, and BAL fluid tested positive for SARS-CoV-2 by RT-PCR. On hospital day 10, his overall clinical condition improved, with increasing appetite, and he was afebrile. He was discharged on hospital day 18."
+    },
+    {
+      "locator": "/article/body/sec[1]/fig[1]/caption[1]",
+      "kind": "figure_caption",
+      "section_path": [
+        "LETTER"
+      ],
+      "text": "Chest radiographs. A posteroanterior radiograph of the chest in the upright position of the patient on hospital day 3 (A) shows no infiltration. A follow-up radiograph on hospital day 7 (B) after the patient developed nonproductive cough reveals new bilateral lower lung infiltrates, which are predominantly noticed on right lower lung zone."
+    },
+    {
+      "locator": "/article/body/sec[1]/p[3]",
+      "kind": "paragraph",
+      "section_path": [
+        "LETTER"
+      ],
+      "text": "Our case highlighted the importance of high clinical suspicion in this epidemiologically matched patient who had negative NP/OP swabs. Although most of the reported cases have established diagnoses from NP/OP swabs, it is possible that NP/OP swabs could yield a false-negative result. Several factors might have contributed to the false-negative results, including, but not limited to, the sampling technique, transportation process, or limited gene(s) detection; however, it could also be explained by the nature of coronavirus itself. This finding was observed in previous severe acute respiratory syndrome (SARS) (2) and Middle East respiratory syndrome (MERS) (3) outbreaks. It is supported by the basic science evidence that the target functional receptor of these viruses is angiotensin-converting enzyme 2 (ACE2) (4, 5). Surface expression of ACE2 was found abundantly on both type I and type II alveolar epithelial cells but minimally on bronchial epithelial cells and negative on the nasal, oral, and nasopharynx samples. Based on this case presentation, we strongly recommend that clinicians continue to be suspicious of COVID-19 infection in an epidemiologically linked patient despite a negative NP/OP result."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-01",
+      "question": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+      "guide": {
+        "query_id": "DRAFT-01",
+        "question": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+        "information_need": "How often a swab-based COVID diagnostic test misses an infected person.",
+        "grade_2_fully_relevant": "False-negative frequency or sensitivity in infected people, including repeat-swab studies that establish missed infections. Swab-based tests qualify; PCR need not be the only assay.",
+        "grade_1_partly_relevant": "Relevant explanations of sampling/timing errors without estimating missed infections, or related non-swab accuracy evidence.",
+        "grade_0_not_relevant": "Only faster test development, antibody-test availability, or population undercounting without test false-negative evidence."
+      }
+    }
+  ]
+}

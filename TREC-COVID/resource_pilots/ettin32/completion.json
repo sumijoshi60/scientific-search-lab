@@ -1,0 +1,14 @@
+{
+  "status": "five_query_resource_pilot_complete",
+  "unique_queries": 5,
+  "ettin_configurations": 6,
+  "ettin_timed_calls": 60,
+  "matched_control_timed_calls": 20,
+  "recommended_resource_configuration": "mps_batch8",
+  "quality_metrics_calculated": false,
+  "full50_evaluation_run": false,
+  "apps_changed": false,
+  "original_environment_preserved": true,
+  "top100_numerical_rank_checks_passed": true,
+  "memory_and_speed_caveats": "Reranking median1.616s exceeds 1.5s before retrieval; first GPU trial coincided with ~730MiB additional occupied system swap."
+}

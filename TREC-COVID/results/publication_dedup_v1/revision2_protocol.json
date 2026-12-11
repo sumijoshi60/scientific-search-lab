@@ -1,0 +1,33 @@
+{
+  "status": "prospective_revision2_title_variant_identity_fix",
+  "default_unchanged": true,
+  "original_corpus_and_qrels_unchanged": true,
+  "identity_grouping_query_and_qrels_independent": true,
+  "pipeline": "BM25 up to1000 ->first100 distinct verifiedpublicationgroups ->MiniLM FP32 batch8 ->Haiku clearerprompt top20 ->unique final results",
+  "candidate_representative": "first/highest-ranked actualcandidate ID; no abstract substitution",
+  "pilot_query_ids": [
+    "DRAFT-01",
+    "DRAFT-12",
+    "DRAFT-22",
+    "DRAFT-25",
+    "DRAFT-50"
+  ],
+  "quality_labels": "TREC-COVID/results/top10_fulltext_followup_v1/ai_relevance_judgments_v3.json",
+  "label_policy": "shared publication-level pool for bothcontrol/new; conflicting known grades becomeunknown, unjudgednewgroupsunknown; no automatic grading",
+  "pilot_paid_generation_cap": 20,
+  "pilot_reservation_cap_USD": "0.12",
+  "no_paid_warmup": true,
+  "source": "PostgreSQL content/ordered-ID manifest validates mapping built from exact matching corpus metadata",
+  "comparison_scope": "exploratory engineering comparison after previous evaluations; no freshblindgeneralization claim",
+  "pilot_control": "Fresh paired original anddedup search on same5queries; alternating modeorder, one shared localMiniLMworker and Haiku transport. Saved historicalresults retained onlyfortrace.",
+  "pilot_generations_expected": 10,
+  "pilot_retry_policy": "Atmostonecorrectiveretry/request; stopat20totalgenerations or0.12USDconservative reservations, interruptedattemptsneverrepeatedautomatically.",
+  "complete_result_cache_used": false,
+  "grouping_path": "TREC-COVID/results/publication_dedup_v1/grouping_v2/groups.json",
+  "previous_pilot_preserved": true,
+  "identity_policy_extension": "Allow distinctive bilingual title segment or full Coronavirus Disease2019(COVID19) expansion equivalence only with recorded shared S2work ID, corroborated authors/year, no groupwide DOI/PMID/PMCID or preprint/journal conflicts. No qrels or model scores determine grouping.",
+  "previous_generations": 10,
+  "global_generation_cap_including_previous_pilot": 20,
+  "maximum_additional_generations": 10,
+  "comparison": "Fresh paired five-query comparison repeated for changed dedup identity recipe, alternating modeorder. No best-of selection; firstpilot remains archived and reported as supersededfunctionalversion."
+}

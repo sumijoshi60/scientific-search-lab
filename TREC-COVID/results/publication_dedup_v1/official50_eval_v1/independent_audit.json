@@ -1,0 +1,116 @@
+{
+  "status": "final_independent_audit_passed",
+  "runtime_results_not_yet_audited": false,
+  "runner_sha256": "ef11d4ff6fa3516c17837b81b82e023ab1181841b93a4e9b93b50cd4a7bce76f",
+  "pure_self_checks": 13,
+  "protected_files": 5998,
+  "protected_files_changed": [],
+  "base_functions_ast_identical": {
+    "task_budget": true,
+    "authorize_next": true,
+    "candidate_snapshot": true,
+    "verify_frozen": true,
+    "audit_resume": true,
+    "mode_order": true,
+    "batch_for": true
+  },
+  "query_scope": "Exact IDs1..50, textfieldonly; query/qrelshashes verified againstdownloadmanifest",
+  "qrels_policy": "66336raw/66334usable; exactly2-1sentinels excluded; noAIgrading/aliastransferinprimary",
+  "fixed_settings": "OneMPSFP32MiniLMworker,batch8,512tokens,100candidates;Haiku20clearerprompt/1024tokens/onecorrectiveretry/fullMiniLMfallback",
+  "budget": "Knownverifiedusage+unresolved/inflightmaximumreserve<=USD0.50;200generations;fixed20/20/10querynativebatches;noautoreset/replays",
+  "pre_review_gate": "Protocol+protectionmanifestSHA approval checkedbeforeprovider/modelaccess",
+  "network_calls": 0,
+  "model_inference_calls": 0,
+  "credential_files_accessed": false,
+  "protected_files_written": false,
+  "frozen_protocol_seal": {
+    "protocol_sha256": "e896ea27d558c71b096888a0864efd9e25769777ba52ba750941ef1df70eec8a",
+    "frozen_files": 28,
+    "all_frozen_hashes_and_stats_agree": true,
+    "source_ids_text_and_qrels_verified": true
+  },
+  "evaluator_code_review": {
+    "status": "passed",
+    "sha256": "35e5d13e5f250a180639393d031d25a2e8b88d00f293bc689c11c7f19bb7f0ed",
+    "primary": "Official raw corpusIDs and suppliedqrels viair_measures providers; noaliastransfer/collapse/AIlabels",
+    "input_validation": "Exact50x2savedfileinventory/candidateidentity/top20tail/fallback/frozen+protectedhashchecks",
+    "statistics": "Unweightedquerymeans; pairedall50deltas; linearP95; knowncost/unknownbillingcoverageexplicit",
+    "diagnostics": "Counts ofduplicates/alias-onlypositiveIDs/conflicts only, never substitutegrades",
+    "no_current_blockers": true
+  },
+  "partial_deterministic_reference_check": {
+    "checked_queries": 5,
+    "expected_queries": 50,
+    "max_tolerance": 1e-05,
+    "checks": [
+      {
+        "query_id": "1",
+        "identical_order": true,
+        "max_absolute_score_difference": 1.9073486328125e-06
+      },
+      {
+        "query_id": "2",
+        "identical_order": true,
+        "max_absolute_score_difference": 1.9073486328125e-06
+      },
+      {
+        "query_id": "3",
+        "identical_order": true,
+        "max_absolute_score_difference": 9.5367431640625e-07
+      },
+      {
+        "query_id": "4",
+        "identical_order": true,
+        "max_absolute_score_difference": 9.5367431640625e-07
+      },
+      {
+        "query_id": "5",
+        "identical_order": true,
+        "max_absolute_score_difference": 9.5367431640625e-07
+      }
+    ]
+  },
+  "final_runtime_and_metric_audit": {
+    "status": "passed",
+    "searches": 100,
+    "official_queries": 50,
+    "paid_generations": 100,
+    "retries": 0,
+    "fallbacks": 0,
+    "separate_independent_metric_formula": true,
+    "metric_and_summary_checks": 1018,
+    "all100_opaque_response_to_actual_order_mappings_checked": true,
+    "all100_request_titles_abstracts_ids_and_fixed_settings_checked": true,
+    "all100_candidate_evidence_hashes_and_before_generation_timestamps_checked": true,
+    "all50_reference_minilm_order_matches_historical": true,
+    "reference_minilm_max_absolute_score_difference": 1.9073486328125e-06,
+    "shared_worker_pid": 69961,
+    "cost_USD": {
+      "reference": "0.0549342",
+      "deduplicated": "0.0560229"
+    },
+    "total_cost_USD": "0.1109571",
+    "largest_sequential_known_usage_plus_inflight_max_reservation_USD": "0.1153359",
+    "protected_files_unchanged": 5998,
+    "frozen_files_hashes_and_stats_unchanged": 28,
+    "output_input_and_report_hashes_verified": true,
+    "alias_grade_conflict_groups": 1101,
+    "positive_reference_ids_excluded_while_alias_retained": 570,
+    "haiku_unique_unjudged_top10_positive_alias_count": 0,
+    "haiku_duplicate_top10_slots": {
+      "reference": 103,
+      "deduplicated": 0
+    },
+    "haiku_duplicate_top100_slots": {
+      "reference": 971,
+      "deduplicated": 0
+    },
+    "inference_calls": 0,
+    "network_calls": 0,
+    "credential_access": false,
+    "old_files_written": false,
+    "query_stage_variant_cases_checked": 300,
+    "independent_primary_metric_values_checked": 900,
+    "all_official50_stage_variant_cases_checked": true
+  }
+}

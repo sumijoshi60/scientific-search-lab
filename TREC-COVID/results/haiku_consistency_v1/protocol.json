@@ -1,0 +1,16 @@
+{
+  "query_ids": [
+    "1",
+    "25",
+    "50"
+  ],
+  "repeats": 3,
+  "order": "Round robin:1,25,50 repeated three times",
+  "selection": "Fixed spread of topics from the previous pilot, not selected by measured stability",
+  "model": "claude-haiku-5-5",
+  "settings": "Current live client unchanged; clearer prompt, top20, max output1024, thinking disabled; no added seed/temperature",
+  "repeat_inputs": "Frozen same100 MiniLM-ranked papers and query; exact current Streamlit top20 request construction",
+  "max_paid_calls": 18,
+  "max_reservation_usd": "0.099216",
+  "paid_prepare_calls": 0
+}

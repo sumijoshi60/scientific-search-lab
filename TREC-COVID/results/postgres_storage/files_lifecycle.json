@@ -1,0 +1,18 @@
+{
+  "worker": {
+    "pid": 96307,
+    "loads": {
+      "encoder": 1,
+      "reranker": 1,
+      "indexes": {
+        "trec": 1
+      }
+    },
+    "peak_rss_bytes": 1174814720
+  },
+  "model_loads": {
+    "bm25_inverted": 1
+  },
+  "full_file_corpus_loaded": true,
+  "seconds": 86.38077912502922
+}

@@ -1,0 +1,101 @@
+{
+  "model_id": "cross-encoder/ettin-reranker-68m-v1",
+  "revision": "d166fa88ddde3c42bc3ee92f7df476d941c8204a",
+  "files": [
+    {
+      "rfilename": "1_Pooling/config.json",
+      "blobId": "028f2de6c7f01d011eb67ddb86f69b2d86d2c219",
+      "size": 89
+    },
+    {
+      "rfilename": "2_Dense/config.json",
+      "blobId": "d942a3a6b93ad9db64a4589838c31ebb30698c1c",
+      "size": 228
+    },
+    {
+      "rfilename": "2_Dense/model.safetensors",
+      "blobId": "f065322a0f28b5d14761e8b6b7505e53688b1460",
+      "size": 1048664,
+      "lfs": {
+        "sha256": "ee9b8a9186fffb05cea0cd73e2ccfc8a4bf641c075d8f304e5c4e4f5fe0716d0",
+        "size": 1048664,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "3_LayerNorm/config.json",
+      "blobId": "5ccc82d7938a0811d79b6d52e229f68d35b11a4c",
+      "size": 24
+    },
+    {
+      "rfilename": "3_LayerNorm/model.safetensors",
+      "blobId": "816f7e883b28d89ff3b7d613b235b0ff75ffad76",
+      "size": 4248,
+      "lfs": {
+        "sha256": "3906f4be69408f4f370c7bfdc2de6ef825d4d1f4da4f01221d831336c0e3a91a",
+        "size": 4248,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "4_Dense/config.json",
+      "blobId": "99a2e101ad084c9ca8e1e90685194abb4031ae5e",
+      "size": 213
+    },
+    {
+      "rfilename": "4_Dense/model.safetensors",
+      "blobId": "57a5fe839b7f24035c25957db1b8119907cb6b47",
+      "size": 2196,
+      "lfs": {
+        "sha256": "1a391820f020c8fc3efb1da894e1719cfdfb8a6c73d214f34f5b1802bac8b9dd",
+        "size": 2196,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "1b998df6a671e7f701ecf7f4499d09d4397873ce",
+      "size": 66854
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "4c1b271a60c4c35396fc5e31e32e03136d40f504",
+      "size": 1946
+    },
+    {
+      "rfilename": "config_sentence_transformers.json",
+      "blobId": "7a1acee00d6679a7f5f4a4fe6d52033fb0e61cc5",
+      "size": 257
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "f692007f0112c1df7cf969ef29abf43d580dce67",
+      "size": 272589832,
+      "lfs": {
+        "sha256": "d6aa3080446f53cbc7fc2af35621fcd149eeb8f93def521cadd5b57654f2c422",
+        "size": 272589832,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "modules.json",
+      "blobId": "47ea356ac3df2f27652b3d507298fe21f5c275c9",
+      "size": 678
+    },
+    {
+      "rfilename": "sentence_bert_config.json",
+      "blobId": "d2cd15826913bba6e43310063d75883bb0b7b842",
+      "size": 241
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "632c265ee1546855a20a5cf80b0fe0f90ab3d032",
+      "size": 3583327
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "0abfc51c1faf6445651565714b64a833f2f4d252",
+      "size": 488
+    }
+  ]
+}

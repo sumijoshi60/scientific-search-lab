@@ -1,0 +1,1167 @@
+[
+  {
+    "query_id": "20",
+    "query_forms": {
+      "text": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+      "or_query": "'-19' | 'ace' | 'angiotensin' | 'angiotensin-convert' | 'convert' | 'covid' | 'enzym' | 'increas' | 'inhibitor' | 'patient' | 'risk' | 'take'",
+      "and_query": "'patient' & 'take' & 'angiotensin-convert' & 'angiotensin' & 'convert' & 'enzym' & 'inhibitor' & 'ace' & 'increas' & 'risk' & 'covid' & '-19'"
+    },
+    "methods": {
+      "pg_or": {
+        "metrics": {
+          "query_id": "20",
+          "text": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+          "nDCG@10": 0.40112489502598436,
+          "Recall@100": 0.03276353276353276,
+          "MRR@10": 0.25,
+          "returned": 100,
+          "candidates": 110931,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 23,
+          "unjudged_top10": 5,
+          "first_relevant_rank": 4,
+          "median_client_ms": 2109.299625037238
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "1vimqhdp",
+            "title": "36th International Symposium on Intensive Care and Emergency Medicine: Brussels, Belgium. 15-18 March 2016",
+            "score": 20.100000381469727,
+            "supplied_grade": null,
+            "abstract_characters": 81020,
+            "matching_lexeme_position_counts": {
+              "increas": 5,
+              "inhibitor": 3,
+              "patient": 178,
+              "risk": 15
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "c4pt07zk",
+            "title": "French Intensive Care Society, International congress – Réanimation 2016",
+            "score": 20.0,
+            "supplied_grade": null,
+            "abstract_characters": 119921,
+            "matching_lexeme_position_counts": {
+              "increas": 2,
+              "patient": 167,
+              "risk": 30,
+              "take": 1
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "ij3ncdb6",
+            "title": "XXIV World Allergy Congress 2015: Seoul, Korea. 14-17 October 2015",
+            "score": 11.600000381469727,
+            "supplied_grade": null,
+            "abstract_characters": 122392,
+            "matching_lexeme_position_counts": {
+              "enzym": 1,
+              "increas": 11,
+              "inhibitor": 1,
+              "patient": 84,
+              "risk": 19
+            }
+          }
+        ]
+      },
+      "pg_and": {
+        "metrics": {
+          "query_id": "20",
+          "text": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+          "nDCG@10": 0.11004588314904008,
+          "Recall@100": 0.0014245014245014246,
+          "MRR@10": 1.0,
+          "returned": 2,
+          "candidates": 2,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 1,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 2.7607919182628393
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "2530zdeq",
+            "title": "Neurological diseases as mortality predictive factors for patients with COVID-19: a retrospective cohort study",
+            "score": 0.0018234323943033814,
+            "supplied_grade": 1,
+            "abstract_characters": 1365,
+            "matching_lexeme_position_counts": {
+              "-19": 6,
+              "ace": 1,
+              "angiotensin": 2,
+              "angiotensin-convert": 1,
+              "convert": 1,
+              "covid": 6,
+              "enzym": 1,
+              "increas": 2,
+              "inhibitor": 1,
+              "patient": 5,
+              "risk": 1,
+              "take": 1
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "z5uf591v",
+            "title": "Neurological diseases as mortality predictive factors for patients with COVID-19: a retrospective cohort study",
+            "score": 0.0018234323943033814,
+            "supplied_grade": null,
+            "abstract_characters": 1371,
+            "matching_lexeme_position_counts": {
+              "-19": 6,
+              "ace": 1,
+              "angiotensin": 2,
+              "angiotensin-convert": 1,
+              "convert": 1,
+              "covid": 6,
+              "enzym": 1,
+              "increas": 2,
+              "inhibitor": 1,
+              "patient": 5,
+              "risk": 1,
+              "take": 1
+            }
+          }
+        ]
+      },
+      "bm25_inverted": {
+        "metrics": {
+          "query_id": "20",
+          "text": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+          "nDCG@10": 0.933745776545611,
+          "Recall@100": 0.10256410256410256,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 72,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 57.0313751231879
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "53107z56",
+            "title": "A consensus statement on the use of angiotensin receptor blockers and angiotensin converting enzyme inhibitors in relation to COVID-19 (corona virus disease 2019)",
+            "score": 50.08131065174189,
+            "supplied_grade": 2,
+            "abstract_characters": 443,
+            "matching_lexeme_position_counts": {
+              "-19": 2,
+              "ace": 1,
+              "angiotensin": 4,
+              "angiotensin-convert": 1,
+              "convert": 2,
+              "covid": 2,
+              "enzym": 2,
+              "increas": 1,
+              "inhibitor": 2,
+              "patient": 2,
+              "risk": 1
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "z3l6eden",
+            "title": "A consensus statement on the use of angiotensin receptor blockers and angiotensin converting enzyme inhibitors in relation to COVID-19 (corona virus disease 2019).",
+            "score": 50.08131065174189,
+            "supplied_grade": 2,
+            "abstract_characters": 446,
+            "matching_lexeme_position_counts": {
+              "-19": 2,
+              "ace": 1,
+              "angiotensin": 4,
+              "angiotensin-convert": 1,
+              "convert": 2,
+              "covid": 2,
+              "enzym": 2,
+              "increas": 1,
+              "inhibitor": 2,
+              "patient": 2,
+              "risk": 1
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "ohj6misb",
+            "title": "ACE2 (Angiotensin-Converting Enzyme 2), COVID-19, and ACE Inhibitor and Ang II (Angiotensin II) Receptor Blocker Use During the Pandemic: The Pediatric Perspective",
+            "score": 49.29972441295213,
+            "supplied_grade": 2,
+            "abstract_characters": 1344,
+            "matching_lexeme_position_counts": {
+              "-19": 4,
+              "ace": 6,
+              "angiotensin": 7,
+              "angiotensin-convert": 3,
+              "convert": 3,
+              "covid": 4,
+              "enzym": 3,
+              "inhibitor": 4,
+              "risk": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "30",
+    "query_forms": {
+      "text": "is remdesivir an effective treatment for COVID-19",
+      "or_query": "'-19' | 'covid' | 'effect' | 'remdesivir' | 'treatment'",
+      "and_query": "'remdesivir' & 'effect' & 'treatment' & 'covid' & '-19'"
+    },
+    "methods": {
+      "pg_or": {
+        "metrics": {
+          "query_id": "30",
+          "text": "is remdesivir an effective treatment for COVID-19",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 93320,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 9,
+          "first_relevant_rank": null,
+          "median_client_ms": 861.872207839042
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "ij3ncdb6",
+            "title": "XXIV World Allergy Congress 2015: Seoul, Korea. 14-17 October 2015",
+            "score": 7.700000286102295,
+            "supplied_grade": null,
+            "abstract_characters": 122392,
+            "matching_lexeme_position_counts": {
+              "effect": 53,
+              "treatment": 24
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "lqdgvsaq",
+            "title": "Focus on Receptors for Coronaviruses with Special Reference to Angiotensin-converting Enzyme 2 as a Potential Drug Target - A Perspective",
+            "score": 6.400000095367432,
+            "supplied_grade": null,
+            "abstract_characters": 10778,
+            "matching_lexeme_position_counts": {
+              "-19": 25,
+              "covid": 26,
+              "effect": 10,
+              "treatment": 3
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "vslevssr",
+            "title": "Focus on Receptors for Coronaviruses with Special Reference to Angiotensin-converting Enzyme 2 as a Potential Drug Target - A Perspective.",
+            "score": 5.599999904632568,
+            "supplied_grade": null,
+            "abstract_characters": 10000,
+            "matching_lexeme_position_counts": {
+              "-19": 22,
+              "covid": 23,
+              "effect": 8,
+              "treatment": 3
+            }
+          }
+        ]
+      },
+      "pg_and": {
+        "metrics": {
+          "query_id": "30",
+          "text": "is remdesivir an effective treatment for COVID-19",
+          "nDCG@10": 0.9216017310213247,
+          "Recall@100": 0.1810810810810811,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 164,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 67,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 4.264791030436754
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "7xc47la7",
+            "title": "Remdesivir use in patients with coronavirus COVID-19 disease: a systematic review and meta-analysis",
+            "score": 0.029187461361289024,
+            "supplied_grade": 2,
+            "abstract_characters": 1752,
+            "matching_lexeme_position_counts": {
+              "-19": 4,
+              "covid": 4,
+              "effect": 3,
+              "remdesivir": 4,
+              "treatment": 3
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "qxsr3uii",
+            "title": "Efficacy and Safety of Remdesivir for COVID-19 Treatment: An Analysis of Randomized, Double-Blind, Placebo-Controlled Trials",
+            "score": 0.028709713369607925,
+            "supplied_grade": 2,
+            "abstract_characters": 1317,
+            "matching_lexeme_position_counts": {
+              "-19": 4,
+              "covid": 4,
+              "effect": 1,
+              "remdesivir": 7,
+              "treatment": 3
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "bz3i0q7a",
+            "title": "Data Monitoring for the Chinese Clinical Trials of Remdesivir in Treating Patients with COVID-19 During the Pandemic Crisis",
+            "score": 0.028173401951789856,
+            "supplied_grade": 2,
+            "abstract_characters": 1274,
+            "matching_lexeme_position_counts": {
+              "-19": 3,
+              "covid": 3,
+              "effect": 1,
+              "remdesivir": 3,
+              "treatment": 1
+            }
+          }
+        ]
+      },
+      "bm25_inverted": {
+        "metrics": {
+          "query_id": "30",
+          "text": "is remdesivir an effective treatment for COVID-19",
+          "nDCG@10": 1.0,
+          "Recall@100": 0.22432432432432434,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 10,
+          "relevant_found_top100": 83,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 56.11979099921882
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "2lwzhqer",
+            "title": "Probable Molecular Mechanism of Remdesivir for the Treatment of COVID-19: Need to Know More",
+            "score": 31.201494361045206,
+            "supplied_grade": 2,
+            "abstract_characters": 540,
+            "matching_lexeme_position_counts": {
+              "-19": 3,
+              "covid": 3,
+              "effect": 1,
+              "remdesivir": 4,
+              "treatment": 3
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "8n6eybze",
+            "title": "Probable Molecular Mechanism of Remdesivir for the Treatment of COVID-19: Need to Know More",
+            "score": 31.10214354626725,
+            "supplied_grade": 2,
+            "abstract_characters": 550,
+            "matching_lexeme_position_counts": {
+              "-19": 3,
+              "covid": 3,
+              "effect": 1,
+              "remdesivir": 4,
+              "treatment": 3
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "aivub6mi",
+            "title": "The journey of remdesivir: from Ebola to COVID-19",
+            "score": 28.26470494350444,
+            "supplied_grade": 2,
+            "abstract_characters": 1283,
+            "matching_lexeme_position_counts": {
+              "-19": 6,
+              "covid": 6,
+              "effect": 1,
+              "remdesivir": 6,
+              "treatment": 2
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "32",
+    "query_forms": {
+      "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+      "or_query": "'2' | 'cov' | 'sar' | 'sars-cov' | 'subtyp'",
+      "and_query": "'sars-cov' & 'sar' & 'cov' & '2' & 'subtyp'"
+    },
+    "methods": {
+      "pg_or": {
+        "metrics": {
+          "query_id": "32",
+          "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+          "nDCG@10": 0.05502294157452004,
+          "Recall@100": 0.018518518518518517,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": 48404,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 3,
+          "median_client_ms": 509.5127080567181
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "jkrj0lbm",
+            "title": "Multiple assays in a real-time RT-PCR SARS-CoV-2 panel can mitigate the risk of loss of sensitivity by new genomic variants during the COVID-19 outbreak",
+            "score": 23.899999618530273,
+            "supplied_grade": null,
+            "abstract_characters": 26919,
+            "matching_lexeme_position_counts": {
+              "2": 65,
+              "cov": 58,
+              "sar": 60,
+              "sars-cov": 56
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "zawf4jzm",
+            "title": "Comparative tropism, replication kinetics, and cell damage profiling of SARS-CoV-2 and SARS-CoV with implications for clinical manifestations, transmissibility, and laboratory studies of COVID-19: an observational study",
+            "score": 9.5,
+            "supplied_grade": 0,
+            "abstract_characters": 3375,
+            "matching_lexeme_position_counts": {
+              "2": 16,
+              "cov": 26,
+              "sar": 27,
+              "sars-cov": 26
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "m505x8qo",
+            "title": "Molecular Characterization and Amino Acid Homology of Nucleocapsid (N) Protein in SARS-CoV-1, SARS-CoV-2, MERS-CoV, and Bat Coronavirus",
+            "score": 9.199999809265137,
+            "supplied_grade": 1,
+            "abstract_characters": 2013,
+            "matching_lexeme_position_counts": {
+              "2": 16,
+              "cov": 32,
+              "sar": 22,
+              "sars-cov": 22
+            }
+          }
+        ]
+      },
+      "pg_and": {
+        "metrics": {
+          "query_id": "32",
+          "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+          "nDCG@10": 0.6477011115479818,
+          "Recall@100": 0.0787037037037037,
+          "MRR@10": 1.0,
+          "returned": 64,
+          "candidates": 64,
+          "relevant_found_top10": 6,
+          "relevant_found_top100": 17,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 2.5557908229529858
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "9siu7wgs",
+            "title": "Genetic Grouping of SARS-CoV-2 Coronavirus Sequences using Informative Subtype Markers for Pandemic Spread Visualization",
+            "score": 0.2198350727558136,
+            "supplied_grade": 2,
+            "abstract_characters": 3553,
+            "matching_lexeme_position_counts": {
+              "2": 12,
+              "cov": 11,
+              "sar": 11,
+              "sars-cov": 11,
+              "subtyp": 14
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "bbhf4qus",
+            "title": "Global Spread of SARS-CoV-2 Subtype with Spike Protein Mutation D614G is Shaped by Human Genomic Variations that Regulate Expression of TMPRSS2 and MX1 Genes",
+            "score": 0.16715054214000702,
+            "supplied_grade": 2,
+            "abstract_characters": 1945,
+            "matching_lexeme_position_counts": {
+              "2": 4,
+              "cov": 4,
+              "sar": 4,
+              "sars-cov": 4,
+              "subtyp": 8
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "8s8gezpz",
+            "title": "Mutations strengthened SARS-CoV-2 infectivity",
+            "score": 0.14600755274295807,
+            "supplied_grade": 2,
+            "abstract_characters": 1451,
+            "matching_lexeme_position_counts": {
+              "2": 9,
+              "cov": 8,
+              "sar": 8,
+              "sars-cov": 8,
+              "subtyp": 3
+            }
+          }
+        ]
+      },
+      "bm25_inverted": {
+        "metrics": {
+          "query_id": "32",
+          "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+          "nDCG@10": 0.13886244387355454,
+          "Recall@100": 0.027777777777777776,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 6,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 2,
+          "median_client_ms": 53.97333297878504
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "d3yt1xa8",
+            "title": "Coronavirus in pregnancy. What we know so far?",
+            "score": 29.475537760991557,
+            "supplied_grade": null,
+            "abstract_characters": 688,
+            "matching_lexeme_position_counts": {
+              "2": 2,
+              "cov": 3,
+              "sar": 5,
+              "sars-cov": 3
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "1sbnewog",
+            "title": "A Novel Synonymous Mutation of SARS-CoV-2: Is This Possible to Affect Their Antigenicity and Immunogenicity?",
+            "score": 29.087457508296165,
+            "supplied_grade": 2,
+            "abstract_characters": 1024,
+            "matching_lexeme_position_counts": {
+              "2": 4,
+              "cov": 7,
+              "sar": 7,
+              "sars-cov": 4,
+              "subtyp": 6
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "m5brxspf",
+            "title": "Podcast: Beating a killer coronavirus",
+            "score": 29.068462208117893,
+            "supplied_grade": null,
+            "abstract_characters": 635,
+            "matching_lexeme_position_counts": {
+              "2": 2,
+              "cov": 2,
+              "sar": 2,
+              "sars-cov": 2
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "37",
+    "query_forms": {
+      "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+      "or_query": "'2' | 'analysi' | 'cov' | 'genom' | 'phylogenet' | 'result' | 'sar' | 'sars-cov' | 'sequenc'",
+      "and_query": "'result' & 'phylogenet' & 'analysi' & 'sars-cov' & 'sar' & 'cov' & '2' & 'genom' & 'sequenc'"
+    },
+    "methods": {
+      "pg_or": {
+        "metrics": {
+          "query_id": "37",
+          "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+          "nDCG@10": 0.4220949603708207,
+          "Recall@100": 0.042222222222222223,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 94816,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 19,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 2,
+          "median_client_ms": 1469.2686251364648
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "jkrj0lbm",
+            "title": "Multiple assays in a real-time RT-PCR SARS-CoV-2 panel can mitigate the risk of loss of sensitivity by new genomic variants during the COVID-19 outbreak",
+            "score": 32.79999923706055,
+            "supplied_grade": 0,
+            "abstract_characters": 26919,
+            "matching_lexeme_position_counts": {
+              "2": 65,
+              "analysi": 2,
+              "cov": 58,
+              "genom": 70,
+              "phylogenet": 1,
+              "result": 6,
+              "sar": 60,
+              "sars-cov": 56,
+              "sequenc": 10
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "m505x8qo",
+            "title": "Molecular Characterization and Amino Acid Homology of Nucleocapsid (N) Protein in SARS-CoV-1, SARS-CoV-2, MERS-CoV, and Bat Coronavirus",
+            "score": 10.0,
+            "supplied_grade": 2,
+            "abstract_characters": 2013,
+            "matching_lexeme_position_counts": {
+              "2": 16,
+              "analysi": 2,
+              "cov": 32,
+              "result": 1,
+              "sar": 22,
+              "sars-cov": 22,
+              "sequenc": 5
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "zawf4jzm",
+            "title": "Comparative tropism, replication kinetics, and cell damage profiling of SARS-CoV-2 and SARS-CoV with implications for clinical manifestations, transmissibility, and laboratory studies of COVID-19: an observational study",
+            "score": 9.5,
+            "supplied_grade": 2,
+            "abstract_characters": 3375,
+            "matching_lexeme_position_counts": {
+              "2": 16,
+              "cov": 26,
+              "sar": 27,
+              "sars-cov": 26
+            }
+          }
+        ]
+      },
+      "pg_and": {
+        "metrics": {
+          "query_id": "37",
+          "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+          "nDCG@10": 0.6083989878488629,
+          "Recall@100": 0.1,
+          "MRR@10": 0.5,
+          "returned": 55,
+          "candidates": 55,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 45,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 4.84516704455018
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "r3t4bd78",
+            "title": "Global genetic diversity patterns and transmissions of SARS-CoV-2",
+            "score": 0.01764705963432789,
+            "supplied_grade": 0,
+            "abstract_characters": 1604,
+            "matching_lexeme_position_counts": {
+              "2": 6,
+              "analysi": 1,
+              "cov": 6,
+              "genom": 1,
+              "phylogenet": 1,
+              "result": 1,
+              "sar": 6,
+              "sars-cov": 6,
+              "sequenc": 2
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "shn7vx3d",
+            "title": "Genome-Wide Identification and Characterization of Point Mutations in the SARS-CoV-2 Genome",
+            "score": 0.0162678062915802,
+            "supplied_grade": 2,
+            "abstract_characters": 1827,
+            "matching_lexeme_position_counts": {
+              "2": 12,
+              "analysi": 4,
+              "cov": 9,
+              "genom": 7,
+              "phylogenet": 2,
+              "result": 3,
+              "sar": 9,
+              "sars-cov": 9,
+              "sequenc": 2
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "gmk4qo4i",
+            "title": "The UCSC SARS-CoV-2 Genome Browser",
+            "score": 0.009497486986219883,
+            "supplied_grade": 1,
+            "abstract_characters": 2299,
+            "matching_lexeme_position_counts": {
+              "2": 6,
+              "analysi": 2,
+              "cov": 6,
+              "genom": 11,
+              "phylogenet": 1,
+              "result": 3,
+              "sar": 6,
+              "sars-cov": 6,
+              "sequenc": 3
+            }
+          }
+        ]
+      },
+      "bm25_inverted": {
+        "metrics": {
+          "query_id": "37",
+          "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+          "nDCG@10": 0.2632046960045132,
+          "Recall@100": 0.09333333333333334,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 42,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 58.673499850556254
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "agox0lbq",
+            "title": "[Analysis on the SARS-CoV genome of PUMC01 isolate].",
+            "score": 50.8851078577359,
+            "supplied_grade": 0,
+            "abstract_characters": 1072,
+            "matching_lexeme_position_counts": {
+              "analysi": 5,
+              "cov": 9,
+              "genom": 3,
+              "phylogenet": 4,
+              "result": 1,
+              "sar": 9,
+              "sars-cov": 7,
+              "sequenc": 4
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "oi2cm546",
+            "title": "Full genome sequence of the first SARS-CoV-2 detected in Mexico",
+            "score": 50.10698150255148,
+            "supplied_grade": 2,
+            "abstract_characters": 532,
+            "matching_lexeme_position_counts": {
+              "2": 3,
+              "analysi": 1,
+              "cov": 3,
+              "genom": 3,
+              "phylogenet": 1,
+              "sar": 3,
+              "sars-cov": 3,
+              "sequenc": 3
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "7fvuyim8",
+            "title": "Characterization of a novel coronavirus associated with severe acute respiratory syndrome.",
+            "score": 47.9147989786242,
+            "supplied_grade": 0,
+            "abstract_characters": 580,
+            "matching_lexeme_position_counts": {
+              "cov": 4,
+              "genom": 4,
+              "phylogenet": 1,
+              "sar": 5,
+              "sars-cov": 4,
+              "sequenc": 2
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "46",
+    "query_forms": {
+      "text": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+      "or_query": "'-19' | 'covid' | 'dexamethason' | 'evid' | 'treatment'",
+      "and_query": "'evid' & 'dexamethason' & 'treatment' & 'covid' & '-19'"
+    },
+    "methods": {
+      "pg_or": {
+        "metrics": {
+          "query_id": "46",
+          "text": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.02197802197802198,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 82768,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 23,
+          "median_client_ms": 755.9566251002252
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "lqdgvsaq",
+            "title": "Focus on Receptors for Coronaviruses with Special Reference to Angiotensin-converting Enzyme 2 as a Potential Drug Target - A Perspective",
+            "score": 6.099999904632568,
+            "supplied_grade": null,
+            "abstract_characters": 10778,
+            "matching_lexeme_position_counts": {
+              "-19": 25,
+              "covid": 26,
+              "evid": 7,
+              "treatment": 3
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "vslevssr",
+            "title": "Focus on Receptors for Coronaviruses with Special Reference to Angiotensin-converting Enzyme 2 as a Potential Drug Target - A Perspective.",
+            "score": 5.400000095367432,
+            "supplied_grade": null,
+            "abstract_characters": 10000,
+            "matching_lexeme_position_counts": {
+              "-19": 22,
+              "covid": 23,
+              "evid": 6,
+              "treatment": 3
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "om3pggwa",
+            "title": "Comparison of the computed tomography findings in COVID-19 and other viral pneumonia in immunocompetent adults: a systematic review and meta-analysis",
+            "score": 4.5,
+            "supplied_grade": null,
+            "abstract_characters": 2611,
+            "matching_lexeme_position_counts": {
+              "-19": 16,
+              "covid": 29
+            }
+          }
+        ]
+      },
+      "pg_and": {
+        "metrics": {
+          "query_id": "46",
+          "text": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+          "nDCG@10": 0.4288398090337664,
+          "Recall@100": 0.02197802197802198,
+          "MRR@10": 0.5,
+          "returned": 5,
+          "candidates": 5,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 1.5804581344127655
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "qvsoinfy",
+            "title": "Cardiovascular Complications of COVID-19: Pharmacotherapy Perspective",
+            "score": 0.002860501641407609,
+            "supplied_grade": 0,
+            "abstract_characters": 1159,
+            "matching_lexeme_position_counts": {
+              "-19": 7,
+              "covid": 7,
+              "dexamethason": 1,
+              "evid": 1,
+              "treatment": 2
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "bhkmax7s",
+            "title": "A critical evaluation of glucocorticoids in the management of severe COVID-19",
+            "score": 0.0009090909152291715,
+            "supplied_grade": 2,
+            "abstract_characters": 966,
+            "matching_lexeme_position_counts": {
+              "-19": 2,
+              "covid": 2,
+              "dexamethason": 1,
+              "evid": 1,
+              "treatment": 1
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "m2b836k8",
+            "title": "A critical evaluation of glucocorticoids in the treatment of severe COVID-19",
+            "score": 0.0009090909152291715,
+            "supplied_grade": 2,
+            "abstract_characters": 962,
+            "matching_lexeme_position_counts": {
+              "-19": 2,
+              "covid": 2,
+              "dexamethason": 1,
+              "evid": 1,
+              "treatment": 2
+            }
+          }
+        ]
+      },
+      "bm25_inverted": {
+        "metrics": {
+          "query_id": "46",
+          "text": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+          "nDCG@10": 0.22101098802379993,
+          "Recall@100": 0.08791208791208792,
+          "MRR@10": 0.2,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 16,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 5,
+          "median_client_ms": 59.23458398319781
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "0eyi1gql",
+            "title": "Multiple Myeloma in the Time of COVID-19",
+            "score": 37.59946938960906,
+            "supplied_grade": 0,
+            "abstract_characters": 1593,
+            "matching_lexeme_position_counts": {
+              "-19": 4,
+              "covid": 4,
+              "dexamethason": 7,
+              "evid": 1
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "omen8vvq",
+            "title": "Multiple Myeloma in the Time of COVID-19",
+            "score": 37.59946938960906,
+            "supplied_grade": 0,
+            "abstract_characters": 1593,
+            "matching_lexeme_position_counts": {
+              "-19": 4,
+              "covid": 4,
+              "dexamethason": 7,
+              "evid": 1
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "34f1ie66",
+            "title": "[Vitamin D and coronavirus: a new field of use?]",
+            "score": 34.44747109259228,
+            "supplied_grade": null,
+            "abstract_characters": 657,
+            "matching_lexeme_position_counts": {
+              "evid": 3,
+              "treatment": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_id": "48",
+    "query_forms": {
+      "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+      "or_query": "'-19' | 'benefit' | 'covid' | 'midst' | 'open' | 'pandem' | 're' | 're-open' | 'risk' | 'school'",
+      "and_query": "'benefit' & 'risk' & 're-open' & 're' & 'open' & 'school' & 'midst' & 'covid' & '-19' & 'pandem'"
+    },
+    "methods": {
+      "pg_or": {
+        "metrics": {
+          "query_id": "48",
+          "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+          "nDCG@10": 0.05502294157452004,
+          "Recall@100": 0.009009009009009009,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": 83842,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 3,
+          "median_client_ms": 1356.249582953751
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "lqdgvsaq",
+            "title": "Focus on Receptors for Coronaviruses with Special Reference to Angiotensin-converting Enzyme 2 as a Potential Drug Target - A Perspective",
+            "score": 5.300000190734863,
+            "supplied_grade": null,
+            "abstract_characters": 10778,
+            "matching_lexeme_position_counts": {
+              "-19": 25,
+              "covid": 26,
+              "pandem": 2
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "6al4k4mk",
+            "title": "Multimorbidity, Polypharmacy, and COVID-19 infection within the UK Biobank cohort.",
+            "score": 4.800000190734863,
+            "supplied_grade": null,
+            "abstract_characters": 2639,
+            "matching_lexeme_position_counts": {
+              "-19": 18,
+              "covid": 18,
+              "risk": 12
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "m6qe57he",
+            "title": "Benefit-risk analysis of health benefits of routine childhood immunisation against the excess risk of SARS-CoV-2 infections during the Covid-19 pandemic in Africa",
+            "score": 4.800000190734863,
+            "supplied_grade": 1,
+            "abstract_characters": 3889,
+            "matching_lexeme_position_counts": {
+              "-19": 10,
+              "benefit": 10,
+              "covid": 10,
+              "pandem": 4,
+              "risk": 14
+            }
+          }
+        ]
+      },
+      "pg_and": {
+        "metrics": {
+          "query_id": "48",
+          "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.6665421426296234
+        },
+        "top3": []
+      },
+      "bm25_inverted": {
+        "metrics": {
+          "query_id": "48",
+          "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+          "nDCG@10": 0.8817297706311845,
+          "Recall@100": 0.07657657657657657,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 34,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 65.1956251822412
+        },
+        "top3": [
+          {
+            "rank": 1,
+            "document_id": "22y5ewq6",
+            "title": "COVID-19 and the re-opening of schools: a policy maker’s dilemma",
+            "score": 65.38486588257368,
+            "supplied_grade": 2,
+            "abstract_characters": 1582,
+            "matching_lexeme_position_counts": {
+              "-19": 2,
+              "covid": 2,
+              "open": 3,
+              "re": 3,
+              "re-open": 3,
+              "school": 8
+            }
+          },
+          {
+            "rank": 2,
+            "document_id": "5eg7hf6r",
+            "title": "COVID-19 and the re-opening of schools: a policy maker's dilemma",
+            "score": 65.38486588257368,
+            "supplied_grade": 2,
+            "abstract_characters": 1582,
+            "matching_lexeme_position_counts": {
+              "-19": 2,
+              "covid": 2,
+              "open": 3,
+              "re": 3,
+              "re-open": 3,
+              "school": 8
+            }
+          },
+          {
+            "rank": 3,
+            "document_id": "q5efqr7r",
+            "title": "A mathematical model to guide the re-opening of economies during the COVID-19 pandemic",
+            "score": 61.45604709025069,
+            "supplied_grade": 2,
+            "abstract_characters": 1669,
+            "matching_lexeme_position_counts": {
+              "-19": 2,
+              "covid": 2,
+              "open": 5,
+              "pandem": 1,
+              "re": 5,
+              "re-open": 5,
+              "risk": 2
+            }
+          }
+        ]
+      }
+    }
+  }
+]

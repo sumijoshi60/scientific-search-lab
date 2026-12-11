@@ -1,0 +1,24 @@
+{
+  "status": "finalized_as_default",
+  "date": "2026-11-30",
+  "default_label": "BM25 + MiniLM + Haiku (top 20)",
+  "method": "minilm_haiku",
+  "pipeline": [
+    "PostgreSQL-built title/abstract BM25:100",
+    "MiniLM-L6-v2:rerank100,FP32,batch8,MPS,512 tokens",
+    "claude-haiku-5-5:clearer_relevance_v1,rerank20"
+  ],
+  "api_version": "2026-10-21",
+  "compare_default": false,
+  "complete_result_cache": {
+    "entries": 100,
+    "payload_MiB": 16,
+    "no_time_expiry": true
+  },
+  "usefulness_feedback": "Logging only; no ranking updates",
+  "other_versions_preserved": true,
+  "protected_files_unchanged": 74,
+  "automated_tests_passed": 16,
+  "real_startup_verified": true,
+  "paid_calls_on_open": 0
+}

@@ -1,0 +1,84 @@
+{
+  "records": [
+    {
+      "publication_group": "id:pkkgpl17",
+      "status": "accessible",
+      "reason": null,
+      "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/newfulltext/ics_preproof_b25afdeeb313c363825ebb04939fdc7d73bf44a086538d39a78187e5f324e0f8.json",
+      "routes": [
+        "exact_title_primary_record_discovery",
+        "publisher_PDF_direct403",
+        "Dundee_repository_landing200_linkedPDF403",
+        "cached_primary_preproof_PDF_web_extraction"
+      ],
+      "known_negative_evidence": null,
+      "attempt_count": 0,
+      "source_sha256": "b25afdeeb313c363825ebb04939fdc7d73bf44a086538d39a78187e5f324e0f8",
+      "focused_title_discovery_completed": true,
+      "source_limitations": [
+        "No PDF binary",
+        "No2020byteidentity claim",
+        "Graphic unavailable;writtenlegend preserved",
+        "Screenshot cachemiss"
+      ],
+      "attempt_count_scope": "Initial metadata/archive helper attempts only; focused routes logged separately."
+    },
+    {
+      "publication_group": "pub:cf423b75cd464c794223a941",
+      "status": "unavailable",
+      "reason": "No verified substantive full text obtained through checked public routes.",
+      "source_path": null,
+      "routes": [
+        "official_PMC_EuropePMC",
+        "exact_title_primary_record_discovery",
+        "publisher_PDF_web403",
+        "Padua_repository403",
+        "alternate_Padua_record_reports_no_files"
+      ],
+      "known_negative_evidence": null,
+      "attempt_count": 1,
+      "source_sha256": null,
+      "focused_title_discovery_completed": true,
+      "attempt_count_scope": "Initial metadata/archive helper attempts only; focused routes logged separately."
+    },
+    {
+      "publication_group": "pub:0ae559a26348e4d45eaed560",
+      "status": "unavailable",
+      "reason": "publisher_payment_required_and_no_verified_public_author_copy_found",
+      "source_path": null,
+      "routes": [],
+      "known_negative_evidence": {
+        "reason": "publisher_payment_required_and_no_verified_public_author_copy_found",
+        "record_path": "TREC-COVID/results/top10_fulltext_followup_v1/retrieval_records/epidural_timing.json",
+        "record_sha256": "246ccf941ac32ca6f794db0ffc7965762523d4cfd1c9788a17741ea1d2aeb56c",
+        "note": "Prior exact publisher402 and repository-negative evidence reused; no access-control bypass."
+      },
+      "attempt_count": 0,
+      "source_sha256": null,
+      "focused_title_discovery_completed": false,
+      "attempt_count_scope": "Initial metadata/archive helper attempts only; focused routes logged separately."
+    },
+    {
+      "publication_group": "pub:6f54462a57bbaa38afb57997",
+      "status": "accessible",
+      "reason": null,
+      "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/newfulltext/91b4969b60c9cc35c9d2306907162c9e0e7ce0d52fe6ece17d113c72ef6a3a02.json",
+      "routes": [
+        "recorded_original_snapshot",
+        "official_PMC_EuropePMC"
+      ],
+      "known_negative_evidence": null,
+      "attempt_count": 2,
+      "source_sha256": "91b4969b60c9cc35c9d2306907162c9e0e7ce0d52fe6ece17d113c72ef6a3a02",
+      "focused_title_discovery_completed": false,
+      "attempt_count_scope": "Initial metadata/archive helper attempts only; focused routes logged separately."
+    }
+  ],
+  "limitation": "Bounded source checks only; unavailable does not imply exhaustive absence of public text. Focused exact-title discovery was completed for ICS and domestic-accidents articles; only the original ICS pre-proof body was recovered. Current official PMC swab source is not claimed byte-identical to the2020snapshot.",
+  "no_paid_calls": true,
+  "no_grades_assigned": true,
+  "status_counts": {
+    "accessible": 2,
+    "unavailable": 2
+  }
+}

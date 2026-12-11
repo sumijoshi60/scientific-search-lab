@@ -1,0 +1,262 @@
+[
+  {
+    "query_id": "DRAFT-01",
+    "mode": "reference",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "bce1409df7781b67e5e959963e60dea7c3ce4f750ff93ad6a80d97b40208b1d6",
+    "native_seconds": 2.5547012081369758,
+    "usage": {
+      "input_tokens": 9322,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  },
+  {
+    "query_id": "DRAFT-01",
+    "mode": "deduplicated",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "770e473f1359cf917df89a406c9955d4ffc620021c115f5f4d62913489d1a951",
+    "native_seconds": 1.3470008748117834,
+    "usage": {
+      "input_tokens": 10746,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  },
+  {
+    "query_id": "DRAFT-12",
+    "mode": "deduplicated",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "9285688b3eadff63842aa3848486099714b64a73261958e85d5124eba55bfccf",
+    "native_seconds": 2.0614845829550177,
+    "usage": {
+      "input_tokens": 13431,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  },
+  {
+    "query_id": "DRAFT-12",
+    "mode": "reference",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "5b5ed969a438838657c469c499abf5e6c0f849f214729b47a07933d2519f0dad",
+    "native_seconds": 1.7012823331169784,
+    "usage": {
+      "input_tokens": 12620,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  },
+  {
+    "query_id": "DRAFT-22",
+    "mode": "reference",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "b7fbf8e1b01d62a72435021dcb8c726e340b3c52df3c5b3963d2cce14a5a2f07",
+    "native_seconds": 1.4332774160429835,
+    "usage": {
+      "input_tokens": 10313,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  },
+  {
+    "query_id": "DRAFT-22",
+    "mode": "deduplicated",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "fceefe1a57223e2f1c88efc731b5ba497a9cbbe1c02a7e172fc584acfdb9ded2",
+    "native_seconds": 0.9672869159840047,
+    "usage": {
+      "input_tokens": 10185,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  },
+  {
+    "query_id": "DRAFT-25",
+    "mode": "deduplicated",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "ca5c7788c655940d46b768b4a48ccceb822354cdfee4a00fcc5425639289d209",
+    "native_seconds": 1.265297083882615,
+    "usage": {
+      "input_tokens": 10030,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  },
+  {
+    "query_id": "DRAFT-25",
+    "mode": "reference",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "20e49245ed812c099153b5d92c5f1f9669ed2e022a509dd12d3717c22e231008",
+    "native_seconds": 1.216773291118443,
+    "usage": {
+      "input_tokens": 9996,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  },
+  {
+    "query_id": "DRAFT-50",
+    "mode": "reference",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "3687faa827a5de9f94cdf950990a6dbbd913e3225772ff2f3de1f3d9d5a3dad4",
+    "native_seconds": 1.3273674580268562,
+    "usage": {
+      "input_tokens": 11310,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  },
+  {
+    "query_id": "DRAFT-50",
+    "mode": "deduplicated",
+    "attempt": 1,
+    "status": "response",
+    "reservation_USD": "0.005512",
+    "payload_sha256": "065ec2a559b54392452c190273acafc7d1c295f32e7316a239703bed3e13a685",
+    "native_seconds": 1.0536801249254495,
+    "usage": {
+      "input_tokens": 11984,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "model": "claude-haiku-5-5"
+  }
+]

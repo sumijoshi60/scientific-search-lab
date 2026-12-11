@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "actual_worker": {
+    "pid": 90201,
+    "loaded": true,
+    "kind": "minilm",
+    "device": "mps",
+    "batch_size": 8
+  },
+  "preparation": {
+    "method": "minilm_haiku",
+    "status": "ready",
+    "preparation_seconds": 13.444325792137533,
+    "extra_warmup_seconds": 2.1604345419909805,
+    "load_and_first_pass_seconds": 11.283891250146553,
+    "internal_requests": 2,
+    "index_source": "postgres",
+    "performed": true
+  },
+  "queries": [
+    {
+      "query_id": "1",
+      "local_seconds": 1.9766027498990297,
+      "local_order_matches_saved": true,
+      "max_score_difference": 1.9073486328125e-06,
+      "Haiku_replay_order_matches": true
+    },
+    {
+      "query_id": "12",
+      "local_seconds": 2.57525737490505,
+      "local_order_matches_saved": true,
+      "max_score_difference": 9.5367431640625e-07,
+      "Haiku_replay_order_matches": true
+    },
+    {
+      "query_id": "50",
+      "local_seconds": 2.009736708831042,
+      "local_order_matches_saved": true,
+      "max_score_difference": 4.76837158203125e-07,
+      "Haiku_replay_order_matches": true
+    }
+  ],
+  "real_PostgreSQL_and_MPS": true,
+  "recorded_Haiku_responses_only": true,
+  "network_calls": 0,
+  "paid_calls": 0,
+  "standalone_batch16_defaults_preserved": true,
+  "protected_sources_and_evaluations_unchanged": true
+}

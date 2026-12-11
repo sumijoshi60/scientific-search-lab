@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "protocol_sha256": "dc08702ac30313704b96acdf4cafa3a3d61041cc8d89f463d448a9517b4632ff",
+  "reviewed_utc": "2026-12-02T16:56:38.723951+00:00",
+  "exact_frozen_pilot_prompt": true,
+  "all50_original_queries_and_saved_candidates_verified": true,
+  "request_changes_system_only": true,
+  "static_mock_tests_passed": 11,
+  "fixed_native_batches": [
+    20,
+    20,
+    10
+  ],
+  "maximum_cost_including_held_reserves_USD": "0.50",
+  "no_default_or_qrel_changes": true,
+  "conflicting_grades_remain_unknown": true,
+  "exact_unknown_completion_guard_maximum": 6,
+  "no_new_paid_calls_at_review": true
+}

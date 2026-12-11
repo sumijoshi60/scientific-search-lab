@@ -1,0 +1,87 @@
+{
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "metrics": {
+    "MiniLM": {
+      "nDCG@10": 0.6579835692377617,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 0.85
+    },
+    "MiniLM + Haiku": {
+      "nDCG@10": 0.7478763612399397,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "Ettin-68M / BM25": {
+      "nDCG@10": 0.691495531302671,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 0.75
+    },
+    "Ettin fusion + Nemotron": {
+      "nDCG@10": 0.7719765768740195,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    }
+  },
+  "latency": {
+    "MiniLM": {
+      "mean_seconds": 2.2148880163673312,
+      "median_seconds": 2.2100393751170486,
+      "max_seconds": 2.385046624811366,
+      "historical": false
+    },
+    "MiniLM + Haiku": {
+      "mean_seconds": 4.761605149786919,
+      "median_seconds": 4.815235582878813,
+      "max_seconds": 5.224114875076339,
+      "historical": false
+    },
+    "Ettin-68M / BM25": {
+      "mean_seconds": 5.983129549771547,
+      "median_seconds": 5.805727083003148,
+      "max_seconds": 6.562177957966924,
+      "historical": false
+    },
+    "Ettin fusion + Nemotron": {
+      "mean_seconds": 6.715257183136418,
+      "median_seconds": 6.8627516659908,
+      "max_seconds": 8.451158374780789,
+      "historical": true
+    }
+  },
+  "comparisons": {
+    "MiniLM": {
+      "mean_ndcg_delta": 0.08989279200217817,
+      "wins": 4,
+      "losses": 0
+    },
+    "Ettin-68M / BM25": {
+      "mean_ndcg_delta": 0.05638082993726882,
+      "wins": 2,
+      "losses": 2
+    },
+    "Ettin fusion + Nemotron": {
+      "mean_ndcg_delta": -0.02410021563407977,
+      "wins": 1,
+      "losses": 3
+    }
+  },
+  "generation_calls": 5,
+  "retries": 0,
+  "fallbacks": 0,
+  "usage": {
+    "input_tokens": 55107,
+    "output_tokens": 350
+  },
+  "estimated_cost_usd": "0.0056857",
+  "reserved_usd": "0.0275600",
+  "free_token_count_mean_seconds": 0.37417011698707936,
+  "haiku_stage_mean_seconds": 2.5358981498517097,
+  "preparation_seconds": 14.56707812496461,
+  "scope": "Five reused exploratory topics; historical Nemotron timing, all other timings fresh. Includes free token counting, excludes preparation and browser rendering. Different cascades, not an isolated LLM comparison. Cost estimated from reported tokens and frozen official prices, not an invoice."
+}

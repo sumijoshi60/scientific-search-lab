@@ -1,0 +1,50 @@
+[
+  {
+    "query_id": "1",
+    "order": "primary",
+    "attempt": 1,
+    "prompt_sha256": "6751a3b8309e5f6650e928bd66e0d82f09bdffd091ddcd3f6a11599f32f947d2",
+    "payload_bytes": 24657,
+    "status": "http_error",
+    "http_status": 429,
+    "api_stage_seconds": 0.6278330830391496
+  },
+  {
+    "query_id": "1",
+    "order": "primary",
+    "attempt": 2,
+    "prompt_sha256": "6751a3b8309e5f6650e928bd66e0d82f09bdffd091ddcd3f6a11599f32f947d2",
+    "payload_bytes": 24657,
+    "status": "http_error",
+    "http_status": 429,
+    "error_message": "Provider returned error",
+    "error_metadata": {
+      "raw": "google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok",
+      "provider_name": "Google AI Studio",
+      "is_byok": false,
+      "provider_error_code": "429",
+      "limit_source": "upstream_provider_shared_pool",
+      "remedy_hint": "Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."
+    },
+    "api_stage_seconds": 0.6216660409700125
+  },
+  {
+    "query_id": "1",
+    "order": "primary",
+    "attempt": 3,
+    "prompt_sha256": "6751a3b8309e5f6650e928bd66e0d82f09bdffd091ddcd3f6a11599f32f947d2",
+    "payload_bytes": 24657,
+    "status": "http_error",
+    "http_status": 429,
+    "error_message": "Provider returned error",
+    "error_metadata": {
+      "raw": "google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok",
+      "provider_name": "Google AI Studio",
+      "is_byok": false,
+      "provider_error_code": "429",
+      "limit_source": "upstream_provider_shared_pool",
+      "remedy_hint": "Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."
+    },
+    "api_stage_seconds": 0.6832636250182986
+  }
+]

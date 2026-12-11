@@ -1,0 +1,227 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "metrics": {
+    "current_best": {
+      "nDCG@10": 0.691495531302671,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 0.75
+    },
+    "old_single": {
+      "nDCG@10": 0.7713778101990274,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "new_single": {
+      "nDCG@10": 0.7730168197381149,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "consensus": {
+      "nDCG@10": 0.7714564190069269,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "diagnostic_consensus": {
+      "nDCG@10": 0.7679477542785478,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "old_two_order_no_retry": {
+      "nDCG@10": 0.7371509492572405,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 0.85
+    }
+  },
+  "consensus_vs": {
+    "current_best": {
+      "mean_ndcg_delta": 0.07996088770425584,
+      "wins": 3,
+      "ties": 1,
+      "regressions": 1
+    },
+    "old_single": {
+      "mean_ndcg_delta": 7.860880789951618e-05,
+      "wins": 2,
+      "ties": 1,
+      "regressions": 2
+    },
+    "new_single": {
+      "mean_ndcg_delta": -0.0015604007311880385,
+      "wins": 2,
+      "ties": 1,
+      "regressions": 2
+    }
+  },
+  "stability": {
+    "consensus_across_independent_order_pairs": {
+      "queries": 5,
+      "top1_agreement": 0.8,
+      "mean_top10_common": 8.4,
+      "mean_discordant_pairs": 25.8,
+      "total_pairs_each": 190,
+      "rows": [
+        {
+          "query_id": "1",
+          "top1_same": true,
+          "top10_common": 8,
+          "discordant_pairs": 20,
+          "identical_top20": false
+        },
+        {
+          "query_id": "12",
+          "top1_same": true,
+          "top10_common": 9,
+          "discordant_pairs": 20,
+          "identical_top20": false
+        },
+        {
+          "query_id": "25",
+          "top1_same": false,
+          "top10_common": 8,
+          "discordant_pairs": 30,
+          "identical_top20": false
+        },
+        {
+          "query_id": "38",
+          "top1_same": true,
+          "top10_common": 8,
+          "discordant_pairs": 40,
+          "identical_top20": false
+        },
+        {
+          "query_id": "50",
+          "top1_same": true,
+          "top10_common": 9,
+          "discordant_pairs": 19,
+          "identical_top20": false
+        }
+      ]
+    },
+    "single_original_vs_shuffle": {
+      "queries": 5,
+      "top1_agreement": 0.8,
+      "mean_top10_common": 7.4,
+      "mean_discordant_pairs": 35.2,
+      "total_pairs_each": 190,
+      "rows": [
+        {
+          "query_id": "1",
+          "top1_same": true,
+          "top10_common": 9,
+          "discordant_pairs": 25,
+          "identical_top20": false
+        },
+        {
+          "query_id": "12",
+          "top1_same": true,
+          "top10_common": 6,
+          "discordant_pairs": 47,
+          "identical_top20": false
+        },
+        {
+          "query_id": "25",
+          "top1_same": false,
+          "top10_common": 6,
+          "discordant_pairs": 63,
+          "identical_top20": false
+        },
+        {
+          "query_id": "38",
+          "top1_same": true,
+          "top10_common": 7,
+          "discordant_pairs": 32,
+          "identical_top20": false
+        },
+        {
+          "query_id": "50",
+          "top1_same": true,
+          "top10_common": 9,
+          "discordant_pairs": 9,
+          "identical_top20": false
+        }
+      ]
+    },
+    "single_original_vs_reverse": {
+      "queries": 5,
+      "top1_agreement": 0.4,
+      "mean_top10_common": 7.2,
+      "mean_discordant_pairs": 44.0,
+      "total_pairs_each": 190,
+      "rows": [
+        {
+          "query_id": "1",
+          "top1_same": false,
+          "top10_common": 8,
+          "discordant_pairs": 35,
+          "identical_top20": false
+        },
+        {
+          "query_id": "12",
+          "top1_same": true,
+          "top10_common": 7,
+          "discordant_pairs": 40,
+          "identical_top20": false
+        },
+        {
+          "query_id": "25",
+          "top1_same": false,
+          "top10_common": 6,
+          "discordant_pairs": 66,
+          "identical_top20": false
+        },
+        {
+          "query_id": "38",
+          "top1_same": false,
+          "top10_common": 6,
+          "discordant_pairs": 63,
+          "identical_top20": false
+        },
+        {
+          "query_id": "50",
+          "top1_same": true,
+          "top10_common": 9,
+          "discordant_pairs": 16,
+          "identical_top20": false
+        }
+      ]
+    }
+  },
+  "reliability": {
+    "order_cases": 20,
+    "initial_invalid": 0,
+    "retried": 0,
+    "recovered": 0,
+    "still_invalid": 0,
+    "main_fallbacks": 0,
+    "diagnostic_fallbacks": 0
+  },
+  "latency": {
+    "main_pair": {
+      "mean_seconds": 9.044659974984825,
+      "median_seconds": 5.015431375009939,
+      "max_seconds": 22.931829374982044,
+      "observations": 5
+    },
+    "diagnostic_pair": {
+      "mean_seconds": 9.256560583645477,
+      "median_seconds": 7.4342788339126855,
+      "max_seconds": 18.18352900003083,
+      "observations": 5
+    },
+    "fresh_single_primary": {
+      "mean_seconds": 5.824633458442986,
+      "median_seconds": 2.468354457989335,
+      "max_seconds": 16.300325833028182,
+      "observations": 5
+    },
+    "old_single_api_only": {
+      "mean_seconds": 1.4103952079545707,
+      "median_seconds": 1.456812790944241,
+      "max_seconds": 1.655696083093062,
+      "scope": "Added API stage on saved candidates only; excludes current live retrieval/Ettin. Rejections/retries listed separately if present."
+    }
+  },
+  "requests": 20,
+  "total_reported_cost": 0,
+  "scope": "Five reused topics. All methods include5 queries including fallbacks. Main pair fixed; diagnostic pair not selected by quality. API/retry/fusion latency excludes saved-candidate retrieval and Ettin. Old/new protocol and session differ; this is a small descriptive comparison."
+}

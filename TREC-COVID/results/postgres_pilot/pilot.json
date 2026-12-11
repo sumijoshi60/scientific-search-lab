@@ -1,0 +1,2815 @@
+{
+  "server_version": "postgres (PostgreSQL) 18.6 (Homebrew)",
+  "database": "search_bench_eng31_pilot",
+  "settings": {
+    "jit": "off",
+    "listen_addresses": "",
+    "maintenance_work_mem": "65536",
+    "max_connections": "10",
+    "max_parallel_workers_per_gather": "0",
+    "server_version": "18.6 (Homebrew)",
+    "shared_buffers": "16384",
+    "unix_socket_directories": "/private/tmp/search-bench-eng31-pg-501",
+    "work_mem": "8192"
+  },
+  "source_corpus_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+  "sample_records": 1000,
+  "sample_selection": "First 1000 records in corpus source order; no query/qrel selection",
+  "source_ids_sha256": "e9460cede9ab9ad62bc65e3003d95a23febc97fdee35559d2518ad9141f1096c",
+  "imported_ids_titles_text_match": true,
+  "empty_abstracts_preserved": 42,
+  "empty_titles_preserved": 0,
+  "index_valid": true,
+  "index_type": "GIN",
+  "configuration": "english",
+  "ranking": "ts_rank_cd normalization 0; descending score then paper ID C collation",
+  "query_semantics": "plainto_tsquery: AND of surviving English lexemes",
+  "build": {
+    "copy_and_vectorize_seconds": 0.28858804097399116,
+    "gin_build_seconds": 0.08100237511098385
+  },
+  "sizes": {
+    "database_bytes": 12498623,
+    "table_and_indexes_bytes": 4440064,
+    "gin_index_bytes": 1228800,
+    "rows": 1000
+  },
+  "cluster_allocated_bytes": 54251520,
+  "backend_memory_context_bytes": 1463864,
+  "memory_samples": [
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 868352
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 720896
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 720896
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 966656
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 933888
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1638400
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 737280
+        }
+      ],
+      "total_rss_bytes": 13221888,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1409024
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1212416
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        }
+      ],
+      "total_rss_bytes": 14041088,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1409024
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1212416
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        }
+      ],
+      "total_rss_bytes": 14041088,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1409024
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1212416
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90746,
+          "rss_bytes": 8028160
+        }
+      ],
+      "total_rss_bytes": 22069248,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1409024
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1212416
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        }
+      ],
+      "total_rss_bytes": 14041088,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1359872
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1212416
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90856,
+          "rss_bytes": 2768896
+        }
+      ],
+      "total_rss_bytes": 16760832,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1343488
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1114112
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        }
+      ],
+      "total_rss_bytes": 13877248,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1196032
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1032192
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        }
+      ],
+      "total_rss_bytes": 13647872,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 868352
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 720896
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 720896
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1179648
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1015808
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1638400
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 737280
+        }
+      ],
+      "total_rss_bytes": 13516800,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 851968
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 704512
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 704512
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 720896
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1081344
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1015808
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1622016
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 720896
+        },
+        {
+          "pid": 91075,
+          "rss_bytes": 12124160
+        }
+      ],
+      "total_rss_bytes": 25444352,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1097728
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1032192
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 91130,
+          "rss_bytes": 11812864
+        }
+      ],
+      "total_rss_bytes": 25362432,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1097728
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1032192
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        }
+      ],
+      "total_rss_bytes": 13549568,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1097728
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1032192
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 91247,
+          "rss_bytes": 8028160
+        }
+      ],
+      "total_rss_bytes": 21577728,
+      "postmaster_rss_bytes": 5898240
+    },
+    {
+      "processes": [
+        {
+          "pid": 90103,
+          "rss_bytes": 5898240
+        },
+        {
+          "pid": 90104,
+          "rss_bytes": 884736
+        },
+        {
+          "pid": 90105,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90106,
+          "rss_bytes": 737280
+        },
+        {
+          "pid": 90107,
+          "rss_bytes": 753664
+        },
+        {
+          "pid": 90108,
+          "rss_bytes": 1097728
+        },
+        {
+          "pid": 90110,
+          "rss_bytes": 1032192
+        },
+        {
+          "pid": 90111,
+          "rss_bytes": 1654784
+        },
+        {
+          "pid": 90112,
+          "rss_bytes": 753664
+        }
+      ],
+      "total_rss_bytes": 13549568,
+      "postmaster_rss_bytes": 5898240
+    }
+  ],
+  "peak_postmaster_rss_bytes": 5898240,
+  "peak_sum_process_rss_bytes": 25444352,
+  "rss_limit": "Sum of process RSS double-counts shared mappings; not unique physical memory. Sampled every 0.5 seconds, not a strict memory cap.",
+  "disk_free_after_bytes": 14000328704,
+  "client_timings": {
+    "n": 150,
+    "median_ms": 19.342333544045687,
+    "mean_ms": 19.853757281477254,
+    "p95_ms": 22.846833802759647,
+    "max_ms": 25.08124988526106
+  },
+  "server_timings": {
+    "n": 150,
+    "median_ms": 0.077,
+    "mean_ms": 0.08184,
+    "p95_ms": 0.113,
+    "max_ms": 0.307
+  },
+  "timing_limit": "1000-paper pilot only. Client timer includes a fresh psql process/connection; EXPLAIN server times are separate subsequent executions with instrumentation overhead.",
+  "query_records": [
+    {
+      "round": 1,
+      "query_id": "1",
+      "hits_returned": 0,
+      "client_psql_ms": 21.017624996602535,
+      "server_execution_ms": 0.107,
+      "server_planning_ms": 2.655
+    },
+    {
+      "round": 1,
+      "query_id": "2",
+      "hits_returned": 0,
+      "client_psql_ms": 21.499707829207182,
+      "server_execution_ms": 0.086,
+      "server_planning_ms": 2.082
+    },
+    {
+      "round": 1,
+      "query_id": "3",
+      "hits_returned": 0,
+      "client_psql_ms": 20.8596249576658,
+      "server_execution_ms": 0.096,
+      "server_planning_ms": 1.776
+    },
+    {
+      "round": 1,
+      "query_id": "4",
+      "hits_returned": 0,
+      "client_psql_ms": 22.48987485654652,
+      "server_execution_ms": 0.072,
+      "server_planning_ms": 1.85
+    },
+    {
+      "round": 1,
+      "query_id": "5",
+      "hits_returned": 0,
+      "client_psql_ms": 22.023540921509266,
+      "server_execution_ms": 0.095,
+      "server_planning_ms": 1.71
+    },
+    {
+      "round": 1,
+      "query_id": "6",
+      "hits_returned": 0,
+      "client_psql_ms": 18.992125056684017,
+      "server_execution_ms": 0.077,
+      "server_planning_ms": 1.735
+    },
+    {
+      "round": 1,
+      "query_id": "7",
+      "hits_returned": 0,
+      "client_psql_ms": 19.14879190735519,
+      "server_execution_ms": 0.078,
+      "server_planning_ms": 1.762
+    },
+    {
+      "round": 1,
+      "query_id": "8",
+      "hits_returned": 0,
+      "client_psql_ms": 18.892999971285462,
+      "server_execution_ms": 0.087,
+      "server_planning_ms": 1.801
+    },
+    {
+      "round": 1,
+      "query_id": "9",
+      "hits_returned": 0,
+      "client_psql_ms": 18.98495783098042,
+      "server_execution_ms": 0.064,
+      "server_planning_ms": 1.578
+    },
+    {
+      "round": 1,
+      "query_id": "10",
+      "hits_returned": 0,
+      "client_psql_ms": 19.056250108405948,
+      "server_execution_ms": 0.076,
+      "server_planning_ms": 1.666
+    },
+    {
+      "round": 1,
+      "query_id": "11",
+      "hits_returned": 0,
+      "client_psql_ms": 19.8251660913229,
+      "server_execution_ms": 0.072,
+      "server_planning_ms": 1.613
+    },
+    {
+      "round": 1,
+      "query_id": "12",
+      "hits_returned": 0,
+      "client_psql_ms": 18.945999909192324,
+      "server_execution_ms": 0.069,
+      "server_planning_ms": 1.598
+    },
+    {
+      "round": 1,
+      "query_id": "13",
+      "hits_returned": 0,
+      "client_psql_ms": 18.745790934190154,
+      "server_execution_ms": 0.307,
+      "server_planning_ms": 1.731
+    },
+    {
+      "round": 1,
+      "query_id": "14",
+      "hits_returned": 0,
+      "client_psql_ms": 18.9347080886364,
+      "server_execution_ms": 0.073,
+      "server_planning_ms": 1.721
+    },
+    {
+      "round": 1,
+      "query_id": "15",
+      "hits_returned": 0,
+      "client_psql_ms": 19.37958295457065,
+      "server_execution_ms": 0.062,
+      "server_planning_ms": 1.61
+    },
+    {
+      "round": 1,
+      "query_id": "16",
+      "hits_returned": 0,
+      "client_psql_ms": 21.20954217389226,
+      "server_execution_ms": 0.081,
+      "server_planning_ms": 2.32
+    },
+    {
+      "round": 1,
+      "query_id": "17",
+      "hits_returned": 0,
+      "client_psql_ms": 22.978999884799123,
+      "server_execution_ms": 0.07,
+      "server_planning_ms": 1.736
+    },
+    {
+      "round": 1,
+      "query_id": "18",
+      "hits_returned": 0,
+      "client_psql_ms": 19.54612508416176,
+      "server_execution_ms": 0.081,
+      "server_planning_ms": 1.797
+    },
+    {
+      "round": 1,
+      "query_id": "19",
+      "hits_returned": 0,
+      "client_psql_ms": 20.630791783332825,
+      "server_execution_ms": 0.08,
+      "server_planning_ms": 1.749
+    },
+    {
+      "round": 1,
+      "query_id": "20",
+      "hits_returned": 0,
+      "client_psql_ms": 19.564333837479353,
+      "server_execution_ms": 0.094,
+      "server_planning_ms": 1.68
+    },
+    {
+      "round": 1,
+      "query_id": "21",
+      "hits_returned": 1,
+      "client_psql_ms": 19.98270908370614,
+      "server_execution_ms": 0.162,
+      "server_planning_ms": 1.668
+    },
+    {
+      "round": 1,
+      "query_id": "22",
+      "hits_returned": 0,
+      "client_psql_ms": 19.287874922156334,
+      "server_execution_ms": 0.08,
+      "server_planning_ms": 1.703
+    },
+    {
+      "round": 1,
+      "query_id": "23",
+      "hits_returned": 0,
+      "client_psql_ms": 19.400249933823943,
+      "server_execution_ms": 0.077,
+      "server_planning_ms": 1.724
+    },
+    {
+      "round": 1,
+      "query_id": "24",
+      "hits_returned": 0,
+      "client_psql_ms": 19.76516703143716,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.652
+    },
+    {
+      "round": 1,
+      "query_id": "25",
+      "hits_returned": 0,
+      "client_psql_ms": 19.221374997869134,
+      "server_execution_ms": 0.08,
+      "server_planning_ms": 1.626
+    },
+    {
+      "round": 1,
+      "query_id": "26",
+      "hits_returned": 0,
+      "client_psql_ms": 18.9215000718832,
+      "server_execution_ms": 0.061,
+      "server_planning_ms": 1.6
+    },
+    {
+      "round": 1,
+      "query_id": "27",
+      "hits_returned": 0,
+      "client_psql_ms": 18.7132079154253,
+      "server_execution_ms": 0.079,
+      "server_planning_ms": 1.908
+    },
+    {
+      "round": 1,
+      "query_id": "28",
+      "hits_returned": 0,
+      "client_psql_ms": 19.924875115975738,
+      "server_execution_ms": 0.069,
+      "server_planning_ms": 1.615
+    },
+    {
+      "round": 1,
+      "query_id": "29",
+      "hits_returned": 0,
+      "client_psql_ms": 19.88962502218783,
+      "server_execution_ms": 0.113,
+      "server_planning_ms": 1.705
+    },
+    {
+      "round": 1,
+      "query_id": "30",
+      "hits_returned": 0,
+      "client_psql_ms": 18.52674991823733,
+      "server_execution_ms": 0.073,
+      "server_planning_ms": 2.087
+    },
+    {
+      "round": 1,
+      "query_id": "31",
+      "hits_returned": 0,
+      "client_psql_ms": 18.99516605772078,
+      "server_execution_ms": 0.079,
+      "server_planning_ms": 1.807
+    },
+    {
+      "round": 1,
+      "query_id": "32",
+      "hits_returned": 0,
+      "client_psql_ms": 19.76895914413035,
+      "server_execution_ms": 0.071,
+      "server_planning_ms": 1.65
+    },
+    {
+      "round": 1,
+      "query_id": "33",
+      "hits_returned": 0,
+      "client_psql_ms": 18.938708119094372,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.886
+    },
+    {
+      "round": 1,
+      "query_id": "34",
+      "hits_returned": 0,
+      "client_psql_ms": 21.84750000014901,
+      "server_execution_ms": 0.073,
+      "server_planning_ms": 1.636
+    },
+    {
+      "round": 1,
+      "query_id": "35",
+      "hits_returned": 0,
+      "client_psql_ms": 18.694000085815787,
+      "server_execution_ms": 0.077,
+      "server_planning_ms": 1.627
+    },
+    {
+      "round": 1,
+      "query_id": "36",
+      "hits_returned": 0,
+      "client_psql_ms": 18.70625000447035,
+      "server_execution_ms": 0.073,
+      "server_planning_ms": 1.565
+    },
+    {
+      "round": 1,
+      "query_id": "37",
+      "hits_returned": 0,
+      "client_psql_ms": 18.64929194562137,
+      "server_execution_ms": 0.098,
+      "server_planning_ms": 1.631
+    },
+    {
+      "round": 1,
+      "query_id": "38",
+      "hits_returned": 0,
+      "client_psql_ms": 19.988791784271598,
+      "server_execution_ms": 0.083,
+      "server_planning_ms": 3.932
+    },
+    {
+      "round": 1,
+      "query_id": "39",
+      "hits_returned": 0,
+      "client_psql_ms": 19.12516704760492,
+      "server_execution_ms": 0.071,
+      "server_planning_ms": 1.569
+    },
+    {
+      "round": 1,
+      "query_id": "40",
+      "hits_returned": 0,
+      "client_psql_ms": 21.411250112578273,
+      "server_execution_ms": 0.088,
+      "server_planning_ms": 1.622
+    },
+    {
+      "round": 1,
+      "query_id": "41",
+      "hits_returned": 0,
+      "client_psql_ms": 23.592874873429537,
+      "server_execution_ms": 0.082,
+      "server_planning_ms": 1.571
+    },
+    {
+      "round": 1,
+      "query_id": "42",
+      "hits_returned": 0,
+      "client_psql_ms": 20.689750090241432,
+      "server_execution_ms": 0.079,
+      "server_planning_ms": 1.592
+    },
+    {
+      "round": 1,
+      "query_id": "43",
+      "hits_returned": 0,
+      "client_psql_ms": 20.42408287525177,
+      "server_execution_ms": 0.077,
+      "server_planning_ms": 1.607
+    },
+    {
+      "round": 1,
+      "query_id": "44",
+      "hits_returned": 0,
+      "client_psql_ms": 18.70787492953241,
+      "server_execution_ms": 0.082,
+      "server_planning_ms": 1.795
+    },
+    {
+      "round": 1,
+      "query_id": "45",
+      "hits_returned": 0,
+      "client_psql_ms": 24.988667108118534,
+      "server_execution_ms": 0.082,
+      "server_planning_ms": 2.296
+    },
+    {
+      "round": 1,
+      "query_id": "46",
+      "hits_returned": 0,
+      "client_psql_ms": 20.447042072191834,
+      "server_execution_ms": 0.079,
+      "server_planning_ms": 3.123
+    },
+    {
+      "round": 1,
+      "query_id": "47",
+      "hits_returned": 0,
+      "client_psql_ms": 25.08124988526106,
+      "server_execution_ms": 0.081,
+      "server_planning_ms": 2.357
+    },
+    {
+      "round": 1,
+      "query_id": "48",
+      "hits_returned": 0,
+      "client_psql_ms": 19.307791953906417,
+      "server_execution_ms": 0.08,
+      "server_planning_ms": 1.573
+    },
+    {
+      "round": 1,
+      "query_id": "49",
+      "hits_returned": 0,
+      "client_psql_ms": 18.690291792154312,
+      "server_execution_ms": 0.112,
+      "server_planning_ms": 1.623
+    },
+    {
+      "round": 1,
+      "query_id": "50",
+      "hits_returned": 0,
+      "client_psql_ms": 20.425708033144474,
+      "server_execution_ms": 0.081,
+      "server_planning_ms": 1.597
+    },
+    {
+      "round": 2,
+      "query_id": "1",
+      "hits_returned": 0,
+      "client_psql_ms": 19.36229201965034,
+      "server_execution_ms": 0.065,
+      "server_planning_ms": 1.704
+    },
+    {
+      "round": 2,
+      "query_id": "2",
+      "hits_returned": 0,
+      "client_psql_ms": 19.833792001008987,
+      "server_execution_ms": 0.062,
+      "server_planning_ms": 1.554
+    },
+    {
+      "round": 2,
+      "query_id": "3",
+      "hits_returned": 0,
+      "client_psql_ms": 18.580167088657618,
+      "server_execution_ms": 0.085,
+      "server_planning_ms": 1.573
+    },
+    {
+      "round": 2,
+      "query_id": "4",
+      "hits_returned": 0,
+      "client_psql_ms": 18.33408302627504,
+      "server_execution_ms": 0.063,
+      "server_planning_ms": 1.577
+    },
+    {
+      "round": 2,
+      "query_id": "5",
+      "hits_returned": 0,
+      "client_psql_ms": 18.922625109553337,
+      "server_execution_ms": 0.086,
+      "server_planning_ms": 1.638
+    },
+    {
+      "round": 2,
+      "query_id": "6",
+      "hits_returned": 0,
+      "client_psql_ms": 18.897583009675145,
+      "server_execution_ms": 0.074,
+      "server_planning_ms": 1.622
+    },
+    {
+      "round": 2,
+      "query_id": "7",
+      "hits_returned": 0,
+      "client_psql_ms": 18.631374929100275,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.775
+    },
+    {
+      "round": 2,
+      "query_id": "8",
+      "hits_returned": 0,
+      "client_psql_ms": 18.893209053203464,
+      "server_execution_ms": 0.084,
+      "server_planning_ms": 1.74
+    },
+    {
+      "round": 2,
+      "query_id": "9",
+      "hits_returned": 0,
+      "client_psql_ms": 19.89116589538753,
+      "server_execution_ms": 0.064,
+      "server_planning_ms": 1.715
+    },
+    {
+      "round": 2,
+      "query_id": "10",
+      "hits_returned": 0,
+      "client_psql_ms": 19.218083936721087,
+      "server_execution_ms": 0.084,
+      "server_planning_ms": 2.124
+    },
+    {
+      "round": 2,
+      "query_id": "11",
+      "hits_returned": 0,
+      "client_psql_ms": 22.56512502208352,
+      "server_execution_ms": 0.071,
+      "server_planning_ms": 1.593
+    },
+    {
+      "round": 2,
+      "query_id": "12",
+      "hits_returned": 0,
+      "client_psql_ms": 18.415250116959214,
+      "server_execution_ms": 0.068,
+      "server_planning_ms": 1.572
+    },
+    {
+      "round": 2,
+      "query_id": "13",
+      "hits_returned": 0,
+      "client_psql_ms": 19.72125004976988,
+      "server_execution_ms": 0.068,
+      "server_planning_ms": 1.74
+    },
+    {
+      "round": 2,
+      "query_id": "14",
+      "hits_returned": 0,
+      "client_psql_ms": 24.415249936282635,
+      "server_execution_ms": 0.077,
+      "server_planning_ms": 1.763
+    },
+    {
+      "round": 2,
+      "query_id": "15",
+      "hits_returned": 0,
+      "client_psql_ms": 20.823583006858826,
+      "server_execution_ms": 0.072,
+      "server_planning_ms": 1.813
+    },
+    {
+      "round": 2,
+      "query_id": "16",
+      "hits_returned": 0,
+      "client_psql_ms": 20.978957880288363,
+      "server_execution_ms": 0.078,
+      "server_planning_ms": 3.111
+    },
+    {
+      "round": 2,
+      "query_id": "17",
+      "hits_returned": 0,
+      "client_psql_ms": 18.93599983304739,
+      "server_execution_ms": 0.069,
+      "server_planning_ms": 1.606
+    },
+    {
+      "round": 2,
+      "query_id": "18",
+      "hits_returned": 0,
+      "client_psql_ms": 18.75933399423957,
+      "server_execution_ms": 0.081,
+      "server_planning_ms": 1.813
+    },
+    {
+      "round": 2,
+      "query_id": "19",
+      "hits_returned": 0,
+      "client_psql_ms": 18.71479209512472,
+      "server_execution_ms": 0.074,
+      "server_planning_ms": 1.556
+    },
+    {
+      "round": 2,
+      "query_id": "20",
+      "hits_returned": 0,
+      "client_psql_ms": 19.916417077183723,
+      "server_execution_ms": 0.088,
+      "server_planning_ms": 1.637
+    },
+    {
+      "round": 2,
+      "query_id": "21",
+      "hits_returned": 1,
+      "client_psql_ms": 18.41866597533226,
+      "server_execution_ms": 0.169,
+      "server_planning_ms": 1.707
+    },
+    {
+      "round": 2,
+      "query_id": "22",
+      "hits_returned": 0,
+      "client_psql_ms": 18.545124912634492,
+      "server_execution_ms": 0.068,
+      "server_planning_ms": 1.55
+    },
+    {
+      "round": 2,
+      "query_id": "23",
+      "hits_returned": 0,
+      "client_psql_ms": 18.436457961797714,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.538
+    },
+    {
+      "round": 2,
+      "query_id": "24",
+      "hits_returned": 0,
+      "client_psql_ms": 18.52525002323091,
+      "server_execution_ms": 0.08,
+      "server_planning_ms": 1.965
+    },
+    {
+      "round": 2,
+      "query_id": "25",
+      "hits_returned": 0,
+      "client_psql_ms": 18.468917114660144,
+      "server_execution_ms": 0.078,
+      "server_planning_ms": 1.529
+    },
+    {
+      "round": 2,
+      "query_id": "26",
+      "hits_returned": 0,
+      "client_psql_ms": 18.237582873553038,
+      "server_execution_ms": 0.068,
+      "server_planning_ms": 1.878
+    },
+    {
+      "round": 2,
+      "query_id": "27",
+      "hits_returned": 0,
+      "client_psql_ms": 19.379874924197793,
+      "server_execution_ms": 0.069,
+      "server_planning_ms": 1.591
+    },
+    {
+      "round": 2,
+      "query_id": "28",
+      "hits_returned": 0,
+      "client_psql_ms": 22.56683399900794,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 2.039
+    },
+    {
+      "round": 2,
+      "query_id": "29",
+      "hits_returned": 0,
+      "client_psql_ms": 22.8883340023458,
+      "server_execution_ms": 0.125,
+      "server_planning_ms": 1.792
+    },
+    {
+      "round": 2,
+      "query_id": "30",
+      "hits_returned": 0,
+      "client_psql_ms": 20.53716708905995,
+      "server_execution_ms": 0.078,
+      "server_planning_ms": 1.807
+    },
+    {
+      "round": 2,
+      "query_id": "31",
+      "hits_returned": 0,
+      "client_psql_ms": 20.015541929751635,
+      "server_execution_ms": 0.065,
+      "server_planning_ms": 1.566
+    },
+    {
+      "round": 2,
+      "query_id": "32",
+      "hits_returned": 0,
+      "client_psql_ms": 19.678750075399876,
+      "server_execution_ms": 0.068,
+      "server_planning_ms": 1.621
+    },
+    {
+      "round": 2,
+      "query_id": "33",
+      "hits_returned": 0,
+      "client_psql_ms": 18.5999171808362,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 2.06
+    },
+    {
+      "round": 2,
+      "query_id": "34",
+      "hits_returned": 0,
+      "client_psql_ms": 18.457583850249648,
+      "server_execution_ms": 0.079,
+      "server_planning_ms": 2.029
+    },
+    {
+      "round": 2,
+      "query_id": "35",
+      "hits_returned": 0,
+      "client_psql_ms": 18.29575002193451,
+      "server_execution_ms": 0.076,
+      "server_planning_ms": 1.557
+    },
+    {
+      "round": 2,
+      "query_id": "36",
+      "hits_returned": 0,
+      "client_psql_ms": 18.3209590613842,
+      "server_execution_ms": 0.083,
+      "server_planning_ms": 5.394
+    },
+    {
+      "round": 2,
+      "query_id": "37",
+      "hits_returned": 0,
+      "client_psql_ms": 21.859209053218365,
+      "server_execution_ms": 0.082,
+      "server_planning_ms": 1.606
+    },
+    {
+      "round": 2,
+      "query_id": "38",
+      "hits_returned": 0,
+      "client_psql_ms": 18.36524996906519,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.556
+    },
+    {
+      "round": 2,
+      "query_id": "39",
+      "hits_returned": 0,
+      "client_psql_ms": 21.49283397011459,
+      "server_execution_ms": 0.082,
+      "server_planning_ms": 2.539
+    },
+    {
+      "round": 2,
+      "query_id": "40",
+      "hits_returned": 0,
+      "client_psql_ms": 21.533875027671456,
+      "server_execution_ms": 0.087,
+      "server_planning_ms": 1.751
+    },
+    {
+      "round": 2,
+      "query_id": "41",
+      "hits_returned": 0,
+      "client_psql_ms": 21.111124893650413,
+      "server_execution_ms": 0.089,
+      "server_planning_ms": 1.69
+    },
+    {
+      "round": 2,
+      "query_id": "42",
+      "hits_returned": 0,
+      "client_psql_ms": 21.49266586638987,
+      "server_execution_ms": 0.087,
+      "server_planning_ms": 2.768
+    },
+    {
+      "round": 2,
+      "query_id": "43",
+      "hits_returned": 0,
+      "client_psql_ms": 21.538499975576997,
+      "server_execution_ms": 0.089,
+      "server_planning_ms": 2.068
+    },
+    {
+      "round": 2,
+      "query_id": "44",
+      "hits_returned": 0,
+      "client_psql_ms": 22.096541011705995,
+      "server_execution_ms": 0.081,
+      "server_planning_ms": 1.74
+    },
+    {
+      "round": 2,
+      "query_id": "45",
+      "hits_returned": 0,
+      "client_psql_ms": 21.63366600871086,
+      "server_execution_ms": 0.073,
+      "server_planning_ms": 1.612
+    },
+    {
+      "round": 2,
+      "query_id": "46",
+      "hits_returned": 0,
+      "client_psql_ms": 24.230541894212365,
+      "server_execution_ms": 0.076,
+      "server_planning_ms": 1.729
+    },
+    {
+      "round": 2,
+      "query_id": "47",
+      "hits_returned": 0,
+      "client_psql_ms": 22.846833802759647,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.762
+    },
+    {
+      "round": 2,
+      "query_id": "48",
+      "hits_returned": 0,
+      "client_psql_ms": 19.322375068441033,
+      "server_execution_ms": 0.09,
+      "server_planning_ms": 1.816
+    },
+    {
+      "round": 2,
+      "query_id": "49",
+      "hits_returned": 0,
+      "client_psql_ms": 20.52987483330071,
+      "server_execution_ms": 0.13,
+      "server_planning_ms": 1.842
+    },
+    {
+      "round": 2,
+      "query_id": "50",
+      "hits_returned": 0,
+      "client_psql_ms": 20.567249972373247,
+      "server_execution_ms": 0.084,
+      "server_planning_ms": 1.663
+    },
+    {
+      "round": 3,
+      "query_id": "1",
+      "hits_returned": 0,
+      "client_psql_ms": 20.73141699656844,
+      "server_execution_ms": 0.066,
+      "server_planning_ms": 1.716
+    },
+    {
+      "round": 3,
+      "query_id": "2",
+      "hits_returned": 0,
+      "client_psql_ms": 21.887999959290028,
+      "server_execution_ms": 0.072,
+      "server_planning_ms": 2.038
+    },
+    {
+      "round": 3,
+      "query_id": "3",
+      "hits_returned": 0,
+      "client_psql_ms": 20.23537503555417,
+      "server_execution_ms": 0.096,
+      "server_planning_ms": 1.734
+    },
+    {
+      "round": 3,
+      "query_id": "4",
+      "hits_returned": 0,
+      "client_psql_ms": 19.99695901758969,
+      "server_execution_ms": 0.07,
+      "server_planning_ms": 1.65
+    },
+    {
+      "round": 3,
+      "query_id": "5",
+      "hits_returned": 0,
+      "client_psql_ms": 21.84662502259016,
+      "server_execution_ms": 0.099,
+      "server_planning_ms": 1.879
+    },
+    {
+      "round": 3,
+      "query_id": "6",
+      "hits_returned": 0,
+      "client_psql_ms": 21.730582928285003,
+      "server_execution_ms": 0.084,
+      "server_planning_ms": 1.788
+    },
+    {
+      "round": 3,
+      "query_id": "7",
+      "hits_returned": 0,
+      "client_psql_ms": 20.262541016563773,
+      "server_execution_ms": 0.081,
+      "server_planning_ms": 1.735
+    },
+    {
+      "round": 3,
+      "query_id": "8",
+      "hits_returned": 0,
+      "client_psql_ms": 20.123374881222844,
+      "server_execution_ms": 0.091,
+      "server_planning_ms": 1.752
+    },
+    {
+      "round": 3,
+      "query_id": "9",
+      "hits_returned": 0,
+      "client_psql_ms": 19.97266593389213,
+      "server_execution_ms": 0.065,
+      "server_planning_ms": 1.627
+    },
+    {
+      "round": 3,
+      "query_id": "10",
+      "hits_returned": 0,
+      "client_psql_ms": 19.318334059789777,
+      "server_execution_ms": 0.077,
+      "server_planning_ms": 1.727
+    },
+    {
+      "round": 3,
+      "query_id": "11",
+      "hits_returned": 0,
+      "client_psql_ms": 20.975375082343817,
+      "server_execution_ms": 0.076,
+      "server_planning_ms": 1.709
+    },
+    {
+      "round": 3,
+      "query_id": "12",
+      "hits_returned": 0,
+      "client_psql_ms": 20.04066715016961,
+      "server_execution_ms": 0.079,
+      "server_planning_ms": 2.351
+    },
+    {
+      "round": 3,
+      "query_id": "13",
+      "hits_returned": 0,
+      "client_psql_ms": 20.438040839508176,
+      "server_execution_ms": 0.069,
+      "server_planning_ms": 1.753
+    },
+    {
+      "round": 3,
+      "query_id": "14",
+      "hits_returned": 0,
+      "client_psql_ms": 20.24458395317197,
+      "server_execution_ms": 0.081,
+      "server_planning_ms": 1.817
+    },
+    {
+      "round": 3,
+      "query_id": "15",
+      "hits_returned": 0,
+      "client_psql_ms": 20.527958869934082,
+      "server_execution_ms": 0.066,
+      "server_planning_ms": 1.612
+    },
+    {
+      "round": 3,
+      "query_id": "16",
+      "hits_returned": 0,
+      "client_psql_ms": 18.85137497447431,
+      "server_execution_ms": 0.072,
+      "server_planning_ms": 1.79
+    },
+    {
+      "round": 3,
+      "query_id": "17",
+      "hits_returned": 0,
+      "client_psql_ms": 20.529709057882428,
+      "server_execution_ms": 0.066,
+      "server_planning_ms": 1.576
+    },
+    {
+      "round": 3,
+      "query_id": "18",
+      "hits_returned": 0,
+      "client_psql_ms": 18.43120902776718,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.672
+    },
+    {
+      "round": 3,
+      "query_id": "19",
+      "hits_returned": 0,
+      "client_psql_ms": 19.06179217621684,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.578
+    },
+    {
+      "round": 3,
+      "query_id": "20",
+      "hits_returned": 0,
+      "client_psql_ms": 18.524207873269916,
+      "server_execution_ms": 0.086,
+      "server_planning_ms": 1.59
+    },
+    {
+      "round": 3,
+      "query_id": "21",
+      "hits_returned": 1,
+      "client_psql_ms": 18.819041782990098,
+      "server_execution_ms": 0.147,
+      "server_planning_ms": 1.563
+    },
+    {
+      "round": 3,
+      "query_id": "22",
+      "hits_returned": 0,
+      "client_psql_ms": 18.333791056647897,
+      "server_execution_ms": 0.076,
+      "server_planning_ms": 1.776
+    },
+    {
+      "round": 3,
+      "query_id": "23",
+      "hits_returned": 0,
+      "client_psql_ms": 18.571000080555677,
+      "server_execution_ms": 0.106,
+      "server_planning_ms": 1.583
+    },
+    {
+      "round": 3,
+      "query_id": "24",
+      "hits_returned": 0,
+      "client_psql_ms": 18.44133296981454,
+      "server_execution_ms": 0.073,
+      "server_planning_ms": 1.592
+    },
+    {
+      "round": 3,
+      "query_id": "25",
+      "hits_returned": 0,
+      "client_psql_ms": 19.083291059359908,
+      "server_execution_ms": 0.079,
+      "server_planning_ms": 1.585
+    },
+    {
+      "round": 3,
+      "query_id": "26",
+      "hits_returned": 0,
+      "client_psql_ms": 18.509333953261375,
+      "server_execution_ms": 0.06,
+      "server_planning_ms": 1.55
+    },
+    {
+      "round": 3,
+      "query_id": "27",
+      "hits_returned": 0,
+      "client_psql_ms": 19.066334003582597,
+      "server_execution_ms": 0.065,
+      "server_planning_ms": 1.566
+    },
+    {
+      "round": 3,
+      "query_id": "28",
+      "hits_returned": 0,
+      "client_psql_ms": 19.037666963413358,
+      "server_execution_ms": 0.067,
+      "server_planning_ms": 1.611
+    },
+    {
+      "round": 3,
+      "query_id": "29",
+      "hits_returned": 0,
+      "client_psql_ms": 18.727125134319067,
+      "server_execution_ms": 0.12,
+      "server_planning_ms": 1.819
+    },
+    {
+      "round": 3,
+      "query_id": "30",
+      "hits_returned": 0,
+      "client_psql_ms": 19.52558383345604,
+      "server_execution_ms": 0.069,
+      "server_planning_ms": 1.617
+    },
+    {
+      "round": 3,
+      "query_id": "31",
+      "hits_returned": 0,
+      "client_psql_ms": 18.79583392292261,
+      "server_execution_ms": 0.068,
+      "server_planning_ms": 1.642
+    },
+    {
+      "round": 3,
+      "query_id": "32",
+      "hits_returned": 0,
+      "client_psql_ms": 18.635082989931107,
+      "server_execution_ms": 0.064,
+      "server_planning_ms": 1.585
+    },
+    {
+      "round": 3,
+      "query_id": "33",
+      "hits_returned": 0,
+      "client_psql_ms": 21.77404216490686,
+      "server_execution_ms": 0.068,
+      "server_planning_ms": 1.682
+    },
+    {
+      "round": 3,
+      "query_id": "34",
+      "hits_returned": 0,
+      "client_psql_ms": 18.88754195533693,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.623
+    },
+    {
+      "round": 3,
+      "query_id": "35",
+      "hits_returned": 0,
+      "client_psql_ms": 18.788292072713375,
+      "server_execution_ms": 0.077,
+      "server_planning_ms": 1.629
+    },
+    {
+      "round": 3,
+      "query_id": "36",
+      "hits_returned": 0,
+      "client_psql_ms": 18.550375010818243,
+      "server_execution_ms": 0.074,
+      "server_planning_ms": 1.58
+    },
+    {
+      "round": 3,
+      "query_id": "37",
+      "hits_returned": 0,
+      "client_psql_ms": 18.726166803389788,
+      "server_execution_ms": 0.085,
+      "server_planning_ms": 1.58
+    },
+    {
+      "round": 3,
+      "query_id": "38",
+      "hits_returned": 0,
+      "client_psql_ms": 18.622250063344836,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.641
+    },
+    {
+      "round": 3,
+      "query_id": "39",
+      "hits_returned": 0,
+      "client_psql_ms": 18.577500013634562,
+      "server_execution_ms": 0.069,
+      "server_planning_ms": 1.596
+    },
+    {
+      "round": 3,
+      "query_id": "40",
+      "hits_returned": 0,
+      "client_psql_ms": 19.439666997641325,
+      "server_execution_ms": 0.075,
+      "server_planning_ms": 1.611
+    },
+    {
+      "round": 3,
+      "query_id": "41",
+      "hits_returned": 0,
+      "client_psql_ms": 18.61449982970953,
+      "server_execution_ms": 0.085,
+      "server_planning_ms": 1.606
+    },
+    {
+      "round": 3,
+      "query_id": "42",
+      "hits_returned": 0,
+      "client_psql_ms": 18.729833187535405,
+      "server_execution_ms": 0.088,
+      "server_planning_ms": 2.926
+    },
+    {
+      "round": 3,
+      "query_id": "43",
+      "hits_returned": 0,
+      "client_psql_ms": 19.657916855067015,
+      "server_execution_ms": 0.076,
+      "server_planning_ms": 1.619
+    },
+    {
+      "round": 3,
+      "query_id": "44",
+      "hits_returned": 0,
+      "client_psql_ms": 19.046875182539225,
+      "server_execution_ms": 0.072,
+      "server_planning_ms": 1.605
+    },
+    {
+      "round": 3,
+      "query_id": "45",
+      "hits_returned": 0,
+      "client_psql_ms": 18.77749990671873,
+      "server_execution_ms": 0.069,
+      "server_planning_ms": 1.621
+    },
+    {
+      "round": 3,
+      "query_id": "46",
+      "hits_returned": 0,
+      "client_psql_ms": 18.741457955911756,
+      "server_execution_ms": 0.07,
+      "server_planning_ms": 1.605
+    },
+    {
+      "round": 3,
+      "query_id": "47",
+      "hits_returned": 0,
+      "client_psql_ms": 18.71099998243153,
+      "server_execution_ms": 0.072,
+      "server_planning_ms": 1.601
+    },
+    {
+      "round": 3,
+      "query_id": "48",
+      "hits_returned": 0,
+      "client_psql_ms": 19.367041997611523,
+      "server_execution_ms": 0.079,
+      "server_planning_ms": 1.587
+    },
+    {
+      "round": 3,
+      "query_id": "49",
+      "hits_returned": 0,
+      "client_psql_ms": 18.663709051907063,
+      "server_execution_ms": 0.112,
+      "server_planning_ms": 1.63
+    },
+    {
+      "round": 3,
+      "query_id": "50",
+      "hits_returned": 0,
+      "client_psql_ms": 18.46783305518329,
+      "server_execution_ms": 0.077,
+      "server_planning_ms": 1.565
+    }
+  ],
+  "examples": [
+    {
+      "query": "coronavirus transmission",
+      "top_results": []
+    },
+    {
+      "query": "dexamethasone",
+      "top_results": [
+        {
+          "document_id": "c8snsa4z",
+          "title": "Relapsing macrophage activating syndrome in a 15-year-old girl with Still's disease: a case report",
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "query": "mortality",
+      "top_results": [
+        {
+          "document_id": "s5zr6tvk",
+          "title": "The Impact of Weather on Influenza and Pneumonia Mortality in New York City, 1975–2002: A Retrospective Study",
+          "score": 1
+        },
+        {
+          "document_id": "0bwxcij3",
+          "title": "Model of end stage liver disease (MELD) score greater than 23 predicts length of stay in the ICU but not mortality in liver transplant recipients",
+          "score": 0.7
+        },
+        {
+          "document_id": "ewx5xhrb",
+          "title": "Health System Resource Gaps and Associated Mortality from Pandemic Influenza across Six Asian Territories",
+          "score": 0.7
+        },
+        {
+          "document_id": "mticfoic",
+          "title": "Pneumonia Incidence and Mortality in Mainland China: Systematic Review of Chinese and English Literature, 1985–2008",
+          "score": 0.6
+        },
+        {
+          "document_id": "soi3bn6y",
+          "title": "Mortality among patients with tuberculosis requiring intensive care: a retrospective cohort study",
+          "score": 0.6
+        },
+        {
+          "document_id": "ya9klbbm",
+          "title": "Case-based reported mortality associated with laboratory-confirmed influenza A(H1N1) 2009 virus infection in the Netherlands: the 2009-2010 pandemic season versus the 2010-2011 influenza season",
+          "score": 0.6
+        },
+        {
+          "document_id": "crla8vrj",
+          "title": "Effect modification of environmental factors on influenza-associated mortality: a time-series study in two Chinese cities",
+          "score": 0.5
+        },
+        {
+          "document_id": "do50gvdd",
+          "title": "Multinational, observational study of procalcitonin in ICU patients with pneumonia requiring mechanical ventilation: a multicenter observational study",
+          "score": 0.5
+        },
+        {
+          "document_id": "elhp6rx6",
+          "title": "Augmented Lung Inflammation Protects against Influenza A Pneumonia",
+          "score": 0.5
+        },
+        {
+          "document_id": "32jrya90",
+          "title": "National intensive care unit bed capacity and ICU patient characteristics in a low income country",
+          "score": 0.4
+        }
+      ]
+    },
+    {
+      "query": "zzzxxyyunknown",
+      "top_results": []
+    },
+    {
+      "query": "the and of",
+      "top_results": []
+    },
+    {
+      "query": "children's coronavirus",
+      "top_results": [
+        {
+          "document_id": "rlebw9ez",
+          "title": "Coronavirus HKU1 in Children, Brazil, 1995",
+          "score": 0.033333335
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "query": "coronavirus transmission",
+      "plan": {
+        "Plan": {
+          "Node Type": "Limit",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 25.55,
+          "Total Cost": 25.55,
+          "Plan Rows": 1,
+          "Plan Width": 1196,
+          "Actual Startup Time": 0.034,
+          "Actual Total Time": 0.035,
+          "Actual Rows": 0.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Shared Hit Blocks": 11,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Plans": [
+            {
+              "Node Type": "Sort",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 25.55,
+              "Total Cost": 25.55,
+              "Plan Rows": 1,
+              "Plan Width": 1196,
+              "Actual Startup Time": 0.034,
+              "Actual Total Time": 0.034,
+              "Actual Rows": 0.0,
+              "Actual Loops": 1,
+              "Disabled": false,
+              "Sort Key": [
+                "(ts_rank_cd(papers.search_vector, '''coronavirus'' & ''transmiss'''::tsquery, 0)) DESC",
+                "papers.paper_id COLLATE \"C\""
+              ],
+              "Sort Method": "quicksort",
+              "Sort Space Used": 25,
+              "Sort Space Type": "Memory",
+              "Shared Hit Blocks": 11,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Plans": [
+                {
+                  "Node Type": "Bitmap Heap Scan",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Relation Name": "papers",
+                  "Alias": "papers",
+                  "Startup Cost": 21.52,
+                  "Total Cost": 25.54,
+                  "Plan Rows": 1,
+                  "Plan Width": 1196,
+                  "Actual Startup Time": 0.021,
+                  "Actual Total Time": 0.021,
+                  "Actual Rows": 0.0,
+                  "Actual Loops": 1,
+                  "Disabled": false,
+                  "Recheck Cond": "(search_vector @@ '''coronavirus'' & ''transmiss'''::tsquery)",
+                  "Rows Removed by Index Recheck": 0,
+                  "Exact Heap Blocks": 0,
+                  "Lossy Heap Blocks": 0,
+                  "Shared Hit Blocks": 5,
+                  "Shared Read Blocks": 0,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0,
+                  "Plans": [
+                    {
+                      "Node Type": "Bitmap Index Scan",
+                      "Parent Relationship": "Outer",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Index Name": "papers_search_gin",
+                      "Startup Cost": 0.0,
+                      "Total Cost": 21.52,
+                      "Plan Rows": 1,
+                      "Plan Width": 0,
+                      "Actual Startup Time": 0.018,
+                      "Actual Total Time": 0.018,
+                      "Actual Rows": 0.0,
+                      "Actual Loops": 1,
+                      "Disabled": false,
+                      "Index Cond": "(search_vector @@ '''coronavirus'' & ''transmiss'''::tsquery)",
+                      "Index Searches": 1,
+                      "Shared Hit Blocks": 5,
+                      "Shared Read Blocks": 0,
+                      "Shared Dirtied Blocks": 0,
+                      "Shared Written Blocks": 0,
+                      "Local Hit Blocks": 0,
+                      "Local Read Blocks": 0,
+                      "Local Dirtied Blocks": 0,
+                      "Local Written Blocks": 0,
+                      "Temp Read Blocks": 0,
+                      "Temp Written Blocks": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Planning": {
+          "Shared Hit Blocks": 205,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        "Planning Time": 1.648,
+        "Triggers": [],
+        "Execution Time": 0.06
+      }
+    },
+    {
+      "query": "dexamethasone",
+      "plan": {
+        "Plan": {
+          "Node Type": "Limit",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 30.46,
+          "Total Cost": 30.47,
+          "Plan Rows": 5,
+          "Plan Width": 1196,
+          "Actual Startup Time": 0.065,
+          "Actual Total Time": 0.066,
+          "Actual Rows": 1.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Shared Hit Blocks": 36,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Plans": [
+            {
+              "Node Type": "Sort",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 30.46,
+              "Total Cost": 30.47,
+              "Plan Rows": 5,
+              "Plan Width": 1196,
+              "Actual Startup Time": 0.065,
+              "Actual Total Time": 0.065,
+              "Actual Rows": 1.0,
+              "Actual Loops": 1,
+              "Disabled": false,
+              "Sort Key": [
+                "(ts_rank_cd(papers.search_vector, '''dexamethason'''::tsquery, 0)) DESC",
+                "papers.paper_id COLLATE \"C\""
+              ],
+              "Sort Method": "quicksort",
+              "Sort Space Used": 27,
+              "Sort Space Type": "Memory",
+              "Shared Hit Blocks": 36,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Plans": [
+                {
+                  "Node Type": "Bitmap Heap Scan",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Relation Name": "papers",
+                  "Alias": "papers",
+                  "Startup Cost": 12.85,
+                  "Total Cost": 30.4,
+                  "Plan Rows": 5,
+                  "Plan Width": 1196,
+                  "Actual Startup Time": 0.051,
+                  "Actual Total Time": 0.051,
+                  "Actual Rows": 1.0,
+                  "Actual Loops": 1,
+                  "Disabled": false,
+                  "Recheck Cond": "(search_vector @@ '''dexamethason'''::tsquery)",
+                  "Rows Removed by Index Recheck": 0,
+                  "Exact Heap Blocks": 1,
+                  "Lossy Heap Blocks": 0,
+                  "Shared Hit Blocks": 30,
+                  "Shared Read Blocks": 0,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0,
+                  "Plans": [
+                    {
+                      "Node Type": "Bitmap Index Scan",
+                      "Parent Relationship": "Outer",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Index Name": "papers_search_gin",
+                      "Startup Cost": 0.0,
+                      "Total Cost": 12.85,
+                      "Plan Rows": 5,
+                      "Plan Width": 0,
+                      "Actual Startup Time": 0.01,
+                      "Actual Total Time": 0.01,
+                      "Actual Rows": 1.0,
+                      "Actual Loops": 1,
+                      "Disabled": false,
+                      "Index Cond": "(search_vector @@ '''dexamethason'''::tsquery)",
+                      "Index Searches": 1,
+                      "Shared Hit Blocks": 3,
+                      "Shared Read Blocks": 0,
+                      "Shared Dirtied Blocks": 0,
+                      "Shared Written Blocks": 0,
+                      "Local Hit Blocks": 0,
+                      "Local Read Blocks": 0,
+                      "Local Dirtied Blocks": 0,
+                      "Local Written Blocks": 0,
+                      "Temp Read Blocks": 0,
+                      "Temp Written Blocks": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Planning": {
+          "Shared Hit Blocks": 205,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        "Planning Time": 1.568,
+        "Triggers": [],
+        "Execution Time": 0.09
+      }
+    },
+    {
+      "query": "mortality",
+      "plan": {
+        "Plan": {
+          "Node Type": "Limit",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 170.29,
+          "Total Cost": 170.32,
+          "Plan Rows": 10,
+          "Plan Width": 1196,
+          "Actual Startup Time": 0.63,
+          "Actual Total Time": 0.632,
+          "Actual Rows": 10.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Shared Hit Blocks": 376,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Plans": [
+            {
+              "Node Type": "Sort",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 170.29,
+              "Total Cost": 170.53,
+              "Plan Rows": 94,
+              "Plan Width": 1196,
+              "Actual Startup Time": 0.63,
+              "Actual Total Time": 0.63,
+              "Actual Rows": 10.0,
+              "Actual Loops": 1,
+              "Disabled": false,
+              "Sort Key": [
+                "(ts_rank_cd(papers.search_vector, '''mortal'''::tsquery, 0)) DESC",
+                "papers.paper_id COLLATE \"C\""
+              ],
+              "Sort Method": "top-N heapsort",
+              "Sort Space Used": 59,
+              "Sort Space Type": "Memory",
+              "Shared Hit Blocks": 376,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Plans": [
+                {
+                  "Node Type": "Bitmap Heap Scan",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Relation Name": "papers",
+                  "Alias": "papers",
+                  "Startup Cost": 13.32,
+                  "Total Cost": 168.26,
+                  "Plan Rows": 94,
+                  "Plan Width": 1196,
+                  "Actual Startup Time": 0.072,
+                  "Actual Total Time": 0.576,
+                  "Actual Rows": 94.0,
+                  "Actual Loops": 1,
+                  "Disabled": false,
+                  "Recheck Cond": "(search_vector @@ '''mortal'''::tsquery)",
+                  "Rows Removed by Index Recheck": 0,
+                  "Exact Heap Blocks": 76,
+                  "Lossy Heap Blocks": 0,
+                  "Shared Hit Blocks": 370,
+                  "Shared Read Blocks": 0,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0,
+                  "Plans": [
+                    {
+                      "Node Type": "Bitmap Index Scan",
+                      "Parent Relationship": "Outer",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Index Name": "papers_search_gin",
+                      "Startup Cost": 0.0,
+                      "Total Cost": 13.29,
+                      "Plan Rows": 94,
+                      "Plan Width": 0,
+                      "Actual Startup Time": 0.023,
+                      "Actual Total Time": 0.023,
+                      "Actual Rows": 94.0,
+                      "Actual Loops": 1,
+                      "Disabled": false,
+                      "Index Cond": "(search_vector @@ '''mortal'''::tsquery)",
+                      "Index Searches": 1,
+                      "Shared Hit Blocks": 3,
+                      "Shared Read Blocks": 0,
+                      "Shared Dirtied Blocks": 0,
+                      "Shared Written Blocks": 0,
+                      "Local Hit Blocks": 0,
+                      "Local Read Blocks": 0,
+                      "Local Dirtied Blocks": 0,
+                      "Local Written Blocks": 0,
+                      "Temp Read Blocks": 0,
+                      "Temp Written Blocks": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Planning": {
+          "Shared Hit Blocks": 205,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        "Planning Time": 1.887,
+        "Triggers": [],
+        "Execution Time": 0.661
+      }
+    },
+    {
+      "query": "zzzxxyyunknown",
+      "plan": {
+        "Plan": {
+          "Node Type": "Limit",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 30.46,
+          "Total Cost": 30.47,
+          "Plan Rows": 5,
+          "Plan Width": 1196,
+          "Actual Startup Time": 0.031,
+          "Actual Total Time": 0.031,
+          "Actual Rows": 0.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Shared Hit Blocks": 9,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Plans": [
+            {
+              "Node Type": "Sort",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 30.46,
+              "Total Cost": 30.47,
+              "Plan Rows": 5,
+              "Plan Width": 1196,
+              "Actual Startup Time": 0.03,
+              "Actual Total Time": 0.03,
+              "Actual Rows": 0.0,
+              "Actual Loops": 1,
+              "Disabled": false,
+              "Sort Key": [
+                "(ts_rank_cd(papers.search_vector, '''zzzxxyyunknown'''::tsquery, 0)) DESC",
+                "papers.paper_id COLLATE \"C\""
+              ],
+              "Sort Method": "quicksort",
+              "Sort Space Used": 25,
+              "Sort Space Type": "Memory",
+              "Shared Hit Blocks": 9,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Plans": [
+                {
+                  "Node Type": "Bitmap Heap Scan",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Relation Name": "papers",
+                  "Alias": "papers",
+                  "Startup Cost": 12.85,
+                  "Total Cost": 30.4,
+                  "Plan Rows": 5,
+                  "Plan Width": 1196,
+                  "Actual Startup Time": 0.016,
+                  "Actual Total Time": 0.016,
+                  "Actual Rows": 0.0,
+                  "Actual Loops": 1,
+                  "Disabled": false,
+                  "Recheck Cond": "(search_vector @@ '''zzzxxyyunknown'''::tsquery)",
+                  "Rows Removed by Index Recheck": 0,
+                  "Exact Heap Blocks": 0,
+                  "Lossy Heap Blocks": 0,
+                  "Shared Hit Blocks": 3,
+                  "Shared Read Blocks": 0,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0,
+                  "Plans": [
+                    {
+                      "Node Type": "Bitmap Index Scan",
+                      "Parent Relationship": "Outer",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Index Name": "papers_search_gin",
+                      "Startup Cost": 0.0,
+                      "Total Cost": 12.85,
+                      "Plan Rows": 5,
+                      "Plan Width": 0,
+                      "Actual Startup Time": 0.012,
+                      "Actual Total Time": 0.012,
+                      "Actual Rows": 0.0,
+                      "Actual Loops": 1,
+                      "Disabled": false,
+                      "Index Cond": "(search_vector @@ '''zzzxxyyunknown'''::tsquery)",
+                      "Index Searches": 1,
+                      "Shared Hit Blocks": 3,
+                      "Shared Read Blocks": 0,
+                      "Shared Dirtied Blocks": 0,
+                      "Shared Written Blocks": 0,
+                      "Local Hit Blocks": 0,
+                      "Local Read Blocks": 0,
+                      "Local Dirtied Blocks": 0,
+                      "Local Written Blocks": 0,
+                      "Temp Read Blocks": 0,
+                      "Temp Written Blocks": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Planning": {
+          "Shared Hit Blocks": 205,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        "Planning Time": 1.789,
+        "Triggers": [],
+        "Execution Time": 0.06
+      }
+    },
+    {
+      "query": "the and of",
+      "plan": {
+        "Plan": {
+          "Node Type": "Limit",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 4.03,
+          "Total Cost": 4.03,
+          "Plan Rows": 1,
+          "Plan Width": 1196,
+          "Actual Startup Time": 0.02,
+          "Actual Total Time": 0.02,
+          "Actual Rows": 0.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Shared Hit Blocks": 6,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Plans": [
+            {
+              "Node Type": "Sort",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 4.03,
+              "Total Cost": 4.03,
+              "Plan Rows": 1,
+              "Plan Width": 1196,
+              "Actual Startup Time": 0.019,
+              "Actual Total Time": 0.02,
+              "Actual Rows": 0.0,
+              "Actual Loops": 1,
+              "Disabled": false,
+              "Sort Key": [
+                "(ts_rank_cd(papers.search_vector, ''::tsquery, 0)) DESC",
+                "papers.paper_id COLLATE \"C\""
+              ],
+              "Sort Method": "quicksort",
+              "Sort Space Used": 25,
+              "Sort Space Type": "Memory",
+              "Shared Hit Blocks": 6,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Plans": [
+                {
+                  "Node Type": "Bitmap Heap Scan",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Relation Name": "papers",
+                  "Alias": "papers",
+                  "Startup Cost": 0.0,
+                  "Total Cost": 4.02,
+                  "Plan Rows": 1,
+                  "Plan Width": 1196,
+                  "Actual Startup Time": 0.007,
+                  "Actual Total Time": 0.007,
+                  "Actual Rows": 0.0,
+                  "Actual Loops": 1,
+                  "Disabled": false,
+                  "Recheck Cond": "(search_vector @@ ''::tsquery)",
+                  "Rows Removed by Index Recheck": 0,
+                  "Exact Heap Blocks": 0,
+                  "Lossy Heap Blocks": 0,
+                  "Shared Hit Blocks": 0,
+                  "Shared Read Blocks": 0,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0,
+                  "Plans": [
+                    {
+                      "Node Type": "Bitmap Index Scan",
+                      "Parent Relationship": "Outer",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Index Name": "papers_search_gin",
+                      "Startup Cost": 0.0,
+                      "Total Cost": 0.0,
+                      "Plan Rows": 1,
+                      "Plan Width": 0,
+                      "Actual Startup Time": 0.003,
+                      "Actual Total Time": 0.003,
+                      "Actual Rows": 0.0,
+                      "Actual Loops": 1,
+                      "Disabled": false,
+                      "Index Cond": "(search_vector @@ ''::tsquery)",
+                      "Index Searches": 1,
+                      "Shared Hit Blocks": 0,
+                      "Shared Read Blocks": 0,
+                      "Shared Dirtied Blocks": 0,
+                      "Shared Written Blocks": 0,
+                      "Local Hit Blocks": 0,
+                      "Local Read Blocks": 0,
+                      "Local Dirtied Blocks": 0,
+                      "Local Written Blocks": 0,
+                      "Temp Read Blocks": 0,
+                      "Temp Written Blocks": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Planning": {
+          "Shared Hit Blocks": 205,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        "Planning Time": 1.486,
+        "Triggers": [],
+        "Execution Time": 0.044
+      }
+    },
+    {
+      "query": "children's coronavirus",
+      "plan": {
+        "Plan": {
+          "Node Type": "Limit",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 25.55,
+          "Total Cost": 25.55,
+          "Plan Rows": 1,
+          "Plan Width": 1196,
+          "Actual Startup Time": 0.053,
+          "Actual Total Time": 0.054,
+          "Actual Rows": 1.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Shared Hit Blocks": 12,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Plans": [
+            {
+              "Node Type": "Sort",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 25.55,
+              "Total Cost": 25.55,
+              "Plan Rows": 1,
+              "Plan Width": 1196,
+              "Actual Startup Time": 0.053,
+              "Actual Total Time": 0.053,
+              "Actual Rows": 1.0,
+              "Actual Loops": 1,
+              "Disabled": false,
+              "Sort Key": [
+                "(ts_rank_cd(papers.search_vector, '''children'' & ''coronavirus'''::tsquery, 0)) DESC",
+                "papers.paper_id COLLATE \"C\""
+              ],
+              "Sort Method": "quicksort",
+              "Sort Space Used": 25,
+              "Sort Space Type": "Memory",
+              "Shared Hit Blocks": 12,
+              "Shared Read Blocks": 0,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Plans": [
+                {
+                  "Node Type": "Bitmap Heap Scan",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Relation Name": "papers",
+                  "Alias": "papers",
+                  "Startup Cost": 21.52,
+                  "Total Cost": 25.54,
+                  "Plan Rows": 1,
+                  "Plan Width": 1196,
+                  "Actual Startup Time": 0.039,
+                  "Actual Total Time": 0.039,
+                  "Actual Rows": 1.0,
+                  "Actual Loops": 1,
+                  "Disabled": false,
+                  "Recheck Cond": "(search_vector @@ '''children'' & ''coronavirus'''::tsquery)",
+                  "Rows Removed by Index Recheck": 0,
+                  "Exact Heap Blocks": 1,
+                  "Lossy Heap Blocks": 0,
+                  "Shared Hit Blocks": 6,
+                  "Shared Read Blocks": 0,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0,
+                  "Plans": [
+                    {
+                      "Node Type": "Bitmap Index Scan",
+                      "Parent Relationship": "Outer",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Index Name": "papers_search_gin",
+                      "Startup Cost": 0.0,
+                      "Total Cost": 21.52,
+                      "Plan Rows": 1,
+                      "Plan Width": 0,
+                      "Actual Startup Time": 0.016,
+                      "Actual Total Time": 0.016,
+                      "Actual Rows": 1.0,
+                      "Actual Loops": 1,
+                      "Disabled": false,
+                      "Index Cond": "(search_vector @@ '''children'' & ''coronavirus'''::tsquery)",
+                      "Index Searches": 1,
+                      "Shared Hit Blocks": 5,
+                      "Shared Read Blocks": 0,
+                      "Shared Dirtied Blocks": 0,
+                      "Shared Written Blocks": 0,
+                      "Local Hit Blocks": 0,
+                      "Local Read Blocks": 0,
+                      "Local Dirtied Blocks": 0,
+                      "Local Written Blocks": 0,
+                      "Temp Read Blocks": 0,
+                      "Temp Written Blocks": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Planning": {
+          "Shared Hit Blocks": 205,
+          "Shared Read Blocks": 0,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        "Planning Time": 1.647,
+        "Triggers": [],
+        "Execution Time": 0.079
+      }
+    }
+  ],
+  "relevance_evaluation_performed": false,
+  "full_corpus_loaded": false,
+  "login_service_registered": false,
+  "running_connection": {
+    "socket": "/private/tmp/search-bench-eng31-pg-501",
+    "port": "55431",
+    "user": "sumitjoshi"
+  }
+}

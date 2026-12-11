@@ -1,0 +1,137 @@
+{
+  "status": "complete",
+  "completed_queries": 50,
+  "metrics": {
+    "MiniLM + Haiku: clearer relevance prompt": {
+      "nDCG@10": 0.873032222143791,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    },
+    "MiniLM + Haiku: original prompt": {
+      "nDCG@10": 0.8763187228671143,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.98
+    },
+    "MiniLM alone": {
+      "nDCG@10": 0.7592823005785373,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.8723333333333333
+    },
+    "Ettin fusion + Nemotron20": {
+      "nDCG@10": 0.8901969914386576,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    }
+  },
+  "latency": {
+    "MiniLM + Haiku: clearer relevance prompt": {
+      "mean_seconds": 4.887326514935121,
+      "median_seconds": 4.6680646039312705,
+      "p95_seconds": 5.967581214639358,
+      "max_seconds": 6.866981917060912,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "MiniLM + Haiku: original prompt": {
+      "mean_seconds": 4.677063580788672,
+      "median_seconds": 4.559144791564904,
+      "p95_seconds": 5.9877633150201275,
+      "max_seconds": 6.656149166869,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "MiniLM alone": {
+      "mean_seconds": 2.510884111635387,
+      "median_seconds": 2.421669333591126,
+      "p95_seconds": 3.1898388292058364,
+      "max_seconds": 3.7145576670300215,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_seconds": 7.351304191690869,
+      "median_seconds": 7.28574441652745,
+      "p95_seconds": 9.456185352278407,
+      "max_seconds": 11.371698500122875,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    }
+  },
+  "comparisons": {
+    "MiniLM + Haiku: original prompt": {
+      "mean_delta": -0.0032865007233233044,
+      "query_paired_percentile_95": [
+        -0.015722131143941234,
+        0.008716582003989221
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 16,
+      "ties": 16,
+      "regressions": 18,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "MiniLM alone": {
+      "mean_delta": 0.11374992156525328,
+      "query_paired_percentile_95": [
+        0.06848846078166274,
+        0.16000405980898016
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 31,
+      "ties": 7,
+      "regressions": 12,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_delta": -0.017164769294867016,
+      "query_paired_percentile_95": [
+        -0.03481214295190282,
+        0.00016732705634051013
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 13,
+      "ties": 10,
+      "regressions": 27,
+      "draws": 5000,
+      "seed": 20261116
+    }
+  },
+  "estimated_api_cost_usd": {
+    "MiniLM + Haiku: clearer relevance prompt": "0.0549442",
+    "MiniLM + Haiku: original prompt": "0.0537142",
+    "MiniLM alone": "0",
+    "Ettin fusion + Nemotron20": "0"
+  },
+  "generation_calls": 50,
+  "retries": 0,
+  "fallbacks": 0,
+  "usage": {
+    "input_tokens": 531842,
+    "output_tokens": 3520
+  },
+  "llm_stage": {
+    "mean_seconds": 2.3697747466526926,
+    "median_seconds": 2.298267624923028,
+    "p95_seconds": 3.1612585250171827,
+    "max_seconds": 3.8136919590178877,
+    "over_1_5_seconds": 50,
+    "queries": 50
+  },
+  "counter": {
+    "mean_seconds": 0.41434385331347584,
+    "median_seconds": 0.3940420208964497,
+    "p95_seconds": 0.4848332124995068,
+    "max_seconds": 0.6082443331833929,
+    "over_1_5_seconds": 0,
+    "queries": 50
+  },
+  "scope": "One frozen general relevance-rubric prompt on all50 reused exploratory topics; no query examples or adjustments. Exact same first user messages and non-system API settings as saved original Haiku run. New timing fresh, original complete Haiku/Nemotron timing historical; loading/warmup/browser excluded, counter/retry/fallback included. Generative/provider variability remains; no contemporaneous repeated original-prompt control. Token-priced estimates, Console invoice authoritative."
+}

@@ -1,0 +1,55 @@
+{
+  "status": "prospective_ai_judging_pilot",
+  "question_origin": "AI-authored natural-language questions accepted by user; not collected human questions",
+  "reviewers": "Codex AI agents; no human review or independent expert validation",
+  "name_for_reporting": "AI-judged evaluation on new questions",
+  "not_claimed": [
+    "Official qrels",
+    "Human-validated ground truth",
+    "Independent human blind test"
+  ],
+  "pilot_query_ids": [
+    "DRAFT-03",
+    "DRAFT-11",
+    "DRAFT-25",
+    "DRAFT-35",
+    "DRAFT-45"
+  ],
+  "selection": "Prespecified varied intents: diagnostic specimens, respiratory support, disrupted cardiac care, asthma medicines, household food access. Not selected by retrieval performance.",
+  "source_question_sha256": "59c4857a2fd556b4655798a5c1173326c7409ed645d19c9041bc33538b9afad8",
+  "source_guide_sha256": "ffdcd74e053b6272a4fbeedbd78eaf1dcb3a7180f2f3a0023f168cf0480fc981",
+  "prospective_guide_clarification": {
+    "DRAFT-25": "Explicit non-COVID population/subgroup required for grade2; mixed/unclear infection status with useful delay evidence is grade1. Resolves contradictory wording before retrieval; original guide file preserved."
+  },
+  "pool": {
+    "per_method_depth": 20,
+    "methods": [
+      "multifield_bm25",
+      "semantic",
+      "bm25_minilm_fp32_batch8_top100"
+    ],
+    "deduplication": "Exact paper ID within query",
+    "shuffle_seed": 20261130
+  },
+  "haiku_pool_note": "Current Haiku only permutes MiniLM top20, with the same top20 on fallback; therefore no Haiku API call is needed for pool membership. No Haiku rankings or quality evaluated in this task.",
+  "masking": "Grading packets contain query, frozen guide, opaque packet IDs, title and abstract only. Retrieval method, rank, score and paper-ID mapping remain in separate provenance files.",
+  "grades": {
+    "2": "Directly relevant",
+    "1": "Partly relevant",
+    "0": "Not relevant",
+    "null": "Insufficient evidence or unresolved ambiguity"
+  },
+  "evidence": "Judge only supplied title and abstract against the frozen question guide; record concise grounded rationale. Do not use external facts, existing qrels, inferred clinical truth or paper instructions.",
+  "guide_overrides": [
+    "References to human/second knowledgeable review in original common rules are superseded for this AI-only pilot. AI rechecks are not human validation.",
+    "Uncertain cases remain explicitly ungraded; no invented answer or forced zero."
+  ],
+  "fairness": [
+    "Positive, negative and null findings can all be relevant.",
+    "Keep grading independent of which system benefits.",
+    "Do not tune search or revise question intent after inspecting results."
+  ],
+  "metrics_policy": "Do not compute final metrics from this pilot. Later pool-based nDCG/MRR must report unjudged handling and coverage; Recall@100 requires deeper assessment and is not corpus-complete recall.",
+  "paid_api_calls": 0,
+  "production_changes": false
+}

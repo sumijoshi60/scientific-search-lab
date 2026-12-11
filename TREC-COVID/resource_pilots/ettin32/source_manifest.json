@@ -1,0 +1,34 @@
+{
+  "pilot_sources_sha256": {
+    "TREC-COVID/resource_pilots/ettin32/run_baseline.py": "0a4c2ac4280f3537fccdedb2a9347351946dbe177bc5d150cf746a74b77a0d93",
+    "TREC-COVID/resource_pilots/ettin32/worker.py": "a0f57ac379c69eaeaaa275ec7ac958ce1130a8deaf2282809b021dc5e67b4987",
+    "TREC-COVID/resource_pilots/ettin32/run.py": "ddabb88338b2a039e2a6988d2191458f74e8a14f916bd113531589d454d922b9",
+    "TREC-COVID/resource_pilots/ettin32/baseline.py": "63dfde249027ceb224010df2109911ed0066e8fcd0c1f8a94747d5e5a6f6ec9e",
+    "TREC-COVID/resource_pilots/ettin32/download.py": "478c7961c80f7c27846624535b8158e5c7a80f958450b20b65339ab019b71fcd",
+    "TREC-COVID/resource_pilots/ettin32/analyze.py": "d0f931a96ff9538c3502222c150ab1a6ff96b1eb72b86db2783fb9345c3cd0cb"
+  },
+  "artifacts_sha256": {
+    "summary.json": "aff9c53732002785ee2be8bce9eb3e53cfe0c11b2d639dd9cb2247f653e168cc",
+    "cpu_batch8.json": "3afe6d40f3217d0e0fc9804d3d0c7b5b3d3a3e1910e2e78bfbf84e596986bbd4",
+    "protected_before.json": "c75ec203a50df7cb5dc256476eec2d1631228bf697f0685f5d6da36288b5f630",
+    "cpu_batch4.json": "a2845e8c1573aee8a0fd6f0e3bc17974d2c2b9f25be79b619f3ad6d796a072c6",
+    "mps_batch4.json": "c2fefcef1c96f7494c06020514542db4eb280c492f3e05b0593a516acf215d5f",
+    "minilm_control_cpu.json": "7e5645f1adaeffd461a7cf0870fa25bd9834f7ee7b4f4e6a38251047db2b1f86",
+    "mps_batch8.json": "4bb70a9cb27e3a78a90efc4bb8e833264783477e29883850bf96a03d92ce37d4",
+    "baseline_protocol.json": "efbcfee14a82b56a2c9580788fcb763c9322f63d94280b5449d5f50e0ac8e700",
+    "REPORT.md": "57ce15f52197b771faaa45a4c84357dc2efddb075a6018d4de235860655703f7",
+    "minilm_control_mps.json": "9f4c066f6e1762ca05cad478fa1ff496670c08f6c11a0549119ba52a09934310",
+    "preservation.json": "f178486ffe2cd482b39b2b43d43c511ea9c1895364a86fb330c7fdad16ac1b7f",
+    "mps_batch1.json": "f53974c060f2da199c52a3e6774fe855eb3ee3f28143fbba8bd9bc589c921ef2",
+    "protocol.json": "31a21f54ea83664019ee114ab817f00b7a194c67c3b2c97472a65e34d97369f3",
+    "cpu_batch1.json": "7d75a1663f65b5cb75f2af98a4b4b0e8ca606ba1e42f8a1550bfb9ace0f6859e",
+    "requirements-overlay.txt": "1280255ed263d96ad027aa8dc7cc88350603c8d5de463ae34d43d4c8d3d913eb",
+    "run_status.json": "e09c3dc71b07f240afe67ba183d00a30cce77cbc42059ae6e51d5c1207494917",
+    "candidate_pairs.json": "026a02a861027a7c774a8f65a148d163988d123eabd727432359f5722159f2c5",
+    "environment.json": "cd82187aff5283fe3feb7bb34804be5df1ad0e5e8b3813f1e0b599b4ca044fc2",
+    "completion.json": "766038c321982661a8ad73e4521f8c4831a887e963939ddaa488f081aa2d4719",
+    "model_manifest.json": "670b8de6e0f8b12ef3a11bcfb4605501b51cf0c43bb27d8e066572028b45fed5",
+    "original_environment_verification.json": "b3ed07a6eb0c262bec4b2ca99e4f69a56255eaaca7201b435c07c3d6e9877c94"
+  },
+  "original_model_revision": "b33e5ceb5110773ea9cf5e00c9bedc83a8c2afdd"
+}

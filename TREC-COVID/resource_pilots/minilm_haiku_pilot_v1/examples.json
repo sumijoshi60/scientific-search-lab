@@ -1,0 +1,331 @@
+[
+  {
+    "query_id": "1",
+    "query": "what is the origin of COVID-19",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.6572128768711382,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.6794771050858173,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.4607020564154558,
+        "RR@10": 0.5
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.07378335949764521,
+        "nDCG@10": 0.6636532980006349,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "1mjaycee",
+        "title": "COVID-19 infection: Origin, transmission, and characteristics of human coronaviruses",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "haiku_rank": 2
+      },
+      {
+        "document_id": "1c47w4q5",
+        "title": "Origin, Potential Therapeutic Targets and Treatment for Coronavirus Disease (COVID-19)",
+        "judgment": 1,
+        "minilm_rank": 12,
+        "haiku_rank": 3
+      },
+      {
+        "document_id": "3ll2tlzr",
+        "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19)",
+        "judgment": 1,
+        "minilm_rank": 9,
+        "haiku_rank": 5
+      },
+      {
+        "document_id": "e6h1qvdk",
+        "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19).",
+        "judgment": 1,
+        "minilm_rank": 10,
+        "haiku_rank": 6
+      },
+      {
+        "document_id": "6k5ac3f2",
+        "title": "Novel SARS-CoV-2/COVID-19: Origin, pathogenesis, genes and genetic variations, immune responses and phylogenetic analysis",
+        "judgment": 1,
+        "minilm_rank": 17,
+        "haiku_rank": 7
+      },
+      {
+        "document_id": "dv9m19yk",
+        "title": "[What is the origin of SARS-CoV-2?]",
+        "judgment": 1,
+        "minilm_rank": 11,
+        "haiku_rank": 8
+      }
+    ]
+  },
+  {
+    "query_id": "12",
+    "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.20679114512713856,
+        "RR@10": 0.25
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.4738520152089774,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.344286265747593,
+        "RR@10": 0.25
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.05194805194805195,
+        "nDCG@10": 0.5452393946378882,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "iphuh7wp",
+        "title": "Achieving Safe, Effective, and Compassionate Quarantine or Isolation of Older Adults With Dementia in Nursing Homes",
+        "judgment": 1,
+        "minilm_rank": 15,
+        "haiku_rank": 1
+      },
+      {
+        "document_id": "q03884i9",
+        "title": "Achieving Safe, Effective and Compassionate Quarantine or Isolation of Older Adults with Dementia in Nursing Homes.",
+        "judgment": 2,
+        "minilm_rank": 16,
+        "haiku_rank": 2
+      },
+      {
+        "document_id": "hdbbgee2",
+        "title": "Addressing the Gaps in Preparation for Quarantine",
+        "judgment": 2,
+        "minilm_rank": 8,
+        "haiku_rank": 3
+      },
+      {
+        "document_id": "8z3l5k4l",
+        "title": "2018 AAHA Infection Control, Prevention, and Biosecurity Guidelines.",
+        "judgment": 0,
+        "minilm_rank": 6,
+        "haiku_rank": 4
+      },
+      {
+        "document_id": "nyan7jnt",
+        "title": "The psychological impact of quarantine and how to reduce it: rapid review of the evidence",
+        "judgment": 1,
+        "minilm_rank": 12,
+        "haiku_rank": 6
+      },
+      {
+        "document_id": "bmnq9b41",
+        "title": "Hospital affiliated long term care facility COVID-19 containment strategy by using prevalence testing and infection control best practices",
+        "judgment": 0,
+        "minilm_rank": 13,
+        "haiku_rank": 7
+      }
+    ]
+  },
+  {
+    "query_id": "25",
+    "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 0.830266028814591,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 0.9633180389503199,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.05671077504725898,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "dmbc8kb4",
+        "title": "Prediction of the severity of Corona Virus Disease 2019 and its adverse clinical outcomes.",
+        "judgment": 2,
+        "minilm_rank": 9,
+        "haiku_rank": 8
+      },
+      {
+        "document_id": "2bjn0fmr",
+        "title": "Prediction of the severity of Corona Virus Disease 2019 and its adverse clinical outcomes",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "haiku_rank": 9
+      },
+      {
+        "document_id": "fg69m7o0",
+        "title": "Hematologic, biochemical and immune biomarker abnormalities associated with severe illness and mortality in coronavirus disease 2019 (COVID-19): a meta-analysis.",
+        "judgment": 2,
+        "minilm_rank": 13,
+        "haiku_rank": 10
+      }
+    ]
+  },
+  {
+    "query_id": "38",
+    "query": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.05608214849921011,
+        "nDCG@10": 1.0,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "xm0n9iu4",
+        "title": "A Dynamic Immune Response Shapes COVID-19 Progression",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "haiku_rank": 1
+      },
+      {
+        "document_id": "uxehz43v",
+        "title": "A dynamic immune response shapes COVID-19 progression",
+        "judgment": 2,
+        "minilm_rank": 4,
+        "haiku_rank": 2
+      },
+      {
+        "document_id": "oj0zthe9",
+        "title": "COVID-19: a collision of complement, coagulation and inflammatory pathways",
+        "judgment": 2,
+        "minilm_rank": 8,
+        "haiku_rank": 3
+      },
+      {
+        "document_id": "gkjb1y83",
+        "title": "COVID‐19: a collision of complement, coagulation and inflammatory pathways",
+        "judgment": 2,
+        "minilm_rank": 12,
+        "haiku_rank": 4
+      },
+      {
+        "document_id": "fqlv35vo",
+        "title": "The pathogenesis and treatment of the `Cytokine Storm' in COVID-19",
+        "judgment": 2,
+        "minilm_rank": 7,
+        "haiku_rank": 6
+      },
+      {
+        "document_id": "ciej6zq9",
+        "title": "Pathogenesis of COVID-19 from the Perspective of the Damage-Response Framework",
+        "judgment": 2,
+        "minilm_rank": 13,
+        "haiku_rank": 7
+      }
+    ]
+  },
+  {
+    "query_id": "50",
+    "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+    "metrics": {
+      "MiniLM": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.5956477953759407,
+        "RR@10": 1.0
+      },
+      "MiniLM + Haiku": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.6227346469545847,
+        "RR@10": 1.0
+      },
+      "Ettin-68M / BM25": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.6524893343503063,
+        "RR@10": 1.0
+      },
+      "Ettin fusion + Nemotron": {
+        "Recall@100": 0.16058394160583941,
+        "nDCG@10": 0.650990191731575,
+        "RR@10": 1.0
+      }
+    },
+    "papers": [
+      {
+        "document_id": "1v0f2dtx",
+        "title": "SARS-CoV-2 mRNA Vaccine Development Enabled by Prototype Pathogen Preparedness",
+        "judgment": 2,
+        "minilm_rank": 2,
+        "haiku_rank": 1
+      },
+      {
+        "document_id": "xbze5s3c",
+        "title": "An Evidence Based Perspective on mRNA-SARS-CoV-2 Vaccine Development",
+        "judgment": 2,
+        "minilm_rank": 1,
+        "haiku_rank": 2
+      },
+      {
+        "document_id": "ptvsie6m",
+        "title": "A single dose SARS-CoV-2 simulating particle vaccine induces potent neutralizing activities",
+        "judgment": 1,
+        "minilm_rank": 4,
+        "haiku_rank": 3
+      },
+      {
+        "document_id": "q77da2y3",
+        "title": "Designing a novel mRNA vaccine against SARS-CoV-2: An immunoinformatics approach",
+        "judgment": 2,
+        "minilm_rank": 3,
+        "haiku_rank": 4
+      },
+      {
+        "document_id": "7jsponjx",
+        "title": "The SARS-CoV-2 Vaccine Pipeline: an Overview",
+        "judgment": 0,
+        "minilm_rank": 14,
+        "haiku_rank": 6
+      },
+      {
+        "document_id": "rl2qxd03",
+        "title": "The SARS-CoV-2 Vaccine Pipeline: an Overview",
+        "judgment": 1,
+        "minilm_rank": 15,
+        "haiku_rank": 7
+      }
+    ]
+  }
+]

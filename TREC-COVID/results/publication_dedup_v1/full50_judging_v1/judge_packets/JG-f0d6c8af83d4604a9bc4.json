@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-f0d6c8af83d4604a9bc4",
+  "title": "Clinical Characteristics and Outcomes of 421 Patients With COVID-19 Treated in a Mobile Cabin Hospital",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 308,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "BACKGROUND: In December 2019, a novel coronavirus-associated pneumonia, now known as coronavirus disease 2019 (COVID-19), was first detected in Wuhan, China. To prevent the rapid spread of the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) and treat patients with mild symptoms, sports stadiums and convention centers were reconstructed into mobile hospitals. RESEARCH QUESTION: It is unknown whether a mobile cabin hospital can provide a safe treatment site for patients with mild COVID-19 symptoms. STUDY DESIGN AND METHODS: This study retrospectively reviewed the medical records of 421 patients with COVID-19 admitted to a mobile cabin hospital in Wuhan from February 9, 2020, to March 5, 2020. Clinical data comprised patient age, sex, clinical presentation, chest imaging, nucleic acid testing, length of hospitalization, and outcomes. RESULTS: Of the patients who were discharged from the cabin hospital, 362 (86.0%) were categorized as recovered; 14.0% developed severe symptoms and were transferred to a designated hospital. The most common presenting symptoms were fever (60.6%) and cough (52.0%); 5.2% exhibited no obvious symptoms. High fever (> 39.0°C) was more common in severe cases than in recovered cases (18.6% vs 6.6%). The distribution of lung lesions was peripheral in 85.0% of patients, multifocal in 69.4%, and bilateral in 68.2%. The most common pattern was ground-glass opacity (67.7%), followed by patchy shadowing (49.2%). The incidence of patchy shadowing was higher in patients with severe disease (66.1%) than in those who recovered (31.8%, P < .0001). The median length of hospitalization was 17 days (interquartile range, 14-19 days), and the median time taken for positive real-time reverse transcriptase polymerase chain reaction results to become negative in recovered patients was 8 days (interquartile range, 6-10 days). INTERPRETATION: Mobile cabin hospitals provide a safe treatment site for patients with mild COVID-19 symptoms and offer an effective isolation area to prevent the spread of severe acute respiratory syndrome coronavirus 2."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-18",
+      "question": "How do hospitals safely move a COVID patient on ECMO to another hospital?",
+      "guide": {
+        "query_id": "DRAFT-18",
+        "question": "How do hospitals safely move a COVID patient on ECMO to another hospital?",
+        "information_need": "How to transfer a patient already receiving ECMO between hospitals during COVID.",
+        "grade_2_fully_relevant": "Transport planning, equipment, team procedures, monitoring, feasibility or adverse events for such transfers.",
+        "grade_1_partly_relevant": "General ECMO retrieval/transport evidence without COVID, or COVID ECMO discussion with limited transport information.",
+        "grade_0_not_relevant": "Only ECMO allocation, indications or efficacy without anything useful about transfer."
+      }
+    }
+  ]
+}

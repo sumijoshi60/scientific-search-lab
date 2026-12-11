@@ -1,0 +1,26 @@
+{
+  "experiment": "Fixed global BM25/Ettin weighted RRF comparison",
+  "ettin_percentages": [
+    50,
+    60,
+    75
+  ],
+  "bm25_percentages": [
+    50,
+    40,
+    25
+  ],
+  "rrf_k": 60,
+  "formula": "2*(1-p)/(60+BM25_rank) + 2*p/(60+Ettin_rank)",
+  "candidates": "Same new multifield BM25 top100; no additions or removals",
+  "controls": {
+    "ettin_alone": "ettin32_full_v1/ettin",
+    "best_minilm_fusion": "fusion_weights_v1/minilm_60"
+  },
+  "quality": "Same50 original query texts and supplied judgments, established metrics/direct checks, no per-query rules or extra tuning",
+  "selection": "Highest mean nDCG among these3 fixed weights; all results reported",
+  "latency": "Three independent complete warmed 50-query runs: Ettin alone, selected Ettin fusion, best MiniLM fusion. Unselected weights additionally receive cached fusion-only timing; their complete request latency is not separately measured. Two synthetic warmups each; initialization/browser rendering excluded.",
+  "environment": "Existing tested Ettin MPS float32 SDPA batch8 512 tokens, unchanged MiniLM MPS batch16",
+  "scope": "Separate results and experimental route; no default app/index/model changes",
+  "warning": "All50 topics already reused for model selection; exploratory, not independent final test"
+}

@@ -1,0 +1,175 @@
+{
+  "status": "complete",
+  "completed_queries": 50,
+  "metrics": {
+    "60% MiniLM /40% BM25 + Haiku20": {
+      "nDCG@10": 0.8606012105863207,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.97
+    },
+    "MiniLM + Haiku20": {
+      "nDCG@10": 0.8763187228671143,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.98
+    },
+    "60/40 fusion alone": {
+      "nDCG@10": 0.7864604699069758,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9433333333333335
+    },
+    "MiniLM alone": {
+      "nDCG@10": 0.7592823005785373,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.8723333333333333
+    },
+    "Ettin fusion + Nemotron20": {
+      "nDCG@10": 0.8901969914386576,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    }
+  },
+  "latency": {
+    "60% MiniLM /40% BM25 + Haiku20": {
+      "mean_seconds": 5.068578584222123,
+      "median_seconds": 5.043421646114439,
+      "p95_seconds": 6.290595171053428,
+      "max_seconds": 6.63864329084754,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "MiniLM + Haiku20": {
+      "mean_seconds": 4.677063580788672,
+      "median_seconds": 4.559144791564904,
+      "p95_seconds": 5.9877633150201275,
+      "max_seconds": 6.656149166869,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "60/40 fusion alone": {
+      "mean_seconds": 2.509365344159305,
+      "median_seconds": 2.509250520961359,
+      "p95_seconds": 3.0396705667721107,
+      "max_seconds": 3.291094792075455,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "MiniLM alone": {
+      "mean_seconds": 2.508988906638697,
+      "median_seconds": 2.5088637294247746,
+      "p95_seconds": 3.039365164528135,
+      "max_seconds": 3.2905588750727475,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_seconds": 7.351304191690869,
+      "median_seconds": 7.28574441652745,
+      "p95_seconds": 9.456185352278407,
+      "max_seconds": 11.371698500122875,
+      "over_1_5_seconds": 50,
+      "queries": 50
+    }
+  },
+  "comparisons": {
+    "MiniLM + Haiku20": {
+      "mean_delta": -0.015717512280793506,
+      "query_paired_percentile_95": [
+        -0.034552127005791924,
+        0.002616705270163471
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 13,
+      "ties": 15,
+      "regressions": 22,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "60/40 fusion alone": {
+      "mean_delta": 0.07414074067934444,
+      "query_paired_percentile_95": [
+        0.044457602711412046,
+        0.10707052929677434
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 33,
+      "ties": 7,
+      "regressions": 10,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "MiniLM alone": {
+      "mean_delta": 0.10131891000778306,
+      "query_paired_percentile_95": [
+        0.05693613058106242,
+        0.1473867976682405
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 31,
+      "ties": 6,
+      "regressions": 13,
+      "draws": 5000,
+      "seed": 20261116
+    },
+    "Ettin fusion + Nemotron20": {
+      "mean_delta": -0.02959578085233722,
+      "query_paired_percentile_95": [
+        -0.050350119960022734,
+        -0.00892729390343346
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 11,
+      "ties": 10,
+      "regressions": 29,
+      "draws": 5000,
+      "seed": 20261116
+    }
+  },
+  "estimated_api_cost_usd": {
+    "60% MiniLM /40% BM25 + Haiku20": "0.0561256",
+    "MiniLM + Haiku20": "0.0537142",
+    "60/40 fusion alone": "0",
+    "MiniLM alone": "0",
+    "Ettin fusion + Nemotron20": "0"
+  },
+  "generation_calls": 50,
+  "retries": 0,
+  "fallbacks": 0,
+  "usage": {
+    "input_tokens": 543256,
+    "output_tokens": 3600
+  },
+  "llm_stage": {
+    "mean_seconds": 2.552154036676511,
+    "median_seconds": 2.390417645452544,
+    "p95_seconds": 3.7684314419864666,
+    "max_seconds": 4.28686379105784,
+    "over_1_5_seconds": 50,
+    "queries": 50
+  },
+  "counter": {
+    "mean_seconds": 0.42138393411878494,
+    "median_seconds": 0.42079049989115447,
+    "p95_seconds": 0.48379067052155733,
+    "max_seconds": 0.5050016669556499,
+    "over_1_5_seconds": 0,
+    "queries": 50
+  },
+  "fusion_stage": {
+    "mean_seconds": 0.00035905578639358284,
+    "median_seconds": 0.000357666052877903,
+    "p95_seconds": 0.0004566417657770216,
+    "max_seconds": 0.0005711670964956284,
+    "over_1_5_seconds": 0,
+    "queries": 50
+  },
+  "top20_membership_changed_queries": 50,
+  "scope": "All50 reused exploratory topics, not held out. Same MiniLM/Haiku models, prompt and settings; only fixed global60/40 rank fusion before Haiku. New complete latency fresh; prior Haiku/Nemotron complete latency historical. Loading/warmup/browser excluded; counter/retry/fallback included. Token-priced estimates, invoice authoritative."
+}

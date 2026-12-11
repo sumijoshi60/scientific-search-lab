@@ -1,0 +1,27 @@
+{
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "precision": "float32",
+  "batch_size": 8,
+  "candidates": 100,
+  "max_pair_tokens": 512,
+  "workers": [
+    "per_batch",
+    "packed",
+    "paired"
+  ],
+  "timing_design": "Isolated modes: five queries once. Primary paired timings: two repetitions, alternating mode order on one unchanged model.",
+  "score_reads": "Per-batch baseline vs packed CPU inputs, one blocking GPU input copy, original-shape GPU views, same model passes, one score read. No non_blocking changes.",
+  "input_validation": "Every CPU packed slice is checked for exact equality with the original batch tensor; GPU views retain contiguous original shapes and int64 dtype.",
+  "memory_guard": {
+    "process_rss_bytes": 2147483648,
+    "mps_driver_bytes": 3221225472
+  },
+  "API_calls": 0,
+  "streamlit_cache_revision_before": "39010833abc09c1a458a67dd84f3260e869ca6c7edcaab63bc718c6b5cd7d5c0"
+}

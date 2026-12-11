@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-aeea62e702239c007acd",
+  "title": "Impact of the COVID-19 pandemic on the organisation of stroke care. Madrid Stroke Care Plan",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 260,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Abstract Introduction The overload of the healthcare system and the organisational changes made in response to the COVID-19 pandemic may be having an impact on acute stroke care in the Region of Madrid. Methods We conducted a survey with sections addressing hospital characteristics, changes in infrastructure and resources, code stroke clinical pathways, diagnostic testing, rehabilitation, and outpatient care. We performed a descriptive analysis of results according to the level of complexity of stroke care (availability of stroke units and mechanical thrombectomy). Results The survey was completed by 22 of the 26 hospitals in the Madrid Regional Health System that attend adult emergencies, between 16 and 27 April 2020. Ninety-five percent of hospitals had reallocated neurologists to care for patients with COVID-19. The numbers of neurology ward beds were reduced in 89.4% of hospitals; emergency department stroke care pathways were modified in 81%, with specific pathways for suspected SARS-CoV2 infection established in 50% of hospitals; and SARS-CoV2-positive patients with acute stroke were not admitted to neurology wards in 42%. Twenty four hour on-site availability of mechanical thrombectomy was improved in 10 hospitals, which resulted in a reduction in the number of secondary hospital transfers. The admission of patients with transient ischaemic attack or minor stroke was avoided in 45% of hospitals, and follow-up through telephone consultations was implemented in 100%. Conclusions The organisational changes made in response to the SARS-Co2 pandemic in hospitals in the Region of Madrid have modified the allocation of neurology department staff and infrastructure, stroke units and stroke care pathways, diagnostic testing, hospital admissions, and outpatient follow-up."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-50",
+      "question": "Did changing staff rotas help hospitals keep COVID wards running?",
+      "guide": {
+        "query_id": "DRAFT-50",
+        "question": "Did changing staff rotas help hospitals keep COVID wards running?",
+        "information_need": "Whether changing staffing schedules helped maintain COVID ward coverage.",
+        "grade_2_fully_relevant": "Rota/staff-deployment evaluations, simulations or specified staffing plans connecting schedule changes to ward cover, capacity or service continuity.",
+        "grade_1_partly_relevant": "Staff absence/headcounts or proposed schedules without a clear link to coverage effectiveness.",
+        "grade_0_not_relevant": "Burnout or other staff mental-health effects alone, or patient triage without staffing-schedule information."
+      }
+    }
+  ]
+}

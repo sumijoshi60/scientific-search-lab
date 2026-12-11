@@ -1,0 +1,169 @@
+{
+  "configurations": [
+    {
+      "model": "Ettin-68M",
+      "device": "cpu",
+      "batch": 1,
+      "observations": 10,
+      "mean_seconds": 8.850768966716714,
+      "median_seconds": 8.751186562003568,
+      "p95_nearest_rank_seconds": 10.18079683301039,
+      "max_seconds": 10.18079683301039,
+      "cold_start_to_ready_seconds": 22.925632417900488,
+      "parameters": 68408321,
+      "memory_mib": {
+        "peak_rss_bytes": 702.640625,
+        "observed_mps_current_peak_bytes": 0.0,
+        "observed_mps_driver_peak_bytes": 0.0
+      },
+      "swap_change_mib": -32.0
+    },
+    {
+      "model": "Ettin-68M",
+      "device": "cpu",
+      "batch": 4,
+      "observations": 10,
+      "mean_seconds": 8.65911268768832,
+      "median_seconds": 8.577260458376259,
+      "p95_nearest_rank_seconds": 9.740632083965465,
+      "max_seconds": 9.740632083965465,
+      "cold_start_to_ready_seconds": 21.79503200110048,
+      "parameters": 68408321,
+      "memory_mib": {
+        "peak_rss_bytes": 702.734375,
+        "observed_mps_current_peak_bytes": 0.0,
+        "observed_mps_driver_peak_bytes": 0.0
+      },
+      "swap_change_mib": -16.0
+    },
+    {
+      "model": "Ettin-68M",
+      "device": "cpu",
+      "batch": 8,
+      "observations": 10,
+      "mean_seconds": 9.469174879183992,
+      "median_seconds": 9.39189704193268,
+      "p95_nearest_rank_seconds": 10.624797457829118,
+      "max_seconds": 10.624797457829118,
+      "cold_start_to_ready_seconds": 24.962355916388333,
+      "parameters": 68408321,
+      "memory_mib": {
+        "peak_rss_bytes": 759.34375,
+        "observed_mps_current_peak_bytes": 0.0,
+        "observed_mps_driver_peak_bytes": 0.0
+      },
+      "swap_change_mib": -80.0
+    },
+    {
+      "model": "Ettin-68M",
+      "device": "mps",
+      "batch": 1,
+      "observations": 10,
+      "mean_seconds": 6.761067137611098,
+      "median_seconds": 6.701663229498081,
+      "p95_nearest_rank_seconds": 7.5620867079123855,
+      "max_seconds": 7.5620867079123855,
+      "cold_start_to_ready_seconds": 20.864444333827123,
+      "parameters": 68408321,
+      "memory_mib": {
+        "peak_rss_bytes": 503.890625,
+        "observed_mps_current_peak_bytes": 264.606201171875,
+        "observed_mps_driver_peak_bytes": 1072.625
+      },
+      "swap_change_mib": 312.8699999999999
+    },
+    {
+      "model": "Ettin-68M",
+      "device": "mps",
+      "batch": 4,
+      "observations": 10,
+      "mean_seconds": 6.171809045807459,
+      "median_seconds": 6.070517416577786,
+      "p95_nearest_rank_seconds": 6.863276500022039,
+      "max_seconds": 6.863276500022039,
+      "cold_start_to_ready_seconds": 19.574314914876595,
+      "parameters": 68408321,
+      "memory_mib": {
+        "peak_rss_bytes": 487.03125,
+        "observed_mps_current_peak_bytes": 270.66259765625,
+        "observed_mps_driver_peak_bytes": 1064.625
+      },
+      "swap_change_mib": 35.1899999999996
+    },
+    {
+      "model": "Ettin-68M",
+      "device": "mps",
+      "batch": 8,
+      "observations": 10,
+      "mean_seconds": 6.1814881331520155,
+      "median_seconds": 6.128138499916531,
+      "p95_nearest_rank_seconds": 7.0954316249117255,
+      "max_seconds": 7.0954316249117255,
+      "cold_start_to_ready_seconds": 19.349938583560288,
+      "parameters": 68408321,
+      "memory_mib": {
+        "peak_rss_bytes": 488.09375,
+        "observed_mps_current_peak_bytes": 278.740234375,
+        "observed_mps_driver_peak_bytes": 1064.625
+      },
+      "swap_change_mib": 1.3100000000004002
+    },
+    {
+      "model": "Ettin-32M",
+      "device": "cpu",
+      "batch": 4,
+      "observations": 10,
+      "mean_seconds": 3.277406445820816,
+      "median_seconds": 3.1874400000087917,
+      "p95_nearest_rank_seconds": 3.9329475830309093,
+      "max_seconds": 3.9329475830309093,
+      "cold_start_to_ready_seconds": 11.31997641804628,
+      "parameters": 32031745,
+      "memory_mib": {
+        "peak_rss_bytes": 621.015625,
+        "observed_mps_current_peak_bytes": 0.0,
+        "observed_mps_driver_peak_bytes": 0.0
+      },
+      "swap_change_mib": 0.0
+    },
+    {
+      "model": "Ettin-32M",
+      "device": "mps",
+      "batch": 8,
+      "observations": 10,
+      "mean_seconds": 2.8676859375322237,
+      "median_seconds": 2.8928382920566946,
+      "p95_nearest_rank_seconds": 3.525175916031003,
+      "max_seconds": 3.525175916031003,
+      "cold_start_to_ready_seconds": 11.689882499864325,
+      "parameters": 32031745,
+      "memory_mib": {
+        "peak_rss_bytes": 600.359375,
+        "observed_mps_current_peak_bytes": 134.560546875,
+        "observed_mps_driver_peak_bytes": 1056.625
+      },
+      "swap_change_mib": 476.9399999999996
+    }
+  ],
+  "fastest_tested_68m": {
+    "model": "Ettin-68M",
+    "device": "mps",
+    "batch": 4,
+    "observations": 10,
+    "mean_seconds": 6.171809045807459,
+    "median_seconds": 6.070517416577786,
+    "p95_nearest_rank_seconds": 6.863276500022039,
+    "max_seconds": 6.863276500022039,
+    "cold_start_to_ready_seconds": 19.574314914876595,
+    "parameters": 68408321,
+    "memory_mib": {
+      "peak_rss_bytes": 487.03125,
+      "observed_mps_current_peak_bytes": 270.66259765625,
+      "observed_mps_driver_peak_bytes": 1064.625
+    },
+    "swap_change_mib": 35.1899999999996
+  },
+  "timing_scope": "Reranking 100 cached PostgreSQL-sourced title/abstract pairs, tokenization, compute, host conversion and sorting. Excludes BM25 retrieval, database lookup, rank fusion, IPC and browser rendering. No qrels used.",
+  "memory_scope": "RSS is OS process peak. MPS peaks are observed after forward passes/load, not continuous device high-water marks; driver includes allocator caches. Do not sum RSS and MPS as independent memory.",
+  "limitations": "Five fixed queries, two repeats each; timing is exploratory and affected by other live Mac workloads. No relevance metrics, no full-pipeline timing."
+}

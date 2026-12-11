@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": 139788,
+  "all50_queries": true,
+  "direct_raw_qrel_math": true,
+  "fixed_idcg_proved_for_all_queries": true,
+  "shared_unknown_coefficient_ndcg_and_binary_rr_enumeration": true,
+  "raw_qrel_rows": 66336,
+  "negative_sentinels_excluded": 2,
+  "conflicts_unresolved": 1101,
+  "wholly_unjudged_groups_unresolved": 1152,
+  "source_files_unchanged": 6503,
+  "paid_generations": 100,
+  "usage_cost_USD": {
+    "baseline": "0.0560229",
+    "context": "0.0582379"
+  },
+  "production_default_changed": false,
+  "new_calls_by_verifier": 0,
+  "report_sha256": "ae951384014a8118ccd1e1d9bb0a08aac27a5b64522a690ece28b6ebbded6952",
+  "comparison_sha256": "906cfc8136b0baa085260195625982a413c8bac59d8aadd2daa1fd7b1c27bc75"
+}

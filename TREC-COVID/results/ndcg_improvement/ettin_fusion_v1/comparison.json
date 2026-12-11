@@ -1,0 +1,141 @@
+{
+  "controls": {
+    "ettin_alone": {
+      "nDCG@10": 0.8150929897352066,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9373333333333334
+    },
+    "best_minilm_fusion": {
+      "nDCG@10": 0.7864604699069758,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9433333333333335
+    }
+  },
+  "methods": {
+    "50": {
+      "ettin_percent": 50,
+      "bm25_percent": 50,
+      "metrics": {
+        "nDCG@10": 0.7914591540089385,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9666666666666666
+      },
+      "versus": {
+        "ettin_alone": {
+          "mean_delta": -0.023633835726268062,
+          "query_paired_percentile_95": [
+            -0.06139633678252716,
+            0.01224599729472708
+          ],
+          "shared_paper_cluster_percentile_95": null,
+          "clusters": 1,
+          "cluster_note": "Not estimable: fewer than two connected groups",
+          "wins": 20,
+          "ties": 5,
+          "regressions": 25,
+          "draws": 5000,
+          "seed": 20261116
+        },
+        "best_minilm_fusion": {
+          "mean_delta": 0.004998684101962486,
+          "query_paired_percentile_95": [
+            -0.02258896744088609,
+            0.031045112826145086
+          ],
+          "shared_paper_cluster_percentile_95": null,
+          "clusters": 1,
+          "cluster_note": "Not estimable: fewer than two connected groups",
+          "wins": 23,
+          "ties": 7,
+          "regressions": 20,
+          "draws": 5000,
+          "seed": 20261116
+        }
+      }
+    },
+    "60": {
+      "ettin_percent": 60,
+      "bm25_percent": 40,
+      "metrics": {
+        "nDCG@10": 0.8120050167808741,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9766666666666666
+      },
+      "versus": {
+        "ettin_alone": {
+          "mean_delta": -0.0030879729543324486,
+          "query_paired_percentile_95": [
+            -0.03191428443089072,
+            0.02633675728592816
+          ],
+          "shared_paper_cluster_percentile_95": null,
+          "clusters": 1,
+          "cluster_note": "Not estimable: fewer than two connected groups",
+          "wins": 21,
+          "ties": 4,
+          "regressions": 25,
+          "draws": 5000,
+          "seed": 20261116
+        },
+        "best_minilm_fusion": {
+          "mean_delta": 0.025544546873898098,
+          "query_paired_percentile_95": [
+            0.000612305553030707,
+            0.04910462148454232
+          ],
+          "shared_paper_cluster_percentile_95": null,
+          "clusters": 1,
+          "cluster_note": "Not estimable: fewer than two connected groups",
+          "wins": 28,
+          "ties": 7,
+          "regressions": 15,
+          "draws": 5000,
+          "seed": 20261116
+        }
+      }
+    },
+    "75": {
+      "ettin_percent": 75,
+      "bm25_percent": 25,
+      "metrics": {
+        "nDCG@10": 0.8179628989850934,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.95
+      },
+      "versus": {
+        "ettin_alone": {
+          "mean_delta": 0.0028699092498868984,
+          "query_paired_percentile_95": [
+            -0.014807013440063814,
+            0.020549661660134163
+          ],
+          "shared_paper_cluster_percentile_95": null,
+          "clusters": 1,
+          "cluster_note": "Not estimable: fewer than two connected groups",
+          "wins": 21,
+          "ties": 12,
+          "regressions": 17,
+          "draws": 5000,
+          "seed": 20261116
+        },
+        "best_minilm_fusion": {
+          "mean_delta": 0.03150242907811744,
+          "query_paired_percentile_95": [
+            0.0032279328035878193,
+            0.059949020440318426
+          ],
+          "shared_paper_cluster_percentile_95": null,
+          "clusters": 1,
+          "cluster_note": "Not estimable: fewer than two connected groups",
+          "wins": 29,
+          "ties": 9,
+          "regressions": 12,
+          "draws": 5000,
+          "seed": 20261116
+        }
+      }
+    }
+  },
+  "selected_ettin_percent": 75,
+  "warning": "Observed winner selected on same50 reused topics; exploratory. Paired intervals unadjusted for selection and dependence."
+}

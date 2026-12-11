@@ -1,0 +1,131 @@
+{
+  "status": "complete",
+  "completed_queries": 50,
+  "target_queries": 50,
+  "evaluated_query_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "missing_query_ids": [],
+  "metrics": {
+    "current_best": {
+      "nDCG@10": 0.8336490230336396,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9516666666666667
+    },
+    "nemotron_single": {
+      "nDCG@10": 0.8901969914386576,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 1.0
+    }
+  },
+  "comparison": {
+    "mean_ndcg_delta": 0.05654796840501827,
+    "wins": 32,
+    "ties": 12,
+    "regressions": 6,
+    "exploratory_paired_bootstrap": {
+      "mean_delta": 0.05654796840501827,
+      "query_paired_percentile_95": [
+        0.03593693114259631,
+        0.07808358601754876
+      ],
+      "shared_paper_cluster_percentile_95": null,
+      "clusters": 1,
+      "cluster_note": "Not estimable: fewer than two connected groups",
+      "wins": 32,
+      "ties": 12,
+      "regressions": 6,
+      "draws": 5000,
+      "seed": 20261116
+    }
+  },
+  "reliability": {
+    "completed_queries": 50,
+    "retried": 0,
+    "fallbacks": 0,
+    "initial_invalid": 0,
+    "recovered": 0,
+    "response_attempts": 50,
+    "total_http_attempts": 50,
+    "interrupted_attempts": 0
+  },
+  "latency": {
+    "current_best_paired": {
+      "mean_seconds": 5.67674144754652,
+      "median_seconds": 6.019233521074057,
+      "p95_seconds": 7.775259664910845,
+      "max_seconds": 8.334266791120172,
+      "requests_over_1_5": 50,
+      "observations": 50
+    },
+    "nemotron_complete": {
+      "mean_seconds": 7.351304191690869,
+      "median_seconds": 7.28574441652745,
+      "p95_seconds": 9.456185352278407,
+      "max_seconds": 11.371698500122875,
+      "requests_over_1_5": 50,
+      "observations": 50
+    },
+    "added_llm_stage": {
+      "mean_seconds": 1.6738228366198018,
+      "median_seconds": 1.4128070834558457,
+      "p95_seconds": 2.5047054544556877,
+      "max_seconds": 7.279769666027278,
+      "requests_over_1_5": 20,
+      "observations": 50
+    },
+    "scope": "Matched actual live engine requests on completed queries, including invalid-output retry/fallback. Preparation/admin quota checks/browser excluded. Sessions may span days; paired same-request baseline retained."
+  },
+  "total_reported_cost": 0,
+  "full50_comparison_complete": true,
+  "scope": "Reused exploratory queries. Every completed query, including fallback, remains in averages. Unrun queries are not assigned fallback or zero scores. No new live app option."
+}

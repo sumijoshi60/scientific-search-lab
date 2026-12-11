@@ -1,0 +1,117 @@
+AI-JUDGED ANSWER SHEET — ALL50 QUESTIONS
+
+New work:45 questions, 2233 query/paper pairs, 1725 graded, 508 ungraded.
+Combined with preserved pilot:50 questions, 2479 query/paper pairs, 1901 graded, 578 ungraded.
+2 = directly relevant;1 = partly relevant;0 = not relevant; blank/null = unclear or insufficient evidence.
+Unclear records are not negative judgments. ai_qrels.tsv contains graded rows only.
+Protected source/search/pilot files verified unchanged:316. No paid API calls or app changes.
+This task collected and labeled the pool; no search-quality scores were calculated.
+
+Limits:
+- AI-authored questions and AI relevance labels are not human-validated ground truth.
+- Source masking reduces source/rank cues, but AI judges can share systematic errors.
+- Title/abstract-only judgments; unclear or missing evidence remains ungraded.
+- Top20 contributor pool is incomplete; no corpus-wide Recall@100 claim.
+- No Haiku ranking quality or live latency evaluated in this collection/judging task.
+
+Per-question counts (full/partial/not-relevant/ungraded):
+DRAFT-01: My COVID swab came back negative. How often does that happen even when someone is infected?
+  19 / 8 / 6 / 10 (43 papers)
+DRAFT-02: How soon after exposure is a PCR test likely to pick COVID up?
+  1 / 27 / 17 / 10 (55 papers)
+DRAFT-03: Are saliva samples as reliable as nose swabs for PCR testing?
+  14 / 23 / 1 / 2 (40 papers)
+DRAFT-04: Can a swab I collect myself work as well as one taken by a nurse?
+  4 / 21 / 15 / 3 (43 papers)
+DRAFT-05: If a lab tests several people's samples together, can it miss infections?
+  5 / 4 / 38 / 3 (50 papers)
+DRAFT-06: Can a chest CT tell COVID apart from other kinds of pneumonia?
+  21 / 17 / 1 / 14 (53 papers)
+DRAFT-07: My PCR report has a Ct number. What does that actually measure?
+  0 / 2 / 34 / 1 (37 papers)
+DRAFT-08: Why would two labs get different PCR results from the same sample?
+  7 / 22 / 20 / 0 (49 papers)
+DRAFT-09: How do labs stop one sample contaminating another during COVID testing?
+  2 / 2 / 38 / 10 (52 papers)
+DRAFT-10: How do researchers check whether a COVID test is accurate if PCR can miss cases too?
+  12 / 13 / 17 / 7 (49 papers)
+DRAFT-11: Does lying on your stomach help if you're awake and struggling to breathe with COVID?
+  11 / 1 / 24 / 20 (56 papers)
+DRAFT-12: When is high-flow oxygen useful instead of a breathing machine for COVID?
+  13 / 12 / 9 / 14 (48 papers)
+DRAFT-13: For someone with COVID on a ventilator, does using lower pressure help protect their lungs?
+  3 / 35 / 7 / 8 (53 papers)
+DRAFT-14: How do doctors know when a COVID patient is ready to come off a ventilator?
+  1 / 12 / 27 / 12 (52 papers)
+DRAFT-15: Can starting physio in ICU help someone with COVID get off the ventilator sooner?
+  0 / 5 / 37 / 13 (55 papers)
+DRAFT-16: Should tube feeding start early for someone in ICU with COVID?
+  0 / 8 / 29 / 18 (55 papers)
+DRAFT-17: When should dialysis start if a COVID patient's kidneys are failing?
+  3 / 9 / 26 / 13 (51 papers)
+DRAFT-18: How do hospitals safely move a COVID patient on ECMO to another hospital?
+  1 / 7 / 32 / 7 (47 papers)
+DRAFT-19: Can bedside ultrasound help doctors follow lung changes in someone with COVID?
+  26 / 6 / 1 / 16 (49 papers)
+DRAFT-20: Does a video laryngoscope make it easier to intubate a COVID patient?
+  0 / 26 / 4 / 4 (34 papers)
+DRAFT-21: If I have COVID when I go into labour, would I need a C-section?
+  5 / 8 / 21 / 20 (54 papers)
+DRAFT-22: Can someone with COVID still have an epidural during labour?
+  1 / 12 / 22 / 20 (55 papers)
+DRAFT-23: Does COVID in pregnancy mean the baby needs extra monitoring before birth?
+  2 / 18 / 23 / 9 (52 papers)
+DRAFT-24: How did hospitals decide which non-urgent operations to postpone during COVID?
+  12 / 15 / 9 / 13 (49 papers)
+DRAFT-25: Were people without COVID waiting longer to get help for a heart attack?
+  0 / 3 / 28 / 22 (53 papers)
+DRAFT-26: Did cancer treatment get delayed because of COVID restrictions?
+  23 / 5 / 0 / 19 (47 papers)
+DRAFT-27: Could children still get their usual vaccinations during lockdown?
+  0 / 4 / 32 / 14 (50 papers)
+DRAFT-28: Were people missing TB diagnosis or treatment during the pandemic?
+  0 / 7 / 34 / 16 (57 papers)
+DRAFT-29: How well did routine GP appointments by video work during lockdown?
+  0 / 17 / 26 / 11 (54 papers)
+DRAFT-30: Did people have trouble getting contraception during lockdown?
+  6 / 0 / 36 / 12 (54 papers)
+DRAFT-31: Can COVID damage kidneys that were healthy before the infection?
+  0 / 23 / 6 / 19 (48 papers)
+DRAFT-32: Can COVID cause liver problems before someone has received any treatment?
+  4 / 14 / 22 / 10 (50 papers)
+DRAFT-33: Can COVID trigger a stroke in someone who was otherwise healthy?
+  3 / 20 / 15 / 16 (54 papers)
+DRAFT-34: How do doctors treat blood clots in COVID patients without causing too much bleeding?
+  8 / 13 / 27 / 9 (57 papers)
+DRAFT-35: Should someone with asthma keep using their regular inhaler if they get COVID?
+  10 / 10 / 12 / 15 (47 papers)
+DRAFT-36: Do transplant patients need changes to their anti-rejection medicines if they get COVID?
+  21 / 13 / 18 / 2 (54 papers)
+DRAFT-37: Should people with HIV keep taking their usual medicines while being treated for COVID?
+  1 / 23 / 9 / 12 (45 papers)
+DRAFT-38: Can someone be treated for TB and COVID at the same time?
+  1 / 9 / 27 / 15 (52 papers)
+DRAFT-39: How do doctors tell dengue apart from COVID when the symptoms look alike?
+  5 / 9 / 20 / 12 (46 papers)
+DRAFT-40: Do COVID patients need antibiotics if there's no sign of a bacterial infection?
+  12 / 19 / 8 / 11 (50 papers)
+DRAFT-41: Did air pollution drop when cities went into lockdown?
+  34 / 0 / 2 / 4 (40 papers)
+DRAFT-42: Did road accidents go down during lockdown?
+  7 / 7 / 19 / 14 (47 papers)
+DRAFT-43: Did working from home change how much people moved or exercised?
+  0 / 11 / 21 / 8 (40 papers)
+DRAFT-44: Did people change what they ate during lockdown?
+  6 / 6 / 29 / 13 (54 papers)
+DRAFT-45: Could families still afford enough food during lockdown?
+  15 / 8 / 16 / 11 (50 papers)
+DRAFT-46: How did COVID affect the supply of donated blood?
+  18 / 6 / 7 / 17 (48 papers)
+DRAFT-47: How did dialysis centres keep regular treatments going during COVID?
+  9 / 14 / 14 / 12 (49 papers)
+DRAFT-48: How much extra medical waste did hospitals produce during COVID?
+  0 / 19 / 16 / 13 (48 papers)
+DRAFT-49: How did hospitals work out how much protective gear they'd need?
+  2 / 16 / 28 / 6 (52 papers)
+DRAFT-50: Did changing staff rotas help hospitals keep COVID wards running?
+  1 / 11 / 22 / 18 (52 papers)

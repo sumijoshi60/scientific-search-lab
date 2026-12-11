@@ -1,0 +1,140 @@
+{
+  "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+  "models_returned": [
+    "nvidia/nemotron-3.5-super-vl:free"
+  ],
+  "providers": [
+    "Nvidia"
+  ],
+  "metrics": {
+    "primary": {
+      "nDCG@10": 0.7713778101990274,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 1.0
+    },
+    "current_best": {
+      "nDCG@10": 0.691495531302671,
+      "Recall@100": 0.07982165531960113,
+      "MRR@10": 0.75
+    },
+    "tinybert_original_pipeline": {
+      "nDCG@10": 0.5890147885116306,
+      "Recall@100": 0.06371386485042288,
+      "MRR@10": 1.0
+    }
+  },
+  "versus_current_best": {
+    "primary": {
+      "mean_ndcg_delta": 0.07988227889635632,
+      "wins": 2,
+      "ties": 1,
+      "regressions": 2,
+      "evaluated_queries": 5,
+      "note": "Only five fixed reused topics; no interval or overall generalization claim"
+    },
+    "reversed": {
+      "mean_ndcg_delta": 0.040337510104414,
+      "wins": 2,
+      "ties": 0,
+      "regressions": 2,
+      "evaluated_queries": 4,
+      "note": "Only five fixed reused topics; no interval or overall generalization claim"
+    }
+  },
+  "evaluated_queries": {
+    "primary": 5,
+    "current_best": 5,
+    "tinybert_original_pipeline": 5
+  },
+  "sensitivity_metrics_common_valid_queries": {
+    "primary": {
+      "nDCG@10": 0.8207082739081835,
+      "Recall@100": 0.08679005616248843,
+      "MRR@10": 1.0
+    },
+    "reversed": {
+      "nDCG@10": 0.8186353577958546,
+      "Recall@100": 0.08679005616248843,
+      "MRR@10": 1.0
+    },
+    "current_best": {
+      "nDCG@10": 0.7782978476914405,
+      "Recall@100": 0.08679005616248843,
+      "MRR@10": 0.875
+    }
+  },
+  "sensitivity_query_ids": [
+    "1",
+    "25",
+    "38",
+    "50"
+  ],
+  "stability": [
+    {
+      "query_id": "1",
+      "compared": true,
+      "top20_order_identical": false,
+      "top10_ids_in_common": 8,
+      "top1_same": false,
+      "discordant_pairs": 35,
+      "total_pairs": 190,
+      "ndcg_primary": 0.6636532980006349,
+      "ndcg_reversed": 0.718676239575155
+    },
+    {
+      "query_id": "12",
+      "status": "invalid_reversed_response",
+      "compared": false
+    },
+    {
+      "query_id": "25",
+      "compared": true,
+      "top20_order_identical": false,
+      "top10_ids_in_common": 5,
+      "top1_same": false,
+      "discordant_pairs": 79,
+      "total_pairs": 190,
+      "ndcg_primary": 1.0,
+      "ndcg_reversed": 0.933745776545611
+    },
+    {
+      "query_id": "38",
+      "compared": true,
+      "top20_order_identical": false,
+      "top10_ids_in_common": 6,
+      "top1_same": false,
+      "discordant_pairs": 63,
+      "total_pairs": 190,
+      "ndcg_primary": 0.9681896059005243,
+      "ndcg_reversed": 0.9633180389503199
+    },
+    {
+      "query_id": "50",
+      "compared": true,
+      "top20_order_identical": false,
+      "top10_ids_in_common": 9,
+      "top1_same": true,
+      "discordant_pairs": 16,
+      "total_pairs": 190,
+      "ndcg_primary": 0.650990191731575,
+      "ndcg_reversed": 0.6588013761123322
+    }
+  ],
+  "api_stage_latency": {
+    "mean_seconds": 1.4103952079545707,
+    "median_seconds": 1.456812790944241,
+    "max_seconds": 1.655696083093062,
+    "scope": "Added API stage on saved candidates only; excludes current live retrieval/Ettin. Rejections/retries listed separately if present."
+  },
+  "token_usage": {
+    "prompt_tokens": 61070,
+    "completion_tokens": 1260,
+    "total_tokens": 62330
+  },
+  "total_reported_cost": 0,
+  "total_attempts": 10,
+  "valid_responses": 9,
+  "invalid_responses": 1,
+  "full_search_latency_measured": false,
+  "scope": "Five reused queries only. Primary input order was fixed before seeing outputs; reverse-order results are sensitivity, never chosen per query. TinyBERT is a historical different-candidate system, not an isolated model comparison."
+}

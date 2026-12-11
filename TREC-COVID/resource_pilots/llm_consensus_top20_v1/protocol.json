@@ -1,0 +1,34 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "main_pair": [
+    "primary",
+    "reversed"
+  ],
+  "diagnostic_pair": [
+    "shuffled",
+    "shuffled_reversed"
+  ],
+  "shuffle_seed": 20261127,
+  "retry": "One corrective retry per invalid output; no automatic repair or extra attempts",
+  "fallback": "If either order still invalid, keep original best100 for that query",
+  "fusion": "Equal0.5/0.5 RRF,k60 of two valid top20 lists; exact score ties use original best rank thenID; retain tail21–100",
+  "schema": "Strict JSON schema: object/array,20 items, known-ID enum; uniqueness enforced in app",
+  "max_http_calls": 40,
+  "initial_calls": 20,
+  "temperature": 0,
+  "seed": 20261126,
+  "max_tokens": 1024,
+  "extended_reasoning": false,
+  "timeout_seconds": 60,
+  "costs": "Explicit free model, reverifiedzero price, provider max_price0, no model/provider fallback",
+  "scope": "Five preselected reused queries; main pair designated before labels. Diagnostic pair never chosen for higher evaluation score.",
+  "latency": "Separate real elapsed time for each two-order request group, including retry/validation/fusion/persistence. Cached candidates; not complete search latency.",
+  "created_at_utc": "2026-11-26T16:45:02.193007+00:00"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "query_id": "1",
+    "attempt": 1,
+    "call_number": 1,
+    "status": "response",
+    "counted_input_tokens": 8949,
+    "maximum_reserved_usd": "0.0055120",
+    "cumulative_reserved_usd": "0.0055120",
+    "request_sha256": "87fd90692b9518d205886b363159f83d29ceca92691fe030e556e7be5f68a344",
+    "api_seconds": 2.7754569167736918,
+    "usage": {
+      "input_tokens": 8948,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "estimated_cost_usd": "0.0009298"
+  },
+  {
+    "query_id": "12",
+    "attempt": 1,
+    "call_number": 2,
+    "status": "response",
+    "counted_input_tokens": 11373,
+    "maximum_reserved_usd": "0.0055120",
+    "cumulative_reserved_usd": "0.0110240",
+    "request_sha256": "756fc66d211e1b2fd27bba1b2e26554755bc1068b4e3e2f2249c293764c02f0a",
+    "api_seconds": 2.4731157498899847,
+    "usage": {
+      "input_tokens": 11372,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "estimated_cost_usd": "0.0011722"
+  },
+  {
+    "query_id": "25",
+    "attempt": 1,
+    "call_number": 3,
+    "status": "response",
+    "counted_input_tokens": 13874,
+    "maximum_reserved_usd": "0.0055120",
+    "cumulative_reserved_usd": "0.0165360",
+    "request_sha256": "8fb64afc82ef69b114a78581724f4a89be4402718c178fd4311c1c7490c27e38",
+    "api_seconds": 2.0405810829252005,
+    "usage": {
+      "input_tokens": 13873,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "estimated_cost_usd": "0.0014223"
+  },
+  {
+    "query_id": "38",
+    "attempt": 1,
+    "call_number": 4,
+    "status": "response",
+    "counted_input_tokens": 10187,
+    "maximum_reserved_usd": "0.0055120",
+    "cumulative_reserved_usd": "0.0220480",
+    "request_sha256": "83285507e6da7a0804582bdfc4035d36508cef21e664986fe42226a959c2ba6c",
+    "api_seconds": 1.5879436251707375,
+    "usage": {
+      "input_tokens": 10186,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "estimated_cost_usd": "0.0010536"
+  },
+  {
+    "query_id": "50",
+    "attempt": 1,
+    "call_number": 5,
+    "status": "response",
+    "counted_input_tokens": 10729,
+    "maximum_reserved_usd": "0.0055120",
+    "cumulative_reserved_usd": "0.0275600",
+    "request_sha256": "4fa3a7a5eef77c765547fb057d1b62e68dc87cd7aa15b4bd06196e70c6e82ada",
+    "api_seconds": 1.9044818750116974,
+    "usage": {
+      "input_tokens": 10728,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 70,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "estimated_cost_usd": "0.0011078"
+  }
+]

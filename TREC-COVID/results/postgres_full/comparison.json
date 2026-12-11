@@ -1,0 +1,6863 @@
+{
+  "build": {
+    "database": "search_bench_eng31_full",
+    "corpus_sha256": "aded69896598665082316d00df487d22212cc5a8611db05db34eb40d04ed00d7",
+    "documents": 171332,
+    "empty_titles": 7,
+    "empty_abstracts": 42140,
+    "empty_search_vectors": 5,
+    "all_source_fields_verified": true,
+    "index_valid": true,
+    "timings": {
+      "copy_and_vectorize_seconds": 35.83039804198779,
+      "gin_build_seconds": 6.724219834199175,
+      "vacuum_analyze_seconds": 1.9329135830048472,
+      "full_text_verification_seconds": 1.9601591669488698
+    },
+    "database_bytes": 479909567,
+    "table_and_indexes_bytes": 471769088,
+    "gin_bytes": 68722688,
+    "settings": [
+      [
+        "jit",
+        "off",
+        null
+      ],
+      [
+        "listen_addresses",
+        "",
+        null
+      ],
+      [
+        "maintenance_work_mem",
+        "64MB",
+        "kB"
+      ],
+      [
+        "max_connections",
+        "10",
+        null
+      ],
+      [
+        "max_parallel_workers_per_gather",
+        "0",
+        null
+      ],
+      [
+        "server_version",
+        "18.6 (Homebrew)",
+        null
+      ],
+      [
+        "shared_buffers",
+        "128MB",
+        "8kB"
+      ],
+      [
+        "work_mem",
+        "8MB",
+        "kB"
+      ]
+    ],
+    "notices": {},
+    "schema_sha256": "4ac1d155d559916004918b0ceca7d07907ae79d9f7273de5d1022294eb1cd7f5",
+    "ranker_sha256": "a84f48b646e4b65cef5582fe4cbc7f1315c85ac3f0962858cefd48e92203c8d1",
+    "memory_samples": [
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3096576
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 311296
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 311296
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 311296
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 589824
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1327104
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5226496
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1277952
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 15024128
+          }
+        ],
+        "total_rss_bytes": 28917760,
+        "postmaster_rss_bytes": 3096576
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3096576
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5259264
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1458176
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 27312128
+          }
+        ],
+        "total_rss_bytes": 41369600,
+        "postmaster_rss_bytes": 3096576
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5275648
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1458176
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 34308096
+          }
+        ],
+        "total_rss_bytes": 48136192,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5472256
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1458176
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 40615936
+          }
+        ],
+        "total_rss_bytes": 54640640,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5472256
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1458176
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 42893312
+          }
+        ],
+        "total_rss_bytes": 56918016,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5472256
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1458176
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 50593792
+          }
+        ],
+        "total_rss_bytes": 64618496,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5472256
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1458176
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 55410688
+          }
+        ],
+        "total_rss_bytes": 69435392,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5472256
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1458176
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 58638336
+          }
+        ],
+        "total_rss_bytes": 72663040,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2473984
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 59441152
+          }
+        ],
+        "total_rss_bytes": 74514432,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2473984
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 59310080
+          }
+        ],
+        "total_rss_bytes": 74383360,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2473984
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 60735488
+          }
+        ],
+        "total_rss_bytes": 75808768,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1359872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2473984
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 60473344
+          }
+        ],
+        "total_rss_bytes": 75546624,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 606208
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1343488
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2473984
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 59752448
+          }
+        ],
+        "total_rss_bytes": 74809344,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1343488
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2473984
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 63094784
+          }
+        ],
+        "total_rss_bytes": 79216640,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1343488
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2473984
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 66568192
+          }
+        ],
+        "total_rss_bytes": 82690048,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2441216
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1392640
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1212416
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2310144
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 49004544
+          }
+        ],
+        "total_rss_bytes": 64143360,
+        "postmaster_rss_bytes": 2441216
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2441216
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1376256
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1212416
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5472256
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2310144
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 49807360
+          }
+        ],
+        "total_rss_bytes": 64897024,
+        "postmaster_rss_bytes": 2441216
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2441216
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1327104
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1212416
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5472256
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2310144
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 47005696
+          }
+        ],
+        "total_rss_bytes": 62046208,
+        "postmaster_rss_bytes": 2441216
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2441216
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1310720
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1212416
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5472256
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1802240
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 50167808
+          }
+        ],
+        "total_rss_bytes": 64684032,
+        "postmaster_rss_bytes": 2441216
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2441216
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1310720
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1212416
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1802240
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 53657600
+          }
+        ],
+        "total_rss_bytes": 68206592,
+        "postmaster_rss_bytes": 2441216
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2441216
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 884736
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1212416
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1802240
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 48955392
+          }
+        ],
+        "total_rss_bytes": 63078400,
+        "postmaster_rss_bytes": 2441216
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2441216
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 884736
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1212416
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1802240
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 54689792
+          }
+        ],
+        "total_rss_bytes": 68812800,
+        "postmaster_rss_bytes": 2441216
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2441216
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 884736
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1196032
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1802240
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1294336
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 49676288
+          }
+        ],
+        "total_rss_bytes": 63782912,
+        "postmaster_rss_bytes": 2441216
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 819200
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1179648
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5488640
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 50741248
+          }
+        ],
+        "total_rss_bytes": 64028672,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1179648
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 48054272
+          }
+        ],
+        "total_rss_bytes": 62193664,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1179648
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 51380224
+          }
+        ],
+        "total_rss_bytes": 65519616,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1179648
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 53575680
+          }
+        ],
+        "total_rss_bytes": 67715072,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1179648
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 55345152
+          }
+        ],
+        "total_rss_bytes": 69484544,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1474560
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 59080704
+          }
+        ],
+        "total_rss_bytes": 73515008,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 1540096
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 62865408
+          }
+        ],
+        "total_rss_bytes": 77365248,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 3112960
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 64274432
+          }
+        ],
+        "total_rss_bytes": 80347136,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 3883008
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 67616768
+          }
+        ],
+        "total_rss_bytes": 84459520,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 6422528
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 71041024
+          }
+        ],
+        "total_rss_bytes": 90423296,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 9125888
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 74317824
+          }
+        ],
+        "total_rss_bytes": 96403456,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 10829824
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 76595200
+          }
+        ],
+        "total_rss_bytes": 100384768,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2359296
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 13680640
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1425408
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 76267520
+          }
+        ],
+        "total_rss_bytes": 102907904,
+        "postmaster_rss_bytes": 2359296
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3080192
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 16318464
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 74629120
+          }
+        ],
+        "total_rss_bytes": 106692608,
+        "postmaster_rss_bytes": 3080192
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3080192
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 17973248
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 75137024
+          }
+        ],
+        "total_rss_bytes": 108855296,
+        "postmaster_rss_bytes": 3080192
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3080192
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 20627456
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 75710464
+          }
+        ],
+        "total_rss_bytes": 112082944,
+        "postmaster_rss_bytes": 3080192
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3080192
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 22102016
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 64143360
+          }
+        ],
+        "total_rss_bytes": 101990400,
+        "postmaster_rss_bytes": 3080192
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3080192
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 23773184
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 68108288
+          }
+        ],
+        "total_rss_bytes": 107626496,
+        "postmaster_rss_bytes": 3080192
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3080192
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 26279936
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 72433664
+          }
+        ],
+        "total_rss_bytes": 114458624,
+        "postmaster_rss_bytes": 3080192
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3080192
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 28819456
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 75857920
+          }
+        ],
+        "total_rss_bytes": 120422400,
+        "postmaster_rss_bytes": 3080192
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3047424
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 30490624
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 78839808
+          }
+        ],
+        "total_rss_bytes": 125042688,
+        "postmaster_rss_bytes": 3047424
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3047424
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 33095680
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 81805312
+          }
+        ],
+        "total_rss_bytes": 130613248,
+        "postmaster_rss_bytes": 3047424
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 35667968
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 84688896
+          }
+        ],
+        "total_rss_bytes": 136019968,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 37519360
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 87638016
+          }
+        ],
+        "total_rss_bytes": 140820480,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 40058880
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 90767360
+          }
+        ],
+        "total_rss_bytes": 146489344,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 42565632
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 94011392
+          }
+        ],
+        "total_rss_bytes": 152240128,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 44253184
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 97206272
+          }
+        ],
+        "total_rss_bytes": 157122560,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 46792704
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 100352000
+          }
+        ],
+        "total_rss_bytes": 162807808,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 49348608
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 103366656
+          }
+        ],
+        "total_rss_bytes": 168378368,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 51068928
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 106496000
+          }
+        ],
+        "total_rss_bytes": 173228032,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 53739520
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 109576192
+          }
+        ],
+        "total_rss_bytes": 178978816,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1441792
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1638400
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 49086464
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5505024
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 92733440
+          }
+        ],
+        "total_rss_bytes": 157466624,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2408448
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 966656
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1523712
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 47120384
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5472256
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1785856
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 82673664
+          }
+        ],
+        "total_rss_bytes": 143638528,
+        "postmaster_rss_bytes": 2408448
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2408448
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 966656
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 46481408
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1785856
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 81936384
+          }
+        ],
+        "total_rss_bytes": 142376960,
+        "postmaster_rss_bytes": 2408448
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2408448
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 966656
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 49004544
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1785856
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 85032960
+          }
+        ],
+        "total_rss_bytes": 147996672,
+        "postmaster_rss_bytes": 2408448
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2408448
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 966656
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 31784960
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1785856
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 56967168
+          }
+        ],
+        "total_rss_bytes": 102711296,
+        "postmaster_rss_bytes": 2408448
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2408448
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 966656
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1638400
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 25526272
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1785856
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 47710208
+          }
+        ],
+        "total_rss_bytes": 87179264,
+        "postmaster_rss_bytes": 2408448
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2408448
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 966656
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 966656
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 25444352
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5439488
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1785856
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 49594368
+          }
+        ],
+        "total_rss_bytes": 88293376,
+        "postmaster_rss_bytes": 2408448
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2408448
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 966656
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 868352
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 23560192
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5439488
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1785856
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 49954816
+          }
+        ],
+        "total_rss_bytes": 86671360,
+        "postmaster_rss_bytes": 2408448
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2408448
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 966656
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 868352
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 26083328
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5439488
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1785856
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 53231616
+          }
+        ],
+        "total_rss_bytes": 92471296,
+        "postmaster_rss_bytes": 2408448
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3063808
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1523712
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 868352
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 27852800
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5439488
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 56508416
+          }
+        ],
+        "total_rss_bytes": 99319808,
+        "postmaster_rss_bytes": 3063808
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2850816
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1490944
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 26099712
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 53346304
+          }
+        ],
+        "total_rss_bytes": 94961664,
+        "postmaster_rss_bytes": 2850816
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2867200
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 1490944
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 327680
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 27738112
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 55525376
+          }
+        ],
+        "total_rss_bytes": 98795520,
+        "postmaster_rss_bytes": 2867200
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3162112
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5668864
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 2605056
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2310144
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 26935296
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 82280448
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 43155456
+          }
+        ],
+        "total_rss_bytes": 176635904,
+        "postmaster_rss_bytes": 3162112
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3162112
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5652480
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 2965504
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2310144
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 26804224
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 107757568
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 77529088
+          }
+        ],
+        "total_rss_bytes": 236699648,
+        "postmaster_rss_bytes": 3162112
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2981888
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5652480
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3145728
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2310144
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 28426240
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 129466368
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 101220352
+          }
+        ],
+        "total_rss_bytes": 283721728,
+        "postmaster_rss_bytes": 2981888
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2981888
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5652480
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3457024
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2310144
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 29982720
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 131153920
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 110936064
+          }
+        ],
+        "total_rss_bytes": 296992768,
+        "postmaster_rss_bytes": 2981888
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2981888
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5652480
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3555328
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2310144
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 32210944
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5455872
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 2375680
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 161464320
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 136118272
+          }
+        ],
+        "total_rss_bytes": 354811904,
+        "postmaster_rss_bytes": 2981888
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2506752
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5308416
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3538944
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2277376
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1622016
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 19890176
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 3637248
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 147341312
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 140001280
+          }
+        ],
+        "total_rss_bytes": 328876032,
+        "postmaster_rss_bytes": 2506752
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2506752
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5308416
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3538944
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2277376
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 22462464
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 3637248
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 162004992
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 150749184
+          }
+        ],
+        "total_rss_bytes": 356892672,
+        "postmaster_rss_bytes": 2506752
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2506752
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5308416
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3538944
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2277376
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1654784
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 22560768
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 3637248
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 171311104
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 163119104
+          }
+        ],
+        "total_rss_bytes": 378667008,
+        "postmaster_rss_bytes": 2506752
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2457600
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5242880
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3620864
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2277376
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 21790720
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 1114112
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 170344448
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 168116224
+          }
+        ],
+        "total_rss_bytes": 379387904,
+        "postmaster_rss_bytes": 2457600
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2457600
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5242880
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3686400
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2031616
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 21348352
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 1114112
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 188874752
+          },
+          {
+            "pid": 93265,
+            "rss_bytes": 187219968
+          }
+        ],
+        "total_rss_bytes": 416399360,
+        "postmaster_rss_bytes": 2457600
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5242880
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3686400
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2031616
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 21397504
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 1114112
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 246448128
+          }
+        ],
+        "total_rss_bytes": 287342592,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 2998272
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 5242880
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 3686400
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 2031616
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 24363008
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 3506176
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 253067264
+          }
+        ],
+        "total_rss_bytes": 299319296,
+        "postmaster_rss_bytes": 2998272
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3194880
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 8830976
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 7077888
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 5570560
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 25772032
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5423104
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 254459904
+          }
+        ],
+        "total_rss_bytes": 314753024,
+        "postmaster_rss_bytes": 3194880
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3194880
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 8830976
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 7077888
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 5570560
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 28786688
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5423104
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 239583232
+          }
+        ],
+        "total_rss_bytes": 302891008,
+        "postmaster_rss_bytes": 3194880
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3194880
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 8830976
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 7077888
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 5570560
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 31375360
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5423104
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 236486656
+          }
+        ],
+        "total_rss_bytes": 302383104,
+        "postmaster_rss_bytes": 3194880
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3194880
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 8929280
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 7077888
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 5570560
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 35274752
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5423104
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 195756032
+          }
+        ],
+        "total_rss_bytes": 265650176,
+        "postmaster_rss_bytes": 3194880
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3014656
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 8912896
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 7077888
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 5570560
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 38223872
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5423104
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 191414272
+          }
+        ],
+        "total_rss_bytes": 264060928,
+        "postmaster_rss_bytes": 3014656
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3014656
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 8912896
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 7077888
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 5570560
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 39845888
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5423104
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 188973056
+          }
+        ],
+        "total_rss_bytes": 263241728,
+        "postmaster_rss_bytes": 3014656
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3014656
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 8912896
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 7077888
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 5570560
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 40697856
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5423104
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 188514304
+          }
+        ],
+        "total_rss_bytes": 263634944,
+        "postmaster_rss_bytes": 3014656
+      },
+      {
+        "processes": [
+          {
+            "pid": 90103,
+            "rss_bytes": 3014656
+          },
+          {
+            "pid": 90104,
+            "rss_bytes": 11304960
+          },
+          {
+            "pid": 90105,
+            "rss_bytes": 7929856
+          },
+          {
+            "pid": 90106,
+            "rss_bytes": 5980160
+          },
+          {
+            "pid": 90107,
+            "rss_bytes": 1671168
+          },
+          {
+            "pid": 90108,
+            "rss_bytes": 40697856
+          },
+          {
+            "pid": 90110,
+            "rss_bytes": 5423104
+          },
+          {
+            "pid": 90111,
+            "rss_bytes": 1720320
+          },
+          {
+            "pid": 90112,
+            "rss_bytes": 1032192
+          },
+          {
+            "pid": 93165,
+            "rss_bytes": 189579264
+          }
+        ],
+        "total_rss_bytes": 268353536,
+        "postmaster_rss_bytes": 3014656
+      }
+    ],
+    "peak_sum_process_rss_bytes": 416399360,
+    "rss_limit": "Sampled RSS sum double-counts shared mappings and may miss short-lived peaks; not unique physical RAM.",
+    "disk_free_after_bytes": 15150616576
+  },
+  "evaluation": {
+    "methods": {
+      "pg_or": {
+        "method": "pg_or",
+        "metrics": {
+          "nDCG@10": 0.10907590187287304,
+          "Recall@100": 0.023915576280919525,
+          "MRR@10": 0.2411904761904762
+        },
+        "queries": 50,
+        "corpus_documents": 171332,
+        "ranking_rows": 5000,
+        "queries_with_no_results": 0,
+        "queries_returning_under_100": 0,
+        "queries_without_relevant_top10": 20,
+        "client_latency": {
+          "n": 150,
+          "mean_ms": 1024.25748941799,
+          "median_ms": 918.0406670784578,
+          "p95_ms": 2109.299625037238,
+          "max_ms": 3633.052583085373,
+          "under_1500_ms": 135
+        },
+        "server_execution_latency": {
+          "n": 50,
+          "mean_ms": 1021.35608,
+          "median_ms": 913.156,
+          "p95_ms": 2091.984,
+          "max_ms": 3580.647,
+          "under_1500_ms": 46
+        },
+        "evaluator": "Existing ir_measures pytrec_eval nDCG/Recall and msmarco RR; library/direct arithmetic checks passed",
+        "ignored_minus1_assessments": 2,
+        "ranking_stable_all_rounds": true
+      },
+      "pg_and": {
+        "method": "pg_and",
+        "metrics": {
+          "nDCG@10": 0.2700758169615287,
+          "Recall@100": 0.02774715235765849,
+          "MRR@10": 0.4818571428571428
+        },
+        "queries": 50,
+        "corpus_documents": 171332,
+        "ranking_rows": 1588,
+        "queries_with_no_results": 16,
+        "queries_returning_under_100": 39,
+        "queries_without_relevant_top10": 19,
+        "client_latency": {
+          "n": 150,
+          "mean_ms": 4.044126152681808,
+          "median_ms": 2.6918540243059397,
+          "p95_ms": 11.860040947794914,
+          "max_ms": 36.238000029698014,
+          "under_1500_ms": 150
+        },
+        "server_execution_latency": {
+          "n": 50,
+          "mean_ms": 3.2843,
+          "median_ms": 2.12,
+          "p95_ms": 10.091,
+          "max_ms": 17.445,
+          "under_1500_ms": 50
+        },
+        "evaluator": "Existing ir_measures pytrec_eval nDCG/Recall and msmarco RR; library/direct arithmetic checks passed",
+        "ignored_minus1_assessments": 2,
+        "ranking_stable_all_rounds": true
+      },
+      "bm25_inverted": {
+        "method": "bm25_inverted",
+        "metrics": {
+          "nDCG@10": 0.5755442346549012,
+          "Recall@100": 0.09371444233134371,
+          "MRR@10": 0.758
+        },
+        "queries": 50,
+        "corpus_documents": 171332,
+        "ranking_rows": 5000,
+        "queries_with_no_results": 0,
+        "queries_returning_under_100": 0,
+        "queries_without_relevant_top10": 1,
+        "client_latency": {
+          "n": 150,
+          "mean_ms": 58.425708687864244,
+          "median_ms": 58.976291911676526,
+          "p95_ms": 64.16220893152058,
+          "max_ms": 194.72991698421538,
+          "under_1500_ms": 150
+        },
+        "server_execution_latency": null,
+        "evaluator": "Existing ir_measures pytrec_eval nDCG/Recall and msmarco RR; library/direct arithmetic checks passed",
+        "ignored_minus1_assessments": 2,
+        "ranking_stable_all_rounds": true
+      }
+    },
+    "versus_bm25": {
+      "pg_or": {
+        "metric_deltas": {
+          "nDCG@10": -0.4664683327820282,
+          "Recall@100": -0.06979886605042418,
+          "MRR@10": -0.5168095238095238
+        },
+        "ndcg_wins": 4,
+        "ndcg_ties": 0,
+        "ndcg_losses": 46,
+        "largest_ndcg_gains": [
+          {
+            "query_id": "37",
+            "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+            "ndcg_delta": 0.15889026436630754
+          },
+          {
+            "query_id": "11",
+            "text": "what are the guidelines for triaging patients infected with coronavirus?",
+            "ndcg_delta": 0.06362078819895171
+          },
+          {
+            "query_id": "45",
+            "text": "How has the COVID-19 pandemic impacted mental health?",
+            "ndcg_delta": 0.05246535509863892
+          }
+        ],
+        "largest_ndcg_drops": [
+          {
+            "query_id": "30",
+            "text": "is remdesivir an effective treatment for COVID-19",
+            "ndcg_delta": -1.0
+          },
+          {
+            "query_id": "44",
+            "text": "How much impact do masks have on preventing the spread of the COVID-19?",
+            "ndcg_delta": -0.8801412713899903
+          },
+          {
+            "query_id": "14",
+            "text": "what evidence is there related to COVID-19 super spreaders",
+            "ndcg_delta": -0.8532918008631815
+          }
+        ]
+      },
+      "pg_and": {
+        "metric_deltas": {
+          "nDCG@10": -0.3054684176933725,
+          "Recall@100": -0.06596728997368523,
+          "MRR@10": -0.2761428571428572
+        },
+        "ndcg_wins": 12,
+        "ndcg_ties": 0,
+        "ndcg_losses": 38,
+        "largest_ndcg_gains": [
+          {
+            "query_id": "32",
+            "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+            "ndcg_delta": 0.5088386676744273
+          },
+          {
+            "query_id": "37",
+            "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+            "ndcg_delta": 0.34519429184434974
+          },
+          {
+            "query_id": "45",
+            "text": "How has the COVID-19 pandemic impacted mental health?",
+            "ndcg_delta": 0.30627546951850326
+          }
+        ],
+        "largest_ndcg_drops": [
+          {
+            "query_id": "48",
+            "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+            "ndcg_delta": -0.8817297706311845
+          },
+          {
+            "query_id": "29",
+            "text": "which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?",
+            "ndcg_delta": -0.8558089743028391
+          },
+          {
+            "query_id": "14",
+            "text": "what evidence is there related to COVID-19 super spreaders",
+            "ndcg_delta": -0.8532918008631815
+          }
+        ]
+      }
+    },
+    "per_query": {
+      "pg_or": {
+        "1": {
+          "query_id": "1",
+          "text": "what is the origin of COVID-19",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0015698587127158557,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 62439,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 1,
+          "unjudged_top10": 10,
+          "first_relevant_rank": 37,
+          "median_client_ms": 406.65529086254537
+        },
+        "2": {
+          "query_id": "2",
+          "text": "how does the coronavirus respond to changes in the weather",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.009554140127388535,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 50830,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 3,
+          "unjudged_top10": 10,
+          "first_relevant_rank": 40,
+          "median_client_ms": 433.4152501542121
+        },
+        "3": {
+          "query_id": "3",
+          "text": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+          "nDCG@10": 0.07139757201806866,
+          "Recall@100": 0.02388535031847134,
+          "MRR@10": 0.14285714285714285,
+          "returned": 100,
+          "candidates": 93124,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 15,
+          "unjudged_top10": 4,
+          "first_relevant_rank": 7,
+          "median_client_ms": 1515.743917087093
+        },
+        "4": {
+          "query_id": "4",
+          "text": "what causes death from Covid-19?",
+          "nDCG@10": 0.12177613510506174,
+          "Recall@100": 0.017013232514177693,
+          "MRR@10": 0.25,
+          "returned": 100,
+          "candidates": 77415,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 9,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 4,
+          "median_client_ms": 597.7529170922935
+        },
+        "5": {
+          "query_id": "5",
+          "text": "what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.019543973941368076,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 95968,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 12,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 12,
+          "median_client_ms": 1370.193999959156
+        },
+        "6": {
+          "query_id": "6",
+          "text": "what types of rapid testing for Covid-19 have been developed?",
+          "nDCG@10": 0.13886244387355454,
+          "Recall@100": 0.013555787278415016,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 102031,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 13,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 2,
+          "median_client_ms": 1082.3615828994662
+        },
+        "7": {
+          "query_id": "7",
+          "text": "are there serological tests that detect antibodies to coronavirus?",
+          "nDCG@10": 0.3113090143477058,
+          "Recall@100": 0.06444906444906445,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 64517,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 31,
+          "unjudged_top10": 5,
+          "first_relevant_rank": 2,
+          "median_client_ms": 615.7333748415112
+        },
+        "8": {
+          "query_id": "8",
+          "text": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+          "nDCG@10": 0.11004588314904008,
+          "Recall@100": 0.020569620253164556,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 88695,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 13,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 1,
+          "median_client_ms": 1293.3857080060989
+        },
+        "9": {
+          "query_id": "9",
+          "text": "how has COVID-19 affected Canada",
+          "nDCG@10": 0.11004588314904008,
+          "Recall@100": 0.010471204188481676,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": 66403,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 2,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 3,
+          "median_client_ms": 509.54583403654397
+        },
+        "10": {
+          "query_id": "10",
+          "text": "has social distancing had an impact on slowing the spread of COVID-19?",
+          "nDCG@10": 0.04257155882081049,
+          "Recall@100": 0.04421052631578947,
+          "MRR@10": 0.2,
+          "returned": 100,
+          "candidates": 73593,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 21,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 5,
+          "median_client_ms": 875.6525418721139
+        },
+        "11": {
+          "query_id": "11",
+          "text": "what are the guidelines for triaging patients infected with coronavirus?",
+          "nDCG@10": 0.06362078819895171,
+          "Recall@100": 0.01927710843373494,
+          "MRR@10": 0.1,
+          "returned": 100,
+          "candidates": 97190,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 8,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 10,
+          "median_client_ms": 916.9281669892371
+        },
+        "12": {
+          "query_id": "12",
+          "text": "what are best practices in hospitals and at home in maintaining quarantine?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.027597402597402596,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 36812,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 17,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 16,
+          "median_client_ms": 437.94933310709894
+        },
+        "13": {
+          "query_id": "13",
+          "text": "what are the transmission routes of coronavirus?",
+          "nDCG@10": 0.11682540412155266,
+          "Recall@100": 0.025374855824682813,
+          "MRR@10": 0.25,
+          "returned": 100,
+          "candidates": 44440,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 22,
+          "unjudged_top10": 7,
+          "first_relevant_rank": 4,
+          "median_client_ms": 324.0376668982208
+        },
+        "14": {
+          "query_id": "14",
+          "text": "what evidence is there related to COVID-19 super spreaders",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.00392156862745098,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 82531,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 1,
+          "unjudged_top10": 10,
+          "first_relevant_rank": 15,
+          "median_client_ms": 861.9444579817355
+        },
+        "15": {
+          "query_id": "15",
+          "text": "how long can the coronavirus live outside the body",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0070921985815602835,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 51731,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 3,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 26,
+          "median_client_ms": 492.7365002222359
+        },
+        "16": {
+          "query_id": "16",
+          "text": "how long does coronavirus remain stable  on surfaces?",
+          "nDCG@10": 0.06625422345438903,
+          "Recall@100": 0.025839793281653745,
+          "MRR@10": 0.1111111111111111,
+          "returned": 100,
+          "candidates": 55825,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 10,
+          "unjudged_top10": 7,
+          "first_relevant_rank": 9,
+          "median_client_ms": 535.270957974717
+        },
+        "17": {
+          "query_id": "17",
+          "text": "are there any clinical trials available for the coronavirus",
+          "nDCG@10": 0.24403338200792854,
+          "Recall@100": 0.07934131736526946,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": 70843,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 53,
+          "unjudged_top10": 7,
+          "first_relevant_rank": 3,
+          "median_client_ms": 577.921292046085
+        },
+        "18": {
+          "query_id": "18",
+          "text": "what are the best masks for preventing infection by Covid-19?",
+          "nDCG@10": 0.033127111727194514,
+          "Recall@100": 0.006369426751592357,
+          "MRR@10": 0.1111111111111111,
+          "returned": 100,
+          "candidates": 98814,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 9,
+          "median_client_ms": 1044.367125025019
+        },
+        "19": {
+          "query_id": "19",
+          "text": "what type of hand sanitizer is needed to destroy Covid-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 82148,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 9,
+          "first_relevant_rank": null,
+          "median_client_ms": 985.4130421299487
+        },
+        "20": {
+          "query_id": "20",
+          "text": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+          "nDCG@10": 0.40112489502598436,
+          "Recall@100": 0.03276353276353276,
+          "MRR@10": 0.25,
+          "returned": 100,
+          "candidates": 110931,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 23,
+          "unjudged_top10": 5,
+          "first_relevant_rank": 4,
+          "median_client_ms": 2109.299625037238
+        },
+        "21": {
+          "query_id": "21",
+          "text": "what are the mortality rates overall and in specific populations",
+          "nDCG@10": 0.30523488393970116,
+          "Recall@100": 0.06825396825396825,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 56549,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 43,
+          "unjudged_top10": 4,
+          "first_relevant_rank": 1,
+          "median_client_ms": 560.1854999549687
+        },
+        "22": {
+          "query_id": "22",
+          "text": "are cardiac complications likely in patients with COVID-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.009157509157509158,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 98242,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 5,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 22,
+          "median_client_ms": 1080.5559169966727
+        },
+        "23": {
+          "query_id": "23",
+          "text": "what kinds of complications related to COVID-19 are associated with hypertension?",
+          "nDCG@10": 0.07588109553901769,
+          "Recall@100": 0.018867924528301886,
+          "MRR@10": 0.16666666666666666,
+          "returned": 100,
+          "candidates": 97017,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 7,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 6,
+          "median_client_ms": 1163.1680421996862
+        },
+        "24": {
+          "query_id": "24",
+          "text": "what kinds of complications related to COVID-19 are associated with diabetes",
+          "nDCG@10": 0.1487639058405727,
+          "Recall@100": 0.04455445544554455,
+          "MRR@10": 0.2,
+          "returned": 100,
+          "candidates": 97204,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 18,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 5,
+          "median_client_ms": 1158.2779579330236
+        },
+        "25": {
+          "query_id": "25",
+          "text": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+          "nDCG@10": 0.033127111727194514,
+          "Recall@100": 0.035916824196597356,
+          "MRR@10": 0.1111111111111111,
+          "returned": 100,
+          "candidates": 92727,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 19,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 9,
+          "median_client_ms": 1264.842249918729
+        },
+        "26": {
+          "query_id": "26",
+          "text": "what are the initial symptoms of Covid-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.016709511568123392,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 70917,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 13,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 19,
+          "median_client_ms": 557.5698330067098
+        },
+        "27": {
+          "query_id": "27",
+          "text": "what is known about those infected with Covid-19 but are asymptomatic?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.014134275618374558,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 95719,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 12,
+          "unjudged_top10": 10,
+          "first_relevant_rank": 12,
+          "median_client_ms": 863.5531249456108
+        },
+        "28": {
+          "query_id": "28",
+          "text": "what evidence is there for the value of hydroxychloroquine in treating Covid-19?",
+          "nDCG@10": 0.13886244387355454,
+          "Recall@100": 0.007259528130671506,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 80074,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 2,
+          "median_client_ms": 853.7627919577062
+        },
+        "29": {
+          "query_id": "29",
+          "text": "which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?",
+          "nDCG@10": 0.24486898783784217,
+          "Recall@100": 0.03642384105960265,
+          "MRR@10": 0.25,
+          "returned": 100,
+          "candidates": 104015,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 22,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 4,
+          "median_client_ms": 2553.6351250484586
+        },
+        "30": {
+          "query_id": "30",
+          "text": "is remdesivir an effective treatment for COVID-19",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 93320,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 9,
+          "first_relevant_rank": null,
+          "median_client_ms": 861.872207839042
+        },
+        "31": {
+          "query_id": "31",
+          "text": "How does the coronavirus differ from seasonal flu?",
+          "nDCG@10": 0.13886244387355454,
+          "Recall@100": 0.014164305949008499,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 61653,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 5,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 2,
+          "median_client_ms": 507.1254998911172
+        },
+        "32": {
+          "query_id": "32",
+          "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+          "nDCG@10": 0.05502294157452004,
+          "Recall@100": 0.018518518518518517,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": 48404,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 3,
+          "median_client_ms": 509.5127080567181
+        },
+        "33": {
+          "query_id": "33",
+          "text": "What vaccine candidates are being tested for Covid-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0071174377224199285,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 80854,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 2,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 86,
+          "median_client_ms": 742.4953328445554
+        },
+        "34": {
+          "query_id": "34",
+          "text": "What are the longer-term complications of those who recover from COVID-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.011627906976744186,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 75545,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 2,
+          "unjudged_top10": 10,
+          "first_relevant_rank": 18,
+          "median_client_ms": 907.8138330951333
+        },
+        "35": {
+          "query_id": "35",
+          "text": "What new public datasets are available related to COVID-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.013761467889908258,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 97296,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 3,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 13,
+          "median_client_ms": 1172.6783330086619
+        },
+        "36": {
+          "query_id": "36",
+          "text": "What is the protein structure of the SARS-CoV-2 spike?",
+          "nDCG@10": 0.2583297509898471,
+          "Recall@100": 0.058919803600654665,
+          "MRR@10": 0.25,
+          "returned": 100,
+          "candidates": 63833,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 36,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 4,
+          "median_client_ms": 827.4331670254469
+        },
+        "37": {
+          "query_id": "37",
+          "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+          "nDCG@10": 0.4220949603708207,
+          "Recall@100": 0.042222222222222223,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 94816,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 19,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 2,
+          "median_client_ms": 1469.2686251364648
+        },
+        "38": {
+          "query_id": "38",
+          "text": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+          "nDCG@10": 0.2601396089024636,
+          "Recall@100": 0.008688783570300158,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 98822,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 11,
+          "unjudged_top10": 7,
+          "first_relevant_rank": 2,
+          "median_client_ms": 1182.973625138402
+        },
+        "39": {
+          "query_id": "39",
+          "text": "What is the mechanism of cytokine storm syndrome on the COVID-19?",
+          "nDCG@10": 0.13886244387355454,
+          "Recall@100": 0.009302325581395349,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 81026,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 8,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 2,
+          "median_client_ms": 844.7830830700696
+        },
+        "40": {
+          "query_id": "40",
+          "text": "What are the observed mutations in the SARS-CoV-2 genome and how often do the mutations occur?",
+          "nDCG@10": 0.31488013066763093,
+          "Recall@100": 0.03776978417266187,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 71850,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 21,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 1,
+          "median_client_ms": 1149.4735421147197
+        },
+        "41": {
+          "query_id": "41",
+          "text": "What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?",
+          "nDCG@10": 0.11004588314904008,
+          "Recall@100": 0.04180064308681672,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": 99040,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 13,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 3,
+          "median_client_ms": 1724.5263331569731
+        },
+        "42": {
+          "query_id": "42",
+          "text": "Does Vitamin D impact COVID-19 prevention and treatment?",
+          "nDCG@10": 0.22400556151517553,
+          "Recall@100": 0.06172839506172839,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 90163,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 15,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 2,
+          "median_client_ms": 1091.547790914774
+        },
+        "43": {
+          "query_id": "43",
+          "text": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 93227,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 10,
+          "first_relevant_rank": null,
+          "median_client_ms": 1364.4442919176072
+        },
+        "44": {
+          "query_id": "44",
+          "text": "How much impact do masks have on preventing the spread of the COVID-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.018633540372670808,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 80486,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 9,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 13,
+          "median_client_ms": 965.7964578364044
+        },
+        "45": {
+          "query_id": "45",
+          "text": "How has the COVID-19 pandemic impacted mental health?",
+          "nDCG@10": 0.6987957033953602,
+          "Recall@100": 0.04590570719602978,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 81582,
+          "relevant_found_top10": 6,
+          "relevant_found_top100": 37,
+          "unjudged_top10": 4,
+          "first_relevant_rank": 1,
+          "median_client_ms": 861.6648339666426
+        },
+        "46": {
+          "query_id": "46",
+          "text": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.02197802197802198,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 82768,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 8,
+          "first_relevant_rank": 23,
+          "median_client_ms": 755.9566251002252
+        },
+        "47": {
+          "query_id": "47",
+          "text": "what are the health outcomes for children who contract COVID-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.016666666666666666,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 86723,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 7,
+          "unjudged_top10": 10,
+          "first_relevant_rank": 42,
+          "median_client_ms": 938.4539581369609
+        },
+        "48": {
+          "query_id": "48",
+          "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+          "nDCG@10": 0.05502294157452004,
+          "Recall@100": 0.009009009009009009,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": 83842,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 9,
+          "first_relevant_rank": 3,
+          "median_client_ms": 1356.249582953751
+        },
+        "49": {
+          "query_id": "49",
+          "text": "do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.032388663967611336,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 134180,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 8,
+          "unjudged_top10": 5,
+          "first_relevant_rank": 23,
+          "median_client_ms": 3585.550584131852
+        },
+        "50": {
+          "query_id": "50",
+          "text": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.021897810218978103,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": 78588,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 3,
+          "unjudged_top10": 10,
+          "first_relevant_rank": 40,
+          "median_client_ms": 1141.8345419224352
+        }
+      },
+      "pg_and": {
+        "1": {
+          "query_id": "1",
+          "text": "what is the origin of COVID-19",
+          "nDCG@10": 0.2573203705915517,
+          "Recall@100": 0.02197802197802198,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": 1219,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 14,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 3,
+          "median_client_ms": 11.40879187732935
+        },
+        "2": {
+          "query_id": "2",
+          "text": "how does the coronavirus respond to changes in the weather",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 0.811917008832097
+        },
+        "3": {
+          "query_id": "3",
+          "text": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.9060419872403145
+        },
+        "4": {
+          "query_id": "4",
+          "text": "what causes death from Covid-19?",
+          "nDCG@10": 0.13886244387355454,
+          "Recall@100": 0.03780718336483932,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 1677,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 20,
+          "unjudged_top10": 5,
+          "first_relevant_rank": 2,
+          "median_client_ms": 18.45058286562562
+        },
+        "5": {
+          "query_id": "5",
+          "text": "what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?",
+          "nDCG@10": 0.3610988051293641,
+          "Recall@100": 0.014657980456026058,
+          "MRR@10": 1.0,
+          "returned": 23,
+          "candidates": 23,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 9,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 1,
+          "median_client_ms": 6.602125009521842
+        },
+        "6": {
+          "query_id": "6",
+          "text": "what types of rapid testing for Covid-19 have been developed?",
+          "nDCG@10": 0.4849919526931373,
+          "Recall@100": 0.017726798748696558,
+          "MRR@10": 1.0,
+          "returned": 50,
+          "candidates": 50,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 17,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 1,
+          "median_client_ms": 5.616958951577544
+        },
+        "7": {
+          "query_id": "7",
+          "text": "are there serological tests that detect antibodies to coronavirus?",
+          "nDCG@10": 0.9052116356304493,
+          "Recall@100": 0.12058212058212059,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 209,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 58,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 4.325499990954995
+        },
+        "8": {
+          "query_id": "8",
+          "text": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.5735002234578133
+        },
+        "9": {
+          "query_id": "9",
+          "text": "how has COVID-19 affected Canada",
+          "nDCG@10": 0.20393487184446504,
+          "Recall@100": 0.041884816753926704,
+          "MRR@10": 0.25,
+          "returned": 25,
+          "candidates": 25,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 8,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 4,
+          "median_client_ms": 1.7471250612288713
+        },
+        "10": {
+          "query_id": "10",
+          "text": "has social distancing had an impact on slowing the spread of COVID-19?",
+          "nDCG@10": 0.30098145857740366,
+          "Recall@100": 0.04421052631578947,
+          "MRR@10": 0.3333333333333333,
+          "returned": 46,
+          "candidates": 46,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 21,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 3,
+          "median_client_ms": 2.9150000773370266
+        },
+        "11": {
+          "query_id": "11",
+          "text": "what are the guidelines for triaging patients infected with coronavirus?",
+          "nDCG@10": 0.03668196104968002,
+          "Recall@100": 0.016867469879518072,
+          "MRR@10": 0.14285714285714285,
+          "returned": 33,
+          "candidates": 33,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 7,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 7,
+          "median_client_ms": 2.922292100265622
+        },
+        "12": {
+          "query_id": "12",
+          "text": "what are best practices in hospitals and at home in maintaining quarantine?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.0975420009344816
+        },
+        "13": {
+          "query_id": "13",
+          "text": "what are the transmission routes of coronavirus?",
+          "nDCG@10": 0.4238917159983051,
+          "Recall@100": 0.06459054209919261,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 398,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 56,
+          "unjudged_top10": 4,
+          "first_relevant_rank": 1,
+          "median_client_ms": 4.139374941587448
+        },
+        "14": {
+          "query_id": "14",
+          "text": "what evidence is there related to COVID-19 super spreaders",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 2,
+          "candidates": 2,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.5078329015523195
+        },
+        "15": {
+          "query_id": "15",
+          "text": "how long can the coronavirus live outside the body",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.0116249322891235
+        },
+        "16": {
+          "query_id": "16",
+          "text": "how long does coronavirus remain stable  on surfaces?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.1340840719640255
+        },
+        "17": {
+          "query_id": "17",
+          "text": "are there any clinical trials available for the coronavirus",
+          "nDCG@10": 0.5260937688466143,
+          "Recall@100": 0.05538922155688623,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": 312,
+          "relevant_found_top10": 7,
+          "relevant_found_top100": 37,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 2,
+          "median_client_ms": 5.678541958332062
+        },
+        "18": {
+          "query_id": "18",
+          "text": "what are the best masks for preventing infection by Covid-19?",
+          "nDCG@10": 0.25469837558210445,
+          "Recall@100": 0.012738853503184714,
+          "MRR@10": 1.0,
+          "returned": 24,
+          "candidates": 24,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 8,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 2.9532918706536293
+        },
+        "19": {
+          "query_id": "19",
+          "text": "what type of hand sanitizer is needed to destroy Covid-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.4261670876294374
+        },
+        "20": {
+          "query_id": "20",
+          "text": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+          "nDCG@10": 0.11004588314904008,
+          "Recall@100": 0.0014245014245014246,
+          "MRR@10": 1.0,
+          "returned": 2,
+          "candidates": 2,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 1,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 2.7607919182628393
+        },
+        "21": {
+          "query_id": "21",
+          "text": "what are the mortality rates overall and in specific populations",
+          "nDCG@10": 0.22009176629808017,
+          "Recall@100": 0.01746031746031746,
+          "MRR@10": 1.0,
+          "returned": 35,
+          "candidates": 35,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 11,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 1,
+          "median_client_ms": 2.9296670109033585
+        },
+        "22": {
+          "query_id": "22",
+          "text": "are cardiac complications likely in patients with COVID-19?",
+          "nDCG@10": 0.1635413866202963,
+          "Recall@100": 0.029304029304029304,
+          "MRR@10": 0.2,
+          "returned": 38,
+          "candidates": 38,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 16,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 5,
+          "median_client_ms": 3.284459002315998
+        },
+        "23": {
+          "query_id": "23",
+          "text": "what kinds of complications related to COVID-19 are associated with hypertension?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 2.0340001210570335
+        },
+        "24": {
+          "query_id": "24",
+          "text": "what kinds of complications related to COVID-19 are associated with diabetes",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.9098750781267881
+        },
+        "25": {
+          "query_id": "25",
+          "text": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 2.0260410383343697
+        },
+        "26": {
+          "query_id": "26",
+          "text": "what are the initial symptoms of Covid-19?",
+          "nDCG@10": 0.5661258440869184,
+          "Recall@100": 0.04884318766066838,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 743,
+          "relevant_found_top10": 6,
+          "relevant_found_top100": 38,
+          "unjudged_top10": 4,
+          "first_relevant_rank": 1,
+          "median_client_ms": 10.119874961674213
+        },
+        "27": {
+          "query_id": "27",
+          "text": "what is known about those infected with Covid-19 but are asymptomatic?",
+          "nDCG@10": 0.46945447024602915,
+          "Recall@100": 0.03769140164899882,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 120,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 32,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 1,
+          "median_client_ms": 4.409999819472432
+        },
+        "28": {
+          "query_id": "28",
+          "text": "what evidence is there for the value of hydroxychloroquine in treating Covid-19?",
+          "nDCG@10": 0.3589542101716347,
+          "Recall@100": 0.003629764065335753,
+          "MRR@10": 1.0,
+          "returned": 2,
+          "candidates": 2,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 2,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 1.733875134959817
+        },
+        "29": {
+          "query_id": "29",
+          "text": "which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 0.5947919562458992
+        },
+        "30": {
+          "query_id": "30",
+          "text": "is remdesivir an effective treatment for COVID-19",
+          "nDCG@10": 0.9216017310213247,
+          "Recall@100": 0.1810810810810811,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 164,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 67,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 4.264791030436754
+        },
+        "31": {
+          "query_id": "31",
+          "text": "How does the coronavirus differ from seasonal flu?",
+          "nDCG@10": 0.22545576054766758,
+          "Recall@100": 0.0084985835694051,
+          "MRR@10": 0.5,
+          "returned": 7,
+          "candidates": 7,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 3,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 1.1199580039829016
+        },
+        "32": {
+          "query_id": "32",
+          "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+          "nDCG@10": 0.6477011115479818,
+          "Recall@100": 0.0787037037037037,
+          "MRR@10": 1.0,
+          "returned": 64,
+          "candidates": 64,
+          "relevant_found_top10": 6,
+          "relevant_found_top100": 17,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 2.5557908229529858
+        },
+        "33": {
+          "query_id": "33",
+          "text": "What vaccine candidates are being tested for Covid-19?",
+          "nDCG@10": 0.5707823401261363,
+          "Recall@100": 0.0711743772241993,
+          "MRR@10": 1.0,
+          "returned": 47,
+          "candidates": 47,
+          "relevant_found_top10": 6,
+          "relevant_found_top100": 20,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 2.6996249798685312
+        },
+        "34": {
+          "query_id": "34",
+          "text": "What are the longer-term complications of those who recover from COVID-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.339790876954794
+        },
+        "35": {
+          "query_id": "35",
+          "text": "What new public datasets are available related to COVID-19?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 7,
+          "candidates": 7,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 2,
+          "first_relevant_rank": null,
+          "median_client_ms": 2.393875038251281
+        },
+        "36": {
+          "query_id": "36",
+          "text": "What is the protein structure of the SARS-CoV-2 spike?",
+          "nDCG@10": 0.8948256838011641,
+          "Recall@100": 0.12111292962356793,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 351,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 74,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 9.228917071595788
+        },
+        "37": {
+          "query_id": "37",
+          "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+          "nDCG@10": 0.6083989878488629,
+          "Recall@100": 0.1,
+          "MRR@10": 0.5,
+          "returned": 55,
+          "candidates": 55,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 45,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 4.84516704455018
+        },
+        "38": {
+          "query_id": "38",
+          "text": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+          "nDCG@10": 0.7994375524870078,
+          "Recall@100": 0.010268562401263823,
+          "MRR@10": 1.0,
+          "returned": 13,
+          "candidates": 13,
+          "relevant_found_top10": 10,
+          "relevant_found_top100": 13,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 3.289459040388465
+        },
+        "39": {
+          "query_id": "39",
+          "text": "What is the mechanism of cytokine storm syndrome on the COVID-19?",
+          "nDCG@10": 0.7341609468173216,
+          "Recall@100": 0.09302325581395349,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 141,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 80,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 4.190375097095966
+        },
+        "40": {
+          "query_id": "40",
+          "text": "What are the observed mutations in the SARS-CoV-2 genome and how often do the mutations occur?",
+          "nDCG@10": 0.3589542101716347,
+          "Recall@100": 0.0035971223021582736,
+          "MRR@10": 1.0,
+          "returned": 2,
+          "candidates": 2,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 2,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 2.763124881312251
+        },
+        "41": {
+          "query_id": "41",
+          "text": "What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.7742919735610485
+        },
+        "42": {
+          "query_id": "42",
+          "text": "Does Vitamin D impact COVID-19 prevention and treatment?",
+          "nDCG@10": 0.11004588314904008,
+          "Recall@100": 0.00411522633744856,
+          "MRR@10": 1.0,
+          "returned": 1,
+          "candidates": 1,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 1,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 1.9671248737722635
+        },
+        "43": {
+          "query_id": "43",
+          "text": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.5799161046743393
+        },
+        "44": {
+          "query_id": "44",
+          "text": "How much impact do masks have on preventing the spread of the COVID-19?",
+          "nDCG@10": 0.3589542101716347,
+          "Recall@100": 0.004140786749482402,
+          "MRR@10": 1.0,
+          "returned": 2,
+          "candidates": 2,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 2,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 2.1026250906288624
+        },
+        "45": {
+          "query_id": "45",
+          "text": "How has the COVID-19 pandemic impacted mental health?",
+          "nDCG@10": 0.9526058178152246,
+          "Recall@100": 0.10049627791563276,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": 479,
+          "relevant_found_top10": 10,
+          "relevant_found_top100": 81,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 9.28662484511733
+        },
+        "46": {
+          "query_id": "46",
+          "text": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+          "nDCG@10": 0.4288398090337664,
+          "Recall@100": 0.02197802197802198,
+          "MRR@10": 0.5,
+          "returned": 5,
+          "candidates": 5,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 4,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 1.5804581344127655
+        },
+        "47": {
+          "query_id": "47",
+          "text": "what are the health outcomes for children who contract COVID-19?",
+          "nDCG@10": 0.11004588314904008,
+          "Recall@100": 0.002380952380952381,
+          "MRR@10": 0.3333333333333333,
+          "returned": 3,
+          "candidates": 3,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 1,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 3,
+          "median_client_ms": 1.9637919031083584
+        },
+        "48": {
+          "query_id": "48",
+          "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 1.6665421426296234
+        },
+        "49": {
+          "query_id": "49",
+          "text": "do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 0,
+          "candidates": 0,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 3.5315421409904957
+        },
+        "50": {
+          "query_id": "50",
+          "text": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.0,
+          "MRR@10": 0.0,
+          "returned": 2,
+          "candidates": 2,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 0,
+          "unjudged_top10": 0,
+          "first_relevant_rank": null,
+          "median_client_ms": 2.329499926418066
+        }
+      },
+      "bm25_inverted": {
+        "1": {
+          "query_id": "1",
+          "text": "what is the origin of COVID-19",
+          "nDCG@10": 0.21615906613549737,
+          "Recall@100": 0.03139717425431711,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 20,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 1,
+          "median_client_ms": 59.86612499691546
+        },
+        "2": {
+          "query_id": "2",
+          "text": "how does the coronavirus respond to changes in the weather",
+          "nDCG@10": 0.4658996209235437,
+          "Recall@100": 0.10509554140127389,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 6,
+          "relevant_found_top100": 33,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 3,
+          "median_client_ms": 58.9849587995559
+        },
+        "3": {
+          "query_id": "3",
+          "text": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+          "nDCG@10": 0.6471864012386492,
+          "Recall@100": 0.06050955414012739,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 7,
+          "relevant_found_top100": 38,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 41.378583991900086
+        },
+        "4": {
+          "query_id": "4",
+          "text": "what causes death from Covid-19?",
+          "nDCG@10": 0.17947710508581735,
+          "Recall@100": 0.022684310018903593,
+          "MRR@10": 0.3333333333333333,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 12,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 3,
+          "median_client_ms": 41.667416924610734
+        },
+        "5": {
+          "query_id": "5",
+          "text": "what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?",
+          "nDCG@10": 0.6886909856522943,
+          "Recall@100": 0.08306188925081433,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 7,
+          "relevant_found_top100": 51,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 55.018499959260225
+        },
+        "6": {
+          "query_id": "6",
+          "text": "what types of rapid testing for Covid-19 have been developed?",
+          "nDCG@10": 0.6378891765242928,
+          "Recall@100": 0.04483837330552659,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 7,
+          "relevant_found_top100": 43,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 2,
+          "median_client_ms": 59.59525005891919
+        },
+        "7": {
+          "query_id": "7",
+          "text": "are there serological tests that detect antibodies to coronavirus?",
+          "nDCG@10": 0.841492960259019,
+          "Recall@100": 0.14345114345114346,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 8,
+          "relevant_found_top100": 69,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 51.10270902514458
+        },
+        "8": {
+          "query_id": "8",
+          "text": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+          "nDCG@10": 0.5587148206871071,
+          "Recall@100": 0.06962025316455696,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 6,
+          "relevant_found_top100": 44,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 2,
+          "median_client_ms": 60.67587481811643
+        },
+        "9": {
+          "query_id": "9",
+          "text": "how has COVID-19 affected Canada",
+          "nDCG@10": 0.12327527772379307,
+          "Recall@100": 0.11518324607329843,
+          "MRR@10": 0.25,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 22,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 4,
+          "median_client_ms": 35.412624944001436
+        },
+        "10": {
+          "query_id": "10",
+          "text": "has social distancing had an impact on slowing the spread of COVID-19?",
+          "nDCG@10": 0.8513642017789715,
+          "Recall@100": 0.14526315789473684,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 69,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 62.61133309453726
+        },
+        "11": {
+          "query_id": "11",
+          "text": "what are the guidelines for triaging patients infected with coronavirus?",
+          "nDCG@10": 0.0,
+          "Recall@100": 0.01927710843373494,
+          "MRR@10": 0.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 0,
+          "relevant_found_top100": 8,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 12,
+          "median_client_ms": 58.10541706159711
+        },
+        "12": {
+          "query_id": "12",
+          "text": "what are best practices in hospitals and at home in maintaining quarantine?",
+          "nDCG@10": 0.19585173552936597,
+          "Recall@100": 0.04383116883116883,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 27,
+          "unjudged_top10": 4,
+          "first_relevant_rank": 2,
+          "median_client_ms": 57.62929189950228
+        },
+        "13": {
+          "query_id": "13",
+          "text": "what are the transmission routes of coronavirus?",
+          "nDCG@10": 0.7853529070204396,
+          "Recall@100": 0.06343713956170703,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 8,
+          "relevant_found_top100": 55,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 57.132125133648515
+        },
+        "14": {
+          "query_id": "14",
+          "text": "what evidence is there related to COVID-19 super spreaders",
+          "nDCG@10": 0.8532918008631815,
+          "Recall@100": 0.15294117647058825,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 10,
+          "relevant_found_top100": 39,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 56.0096250846982
+        },
+        "15": {
+          "query_id": "15",
+          "text": "how long can the coronavirus live outside the body",
+          "nDCG@10": 0.251902160397556,
+          "Recall@100": 0.014184397163120567,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 6,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 54.84333308413625
+        },
+        "16": {
+          "query_id": "16",
+          "text": "how long does coronavirus remain stable  on surfaces?",
+          "nDCG@10": 0.6843890850722449,
+          "Recall@100": 0.09560723514211886,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 7,
+          "relevant_found_top100": 37,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 37.7037909347564
+        },
+        "17": {
+          "query_id": "17",
+          "text": "are there any clinical trials available for the coronavirus",
+          "nDCG@10": 0.6424715091404483,
+          "Recall@100": 0.07634730538922156,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 51,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 56.58154096454382
+        },
+        "18": {
+          "query_id": "18",
+          "text": "what are the best masks for preventing infection by Covid-19?",
+          "nDCG@10": 0.7516526889249295,
+          "Recall@100": 0.10031847133757962,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 8,
+          "relevant_found_top100": 63,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 1,
+          "median_client_ms": 59.9989159964025
+        },
+        "19": {
+          "query_id": "19",
+          "text": "what type of hand sanitizer is needed to destroy Covid-19?",
+          "nDCG@10": 0.3978202572925396,
+          "Recall@100": 0.17117117117117117,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 6,
+          "relevant_found_top100": 19,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 59.43387490697205
+        },
+        "20": {
+          "query_id": "20",
+          "text": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+          "nDCG@10": 0.933745776545611,
+          "Recall@100": 0.10256410256410256,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 72,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 57.0313751231879
+        },
+        "21": {
+          "query_id": "21",
+          "text": "what are the mortality rates overall and in specific populations",
+          "nDCG@10": 0.6515213700280398,
+          "Recall@100": 0.03650793650793651,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 8,
+          "relevant_found_top100": 23,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 59.376582968980074
+        },
+        "22": {
+          "query_id": "22",
+          "text": "are cardiac complications likely in patients with COVID-19?",
+          "nDCG@10": 0.7987274163285906,
+          "Recall@100": 0.1227106227106227,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 8,
+          "relevant_found_top100": 67,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 1,
+          "median_client_ms": 58.341416995972395
+        },
+        "23": {
+          "query_id": "23",
+          "text": "what kinds of complications related to COVID-19 are associated with hypertension?",
+          "nDCG@10": 0.7188269019525751,
+          "Recall@100": 0.09973045822102426,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 7,
+          "relevant_found_top100": 37,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 1,
+          "median_client_ms": 60.306958854198456
+        },
+        "24": {
+          "query_id": "24",
+          "text": "what kinds of complications related to COVID-19 are associated with diabetes",
+          "nDCG@10": 0.8115558478722846,
+          "Recall@100": 0.1707920792079208,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 8,
+          "relevant_found_top100": 69,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 60.44674990698695
+        },
+        "25": {
+          "query_id": "25",
+          "text": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+          "nDCG@10": 0.6489315753318465,
+          "Recall@100": 0.045368620037807186,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 24,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 57.84395802766085
+        },
+        "26": {
+          "query_id": "26",
+          "text": "what are the initial symptoms of Covid-19?",
+          "nDCG@10": 0.407793217603673,
+          "Recall@100": 0.05269922879177378,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 41,
+          "unjudged_top10": 4,
+          "first_relevant_rank": 1,
+          "median_client_ms": 60.06937497295439
+        },
+        "27": {
+          "query_id": "27",
+          "text": "what is known about those infected with Covid-19 but are asymptomatic?",
+          "nDCG@10": 0.5150966638129112,
+          "Recall@100": 0.04004711425206125,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 6,
+          "relevant_found_top100": 34,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 1,
+          "median_client_ms": 56.07708403840661
+        },
+        "28": {
+          "query_id": "28",
+          "text": "what evidence is there for the value of hydroxychloroquine in treating Covid-19?",
+          "nDCG@10": 0.94497705842548,
+          "Recall@100": 0.11433756805807622,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 10,
+          "relevant_found_top100": 63,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 62.618750147521496
+        },
+        "29": {
+          "query_id": "29",
+          "text": "which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?",
+          "nDCG@10": 0.8558089743028391,
+          "Recall@100": 0.10099337748344371,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 10,
+          "relevant_found_top100": 61,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 55.748374899849296
+        },
+        "30": {
+          "query_id": "30",
+          "text": "is remdesivir an effective treatment for COVID-19",
+          "nDCG@10": 1.0,
+          "Recall@100": 0.22432432432432434,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 10,
+          "relevant_found_top100": 83,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 56.11979099921882
+        },
+        "31": {
+          "query_id": "31",
+          "text": "How does the coronavirus differ from seasonal flu?",
+          "nDCG@10": 0.10863035642611493,
+          "Recall@100": 0.0679886685552408,
+          "MRR@10": 0.16666666666666666,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 24,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 6,
+          "median_client_ms": 54.40254183486104
+        },
+        "32": {
+          "query_id": "32",
+          "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+          "nDCG@10": 0.13886244387355454,
+          "Recall@100": 0.027777777777777776,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 1,
+          "relevant_found_top100": 6,
+          "unjudged_top10": 6,
+          "first_relevant_rank": 2,
+          "median_client_ms": 53.97333297878504
+        },
+        "33": {
+          "query_id": "33",
+          "text": "What vaccine candidates are being tested for Covid-19?",
+          "nDCG@10": 0.540288663654379,
+          "Recall@100": 0.09608540925266904,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 27,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 1,
+          "median_client_ms": 53.15387505106628
+        },
+        "34": {
+          "query_id": "34",
+          "text": "What are the longer-term complications of those who recover from COVID-19?",
+          "nDCG@10": 0.4220949603708207,
+          "Recall@100": 0.06976744186046512,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 4,
+          "relevant_found_top100": 12,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 2,
+          "median_client_ms": 60.61841710470617
+        },
+        "35": {
+          "query_id": "35",
+          "text": "What new public datasets are available related to COVID-19?",
+          "nDCG@10": 0.30701473034246535,
+          "Recall@100": 0.045871559633027525,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 10,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 2,
+          "median_client_ms": 56.12933402881026
+        },
+        "36": {
+          "query_id": "36",
+          "text": "What is the protein structure of the SARS-CoV-2 spike?",
+          "nDCG@10": 0.933745776545611,
+          "Recall@100": 0.12438625204582651,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 76,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 58.65779099985957
+        },
+        "37": {
+          "query_id": "37",
+          "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+          "nDCG@10": 0.2632046960045132,
+          "Recall@100": 0.09333333333333334,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 42,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 58.673499850556254
+        },
+        "38": {
+          "query_id": "38",
+          "text": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+          "nDCG@10": 0.7589706439561908,
+          "Recall@100": 0.04265402843601896,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 8,
+          "relevant_found_top100": 54,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 62.510541174560785
+        },
+        "39": {
+          "query_id": "39",
+          "text": "What is the mechanism of cytokine storm syndrome on the COVID-19?",
+          "nDCG@10": 0.913406683325887,
+          "Recall@100": 0.11395348837209303,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 10,
+          "relevant_found_top100": 98,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 61.54820788651705
+        },
+        "40": {
+          "query_id": "40",
+          "text": "What are the observed mutations in the SARS-CoV-2 genome and how often do the mutations occur?",
+          "nDCG@10": 1.0,
+          "Recall@100": 0.16007194244604317,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 10,
+          "relevant_found_top100": 89,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 62.0665408205241
+        },
+        "41": {
+          "query_id": "41",
+          "text": "What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?",
+          "nDCG@10": 0.7447450603328727,
+          "Recall@100": 0.10289389067524116,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 7,
+          "relevant_found_top100": 32,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 63.2772920653224
+        },
+        "42": {
+          "query_id": "42",
+          "text": "Does Vitamin D impact COVID-19 prevention and treatment?",
+          "nDCG@10": 0.8813562702265283,
+          "Recall@100": 0.2880658436213992,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 70,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 56.81412504054606
+        },
+        "43": {
+          "query_id": "43",
+          "text": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+          "nDCG@10": 0.541257750889066,
+          "Recall@100": 0.18972332015810275,
+          "MRR@10": 0.5,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 7,
+          "relevant_found_top100": 48,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 2,
+          "median_client_ms": 60.01199991442263
+        },
+        "44": {
+          "query_id": "44",
+          "text": "How much impact do masks have on preventing the spread of the COVID-19?",
+          "nDCG@10": 0.8801412713899903,
+          "Recall@100": 0.10766045548654245,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 52,
+          "unjudged_top10": 1,
+          "first_relevant_rank": 1,
+          "median_client_ms": 61.43179186619818
+        },
+        "45": {
+          "query_id": "45",
+          "text": "How has the COVID-19 pandemic impacted mental health?",
+          "nDCG@10": 0.6463303482967213,
+          "Recall@100": 0.08312655086848635,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 67,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 57.873958023265004
+        },
+        "46": {
+          "query_id": "46",
+          "text": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+          "nDCG@10": 0.22101098802379993,
+          "Recall@100": 0.08791208791208792,
+          "MRR@10": 0.2,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 5,
+          "relevant_found_top100": 16,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 5,
+          "median_client_ms": 59.23458398319781
+        },
+        "47": {
+          "query_id": "47",
+          "text": "what are the health outcomes for children who contract COVID-19?",
+          "nDCG@10": 0.1848893028052299,
+          "Recall@100": 0.05476190476190476,
+          "MRR@10": 0.16666666666666666,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 23,
+          "unjudged_top10": 2,
+          "first_relevant_rank": 6,
+          "median_client_ms": 59.08437492325902
+        },
+        "48": {
+          "query_id": "48",
+          "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+          "nDCG@10": 0.8817297706311845,
+          "Recall@100": 0.07657657657657657,
+          "MRR@10": 1.0,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 9,
+          "relevant_found_top100": 34,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 1,
+          "median_client_ms": 65.1956251822412
+        },
+        "49": {
+          "query_id": "49",
+          "text": "do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?",
+          "nDCG@10": 0.1584091525685025,
+          "Recall@100": 0.06072874493927125,
+          "MRR@10": 0.25,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 2,
+          "relevant_found_top100": 15,
+          "unjudged_top10": 0,
+          "first_relevant_rank": 4,
+          "median_client_ms": 60.113250045105815
+        },
+        "50": {
+          "query_id": "50",
+          "text": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+          "nDCG@10": 0.19125630062807827,
+          "Recall@100": 0.12408759124087591,
+          "MRR@10": 0.2,
+          "returned": 100,
+          "candidates": null,
+          "relevant_found_top10": 3,
+          "relevant_found_top100": 17,
+          "unjudged_top10": 3,
+          "first_relevant_rank": 5,
+          "median_client_ms": 57.73083306849003
+        }
+      }
+    },
+    "quality_limit": "Reused official topics; exploratory backend/configuration comparison, not an independent final test. No post-result tuning."
+  },
+  "protocol": {
+    "main": "pg_or",
+    "comparisons": [
+      "pg_and",
+      "bm25_inverted"
+    ],
+    "corpus_documents": 171332,
+    "query_source": "data/raw/queries.jsonl text field; all 50 previously used topics",
+    "judgments": "Supplied qrels/test.tsv; grade >=1 relevant for Recall/MRR; exclude -1 assessment sentinel",
+    "postgres": {
+      "database": "search_bench_eng31_full",
+      "text": "title + space + abstract; preserve every record including empty text",
+      "configuration": "english",
+      "index": "stored tsvector + shared GIN",
+      "main_rule": "OR of distinct normalized lexemes",
+      "strict_rule": "plainto_tsquery english AND",
+      "ranking": "ts_rank_cd normalization 0, no title boost; descending score then paper_id COLLATE C",
+      "persistent_connection": true,
+      "automatic_prepared_statements": false
+    },
+    "metrics": [
+      "nDCG@10",
+      "Recall@100",
+      "MRR@10"
+    ],
+    "ranking_depth": 100,
+    "latency_rounds": 3,
+    "query_order": "Numeric query ID within each round; no immediate repeated query",
+    "latency_boundary": "Persistent PG connection execute+fetch+assemble vs retained indexed BM25 search; both return top100 title/abstract records, exclude initial connection/model loading. PG EXPLAIN server timings run separately.",
+    "quality_limit": "Exploratory comparison on reused TREC-COVID topics, not an independent final test; settings fixed before evaluation; no post-result tuning",
+    "source_sha256": {
+      "TREC-COVID/postgres_search.py": "a84f48b646e4b65cef5582fe4cbc7f1315c85ac3f0962858cefd48e92203c8d1",
+      "TREC-COVID/postgres_full_schema.sql": "4ac1d155d559916004918b0ceca7d07907ae79d9f7273de5d1022294eb1cd7f5",
+      "TREC-COVID/build_postgres_full.py": "df889058cc46c689021111ba7c1bd5950cd482b0200d4a3a514bf873d5d4473e",
+      "TREC-COVID/benchmark_postgres_full.py": "a3f7d35c74d9ab3a08eeb50261530c4787f8c133f90d58ff2353e06d9f23ed75",
+      "TREC-COVID/test_postgres_full.py": "94e9db384bfc69dcf9eef874aab2b08c66b91f0fe2685f5e53daa2877bdc5125"
+    }
+  },
+  "preservation": {
+    "files_checked": 854,
+    "changed_files": [],
+    "pilot_and_previous_models_apps_results_preserved": true
+  },
+  "matching": {
+    "all_50_and_candidate_sets_contained_in_or": true,
+    "checks": [
+      {
+        "query_id": "1",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "2",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "3",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "4",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "5",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "6",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "7",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "8",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "9",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "10",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "11",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "12",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "13",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "14",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "15",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "16",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "17",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "18",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "19",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "20",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "21",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "22",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "23",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "24",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "25",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "26",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "27",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "28",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "29",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "30",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "31",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "32",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "33",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "34",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "35",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "36",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "37",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "38",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "39",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "40",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "41",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "42",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "43",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "44",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "45",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "46",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "47",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "48",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "49",
+        "and_matches_excluded_by_or": 0
+      },
+      {
+        "query_id": "50",
+        "and_matches_excluded_by_or": 0
+      }
+    ],
+    "query_forms": {
+      "1": {
+        "text": "what is the origin of COVID-19",
+        "or_query": "'-19' | 'covid' | 'origin'",
+        "and_query": "'origin' & 'covid' & '-19'"
+      },
+      "2": {
+        "text": "how does the coronavirus respond to changes in the weather",
+        "or_query": "'chang' | 'coronavirus' | 'respond' | 'weather'",
+        "and_query": "'coronavirus' & 'respond' & 'chang' & 'weather'"
+      },
+      "3": {
+        "text": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+        "or_query": "'cov2' | 'cross' | 'develop' | 'immun' | 'infect' | 'peopl' | 'possibl' | 'protect' | 'sar' | 'sars-cov2'",
+        "and_query": "'sars-cov2' & 'sar' & 'cov2' & 'infect' & 'peopl' & 'develop' & 'immun' & 'cross' & 'protect' & 'possibl'"
+      },
+      "4": {
+        "text": "what causes death from Covid-19?",
+        "or_query": "'-19' | 'caus' | 'covid' | 'death'",
+        "and_query": "'caus' & 'death' & 'covid' & '-19'"
+      },
+      "5": {
+        "text": "what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?",
+        "or_query": "'2' | 'activ' | 'anim' | 'cov' | 'drug' | 'sar' | 'sars-cov' | 'studi'",
+        "and_query": "'drug' & 'activ' & 'sars-cov' & 'sar' & 'cov' & 'sars-cov' & 'sar' & 'cov' & '2' & 'anim' & 'studi'"
+      },
+      "6": {
+        "text": "what types of rapid testing for Covid-19 have been developed?",
+        "or_query": "'-19' | 'covid' | 'develop' | 'rapid' | 'test' | 'type'",
+        "and_query": "'type' & 'rapid' & 'test' & 'covid' & '-19' & 'develop'"
+      },
+      "7": {
+        "text": "are there serological tests that detect antibodies to coronavirus?",
+        "or_query": "'antibodi' | 'coronavirus' | 'detect' | 'serolog' | 'test'",
+        "and_query": "'serolog' & 'test' & 'detect' & 'antibodi' & 'coronavirus'"
+      },
+      "8": {
+        "text": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+        "or_query": "'-19' | 'avail' | 'covid' | 'incid' | 'lack' | 'led' | 'test' | 'true' | 'underreport'",
+        "and_query": "'lack' & 'test' & 'avail' & 'led' & 'underreport' & 'true' & 'incid' & 'covid' & '-19'"
+      },
+      "9": {
+        "text": "how has COVID-19 affected Canada",
+        "or_query": "'-19' | 'affect' | 'canada' | 'covid'",
+        "and_query": "'covid' & '-19' & 'affect' & 'canada'"
+      },
+      "10": {
+        "text": "has social distancing had an impact on slowing the spread of COVID-19?",
+        "or_query": "'-19' | 'covid' | 'distanc' | 'impact' | 'slow' | 'social' | 'spread'",
+        "and_query": "'social' & 'distanc' & 'impact' & 'slow' & 'spread' & 'covid' & '-19'"
+      },
+      "11": {
+        "text": "what are the guidelines for triaging patients infected with coronavirus?",
+        "or_query": "'coronavirus' | 'guidelin' | 'infect' | 'patient' | 'triag'",
+        "and_query": "'guidelin' & 'triag' & 'patient' & 'infect' & 'coronavirus'"
+      },
+      "12": {
+        "text": "what are best practices in hospitals and at home in maintaining quarantine?",
+        "or_query": "'best' | 'home' | 'hospit' | 'maintain' | 'practic' | 'quarantin'",
+        "and_query": "'best' & 'practic' & 'hospit' & 'home' & 'maintain' & 'quarantin'"
+      },
+      "13": {
+        "text": "what are the transmission routes of coronavirus?",
+        "or_query": "'coronavirus' | 'rout' | 'transmiss'",
+        "and_query": "'transmiss' & 'rout' & 'coronavirus'"
+      },
+      "14": {
+        "text": "what evidence is there related to COVID-19 super spreaders",
+        "or_query": "'-19' | 'covid' | 'evid' | 'relat' | 'spreader' | 'super'",
+        "and_query": "'evid' & 'relat' & 'covid' & '-19' & 'super' & 'spreader'"
+      },
+      "15": {
+        "text": "how long can the coronavirus live outside the body",
+        "or_query": "'bodi' | 'coronavirus' | 'live' | 'long' | 'outsid'",
+        "and_query": "'long' & 'coronavirus' & 'live' & 'outsid' & 'bodi'"
+      },
+      "16": {
+        "text": "how long does coronavirus remain stable  on surfaces?",
+        "or_query": "'coronavirus' | 'long' | 'remain' | 'stabl' | 'surfac'",
+        "and_query": "'long' & 'coronavirus' & 'remain' & 'stabl' & 'surfac'"
+      },
+      "17": {
+        "text": "are there any clinical trials available for the coronavirus",
+        "or_query": "'avail' | 'clinic' | 'coronavirus' | 'trial'",
+        "and_query": "'clinic' & 'trial' & 'avail' & 'coronavirus'"
+      },
+      "18": {
+        "text": "what are the best masks for preventing infection by Covid-19?",
+        "or_query": "'-19' | 'best' | 'covid' | 'infect' | 'mask' | 'prevent'",
+        "and_query": "'best' & 'mask' & 'prevent' & 'infect' & 'covid' & '-19'"
+      },
+      "19": {
+        "text": "what type of hand sanitizer is needed to destroy Covid-19?",
+        "or_query": "'-19' | 'covid' | 'destroy' | 'hand' | 'need' | 'sanit' | 'type'",
+        "and_query": "'type' & 'hand' & 'sanit' & 'need' & 'destroy' & 'covid' & '-19'"
+      },
+      "20": {
+        "text": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+        "or_query": "'-19' | 'ace' | 'angiotensin' | 'angiotensin-convert' | 'convert' | 'covid' | 'enzym' | 'increas' | 'inhibitor' | 'patient' | 'risk' | 'take'",
+        "and_query": "'patient' & 'take' & 'angiotensin-convert' & 'angiotensin' & 'convert' & 'enzym' & 'inhibitor' & 'ace' & 'increas' & 'risk' & 'covid' & '-19'"
+      },
+      "21": {
+        "text": "what are the mortality rates overall and in specific populations",
+        "or_query": "'mortal' | 'overal' | 'popul' | 'rate' | 'specif'",
+        "and_query": "'mortal' & 'rate' & 'overal' & 'specif' & 'popul'"
+      },
+      "22": {
+        "text": "are cardiac complications likely in patients with COVID-19?",
+        "or_query": "'-19' | 'cardiac' | 'complic' | 'covid' | 'like' | 'patient'",
+        "and_query": "'cardiac' & 'complic' & 'like' & 'patient' & 'covid' & '-19'"
+      },
+      "23": {
+        "text": "what kinds of complications related to COVID-19 are associated with hypertension?",
+        "or_query": "'-19' | 'associ' | 'complic' | 'covid' | 'hypertens' | 'kind' | 'relat'",
+        "and_query": "'kind' & 'complic' & 'relat' & 'covid' & '-19' & 'associ' & 'hypertens'"
+      },
+      "24": {
+        "text": "what kinds of complications related to COVID-19 are associated with diabetes",
+        "or_query": "'-19' | 'associ' | 'complic' | 'covid' | 'diabet' | 'kind' | 'relat'",
+        "and_query": "'kind' & 'complic' & 'relat' & 'covid' & '-19' & 'associ' & 'diabet'"
+      },
+      "25": {
+        "text": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+        "or_query": "'2019' | 'biomark' | 'clinic' | 'cours' | 'infect' | 'ncov' | 'predict' | 'sever'",
+        "and_query": "'biomark' & 'predict' & 'sever' & 'clinic' & 'cours' & '2019' & 'ncov' & 'infect'"
+      },
+      "26": {
+        "text": "what are the initial symptoms of Covid-19?",
+        "or_query": "'-19' | 'covid' | 'initi' | 'symptom'",
+        "and_query": "'initi' & 'symptom' & 'covid' & '-19'"
+      },
+      "27": {
+        "text": "what is known about those infected with Covid-19 but are asymptomatic?",
+        "or_query": "'-19' | 'asymptomat' | 'covid' | 'infect' | 'known'",
+        "and_query": "'known' & 'infect' & 'covid' & '-19' & 'asymptomat'"
+      },
+      "28": {
+        "text": "what evidence is there for the value of hydroxychloroquine in treating Covid-19?",
+        "or_query": "'-19' | 'covid' | 'evid' | 'hydroxychloroquin' | 'treat' | 'valu'",
+        "and_query": "'evid' & 'valu' & 'hydroxychloroquin' & 'treat' & 'covid' & '-19'"
+      },
+      "29": {
+        "text": "which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?",
+        "or_query": "'2' | 'approv' | 'base' | 'cov' | 'drug' | 'human' | 'indic' | 'inform' | 'interact' | 'potenti' | 'protein' | 'proteins-human' | 'repurpos' | 'sar' | 'sars-cov' | 'target'",
+        "and_query": "'sars-cov' & 'sar' & 'cov' & '2' & 'proteins-human' & 'protein' & 'human' & 'protein' & 'interact' & 'indic' & 'potenti' & 'drug' & 'target' & 'approv' & 'drug' & 'repurpos' & 'base' & 'inform'"
+      },
+      "30": {
+        "text": "is remdesivir an effective treatment for COVID-19",
+        "or_query": "'-19' | 'covid' | 'effect' | 'remdesivir' | 'treatment'",
+        "and_query": "'remdesivir' & 'effect' & 'treatment' & 'covid' & '-19'"
+      },
+      "31": {
+        "text": "How does the coronavirus differ from seasonal flu?",
+        "or_query": "'coronavirus' | 'differ' | 'flu' | 'season'",
+        "and_query": "'coronavirus' & 'differ' & 'season' & 'flu'"
+      },
+      "32": {
+        "text": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+        "or_query": "'2' | 'cov' | 'sar' | 'sars-cov' | 'subtyp'",
+        "and_query": "'sars-cov' & 'sar' & 'cov' & '2' & 'subtyp'"
+      },
+      "33": {
+        "text": "What vaccine candidates are being tested for Covid-19?",
+        "or_query": "'-19' | 'candid' | 'covid' | 'test' | 'vaccin'",
+        "and_query": "'vaccin' & 'candid' & 'test' & 'covid' & '-19'"
+      },
+      "34": {
+        "text": "What are the longer-term complications of those who recover from COVID-19?",
+        "or_query": "'-19' | 'complic' | 'covid' | 'longer' | 'longer-term' | 'recov' | 'term'",
+        "and_query": "'longer-term' & 'longer' & 'term' & 'complic' & 'recov' & 'covid' & '-19'"
+      },
+      "35": {
+        "text": "What new public datasets are available related to COVID-19?",
+        "or_query": "'-19' | 'avail' | 'covid' | 'dataset' | 'new' | 'public' | 'relat'",
+        "and_query": "'new' & 'public' & 'dataset' & 'avail' & 'relat' & 'covid' & '-19'"
+      },
+      "36": {
+        "text": "What is the protein structure of the SARS-CoV-2 spike?",
+        "or_query": "'2' | 'cov' | 'protein' | 'sar' | 'sars-cov' | 'spike' | 'structur'",
+        "and_query": "'protein' & 'structur' & 'sars-cov' & 'sar' & 'cov' & '2' & 'spike'"
+      },
+      "37": {
+        "text": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+        "or_query": "'2' | 'analysi' | 'cov' | 'genom' | 'phylogenet' | 'result' | 'sar' | 'sars-cov' | 'sequenc'",
+        "and_query": "'result' & 'phylogenet' & 'analysi' & 'sars-cov' & 'sar' & 'cov' & '2' & 'genom' & 'sequenc'"
+      },
+      "38": {
+        "text": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+        "or_query": "'-19' | 'case' | 'covid' | 'inflammatori' | 'mechan' | 'pathogenesi' | 'respons'",
+        "and_query": "'mechan' & 'inflammatori' & 'respons' & 'pathogenesi' & 'covid' & '-19' & 'case'"
+      },
+      "39": {
+        "text": "What is the mechanism of cytokine storm syndrome on the COVID-19?",
+        "or_query": "'-19' | 'covid' | 'cytokin' | 'mechan' | 'storm' | 'syndrom'",
+        "and_query": "'mechan' & 'cytokin' & 'storm' & 'syndrom' & 'covid' & '-19'"
+      },
+      "40": {
+        "text": "What are the observed mutations in the SARS-CoV-2 genome and how often do the mutations occur?",
+        "or_query": "'2' | 'cov' | 'genom' | 'mutat' | 'observ' | 'occur' | 'often' | 'sar' | 'sars-cov'",
+        "and_query": "'observ' & 'mutat' & 'sars-cov' & 'sar' & 'cov' & '2' & 'genom' & 'often' & 'mutat' & 'occur'"
+      },
+      "41": {
+        "text": "What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?",
+        "or_query": "'-19' | 'african' | 'african-american' | 'american' | 'among' | 'covid' | 'differ' | 'impact' | 'popul' | 'rest' | 'u.s'",
+        "and_query": "'impact' & 'covid' & '-19' & 'among' & 'african-american' & 'african' & 'american' & 'differ' & 'rest' & 'u.s' & 'popul'"
+      },
+      "42": {
+        "text": "Does Vitamin D impact COVID-19 prevention and treatment?",
+        "or_query": "'-19' | 'covid' | 'd' | 'impact' | 'prevent' | 'treatment' | 'vitamin'",
+        "and_query": "'vitamin' & 'd' & 'impact' & 'covid' & '-19' & 'prevent' & 'treatment'"
+      },
+      "43": {
+        "text": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+        "or_query": "'-19' | 'covid' | 'crime' | 'impact' | 'includ' | 'pandem' | 'societi' | 'violenc' | 'violent'",
+        "and_query": "'covid' & '-19' & 'pandem' & 'impact' & 'violenc' & 'societi' & 'includ' & 'violent' & 'crime'"
+      },
+      "44": {
+        "text": "How much impact do masks have on preventing the spread of the COVID-19?",
+        "or_query": "'-19' | 'covid' | 'impact' | 'mask' | 'much' | 'prevent' | 'spread'",
+        "and_query": "'much' & 'impact' & 'mask' & 'prevent' & 'spread' & 'covid' & '-19'"
+      },
+      "45": {
+        "text": "How has the COVID-19 pandemic impacted mental health?",
+        "or_query": "'-19' | 'covid' | 'health' | 'impact' | 'mental' | 'pandem'",
+        "and_query": "'covid' & '-19' & 'pandem' & 'impact' & 'mental' & 'health'"
+      },
+      "46": {
+        "text": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+        "or_query": "'-19' | 'covid' | 'dexamethason' | 'evid' | 'treatment'",
+        "and_query": "'evid' & 'dexamethason' & 'treatment' & 'covid' & '-19'"
+      },
+      "47": {
+        "text": "what are the health outcomes for children who contract COVID-19?",
+        "or_query": "'-19' | 'children' | 'contract' | 'covid' | 'health' | 'outcom'",
+        "and_query": "'health' & 'outcom' & 'children' & 'contract' & 'covid' & '-19'"
+      },
+      "48": {
+        "text": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+        "or_query": "'-19' | 'benefit' | 'covid' | 'midst' | 'open' | 'pandem' | 're' | 're-open' | 'risk' | 'school'",
+        "and_query": "'benefit' & 'risk' & 're-open' & 're' & 'open' & 'school' & 'midst' & 'covid' & '-19' & 'pandem'"
+      },
+      "49": {
+        "text": "do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?",
+        "or_query": "'-19' | 'antibodi' | 'cell' | 'covid' | 'immun' | 'includ' | 'individu' | 'infect' | 'level' | 'mediat' | 'prevent' | 're' | 're-infect' | 'recov' | 'respons' | 'show' | 'suffici' | 't-cell'",
+        "and_query": "'individu' & 'recov' & 'covid' & '-19' & 'show' & 'suffici' & 'immun' & 'respons' & 'includ' & 'antibodi' & 'level' & 't-cell' & 'cell' & 'mediat' & 'immun' & 'prevent' & 're-infect' & 're' & 'infect'"
+      },
+      "50": {
+        "text": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+        "or_query": "'2' | 'cov' | 'known' | 'mrna' | 'sar' | 'sars-cov' | 'vaccin' | 'virus'",
+        "and_query": "'known' & 'mrna' & 'vaccin' & 'sars-cov' & 'sar' & 'cov' & '2' & 'virus'"
+      }
+    },
+    "pilot_database_preserved_rows": 1000
+  }
+}

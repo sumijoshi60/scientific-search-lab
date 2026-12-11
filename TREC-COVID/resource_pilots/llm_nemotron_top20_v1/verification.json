@@ -1,0 +1,22 @@
+{
+  "status": "validation_checks_passed_with_one_secondary_model_failure",
+  "queries": 5,
+  "valid_cases": 9,
+  "invalid_cases": [
+    {
+      "query_id": "12",
+      "order": "reversed",
+      "status": "invalid_response"
+    }
+  ],
+  "changed_existing_files": [],
+  "protected_files_checked": 184,
+  "original_top20_membership_and_tail21to100_preserved": true,
+  "library_and_direct_metrics_agree": true,
+  "no_labels_in_API_requests": true,
+  "no_model_download_or_live_integration": true,
+  "streamlit_unchanged": true,
+  "reported_costs_all_zero": true,
+  "cost_missing_cases": 0,
+  "output_order_sensitivity_measured": true
+}

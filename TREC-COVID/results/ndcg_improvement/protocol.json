@@ -1,0 +1,60 @@
+{
+  "target_ndcg_at10": 0.9,
+  "scope": "Exploratory quality experiments; original pipelines remain unchanged",
+  "dataset": "Full PostgreSQL TREC-COVID corpus, fixed 50 BEIR queries and supplied qrels",
+  "query_policy": "Original packaged query text only; no qrels at inference, no per-query rescue rules",
+  "lexical_variants": [
+    {
+      "name": "positive_flat_default",
+      "fields": "title + abstract",
+      "k1": 1.2,
+      "b": 0.75
+    },
+    {
+      "name": "positive_flat_shortnorm",
+      "fields": "title + abstract",
+      "k1": 0.9,
+      "b": 0.4
+    },
+    {
+      "name": "positive_multifield",
+      "fields": "title + abstract scored separately, equal weights",
+      "k1": 0.9,
+      "b": 0.4
+    },
+    {
+      "name": "positive_titleboost",
+      "fields": "title weight 2 + abstract weight 1",
+      "k1": 0.9,
+      "b": 0.4
+    }
+  ],
+  "analyzer": "Lowercase Unicode alphanumeric tokens; fixed sklearn English stop list retaining no/not/nor/never/without; Snowball English stemming",
+  "idf": "Positive log(1 + (field_nonempty_documents - df + .5)/(df + .5)); per-field average nonempty length",
+  "reranking": "Pinned cross-encoder/ms-marco-MiniLM-L6-v2, resource check first, original query with title + abstract; compare current hybrid100 and strongest fixed lexical100, then candidate-depth expansion only if justified by recall/ceiling",
+  "model_selection": "Global comparison across all 50 already reused queries; exploratory, not an independent final test",
+  "primary_metric": "nDCG@10",
+  "secondary_metrics": [
+    "Recall@100",
+    "MRR@10",
+    "latency",
+    "peak memory"
+  ],
+  "limits": "No automated hyperparameter search, manual relevance rules, training on evaluation qrels, paid services, baseline replacement or Streamlit promotion",
+  "ceiling": "Oracle candidate coverage only as a labeled diagnostic; never reported as a real model result",
+  "additional_fixed_fusion": {
+    "strategy": "Equal-weight RRF, k=60, between new lexical100 ranking and MiniLM ranking of those same 100 IDs",
+    "reason": "Check whether retaining keyword rank evidence balances the general-purpose cross-encoder; no weight sweep",
+    "declared_before_new_lexical_minilm_metrics": true
+  },
+  "retrieval_ablation": {
+    "strategy": "Frozen original TinyBERT reranks new lexical100",
+    "reason": "Isolate candidate improvement while retaining the lightweight reranker and inspect quality/latency tradeoff",
+    "declared_before_tinybert_new_candidate_metrics": true
+  },
+  "final_fixed_ensemble": {
+    "strategy": "Equal-weight RRF k=60 of new lexical100, MiniLM ordering and frozen TinyBERT ordering on those same 100 papers",
+    "selection": "One final declared configuration; no per-query weights or parameter sweep",
+    "declared_before_ensemble_metrics": true
+  }
+}

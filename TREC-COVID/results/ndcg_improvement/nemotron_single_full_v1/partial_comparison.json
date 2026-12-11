@@ -1,0 +1,117 @@
+{
+  "status": "incomplete_waiting_for_free_quota",
+  "completed_queries": 19,
+  "target_queries": 50,
+  "evaluated_query_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19"
+  ],
+  "missing_query_ids": [
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "metrics": {
+    "current_best": {
+      "nDCG@10": 0.748855973956947,
+      "Recall@100": 0.10257831878638057,
+      "MRR@10": 0.8728070175438598
+    },
+    "nemotron_single": {
+      "nDCG@10": 0.8415166177233598,
+      "Recall@100": 0.10257831878638057,
+      "MRR@10": 1.0
+    }
+  },
+  "comparison": {
+    "mean_ndcg_delta": 0.09266064376641271,
+    "wins": 15,
+    "ties": 2,
+    "regressions": 2
+  },
+  "reliability": {
+    "completed_queries": 19,
+    "retried": 0,
+    "fallbacks": 0,
+    "initial_invalid": 0,
+    "recovered": 0,
+    "response_attempts": 19,
+    "total_http_attempts": 19,
+    "interrupted_attempts": 0
+  },
+  "latency": {
+    "current_best_paired": {
+      "mean_seconds": 4.294228153523842,
+      "median_seconds": 4.31315041705966,
+      "p95_seconds": 4.601118383812718,
+      "max_seconds": 4.718155208975077,
+      "requests_over_1_5": 19,
+      "observations": 19
+    },
+    "nemotron_complete": {
+      "mean_seconds": 6.409838462701852,
+      "median_seconds": 6.116972458083183,
+      "p95_seconds": 8.479762662085697,
+      "max_seconds": 11.371698500122875,
+      "requests_over_1_5": 19,
+      "observations": 19
+    },
+    "added_llm_stage": {
+      "mean_seconds": 2.1150430767110695,
+      "median_seconds": 1.697644041152671,
+      "p95_seconds": 4.365201603760936,
+      "max_seconds": 7.279769666027278,
+      "requests_over_1_5": 13,
+      "observations": 19
+    },
+    "scope": "Matched actual live engine requests on completed queries, including invalid-output retry/fallback. Preparation/admin quota checks/browser excluded. Sessions may span days; paired same-request baseline retained."
+  },
+  "total_reported_cost": 0,
+  "full50_comparison_complete": false,
+  "scope": "Reused exploratory queries. Every completed query, including fallback, remains in averages. Unrun queries are not assigned fallback or zero scores. No new live app option."
+}

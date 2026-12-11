@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "new_session_default": "BM25 + MiniLM + Haiku \u2014 unique papers",
+  "original_option_preserved": "BM25 + MiniLM + Haiku (top 20)",
+  "new_session_compare": false,
+  "search_query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+  "displayed_results": 5,
+  "displayed_ids": [
+    "fqh77aaa",
+    "oqgw6ao6",
+    "m2b836k8",
+    "hswuwtod",
+    "07tdrd4w"
+  ],
+  "haiku": {
+    "model": "claude-haiku-5-5",
+    "prompt_version": "clearer_relevance_v1",
+    "fallback": false,
+    "status": "reranked",
+    "api_calls": 1,
+    "retried": false,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true
+      }
+    ],
+    "estimated_cost_usd": "0.0011818",
+    "session_cap_usd": "0.50",
+    "access_check_seconds": 0.0007926658727228642,
+    "model_access_cached": true,
+    "token_count_seconds": 0.7412237499374896,
+    "generation_seconds": 1.5410441670101136,
+    "reason": null,
+    "seconds": 2.284605999942869,
+    "known_cost_usd": "0.0011818",
+    "session_reserved_usd": "0.0055120"
+  },
+  "request_seconds": 4.680160125019029,
+  "saved_result_cache_key": "08f45a9b3574604b0ebff63623f390b147faf99eaa333f4cbbf767367410dd6e",
+  "live_result_created": 1796226106.897844,
+  "protected_files_unchanged": 6427,
+  "production_settings_files_unchanged": true,
+  "targeted_tests_passed": 17,
+  "streamlit_url": "http://127.0.0.1:8503",
+  "screenshot": "streamlit_default.jpg",
+  "only_authorized_changes": [
+    "TREC-COVID/app.py",
+    "TREC-COVID/README.md",
+    "TREC-COVID/test_publication_dedup_search.py",
+    "TREC-COVID/test_haiku_streamlit.py"
+  ],
+  "stage_unique_publications": {
+    "bm25": 100,
+    "minilm": 100,
+    "haiku": 100
+  },
+  "group_map_sha256": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+  "live_prompt_version": "clearer_relevance_v1",
+  "app_sha256": "cb8f35564e2b8238b27458daa8938439b6481d33c96323d20240b9cb21730655",
+  "screenshot_sha256": "2287971e27b2ab9ca4f33e6cf26adf0a50e67aaaab681877d0e1ed51e812797e",
+  "original_app_snapshot": "previous/TREC-COVID/app.py"
+}

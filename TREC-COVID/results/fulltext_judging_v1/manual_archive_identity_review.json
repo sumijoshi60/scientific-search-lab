@@ -1,0 +1,2093 @@
+[
+  {
+    "paper_id": "2p9h20cw",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "Journal Pre-proof is a cover-page prefix; the complete original title follows exactly. Both extracted family names match the snapshot authors.",
+    "original_checkpoint_sha256": "f4325383c2aee78957976ca28970c79d50fb7b5e2cb4efb36e78942757b7f26f",
+    "original_parse_metadata_title": "Journal Pre-proof Obesity and Stroke in the COVID19 era",
+    "original_parse_authors": [
+      {
+        "first": "Pilar",
+        "middle": [],
+        "last": "Bosque-Varela",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Luis",
+        "middle": [
+          "Rafael"
+        ],
+        "last": "Moscote-Salazar",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Bosque-Varela, Pilar; Moscote-Salazar, Luis Rafael; Agrawal, Amit",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "2p9h20cw",
+      "snapshot_row_cord_uid": "2p9h20cw",
+      "snapshot_row_title": "Obesity and Stroke in the COVID19 era",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "Journal Pre-proof Obesity and Stroke in the COVID19 era",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/ef958aae078f7d5cbb8e228db30c522721081335.json",
+      "internal_paper_id": "ef958aae078f7d5cbb8e228db30c522721081335",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7250061"
+        ],
+        "pmids": [
+          "32492587"
+        ],
+        "dois": [
+          "10.1016/j.clineuro.2020.105969"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "consistent",
+        "verified": true,
+        "snapshot_family_names": [
+          "agrawal",
+          "bosquevarela",
+          "moscotesalazar"
+        ],
+        "parse_family_names": [
+          "bosquevarela",
+          "moscotesalazar"
+        ],
+        "matching_family_names": [
+          "bosquevarela",
+          "moscotesalazar"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "ef958aae078f7d5cbb8e228db30c522721081335",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "2f314a92ccafcf682e0f48aef7618d774093b7b4dd6928d0301c7ad1a721db56"
+  },
+  {
+    "paper_id": "9cg90zbo",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "The extracted title retains the distinctive subtitle What are the Important Questions?; all six original author family names match, with one extra RA token from malformed citation/initial extraction. Exact original UID and recorded PDF SHA bind the article.",
+    "original_checkpoint_sha256": "8b162c3735050731ccf1fb56bedb77f95395ed3a0071d9ee8102476523a362ee",
+    "original_parse_metadata_title": "In Practice What are the Important Questions?",
+    "original_parse_authors": [
+      {
+        "first": "Reynold",
+        "middle": [
+          "A"
+        ],
+        "last": "Panettieri",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Jeffrey",
+        "middle": [],
+        "last": "Carson",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Daniel",
+        "middle": [],
+        "last": "Horton",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Emily",
+        "middle": [],
+        "last": "Barrett",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Jason",
+        "middle": [],
+        "last": "Roy",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Jared",
+        "middle": [],
+        "last": "Radbel",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Panettieri",
+        "middle": [],
+        "last": "Ra",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Carson",
+        "middle": [
+          "J"
+        ],
+        "last": "",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Horton",
+        "middle": [
+          "D"
+        ],
+        "last": "",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Barrett",
+        "middle": [
+          "E"
+        ],
+        "last": "",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Roy",
+        "middle": [
+          "J"
+        ],
+        "last": "",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Radbel",
+        "middle": [
+          "J"
+        ],
+        "last": "",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Asthma",
+        "middle": [],
+        "last": "",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Panettieri, Reynold A.; Carson, Jeffrey; Horton, Daniel; Barrett, Emily; Roy, Jason; Radbel, Jared",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "9cg90zbo",
+      "snapshot_row_cord_uid": "9cg90zbo",
+      "snapshot_row_title": "Asthma and COVID: What are the Important Questions?",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "In Practice What are the Important Questions?",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/f3c902a063615281c964940a0e14a4eeca1104b8.json",
+      "internal_paper_id": "f3c902a063615281c964940a0e14a4eeca1104b8",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7306741"
+        ],
+        "pmids": [
+          "32585410"
+        ],
+        "dois": [
+          "10.1016/j.jaip.2020.06.008"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "conflicting_or_malformed_author_metadata",
+        "verified": false,
+        "snapshot_family_names": [
+          "barrett",
+          "carson",
+          "horton",
+          "panettieri",
+          "radbel",
+          "roy"
+        ],
+        "parse_family_names": [
+          "barrett",
+          "carson",
+          "horton",
+          "panettieri",
+          "ra",
+          "radbel",
+          "roy"
+        ],
+        "matching_family_names": [
+          "barrett",
+          "carson",
+          "horton",
+          "panettieri",
+          "radbel",
+          "roy"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "f3c902a063615281c964940a0e14a4eeca1104b8",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact",
+        "author_metadata_conflicts_or_is_malformed"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "1b44378dec540a3cc7400b2319efff336a15fb5f0281e8fe404a9d5621a1d1ec"
+  },
+  {
+    "paper_id": "crva4iai",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "PDF title extraction is empty. The single full author Catherine M Will matches the original snapshot and the paired PMC parse with an exact title. The exact UID row binds both PMCID and PDF SHA.",
+    "original_checkpoint_sha256": "42e0f5a429a23fe7b5d9e7d0067cf4d78040de8371fb49fee496edd8d1d1d798",
+    "original_parse_metadata_title": "",
+    "original_parse_authors": [
+      {
+        "first": "Catherine",
+        "middle": [
+          "M"
+        ],
+        "last": "Will",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "University of Sussex",
+          "location": {
+            "postCode": "BN1 9QE",
+            "settlement": "Sussex",
+            "country": "UK"
+          }
+        },
+        "email": "c.will@sussex.ac.uk"
+      }
+    ],
+    "expected_snapshot_authors": "Will, Catherine M.",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "crva4iai",
+      "snapshot_row_cord_uid": "crva4iai",
+      "snapshot_row_title": "‘And breathe…’? The sociology of health and illness in COVID‐19 time",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/811f3aebd28f5070f96f4750a294cd7a2aee62c9.json",
+      "internal_paper_id": "811f3aebd28f5070f96f4750a294cd7a2aee62c9",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7273003"
+        ],
+        "pmids": [
+          "32406073"
+        ],
+        "dois": [
+          "10.1111/1467-9566.13110"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "consistent",
+        "verified": true,
+        "snapshot_family_names": [
+          "will"
+        ],
+        "parse_family_names": [
+          "will"
+        ],
+        "matching_family_names": [
+          "will"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "811f3aebd28f5070f96f4750a294cd7a2aee62c9",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "a184ae5e689f831632ecba9b83c49b1442214f9f18b5b8086c41ce2a000ea2a5"
+  },
+  {
+    "paper_id": "ecsa83kf",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "Removing only the literal Title: prefix yields the exact full title. All five authors match; extra abbreviated citation tokens are extraction artifacts. The available body is short and may be insufficient for judging.",
+    "original_checkpoint_sha256": "2f2c29d29c01d96afa24da341add04c72cc0ae10531648acb03bcc5572a35391",
+    "original_parse_metadata_title": "Title: Reply to \"COVID-19 can present with a rash and be mistaken for Dengue\": Petechial rash in a patient with COVID-19 infection",
+    "original_parse_authors": [
+      {
+        "first": "Juan",
+        "middle": [],
+        "last": "Jimenez-Cauhe",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Daniel",
+        "middle": [],
+        "last": "Ortega-Quijano",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Marta",
+        "middle": [],
+        "last": "Prieto-Barrios",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Oscar",
+        "middle": [
+          "M"
+        ],
+        "last": "Moreno-Arrones",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Diego",
+        "middle": [],
+        "last": "Fernandez-Nieto",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Jimenez-Cauhe J",
+        "middle": [],
+        "last": "",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Ortega-Quijano D",
+        "middle": [],
+        "last": "Prieto-Barrios",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "M",
+        "middle": [],
+        "last": "",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Moreno-Arrones",
+        "middle": [],
+        "last": "Om",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Fernandez-Nieto",
+        "middle": [
+          "D"
+        ],
+        "last": "",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Juan",
+        "middle": [],
+        "last": "Jimenez",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Dermatology Department, Hospital Universitario Ramon y Cajal. Carretera Colmenar Viejo km",
+          "institution": "IRYCIS",
+          "location": {
+            "settlement": "Madrid",
+            "country": "Spain"
+          }
+        },
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Jimenez-Cauhe, Juan; Ortega-Quijano, Daniel; Prieto-Barrios, Marta; Moreno-Arrones, Oscar M.; Fernandez-Nieto, Diego",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "ecsa83kf",
+      "snapshot_row_cord_uid": "ecsa83kf",
+      "snapshot_row_title": "Reply to “COVID-19 can present with a rash and be mistaken for Dengue”: Petechial rash in a patient with COVID-19 infection",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "Title: Reply to \"COVID-19 can present with a rash and be mistaken for Dengue\": Petechial rash in a patient with COVID-19 infection",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/2f56c5edfb2205d35ea5bb305238ddd348a2afc2.json",
+      "internal_paper_id": "2f56c5edfb2205d35ea5bb305238ddd348a2afc2",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7151451"
+        ],
+        "pmids": [
+          "32283233"
+        ],
+        "dois": [
+          "10.1016/j.jaad.2020.04.016"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "conflicting_or_malformed_author_metadata",
+        "verified": false,
+        "snapshot_family_names": [
+          "fernandeznieto",
+          "jimenezcauhe",
+          "morenoarrones",
+          "ortegaquijano",
+          "prietobarrios"
+        ],
+        "parse_family_names": [
+          "fernandeznieto",
+          "jimenez",
+          "jimenezcauhe",
+          "morenoarrones",
+          "om",
+          "ortegaquijano",
+          "prietobarrios"
+        ],
+        "matching_family_names": [
+          "fernandeznieto",
+          "jimenezcauhe",
+          "morenoarrones",
+          "ortegaquijano",
+          "prietobarrios"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "2f56c5edfb2205d35ea5bb305238ddd348a2afc2",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact",
+        "author_metadata_conflicts_or_is_malformed"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "23b2ca9c9dfb5c3226b4fa675347debbc3fa8047c654f289456388502cc34803"
+  },
+  {
+    "paper_id": "fa7fa10r",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "Journal Pre-proofs is a cover prefix and the complete original title is duplicated. All extracted family names match the original author list.",
+    "original_checkpoint_sha256": "3e325cd8ba803b07fb134b6236e07c75543e7bfbc0e76adcafcdc8dab13a628b",
+    "original_parse_metadata_title": "Journal Pre-proofs Nervous system damage after COVID-19 infection: presence or absence? Nervous system damage after COVID-19 infection: presence or absence?",
+    "original_parse_authors": [
+      {
+        "first": "Yeshun",
+        "middle": [],
+        "last": "Wu",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "The First Affiliated Hospital of Nanjing Medical University",
+          "location": {
+            "postCode": "210029",
+            "settlement": "Nanjing",
+            "country": "China"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Xiaolin",
+        "middle": [],
+        "last": "Xu",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Huazhong University of Science & Technology",
+          "location": {
+            "postCode": "430030, 210029",
+            "settlement": "Wuhan, Nanjing",
+            "country": "China, China"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Ling",
+        "middle": [],
+        "last": "Yang",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "The Third Affiliated Hospital of Soochow University",
+          "location": {
+            "postCode": "213003",
+            "settlement": "Changzhou",
+            "country": "China"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Cunming",
+        "middle": [],
+        "last": "Liu",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "The First Affiliated Hospital of Nanjing Medical University",
+          "location": {
+            "postCode": "210029",
+            "settlement": "Nanjing",
+            "country": "China"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Chun",
+        "middle": [],
+        "last": "Yang",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "The First Affiliated Hospital of Nanjing Medical University",
+          "location": {
+            "postCode": "210029",
+            "settlement": "Nanjing",
+            "country": "China"
+          }
+        },
+        "email": "chunyang@njmu.edu.cn."
+      },
+      {
+        "first": "Y",
+        "middle": [],
+        "last": "Wu",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "X",
+        "middle": [],
+        "last": "Xu",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "L",
+        "middle": [],
+        "last": "Yang",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "C",
+        "middle": [],
+        "last": "Liu",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "C",
+        "middle": [],
+        "last": "Yang",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Wu, Yeshun; Xu, Xiaolin; Yang, Ling; Liu, Cunming; Yang, Chun",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "fa7fa10r",
+      "snapshot_row_cord_uid": "fa7fa10r",
+      "snapshot_row_title": "Nervous system damage after COVID-19 infection: presence or absence?",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "Journal Pre-proofs Nervous system damage after COVID-19 infection: presence or absence? Nervous system damage after COVID-19 infection: presence or absence?",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/85934cfecfeeb6d1c42760a2b0bdc0d28e0e6a1f.json",
+      "internal_paper_id": "85934cfecfeeb6d1c42760a2b0bdc0d28e0e6a1f",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7165112"
+        ],
+        "pmids": [
+          "32311495"
+        ],
+        "dois": [
+          "10.1016/j.bbi.2020.04.043"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "consistent",
+        "verified": true,
+        "snapshot_family_names": [
+          "liu",
+          "wu",
+          "xu",
+          "yang"
+        ],
+        "parse_family_names": [
+          "liu",
+          "wu",
+          "xu",
+          "yang"
+        ],
+        "matching_family_names": [
+          "liu",
+          "wu",
+          "xu",
+          "yang"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "85934cfecfeeb6d1c42760a2b0bdc0d28e0e6a1f",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "0af7a7eef2bc7c845565d1ce83b325e3882632293019928b41a29032288f80d1"
+  },
+  {
+    "paper_id": "fbljy3vw",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "The complete original title is repeated after Journal Pre-proof, followed by a declaration field. Four family names match; the Marie Eve Isner and Paul Michel Mertes names were split across first/last fields, explaining the extra Eve and Paul tokens.",
+    "original_checkpoint_sha256": "24fe23f4dadca9238ca59046ed27883538bd42049c19cdd461f86bef77292274",
+    "original_parse_metadata_title": "Journal Pre-proof In-ICU COVID-19 patients' characteristics for an estimation in post-ICU rehabilitation care requirement In-ICU COVID-19 patients' characteristics for an estimation in post-ICU rehabilitation care requirement Declarations of interest: none",
+    "original_parse_authors": [
+      {
+        "first": "Charlotte",
+        "middle": [],
+        "last": "Poussardin",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Walid",
+        "middle": [],
+        "last": "Oulehri",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Marie",
+        "middle": [],
+        "last": "Eve",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Isner",
+        "middle": [],
+        "last": "Paul",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Michel",
+        "middle": [],
+        "last": "Mertes",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Olivier",
+        "middle": [],
+        "last": "Collange",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Poussardin, Charlotte; Oulehri, Walid; Isner, Marie Eve; Mertes, Paul Michel; Collange, Olivier",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "fbljy3vw",
+      "snapshot_row_cord_uid": "fbljy3vw",
+      "snapshot_row_title": "In-ICU COVID-19 patients’ characteristics for an estimation in post-ICU rehabilitation care requirement",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "Journal Pre-proof In-ICU COVID-19 patients' characteristics for an estimation in post-ICU rehabilitation care requirement In-ICU COVID-19 patients' characteristics for an estimation in post-ICU rehabilitation care requirement Declarations of interest: none",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/96c138bba5cc108cb175483b561ea083029e4e14.json",
+      "internal_paper_id": "96c138bba5cc108cb175483b561ea083029e4e14",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7293481"
+        ],
+        "pmids": [
+          "32544435"
+        ],
+        "dois": [
+          "10.1016/j.accpm.2020.06.002"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "conflicting_or_malformed_author_metadata",
+        "verified": false,
+        "snapshot_family_names": [
+          "collange",
+          "isner",
+          "mertes",
+          "oulehri",
+          "poussardin"
+        ],
+        "parse_family_names": [
+          "collange",
+          "eve",
+          "mertes",
+          "oulehri",
+          "paul",
+          "poussardin"
+        ],
+        "matching_family_names": [
+          "collange",
+          "mertes",
+          "oulehri",
+          "poussardin"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "96c138bba5cc108cb175483b561ea083029e4e14",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact",
+        "author_metadata_conflicts_or_is_malformed"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "7a690911902e41d3de8d7e9bfe5849ec7da5716f8800b45464c0bc646a25f941"
+  },
+  {
+    "paper_id": "lz913pl9",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "The PDF title field holds the journal cover line rather than the article title. All five family names match and the exact original UID maps the PDF SHA and exact-title PMC companion to the same PMCID.",
+    "original_checkpoint_sha256": "7348f016bc0950fb0201a4067a60b54635544408ea2c610dbe049be9d808b42a",
+    "original_parse_metadata_title": "To appear in: Intensive & Critical Care Nursing",
+    "original_parse_authors": [
+      {
+        "first": "Alberto",
+        "middle": [],
+        "last": "Lucchini",
+        "suffix": "",
+        "affiliation": {},
+        "email": "a.lucchini@asst-monza.it-phone:390392339824"
+      },
+      {
+        "first": "Marco",
+        "middle": [],
+        "last": "Giani",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Dario",
+        "middle": [],
+        "last": "Winterton",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Giuseppe",
+        "middle": [],
+        "last": "Foti",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Roberto",
+        "middle": [],
+        "last": "Rona",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Lucchini, Alberto; Giani, Marco; Winterton, Dario; Foti, Giuseppe; Rona, Roberto",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "lz913pl9",
+      "snapshot_row_cord_uid": "lz913pl9",
+      "snapshot_row_title": "Procedures to minimize viral diffusion in the ICU during the COVID-19 pandemic",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "To appear in: Intensive & Critical Care Nursing",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/3ea3d688e4c139da2693d2139e7606e7233f27d0.json",
+      "internal_paper_id": "3ea3d688e4c139da2693d2139e7606e7233f27d0",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7247976"
+        ],
+        "pmids": [
+          "32536517"
+        ],
+        "dois": [
+          "10.1016/j.iccn.2020.102894"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "consistent",
+        "verified": true,
+        "snapshot_family_names": [
+          "foti",
+          "giani",
+          "lucchini",
+          "rona",
+          "winterton"
+        ],
+        "parse_family_names": [
+          "foti",
+          "giani",
+          "lucchini",
+          "rona",
+          "winterton"
+        ],
+        "matching_family_names": [
+          "foti",
+          "giani",
+          "lucchini",
+          "rona",
+          "winterton"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "3ea3d688e4c139da2693d2139e7606e7233f27d0",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "24e5545a41c7091357378d35ddddb562214155350cf8545373c558d5bb617fb8"
+  },
+  {
+    "paper_id": "pfklwion",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "The title field is empty, but the complete original title occurs in body_text/0. The Lo Priore surname and MDProf degree tokens explain malformed author entries; seven other family names match. The parsed body is visibly incomplete and must be judged conservatively.",
+    "original_checkpoint_sha256": "f3596e1d182482d6270c419d677f340698391121633cddd5408a70506d81e09b",
+    "original_parse_metadata_title": "",
+    "original_parse_authors": [
+      {
+        "first": "Niccolò",
+        "middle": [],
+        "last": "Buetti",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Timothy",
+        "middle": [],
+        "last": "Mazzuchelli",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Elia",
+        "middle": [],
+        "last": "Lo Priore",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Carlo",
+        "middle": [],
+        "last": "Balmelli",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Michael",
+        "middle": [],
+        "last": "Llamas",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Micol",
+        "middle": [],
+        "last": "Pallanza",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Vera",
+        "middle": [],
+        "last": "Consonni",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Pierpaolo",
+        "middle": [
+          "Trimboli"
+        ],
+        "last": "Mdprof",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Valentina",
+        "middle": [],
+        "last": "Forni-Ogna",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Enos",
+        "middle": [
+          "Bernasconi"
+        ],
+        "last": "Mdprof",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Bernasconi",
+        "middle": [],
+        "last": "Mdprof",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Buetti, Niccolò; Mazzuchelli, Timothy; Priore, Elia Lo; Balmelli, Carlo; Llamas, Michael; Pallanza, Micol; Elzi, Luigia; Consonni, Vera; Trimboli, Pierpaolo; Forni-Ogna, Valentina; Bernasconi, Enos",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "pfklwion",
+      "snapshot_row_cord_uid": "pfklwion",
+      "snapshot_row_title": "Early administered antibiotics do not impact mortality in critically ill patients with COVID-19.",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/db3f226baaf1dc24bace0828abf31ff257e2df9a.json",
+      "internal_paper_id": "db3f226baaf1dc24bace0828abf31ff257e2df9a",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7274112"
+        ],
+        "pmids": [
+          "32512022"
+        ],
+        "dois": [
+          "10.1016/j.jinf.2020.06.004"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "conflicting_or_malformed_author_metadata",
+        "verified": false,
+        "snapshot_family_names": [
+          "balmelli",
+          "bernasconi",
+          "buetti",
+          "consonni",
+          "elzi",
+          "forniogna",
+          "llamas",
+          "mazzuchelli",
+          "pallanza",
+          "priore",
+          "trimboli"
+        ],
+        "parse_family_names": [
+          "balmelli",
+          "buetti",
+          "consonni",
+          "forniogna",
+          "llamas",
+          "lopriore",
+          "mazzuchelli",
+          "mdprof",
+          "pallanza"
+        ],
+        "matching_family_names": [
+          "balmelli",
+          "buetti",
+          "consonni",
+          "forniogna",
+          "llamas",
+          "mazzuchelli",
+          "pallanza"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "db3f226baaf1dc24bace0828abf31ff257e2df9a",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact",
+        "author_metadata_conflicts_or_is_malformed"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "7bd5b87d8c323642cbb6ae484c95b239448d5ae5e132a27a2499695c0ac86fa8"
+  },
+  {
+    "paper_id": "pmj0e38d",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "Removing only Journal Pre-proof yields the exact original title; all seven family names match the original snapshot.",
+    "original_checkpoint_sha256": "586411b5ec94966c3fcc498c0d5e477aa5fd1e70ac62d0ae2752de40bee388ba",
+    "original_parse_metadata_title": "Journal Pre-proof Reinventing the wheel in ARDS: Awake proning in COVID-19",
+    "original_parse_authors": [
+      {
+        "first": "P",
+        "middle": [
+          "B"
+        ],
+        "last": "Sryma",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Saurabh",
+        "middle": [],
+        "last": "Mittal",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Karan",
+        "middle": [],
+        "last": "Madan",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Anant",
+        "middle": [],
+        "last": "Mohan",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Vijay",
+        "middle": [],
+        "last": "Hadda",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Pawan",
+        "middle": [],
+        "last": "Tiwari",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Randeep",
+        "middle": [],
+        "last": "Guleria",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Sryma, P. B.; Mittal, Saurabh; Madan, Karan; Mohan, Anant; Hadda, Vijay; Tiwari, Pawan; Guleria, Randeep",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "pmj0e38d",
+      "snapshot_row_cord_uid": "pmj0e38d",
+      "snapshot_row_title": "Reinventing the wheel in ARDS: Awake proning in COVID-19",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "Journal Pre-proof Reinventing the wheel in ARDS: Awake proning in COVID-19",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/0ee305c74e36acae133e51b59c93a528bc536012.json",
+      "internal_paper_id": "0ee305c74e36acae133e51b59c93a528bc536012",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7332953"
+        ],
+        "pmids": [],
+        "dois": [
+          "10.1016/j.arbres.2020.06.002"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "consistent",
+        "verified": true,
+        "snapshot_family_names": [
+          "guleria",
+          "hadda",
+          "madan",
+          "mittal",
+          "mohan",
+          "sryma",
+          "tiwari"
+        ],
+        "parse_family_names": [
+          "guleria",
+          "hadda",
+          "madan",
+          "mittal",
+          "mohan",
+          "sryma",
+          "tiwari"
+        ],
+        "matching_family_names": [
+          "guleria",
+          "hadda",
+          "madan",
+          "mittal",
+          "mohan",
+          "sryma",
+          "tiwari"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "0ee305c74e36acae133e51b59c93a528bc536012",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "73f0edc39239e9817c138391fdc7ff8a659ac11446022944eff407a5059db4c4"
+  },
+  {
+    "paper_id": "s842i0og",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "The title field contains journal masthead text. The exact full original article title occurs in the body section heading, and all nine family names match.",
+    "original_checkpoint_sha256": "95ecc84cf229d23fb95e2d14da69e5dfd6b261a9e85d353d2c07ca83631e8d6e",
+    "original_parse_metadata_title": "Clinical Infectious Diseases C O R R E S P O N D E N C E CORRESPONDENCE • cid 2020:XX (XX XXXX) • 1",
+    "original_parse_authors": [
+      {
+        "first": "Emmanuel",
+        "middle": [],
+        "last": "Dudoignon",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Saint Louis and Lariboisière University Hospitals",
+          "location": {
+            "settlement": "Paris",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "François",
+        "middle": [],
+        "last": "Caméléna",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Assistance Publique-Hôpitaux de Paris Nord",
+          "location": {
+            "settlement": "Paris",
+            "country": "France,"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Benjamin",
+        "middle": [],
+        "last": "Deniau",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Saint Louis and Lariboisière University Hospitals",
+          "location": {
+            "settlement": "Paris",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Adrien",
+        "middle": [],
+        "last": "Habay",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Saint Louis and Lariboisière University Hospitals",
+          "location": {
+            "settlement": "Paris",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Maxime",
+        "middle": [],
+        "last": "Coutrot",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Saint Louis and Lariboisière University Hospitals",
+          "location": {
+            "settlement": "Paris",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Quentin",
+        "middle": [],
+        "last": "Ressaire",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Saint Louis and Lariboisière University Hospitals",
+          "location": {
+            "settlement": "Paris",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Benoit",
+        "middle": [],
+        "last": "Plaud",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Saint Louis and Lariboisière University Hospitals",
+          "location": {
+            "settlement": "Paris",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Béatrice",
+        "middle": [],
+        "last": "Berçot",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Assistance Publique-Hôpitaux de Paris Nord",
+          "location": {
+            "settlement": "Paris",
+            "country": "France,"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "François",
+        "middle": [],
+        "last": "Dépret",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Saint Louis and Lariboisière University Hospitals",
+          "location": {
+            "settlement": "Paris",
+            "country": "France"
+          }
+        },
+        "email": "depret.francois@gmail.com."
+      },
+      {
+        "first": "F",
+        "middle": [],
+        "last": "Dépret",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Saint Louis and Lariboisière University Hospitals",
+          "location": {
+            "settlement": "Paris",
+            "country": "France"
+          }
+        },
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Dudoignon, Emmanuel; Caméléna, François; Deniau, Benjamin; Habay, Adrien; Coutrot, Maxime; Ressaire, Quentin; Plaud, Benoit; Berçot, Béatrice; Dépret, François",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "s842i0og",
+      "snapshot_row_cord_uid": "s842i0og",
+      "snapshot_row_title": "Bacterial Pneumonia in COVID-19 Critically Ill Patients: A Case Series",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "Clinical Infectious Diseases C O R R E S P O N D E N C E CORRESPONDENCE • cid 2020:XX (XX XXXX) • 1",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/222ebbb81a7abb07403e053aff5b0137df80c554.json",
+      "internal_paper_id": "222ebbb81a7abb07403e053aff5b0137df80c554",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7337703"
+        ],
+        "pmids": [
+          "32544219"
+        ],
+        "dois": [
+          "10.1093/cid/ciaa762"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "consistent",
+        "verified": true,
+        "snapshot_family_names": [
+          "bercot",
+          "camelena",
+          "coutrot",
+          "deniau",
+          "depret",
+          "dudoignon",
+          "habay",
+          "plaud",
+          "ressaire"
+        ],
+        "parse_family_names": [
+          "bercot",
+          "camelena",
+          "coutrot",
+          "deniau",
+          "depret",
+          "dudoignon",
+          "habay",
+          "plaud",
+          "ressaire"
+        ],
+        "matching_family_names": [
+          "bercot",
+          "camelena",
+          "coutrot",
+          "deniau",
+          "depret",
+          "dudoignon",
+          "habay",
+          "plaud",
+          "ressaire"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "222ebbb81a7abb07403e053aff5b0137df80c554",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "c6310594e06a85263aca2dc69bf8efd5008e2e6306ad5bdcab7121035cfa24f1"
+  },
+  {
+    "paper_id": "s93gnfx7",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "The full original title precedes Keywords and corresponding-author fields in the contaminated title field. All six family names match the original snapshot.",
+    "original_checkpoint_sha256": "afd36989bdea493a912bcb9ea4325ead3caecb1ef7121c98da2f57a1b4a13b0a",
+    "original_parse_metadata_title": "Improving antibiotic stewardship in COVID-19: bacterial co- infection is less common than with influenza Keywords Corresponding author contact details: Alternate corresponding author contact details",
+    "original_parse_authors": [
+      {
+        "first": "Jonathan",
+        "middle": [],
+        "last": "Youngs",
+        "suffix": "",
+        "affiliation": {},
+        "email": "jyoungs@sgul.ac.uk"
+      },
+      {
+        "first": "Duncan",
+        "middle": [],
+        "last": "Wyncoll",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Philip",
+        "middle": [],
+        "last": "Hopkins",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Amber",
+        "middle": [],
+        "last": "Arnold",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Jonathan",
+        "middle": [],
+        "last": "Ball",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      },
+      {
+        "first": "Tihana",
+        "middle": [],
+        "last": "Bicanic",
+        "suffix": "",
+        "affiliation": {},
+        "email": "tbicanic@sgul.ac.uk"
+      },
+      {
+        "first": "",
+        "middle": [
+          "Jonathan"
+        ],
+        "last": "Youngs",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Youngs, Jonathan; Wyncoll, Duncan; Hopkins, Philip; Arnold, Amber; Ball, Jonathan; Bicanic, Tihana",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "s93gnfx7",
+      "snapshot_row_cord_uid": "s93gnfx7",
+      "snapshot_row_title": "Improving antibiotic stewardship in COVID-19: bacterial co-infection is less common than with influenza",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "Improving antibiotic stewardship in COVID-19: bacterial co- infection is less common than with influenza Keywords Corresponding author contact details: Alternate corresponding author contact details",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/54e6d0099144e327ff65f299dcfcbac0e281803b.json",
+      "internal_paper_id": "54e6d0099144e327ff65f299dcfcbac0e281803b",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7316044"
+        ],
+        "pmids": [
+          "32593654"
+        ],
+        "dois": [
+          "10.1016/j.jinf.2020.06.056"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "consistent",
+        "verified": true,
+        "snapshot_family_names": [
+          "arnold",
+          "ball",
+          "bicanic",
+          "hopkins",
+          "wyncoll",
+          "youngs"
+        ],
+        "parse_family_names": [
+          "arnold",
+          "ball",
+          "bicanic",
+          "hopkins",
+          "wyncoll",
+          "youngs"
+        ],
+        "matching_family_names": [
+          "arnold",
+          "ball",
+          "bicanic",
+          "hopkins",
+          "wyncoll",
+          "youngs"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "54e6d0099144e327ff65f299dcfcbac0e281803b",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "5e48950c072247f4f2c4c738429bc6942b1226cb47ca2aae2be064ba680e3693"
+  },
+  {
+    "paper_id": "tf67rbnz",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "Title and authors are missing from the PDF metadata. The exact original title occurs as the body section heading, and the exact original UID row binds the PDF SHA to PMCID PMC7300712.",
+    "original_checkpoint_sha256": "8b93f25595bd7a825de4be0e42e05bb9282fccada830dc96ebd87d2c78e4ea1c",
+    "original_parse_metadata_title": "",
+    "original_parse_authors": [],
+    "expected_snapshot_authors": "Carli, Giulia; Cecchi, Lorenzo; Stebbing, Justin; Parronchi, Paola; Farsi, Alessandro",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "tf67rbnz",
+      "snapshot_row_cord_uid": "tf67rbnz",
+      "snapshot_row_title": "Is asthma protective against COVID‐19?",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/3e6735d468559d6027e610ba1c6ea0f150f687e2.json",
+      "internal_paper_id": "3e6735d468559d6027e610ba1c6ea0f150f687e2",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7300712"
+        ],
+        "pmids": [
+          "32479648"
+        ],
+        "dois": [
+          "10.1111/all.14426"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "not_available_in_both_records",
+        "verified": null,
+        "snapshot_family_names": [
+          "carli",
+          "cecchi",
+          "farsi",
+          "parronchi",
+          "stebbing"
+        ],
+        "parse_family_names": [],
+        "matching_family_names": []
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "3e6735d468559d6027e610ba1c6ea0f150f687e2",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "61c66689318b0c6f201d37f3d73687e98d951a857a8a89313932c64a2bf8070c"
+  },
+  {
+    "paper_id": "un11s2mr",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "The title field holds journal/contact text. All ten family names match and the exact original UID/PMCID/PDF SHA binding identifies the article.",
+    "original_checkpoint_sha256": "c123540c5ad69991124641d503c61bf16b44762a824567830765082539ee84a3",
+    "original_parse_metadata_title": "Annals of Physical and Rehabilitation Medicine 01.47.10.70.60; fax 70.83 in China",
+    "original_parse_authors": [
+      {
+        "first": "Jonathan",
+        "middle": [],
+        "last": "Levy",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Ventilator weaning unit -APHP",
+          "institution": "Hôpital Raymond-Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": "jonathan.levy2@aphp.fr"
+      },
+      {
+        "first": "Antoine",
+        "middle": [],
+        "last": "Léotard",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Ventilator weaning unit -APHP",
+          "institution": "Hôpital Raymond-Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Christine",
+        "middle": [],
+        "last": "Lawrence",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Microbiology laboratory -APHP",
+          "institution": "Hôpital Raymond Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Julie",
+        "middle": [],
+        "last": "Paquereau",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Ventilator weaning unit -APHP",
+          "institution": "Hôpital Raymond-Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Djamel",
+        "middle": [],
+        "last": "Bensmail",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "",
+          "institution": "Hôpital Raymond Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Djillali",
+        "middle": [],
+        "last": "Annane",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Intensive Care Unit -APHP",
+          "institution": "Hôpital Raymond Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Vincent",
+        "middle": [],
+        "last": "Delord",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Ventilator weaning unit -APHP",
+          "institution": "Hôpital Raymond-Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Frédéric",
+        "middle": [],
+        "last": "Lofaso",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Ventilator weaning unit -APHP",
+          "institution": "Hôpital Raymond-Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Simon",
+        "middle": [],
+        "last": "Bessis",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Infectious diseases unit -APHP",
+          "institution": "Hôpital Raymond Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": ""
+      },
+      {
+        "first": "Hélène",
+        "middle": [],
+        "last": "Prigent",
+        "suffix": "",
+        "affiliation": {
+          "laboratory": "Ventilator weaning unit -APHP",
+          "institution": "Hôpital Raymond-Poincaré",
+          "location": {
+            "settlement": "Garches",
+            "country": "France"
+          }
+        },
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Levy, Jonathan; Léotard, Antoine; Lawrence, Christine; Paquereau, Julie; Bensmail, Djamel; Annane, Djillali; Delord, Vincent; Lofaso, Frédéric; Bessis, Simon; Prigent, Hélène",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "un11s2mr",
+      "snapshot_row_cord_uid": "un11s2mr",
+      "snapshot_row_title": "A model for a ventilator-weaning and early rehabilitation unit to deal with post-ICU impairments with severe COVID-19",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "Annals of Physical and Rehabilitation Medicine 01.47.10.70.60; fax 70.83 in China",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/63516e1792cceeff881c837147c766196097b3eb.json",
+      "internal_paper_id": "63516e1792cceeff881c837147c766196097b3eb",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7165266"
+        ],
+        "pmids": [
+          "32315800"
+        ],
+        "dois": [
+          "10.1016/j.rehab.2020.04.002"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "consistent",
+        "verified": true,
+        "snapshot_family_names": [
+          "annane",
+          "bensmail",
+          "bessis",
+          "delord",
+          "lawrence",
+          "leotard",
+          "levy",
+          "lofaso",
+          "paquereau",
+          "prigent"
+        ],
+        "parse_family_names": [
+          "annane",
+          "bensmail",
+          "bessis",
+          "delord",
+          "lawrence",
+          "leotard",
+          "levy",
+          "lofaso",
+          "paquereau",
+          "prigent"
+        ],
+        "matching_family_names": [
+          "annane",
+          "bensmail",
+          "bessis",
+          "delord",
+          "lawrence",
+          "leotard",
+          "levy",
+          "lofaso",
+          "paquereau",
+          "prigent"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "63516e1792cceeff881c837147c766196097b3eb",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "691e633398de28ba084ac111ec91f2cc1f080d2a5589a007c90fdb6b27b8213a"
+  },
+  {
+    "paper_id": "v6nnnzhm",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "This is a multi-letter PDF page. Only original body paragraphs 6 through 10 belong to the exact Test, test, test! heading; paragraph 11 identifies J A Woodcock and the exact snapshot DOI. Other letters, all captions and unassigned references are excluded.",
+    "original_checkpoint_sha256": "fc45e0e906beb866d8c2dc9208b9d350d97403a86fde37c868c49fe67a5ecaac",
+    "original_parse_metadata_title": "",
+    "original_parse_authors": [],
+    "expected_snapshot_authors": "Woodcock, J. A.",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "v6nnnzhm",
+      "snapshot_row_cord_uid": "v6nnnzhm",
+      "snapshot_row_title": "Test, test, test!",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/c3a13324860f6a3b1b323780c137025ea887e039.json",
+      "internal_paper_id": "c3a13324860f6a3b1b323780c137025ea887e039",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7319194"
+        ],
+        "pmids": [
+          "32591677"
+        ],
+        "dois": [
+          "10.1038/s41415-020-1800-7"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "not_available_in_both_records",
+        "verified": null,
+        "snapshot_family_names": [
+          "woodcock"
+        ],
+        "parse_family_names": [],
+        "matching_family_names": []
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "c3a13324860f6a3b1b323780c137025ea887e039",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "raw_sha256": "0e4120880a2e575fa39b4d7c9328f2488793042ac4b6b3fea4d91fb76d1755cd"
+  },
+  {
+    "paper_id": "y709xiff",
+    "reviewer": "AI source-identity audit, not relevance grading",
+    "decision": "identity_verified_with_documented_parse_metadata_exception",
+    "explanation": "The title field holds the journal cover line. The exact full original title appears in body_text/0 under Title of the Study, and Shakil Ahmed matches an original author.",
+    "original_checkpoint_sha256": "c2b9dd1c2caeb21f1d7d1b89eceb247b72960d3286cb27cae1d51384267d8073",
+    "original_parse_metadata_title": "To appear in: Public Health",
+    "original_parse_authors": [
+      {
+        "first": "Shakil",
+        "middle": [],
+        "last": "Ahmed",
+        "suffix": "",
+        "affiliation": {},
+        "email": ""
+      }
+    ],
+    "expected_snapshot_authors": "Ahmed, Shakil; Tazmeem, Fabeha",
+    "original_identity_proof": {
+      "release": "2020-07-16",
+      "exact_cord_uid": "y709xiff",
+      "snapshot_row_cord_uid": "y709xiff",
+      "snapshot_row_title": "First case diagnosed with both COVID-19 and dengue virus infections in Bangladesh: Possible dengue prevention strategies amid COVID-19 outbreak",
+      "snapshot_title_verified": true,
+      "original_title_matches_snapshot": true,
+      "original_title_matches_parse_metadata": false,
+      "parse_metadata_title": "To appear in: Public Health",
+      "exact_recorded_snapshot_path": "document_parses/pdf_json/37dba88f37fee398713c035dc67f113752f9210d.json",
+      "internal_paper_id": "37dba88f37fee398713c035dc67f113752f9210d",
+      "snapshot_identifiers": {
+        "pmcids": [
+          "PMC7247484"
+        ],
+        "pmids": [],
+        "dois": [
+          "10.1016/j.puhe.2020.05.034"
+        ]
+      },
+      "conflicting_original_identifier_types": [],
+      "author_check": {
+        "status": "consistent",
+        "verified": true,
+        "snapshot_family_names": [
+          "ahmed",
+          "tazmeem"
+        ],
+        "parse_family_names": [
+          "ahmed"
+        ],
+        "matching_family_names": [
+          "ahmed"
+        ]
+      },
+      "identifier_path_binding": true,
+      "path_identifier": "37dba88f37fee398713c035dc67f113752f9210d",
+      "parse_type": "PDF_parse",
+      "identity_verified": false,
+      "failure_reasons": [
+        "parse_metadata_title_not_normalized_exact"
+      ],
+      "snapshot_row_index": 0
+    },
+    "retained_body_indices": null,
+    "raw_sha256": "9510009436c8cb93ecbfa032e92fed5978213a7f8b0e0a81d4a6660b2e818c36"
+  }
+]

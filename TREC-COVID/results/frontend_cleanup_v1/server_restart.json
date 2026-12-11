@@ -1,0 +1,26 @@
+{
+  "events": [
+    {
+      "old_pid": 78788,
+      "old_command": "/opt/homebrew/Cellar/python@3.11/3.11.17/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -B -m streamlit run TREC-COVID/app.py --server.address=127.0.0.1 --server.port=8503 --server.headless=true --browser.gatherUsageStats=false --server.fileWatcherType=none",
+      "scope": "TREC-COVID port8503 only",
+      "new_script": "TREC-COVID/app.py",
+      "new_bind": "127.0.0.1:8503",
+      "reason": "fileWatcherType=none retains old compiled source"
+    },
+    {
+      "old_pid": 96451,
+      "old_command": "/opt/homebrew/Cellar/python@3.11/3.11.17/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -B -m streamlit run TREC-COVID/app.py --server.address=127.0.0.1 --server.port=8503 --server.headless=true --browser.gatherUsageStats=false --server.fileWatcherType=none",
+      "scope": "TREC-COVID port8503 only",
+      "new_script": "TREC-COVID/app.py",
+      "new_bind": "127.0.0.1:8503",
+      "reason": "load verified final mobile spacing and viewer toolbar"
+    },
+    {
+      "old_pid": 96810,
+      "old_command": "/opt/homebrew/Cellar/python@3.11/3.11.17/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -B -m streamlit run TREC-COVID/app.py --server.address=127.0.0.1 --server.port=8503 --server.headless=true --browser.gatherUsageStats=false --server.fileWatcherType=none",
+      "scope": "TREC-COVID port8503 only",
+      "reason": "final scoped CSS: mobile heading specificity and developer deploy-button hiding"
+    }
+  ]
+}

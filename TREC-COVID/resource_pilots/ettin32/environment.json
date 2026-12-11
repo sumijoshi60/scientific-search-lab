@@ -1,0 +1,23 @@
+{
+  "overlay_only": {
+    "shellingham": "1.5.4",
+    "markdown-it-py": "4.3.0",
+    "typer": "0.29.2",
+    "Pygments": "2.21.0",
+    "pydantic_core": "2.50.5",
+    "annotated-doc": "0.0.7",
+    "pydantic": "2.14.4",
+    "rich": "15.0.0",
+    "huggingface_hub": "1.5.0",
+    "httpcore": "1.0.9",
+    "typing-inspection": "0.4.5",
+    "h11": "0.16.0",
+    "mdurl": "0.1.2",
+    "annotated-types": "0.8.0",
+    "transformers": "5.7.0",
+    "anyio": "4.16.0",
+    "httpx": "0.28.1"
+  },
+  "shared_read_only_site_packages": "/Users/sumitjoshi/Documents/ChatGPT/Search System/TREC-COVID/.venv-semantic/lib/python3.11/site-packages",
+  "note": "Overlay imports its own Transformers/Hub first; existing Torch and Sentence Transformers are reused from the working environment. The shared environment was not upgraded."
+}

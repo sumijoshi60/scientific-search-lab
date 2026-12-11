@@ -1,0 +1,28 @@
+{
+  "status": "automated_checks_passed_app_running",
+  "server_url": "http://127.0.0.1:8503",
+  "server_health": "ok",
+  "new_options": [
+    "Ettin-32M",
+    "Ettin-32M + BM25 fusion (75% / 25%)"
+  ],
+  "original_default": "Original TF-IDF",
+  "new_tests_passed": 2,
+  "existing_backend_regression_tests_passed": 1,
+  "checked_cases": [
+    "Saved IDs/order/scores,5/10/20 display counts",
+    "One shared prepared model between options",
+    "Worker restart re-prepares",
+    "Compare shows both from one neural pass",
+    "Novel query,unknown tokens and blank query",
+    "Original TF-IDF default and fallback",
+    "Legacy original/inverted BM25,normal/Compare,TinyBERT and result counts"
+  ],
+  "preexisting_python_and_result_files_checked": 299,
+  "intentional_protected_changes": [
+    "TREC-COVID/app.py"
+  ],
+  "models_indexes_prior_evaluations_and_scifact_preserved": true,
+  "snapshot": "TREC-COVID/results/interface_before_ettin",
+  "note": "TREC-COVID README also intentionally updated; original README is in the interface snapshot."
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": {
+    "content_sha256": "e78321360f40ee60c285ba026e59152ce51b49ba8aaaafb4c1baf0d4b1091736",
+    "ordered_ids_sha256": "dca992f7ac374b76540da44ee7ac723ce68d5f326454ce8cdbbd6a97703ecf83",
+    "documents": 171332,
+    "revision": 1
+  },
+  "manifests": {
+    "bm25": "2638325e59c935199dac32e3eb996c914bbe484351f59f37231a8d607725cfb3",
+    "semantic": "07326b8f19164ee48974929796ed77111f2b4fc6fea50708147e7e7363f06895"
+  },
+  "provenance": "Both indexes rebuilt from PostgreSQL, using the original recipes; original indexes retained"
+}

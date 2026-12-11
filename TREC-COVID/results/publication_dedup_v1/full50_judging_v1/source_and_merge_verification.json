@@ -1,0 +1,1755 @@
+{
+  "status": "passed",
+  "baseline_pairs": 2479,
+  "output_pairs": 2541,
+  "preserved_non_null_dictionaries": 2104,
+  "all_old_pairs_retained": true,
+  "all_non_target_dictionaries_preserved": true,
+  "new_pairs": 62,
+  "new_non_null_pairs": 62,
+  "resolved_existing_nulls": 3,
+  "baseline_unknown": 375,
+  "remaining_unknown": 372,
+  "unknown_publication_groups_targeted": 66,
+  "conflicting_known_groups_excluded": 1,
+  "eligible_group_keys": [
+    "DRAFT-01|pub:6f54462a57bbaa38afb57997",
+    "DRAFT-01|pub:79c4c57248483279eed51472",
+    "DRAFT-02|id:urwn7bsu",
+    "DRAFT-04|id:xcwppaux",
+    "DRAFT-06|pub:a60cf29f534bffa9995e440e",
+    "DRAFT-07|id:0otd1heg",
+    "DRAFT-07|id:7m71pqu9",
+    "DRAFT-07|id:gj5z1rut",
+    "DRAFT-09|pub:4fdcaa30685f23f263edea7d",
+    "DRAFT-13|id:luzi6tfw",
+    "DRAFT-14|id:3fk7ipx1",
+    "DRAFT-15|pub:39ca9873975c0f49161a8a5f",
+    "DRAFT-16|id:f00758o2",
+    "DRAFT-17|id:d0ztc4pl",
+    "DRAFT-17|pub:01866adebd77b9ea5e1e88cd",
+    "DRAFT-17|pub:9027378157fcc8301531b623",
+    "DRAFT-18|id:mz3a2mpz",
+    "DRAFT-18|id:u0bygcv2",
+    "DRAFT-18|pub:12c9a94da0c751bee70b7596",
+    "DRAFT-18|pub:157602c94317dfaa00dcd433",
+    "DRAFT-21|pub:1a1e24e82c19388496bfb351",
+    "DRAFT-21|pub:8e289c5a8d0f0f0e36a75cec",
+    "DRAFT-21|pub:bc88c3d381b35761d2f44750",
+    "DRAFT-22|pub:0ae559a26348e4d45eaed560",
+    "DRAFT-23|pub:5dda5c3c3b32bf60a38388ea",
+    "DRAFT-23|pub:811381cb7cfb64e1e00f876d",
+    "DRAFT-23|pub:b577d0c023bfc2dac6c1de4c",
+    "DRAFT-24|id:3lcs77uf",
+    "DRAFT-24|id:uscaos5d",
+    "DRAFT-27|id:6mutnwid",
+    "DRAFT-28|id:svempphd",
+    "DRAFT-28|id:u2wxxcby",
+    "DRAFT-28|pub:8bc89f831fde7a0e5364fa61",
+    "DRAFT-29|id:j6kndf61",
+    "DRAFT-29|pub:4c3a686844b86164470a8931",
+    "DRAFT-30|id:g06slmk3",
+    "DRAFT-30|id:z4d6rqei",
+    "DRAFT-30|pub:ab6c2cd19d011bd44daef9fa",
+    "DRAFT-31|pub:02e91d2054ca0f78eb7ff1db",
+    "DRAFT-31|pub:501e999ea7b0829d2603f854",
+    "DRAFT-32|id:0kexilld",
+    "DRAFT-32|id:qm5e3ghu",
+    "DRAFT-33|pub:298795ab8906b73a1cdeb156",
+    "DRAFT-34|id:csesq7j1",
+    "DRAFT-35|id:pkkgpl17",
+    "DRAFT-35|pub:2c13f4d6251e0daeb18fc6f1",
+    "DRAFT-36|pub:132dd09de7390f479f86bdd9",
+    "DRAFT-36|pub:d092c3a1f840bfe2d7e4a910",
+    "DRAFT-37|pub:d01837045ed71fa5b4d76d6c",
+    "DRAFT-39|id:73ic8yg6",
+    "DRAFT-39|id:yajhp7bb",
+    "DRAFT-41|id:iolvxoxu",
+    "DRAFT-42|id:g17qe8fi",
+    "DRAFT-42|pub:cf423b75cd464c794223a941",
+    "DRAFT-43|id:9uv16ru3",
+    "DRAFT-43|id:es7h7wlk",
+    "DRAFT-43|id:xv9ga0pv",
+    "DRAFT-44|id:hj7vz4kv",
+    "DRAFT-44|pub:f94ae9f103f1259af02b9442",
+    "DRAFT-46|pub:07b664630da569d9921b3643",
+    "DRAFT-47|id:ahhieeop",
+    "DRAFT-48|id:jntrjg8u",
+    "DRAFT-49|pub:4b7c7ef09c1c0a9e9ae3dbbb",
+    "DRAFT-50|id:1qw1mnkb",
+    "DRAFT-50|id:9lc89qgh",
+    "DRAFT-50|pub:92807a4406ab931863c3ed66"
+  ],
+  "changes": [
+    {
+      "query_id": "DRAFT-01",
+      "paper_id": "tnzzr0cl",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-01|pub:6f54462a57bbaa38afb57997",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/newfulltext/91b4969b60c9cc35c9d2306907162c9e0e7ce0d52fe6ece17d113c72ef6a3a02.json",
+        "source_sha256": "91b4969b60c9cc35c9d2306907162c9e0e7ce0d52fe6ece17d113c72ef6a3a02",
+        "source_scope": "verified_full_text",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai%3Apubmedcentral.nih.gov%3A7180262&metadataPrefix=pmc",
+        "source_document_id": "tnzzr0cl",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "parent_verified_fulltext_override",
+        "override_record_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/retrieval_records/9bfb9f4b20b13772ae6efeff.json",
+        "override_record_sha256": "bef03b68c8c7fbc0a4f7f4beba965ac3ae4434902d36981932489f260eb8d85a",
+        "completeness": {
+          "has_body": true,
+          "body_word_count": 538,
+          "body_character_count": 3399,
+          "prose_character_count": 3399,
+          "substantive_body": true,
+          "abstract_only": false,
+          "placeholder_only": false,
+          "table_count": 0,
+          "missing_table_ids": [],
+          "figures": [
+            {
+              "locator": "/article/body/sec[1]/fig[1]",
+              "source_id": "F1",
+              "graphic_references": [
+                {
+                  "position": "float",
+                  "orientation": "portrait",
+                  "{http://www.w3.org/1999/xlink}href": "JCM.00297-20-f0001.jpg"
+                }
+              ],
+              "graphics_downloaded": false
+            }
+          ],
+          "supplements": [],
+          "excluded_body_elements": {},
+          "back_reference_count": 5,
+          "figure_graphics_fetched": false,
+          "supplementary_files_fetched": false,
+          "evidence_excludes_references_and_backmatter": true
+        }
+      },
+      "packet_id": "JG-97de941a30ea1046ccb7"
+    },
+    {
+      "query_id": "DRAFT-01",
+      "paper_id": "7l9154ep",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-01|pub:79c4c57248483279eed51472",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_28e02976326761145846bc789ae8c257c8e428027d7fbcea2c5113e87fb6114c.json",
+        "source_sha256": "483216cd9874690b9135b9b530db22d9c20258bbfd17c276d2b184d464d3fef5",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "dfnc9g2c",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 208,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-bc4b88bfe93eefc02ab9"
+    },
+    {
+      "query_id": "DRAFT-02",
+      "paper_id": "urwn7bsu",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-02|id:urwn7bsu",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_9714dbd67da2117af7ed9e27ae9f329d4437987da5d77f044c492d5441fb5a8c.json",
+        "source_sha256": "1dc1ced726f1c220571a5d4706a167088971ebe29bfb70ee23ca427cbd247090",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "urwn7bsu",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 56,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-eba008ba9085e07038dc"
+    },
+    {
+      "query_id": "DRAFT-04",
+      "paper_id": "xcwppaux",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-04|id:xcwppaux",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_79ba116a534acca043e3a770cdeba215fe267e7d5d2ca38628ee6624087b2a2e.json",
+        "source_sha256": "fcd646ab8074446108f01752992b5b25cd8084f8e72c02a9aeeab3a1a91a5227",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "xcwppaux",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 207,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-8ebf0f85341a5376e9e2"
+    },
+    {
+      "query_id": "DRAFT-06",
+      "paper_id": "45bwzuqn",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-06|pub:a60cf29f534bffa9995e440e",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_2a579c43ae37261033660c616563cb5555b213011cb64f5c463cfcd275c57216.json",
+        "source_sha256": "d7272f349ea256c30f170112419e909d1fb8b3112b725c83b62fb891dd5afd11",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "wjb7ltjx",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 320,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-0c1352caf77adf59e8ed"
+    },
+    {
+      "query_id": "DRAFT-07",
+      "paper_id": "0otd1heg",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-07|id:0otd1heg",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_03bb0320538c17b31ee42b90e67777255c2e0dbf97588bb11239c1cbc6a00e48.json",
+        "source_sha256": "3a1d3b2a2ac7f73d7831ff86e7523feba560d340a2700393d19a3101d5afa55a",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "0otd1heg",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 247,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-828dfb97e5deb1251fd8"
+    },
+    {
+      "query_id": "DRAFT-07",
+      "paper_id": "7m71pqu9",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-07|id:7m71pqu9",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_9828188cb758e6850d8b400bce766c7c84f735a2e1deaaa7252625b555b5da03.json",
+        "source_sha256": "233aa71da158e3fb0a3a15357a33b5b8bbbdeb416958fe2a715bf9f06538a810",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "7m71pqu9",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 297,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-6231a5dc19419884bf38"
+    },
+    {
+      "query_id": "DRAFT-07",
+      "paper_id": "gj5z1rut",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-07|id:gj5z1rut",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_b401fe5370a001becee34071ea26a4c57a4a9b6b2b832440828400694be80b08.json",
+        "source_sha256": "317daebe4c2b31d8dde546f1de22783170b8d1493d863f6810360bae5c23d4ff",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "gj5z1rut",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 253,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-1214b86afffa8f119a71"
+    },
+    {
+      "query_id": "DRAFT-09",
+      "paper_id": "qkr3q57d",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-09|pub:4fdcaa30685f23f263edea7d",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_5b6cd8f83761db3590bce3f443bf6e2c4ff5fe73815132fab8d76d17638c4634.json",
+        "source_sha256": "285ac9d75a2c4eb6b54780e4c39fe335accc9508bde9d6e4f605b4e1387a41a8",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "c5ubh6nr",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 206,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-79abc243cb964ec4a0db"
+    },
+    {
+      "query_id": "DRAFT-13",
+      "paper_id": "luzi6tfw",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-13|id:luzi6tfw",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_10e3e435ab01eeb30e58b3416d5930b6d61e2962b149331237b61ae62a2ab742.json",
+        "source_sha256": "01fc5978ecb16a836eb4f97d157891fc8f4b9488bd445d0810522e85ab71f056",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "luzi6tfw",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 197,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-db1209c6e961bb5d78b8"
+    },
+    {
+      "query_id": "DRAFT-14",
+      "paper_id": "3fk7ipx1",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-14|id:3fk7ipx1",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_7d294825cf4580f8edd77f510cff44db82f49566b9872a609d468fe0cb090108.json",
+        "source_sha256": "6a98a6267388d60de10840540757163d028f5b838071fbc3f40b6cccc45418b5",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "3fk7ipx1",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 132,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-311013a2479e0bb29b86"
+    },
+    {
+      "query_id": "DRAFT-15",
+      "paper_id": "75edn47t",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-15|pub:39ca9873975c0f49161a8a5f",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_bd210e1ef3fde162e1f33ac3a07bc44d113f424359e241029b5ea1e78bb57696.json",
+        "source_sha256": "6d5ef3224e74325007d4afa676dd617a5bcd9aac73f1104aa63eb0f14c098d66",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "75edn47t",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 123,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-af7ab443e6daf9d80dea"
+    },
+    {
+      "query_id": "DRAFT-16",
+      "paper_id": "f00758o2",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-16|id:f00758o2",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_9de3266904888113d639cb87aa106aea42c6c5d951fcb14d94d11ace2c0e065f.json",
+        "source_sha256": "44ca2e5bcf43bd458e5cd4b2ebfd8d46e022ae10b15d4c33a3dc7500cb6c7a53",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "f00758o2",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 263,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-870f94db1711c10460c9"
+    },
+    {
+      "query_id": "DRAFT-17",
+      "paper_id": "d0ztc4pl",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-17|id:d0ztc4pl",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_0d0e95a71d6fcbc1406530e6cdabafff49aef9d387ab2ba1dbf83d2a2814902d.json",
+        "source_sha256": "cfdcc7e96b81dca80b36a1e94f60c169696c58f9a0b1928a897d76662aaf9b33",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "d0ztc4pl",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 293,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-121592d8f9ec1bdc424b"
+    },
+    {
+      "query_id": "DRAFT-17",
+      "paper_id": "047sbx0h",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-17|pub:01866adebd77b9ea5e1e88cd",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_005aaa5fff6e02957986623bb9539cf4e407ebca5e41a5e00e9af15b129472cd.json",
+        "source_sha256": "5773e19e1e379239b274ff08dc989ff558f7fb2dce9a87ec4b3284278f0c26c2",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "l973o2u9",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 245,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-c11b69c52575c9062d75"
+    },
+    {
+      "query_id": "DRAFT-17",
+      "paper_id": "rosquj04",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-17|pub:9027378157fcc8301531b623",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_01136dd9e8dc33266e1aa7a964758acd5aa92fc2c3b7365229a3ca97e14b1b6b.json",
+        "source_sha256": "bba9ba663562a28050662aa2c45e23696be12e6152aa8a1fc21fe6d284093c16",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "4l1z09py",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 311,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-c0674bf2beaae477f6ec"
+    },
+    {
+      "query_id": "DRAFT-18",
+      "paper_id": "mz3a2mpz",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-18|id:mz3a2mpz",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_7ac531dda181b9deeab14f6f67ae36a597868377bb59c027a60212d413c3db0b.json",
+        "source_sha256": "127470617fdaa91d9f03cf39960c8a0070d13560159b89fd3689aeb4b7e838d6",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "mz3a2mpz",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 116,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-1742fa46f5f0d46b98b4"
+    },
+    {
+      "query_id": "DRAFT-18",
+      "paper_id": "u0bygcv2",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-18|id:u0bygcv2",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_32e4138e0ad5585b17523e487dadc19c7372ca79e8c4876feeb3049f8573060f.json",
+        "source_sha256": "862a7268e50d83d608ec7d8b88a1216ccc681ff65470804bd01bc0c0cf7d7107",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "u0bygcv2",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 188,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-489a04c79c88aa012be1"
+    },
+    {
+      "query_id": "DRAFT-18",
+      "paper_id": "wyzdhdc5",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-18|pub:12c9a94da0c751bee70b7596",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_11ed2663c0cc400318ffcc1ad839d396d367df512ead2e1e150687c0a73c8338.json",
+        "source_sha256": "c175af6a65de87726d9cffa16780f4e4b5e679bbff7976b21b96ad76d40b3136",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "opra4r47",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 308,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-f0d6c8af83d4604a9bc4"
+    },
+    {
+      "query_id": "DRAFT-18",
+      "paper_id": "cjy3ybw8",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-18|pub:157602c94317dfaa00dcd433",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_66ddfffbf09112e7dc94387a73c774926189c959497b52348e6558dbbd83ea0c.json",
+        "source_sha256": "5e77260508eb459911fb55209e7864569f0d8a5010ee30f7cc70706440ab6201",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "tg0oktd3",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 194,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-9d154fe458ec0d383e9a"
+    },
+    {
+      "query_id": "DRAFT-21",
+      "paper_id": "lck7hnto",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-21|pub:1a1e24e82c19388496bfb351",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_7249722d32aba805b845966d79ed85258a40dedfdcb7d1584eec61e4fa222dbb.json",
+        "source_sha256": "0bc3b655ce75730b2c5a0c91a562210868d9ccea02e888d6c84e182c1a958992",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "lck7hnto",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 169,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-b3161ff291dec16b09fd"
+    },
+    {
+      "query_id": "DRAFT-21",
+      "paper_id": "2y3t7v56",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-21|pub:8e289c5a8d0f0f0e36a75cec",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_c26da240a6943cfcef2ea352e4a8a86103438e1fdfcde214f89617c5112cba9f.json",
+        "source_sha256": "728bad575c6b7c31c5f286ab4df99cb549b307469479d3e2d3eeb9a4d928196c",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "jl21il0f",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 202,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-b319ab1e76005813735f"
+    },
+    {
+      "query_id": "DRAFT-21",
+      "paper_id": "lf7fwppu",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-21|pub:bc88c3d381b35761d2f44750",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_094ec90d0f1462a0b96ea58be5861fc64083f0f1ca229b7d76e3d688c48bb22a.json",
+        "source_sha256": "22a9e7d01d7bb965ae34d63f0c5b37ee345d816c66bd9b00b787d2ee3f780d6f",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "lf7fwppu",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 118,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-dd751d3c77b2b4a38a91"
+    },
+    {
+      "query_id": "DRAFT-23",
+      "paper_id": "o4w2bfl7",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-23|pub:5dda5c3c3b32bf60a38388ea",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_24ba9322ddf506ab52a9aa31ef3ca7457c6fb1b71be38b064b9de18e8855e120.json",
+        "source_sha256": "d7a46a96f6752739a27077706748ba99ef952f7dfb6ba19e571bf9df9e01371c",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "o4w2bfl7",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 170,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-7a6fe0488b7a09cf986a"
+    },
+    {
+      "query_id": "DRAFT-23",
+      "paper_id": "kze2ta7g",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-23|pub:811381cb7cfb64e1e00f876d",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_69b58c4bc7cf7489cf7e3de8ab95f20a0626ec3240def6f7d85afc93aa7b58fe.json",
+        "source_sha256": "bea6cd3b3f4ac54a838dfc566ac57da50dd201ee1ff04dcb1ec603b918d2e774",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "kze2ta7g",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 246,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-645e4a053d91461d33d3"
+    },
+    {
+      "query_id": "DRAFT-23",
+      "paper_id": "ncjruvot",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-23|pub:b577d0c023bfc2dac6c1de4c",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_112a8ebdcb599f63d911251898e78e45737a5b99a01f6e2f62637bfdf0c0f5d0.json",
+        "source_sha256": "66a8f96afa95121136b76182e076c17d2e11e41adffe0f9645b26e4ad3cc032e",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "ncjruvot",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 198,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-fe4931202bb96064eec0"
+    },
+    {
+      "query_id": "DRAFT-24",
+      "paper_id": "3lcs77uf",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-24|id:3lcs77uf",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_06f54750c8796db57bca61d8b4962e208996e18c4a5b45176e14aabbed691dba.json",
+        "source_sha256": "90da7a9e9bdc462905fa57bdbbb62737b6873dea64ef6e081630137c1c126a4a",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "3lcs77uf",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 293,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-6b619661a349a451ba68"
+    },
+    {
+      "query_id": "DRAFT-24",
+      "paper_id": "uscaos5d",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-24|id:uscaos5d",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_fb688e1d27be3e1888be26a548638a6dc1ec997ff97bf0d3da1d65726ff7b61a.json",
+        "source_sha256": "6998087dacd967e526a0ed6d6fc7a259adc4e23ede4c1c63d838daf3f1e22722",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "uscaos5d",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 258,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-529a50e3edeb5c40a38b"
+    },
+    {
+      "query_id": "DRAFT-27",
+      "paper_id": "6mutnwid",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-27|id:6mutnwid",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_76562cafe821a0edacf88907cb69797d25231aa34450e9e859a588e9125dde31.json",
+        "source_sha256": "8ee7fc210c6f78a2895a79989f817343bf2eb3649d861f86fc104973bd7b3328",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "6mutnwid",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 134,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-a2d37aa1ef6558fdc2a5"
+    },
+    {
+      "query_id": "DRAFT-28",
+      "paper_id": "svempphd",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-28|id:svempphd",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_9a6686cc9a5108a83b2b32135991dd9f1cd7cd814dfe1798b6705b3ca89472ba.json",
+        "source_sha256": "e2d7020bf48441c9051d34e2692eb84c29ed2e01306c667914c5d98ec904977b",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "svempphd",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 250,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-57aff984e5a7a2b5a12d"
+    },
+    {
+      "query_id": "DRAFT-28",
+      "paper_id": "u2wxxcby",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-28|id:u2wxxcby",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_f115be0a7126c07ec4af203396b1a03ddae5b59a904aaf2ce0940bbf6af8cdac.json",
+        "source_sha256": "a2134a1962024af1de784273148542d425cf57ac9fc68779bf6f2ca68858003b",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "u2wxxcby",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 333,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-ee864caa5946e877de85"
+    },
+    {
+      "query_id": "DRAFT-28",
+      "paper_id": "mobgbjqf",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-28|pub:8bc89f831fde7a0e5364fa61",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_c33cdab2f16a879abe69a3ebdcb3ce44318e91393eedbf9c0dbb1fa92cea8153.json",
+        "source_sha256": "8bbf4474c4160dd3019dcc731fab84950bc58072b5f3f4f4671a06defe0865e3",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "mobgbjqf",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 131,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-3226d3502e543224864d"
+    },
+    {
+      "query_id": "DRAFT-29",
+      "paper_id": "j6kndf61",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-29|id:j6kndf61",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_5989ccd5f4ee6a755c09f2eec45f0ef2cf5eb2b4eda934909e51a942e126000d.json",
+        "source_sha256": "371b1d80b1deb8793e50f87fbcbbdd34ad3fea3c1a43d04a0b92c4d53c1fcab8",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "j6kndf61",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 196,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-270752876390c4cd78a8"
+    },
+    {
+      "query_id": "DRAFT-29",
+      "paper_id": "9cxxc90w",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-29|pub:4c3a686844b86164470a8931",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_8a8f438b2efa8d6c4a47a90118e62f66907f041b442f7c8e851713a933cdbbd0.json",
+        "source_sha256": "7bbae64caa0effa262ee84462da3f350e80488b8977ebf991482dd92b9177a9c",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "9cxxc90w",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 400,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-0844da738d62c92503f5"
+    },
+    {
+      "query_id": "DRAFT-30",
+      "paper_id": "g06slmk3",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-30|id:g06slmk3",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_0fc2bfa260f9bb13712dcc31c59e3b5b476f9964aebaadf454e6950a2878029d.json",
+        "source_sha256": "8255d72408d02fed434ecd97b0a0d907873fdd04ac2cf13e57dd13c6ee40529e",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "g06slmk3",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 215,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-63d4f2e9fa19980afb31"
+    },
+    {
+      "query_id": "DRAFT-30",
+      "paper_id": "z4d6rqei",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-30|id:z4d6rqei",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_4f2c323786ff9de821799003adb894c4faa2a4070e50d245c4560e6cf1995ce0.json",
+        "source_sha256": "d9ac975bdb33f86e6a7106b8a44ca8c5b5b94362e07e2f566ce85251ed0ef00f",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "z4d6rqei",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 148,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-83a69743955ade8bc626"
+    },
+    {
+      "query_id": "DRAFT-30",
+      "paper_id": "41c2rgkj",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-30|pub:ab6c2cd19d011bd44daef9fa",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_e90c30a1d50858667604f07b569bbfeccd423b606242d8b66b6d4860e28dee93.json",
+        "source_sha256": "80aadd79531854e20747c55850419e4ecf12550809ade0d2f5e93d01e2dab6b9",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "41c2rgkj",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 203,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-cdfdfe1ff66793a7ae7c"
+    },
+    {
+      "query_id": "DRAFT-31",
+      "paper_id": "2h0gd95g",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-31|pub:02e91d2054ca0f78eb7ff1db",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_fd0e45a3414544ddd7051b25347149015b8d3016fac379ecf39b4623033b5dd4.json",
+        "source_sha256": "d7943e91e30d3206c8c81dbf4927f4efe7921c59e1589f75fe0e0654e2d2945d",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "qjkcjlv2",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 245,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-85cce91759d77ace3917"
+    },
+    {
+      "query_id": "DRAFT-31",
+      "paper_id": "qsn3kyp0",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-31|pub:501e999ea7b0829d2603f854",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_7be57e5b08b5bc6eeaa1ff9c5bcd77c952bd516d276d32b96535bfc43a096383.json",
+        "source_sha256": "1d1db69a0229d728c0cb28841737efcb19581f716055e677c6cb9d5617386fa3",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "qsn3kyp0",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 308,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-c8d2dc696cc1a2f48cc4"
+    },
+    {
+      "query_id": "DRAFT-32",
+      "paper_id": "0kexilld",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-32|id:0kexilld",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_73413cfd28001c3e4ef1d57c4e083a0304f06b06b2e5b690edb76b36efa0760d.json",
+        "source_sha256": "510969c04b15a86a4dcefacba9ae0e78b88bd3a0ddf4ab7993dc16911697f3f1",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "0kexilld",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 292,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-e688df0b7830a0ef1485"
+    },
+    {
+      "query_id": "DRAFT-32",
+      "paper_id": "qm5e3ghu",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-32|id:qm5e3ghu",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_eaa317c3a3eace9d908f563d59bdec003cc7a8e5a326143ba26b5eb0c9e0983a.json",
+        "source_sha256": "49cc954cc6c4e2cf7d8b54031222a37cfcfb6e5b1889152cc15f181a08d771b4",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "qm5e3ghu",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 266,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-3640bf2eb007e464190c"
+    },
+    {
+      "query_id": "DRAFT-33",
+      "paper_id": "4hq8dlg7",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-33|pub:298795ab8906b73a1cdeb156",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_f17608293c860c3f73ac949c8ce556c533d58451a4860d640ea51fbd75cec8bb.json",
+        "source_sha256": "e7f5d52b2019bfa6bb530e14f965ae4e864a9261710bd7b367d267b2a8195790",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "hmw0ez9i",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 213,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-bf7887aa95001f9ff379"
+    },
+    {
+      "query_id": "DRAFT-34",
+      "paper_id": "csesq7j1",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-34|id:csesq7j1",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_3d92849dc3aa930cd9651b70fd7cc6b6b750ce3282cf237689690143ad49b2e7.json",
+        "source_sha256": "e8e20056d512af9799953daa46789f39a67ae9449251c7c9f8c9871cdc7cef9a",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "csesq7j1",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 265,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-a684c81b07f3fbccaa09"
+    },
+    {
+      "query_id": "DRAFT-35",
+      "paper_id": "pkkgpl17",
+      "grade": 2,
+      "was_existing": true,
+      "target_key": "DRAFT-35|id:pkkgpl17",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/newfulltext/ics_preproof_b25afdeeb313c363825ebb04939fdc7d73bf44a086538d39a78187e5f324e0f8.json",
+        "source_sha256": "b25afdeeb313c363825ebb04939fdc7d73bf44a086538d39a78187e5f324e0f8",
+        "source_scope": "verified_full_text",
+        "source_url": "https://www.annallergy.org/article/S1081120620304336/pdf#page=2",
+        "source_document_id": "pkkgpl17",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "parent_verified_fulltext_override",
+        "override_record_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/retrieval_records/0c4830a1ce554b9b1c10bece.json",
+        "override_record_sha256": "71bc07627b5bbfd25af1bf7c83f7db7e72d5f247567be02d68691454a3367430",
+        "completeness": {
+          "substantive_body": true,
+          "body_word_count": 793,
+          "body_character_count": 5267,
+          "abstract_only": false,
+          "body_manuscript_lines_preserved": "1-66",
+          "figure_caption_manuscript_lines_preserved": "69-76",
+          "raw_web_extraction_reported_lines": 208,
+          "all_reported_web_extraction_lines_preserved": true,
+          "complete_original_PDF_claimed": false,
+          "original_PDF_binary_obtained": false,
+          "source_reported_PDF_page_count": null,
+          "missing_table_ids": [],
+          "tables_present_in_available_extraction": false,
+          "missing_figures": [
+            "Figure graphic: not visually verified; only its written legend is included."
+          ],
+          "screenshot_verification": "Attempted primary PDF screenshots for pages0,3,7; web tool returned cache miss for each. No visual geometry or image contents inferred.",
+          "limitations": [
+            "Text was recovered from the web tool cached primary PDF extraction, not PDF bytes.",
+            "The figure graphic and its machine-described relationships were excluded because screenshots were unavailable.",
+            "Full original PDF layout/page completeness and byte identity to the2020 snapshot are not claimed."
+          ]
+        }
+      },
+      "packet_id": "JG-5d486ad1c6b0cb624eca"
+    },
+    {
+      "query_id": "DRAFT-35",
+      "paper_id": "8rdz0777",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-35|pub:2c13f4d6251e0daeb18fc6f1",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_c3fd0ac0f405f87541182e70a17962dc87a947480ed79bdf918fb873442c3b8d.json",
+        "source_sha256": "16cf2632e551a4e69d9aaa7529551c5b8db3364e6f4e62c8878a33569d866526",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "8rdz0777",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 151,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-21576e0866a78e88b2f8"
+    },
+    {
+      "query_id": "DRAFT-36",
+      "paper_id": "6yx3vuh9",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-36|pub:132dd09de7390f479f86bdd9",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_f28158fd700bfd6ea54e986f6bcd109a95991734a4c1cb79716c4065852a804c.json",
+        "source_sha256": "b0a01d76ae90a11eb3c2b47997b24f5690079fe3478961216eeabc277bd9e396",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "b56qfkuy",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 229,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-79008f6fd2a74effcd7f"
+    },
+    {
+      "query_id": "DRAFT-36",
+      "paper_id": "h1h10lvt",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-36|pub:d092c3a1f840bfe2d7e4a910",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_4f55122d9aa52b5a69ac17de825b12c7b2830abf4319177f4e454b1f625b48d6.json",
+        "source_sha256": "e96454bb80dfc5efa75b02be25d15345c594255f9a53e5ee70e7778303e0cf7c",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "h1h10lvt",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 70,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-6f4c197c72579330f1dc"
+    },
+    {
+      "query_id": "DRAFT-37",
+      "paper_id": "51dtwa7n",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-37|pub:d01837045ed71fa5b4d76d6c",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_003d736a12ceda5106e7ab4b3979c8f6a9af92a757cc3f59a075f040cf2668af.json",
+        "source_sha256": "4e75c7f2028d38ef5fa2fcaf253e57e5a4bc5b2b27a57554112b0528e82f5ed6",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "51dtwa7n",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 180,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-de2ba36a8ab914cb1d6d"
+    },
+    {
+      "query_id": "DRAFT-39",
+      "paper_id": "73ic8yg6",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-39|id:73ic8yg6",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_fc85a91c21511e2ceed80b60671ccb02efa4368043d25fb21a5a797912d158bc.json",
+        "source_sha256": "d046733337e90245725fa643d30ec1787aa36303d93d0536893e9e08a2317b91",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "73ic8yg6",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 345,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-af6bc041538506160118"
+    },
+    {
+      "query_id": "DRAFT-39",
+      "paper_id": "yajhp7bb",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-39|id:yajhp7bb",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_1619cbbf56a0e1422f0ecfc118d182adffbaf98ddc5443a7aea40a4108e4cc07.json",
+        "source_sha256": "4c9fc1f8cc5df58069d7f6924bfe4e7592a4d01de717bdd49d60dfbed06d9d12",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "yajhp7bb",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 154,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-f64235cb9371a1ff2f81"
+    },
+    {
+      "query_id": "DRAFT-41",
+      "paper_id": "iolvxoxu",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-41|id:iolvxoxu",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_9a7a3a39fd9a91d21d0548f00f762aaabe8638c6aac44098a87fd805d524f745.json",
+        "source_sha256": "3ceeb15a80c9de945fcc423fd352b26ea66b17c4cc985feac93325d80f5791e0",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "iolvxoxu",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 204,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-d1548921e6aec102cb0d"
+    },
+    {
+      "query_id": "DRAFT-42",
+      "paper_id": "g17qe8fi",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-42|id:g17qe8fi",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_71cb0f7b48ec65e5d8e3140e9b1445e538e1e165fc6f76a4fe0710105aeadcfc.json",
+        "source_sha256": "01bda6abafed674216d134bb139775689b9560bda632c7b0dc2d005bc2983c4e",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "g17qe8fi",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 266,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-014c1d2e952a44d1299d"
+    },
+    {
+      "query_id": "DRAFT-43",
+      "paper_id": "9uv16ru3",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-43|id:9uv16ru3",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_e1e04bf082f0b5e3e2507e67616802e185cd549c58d36c950b611d7630d83be0.json",
+        "source_sha256": "92132a4c6daf382c607614328987e93fa7dcaba0146f63acd86396a4e62b5def",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "9uv16ru3",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 303,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-f68092cbff03b7faaffc"
+    },
+    {
+      "query_id": "DRAFT-43",
+      "paper_id": "es7h7wlk",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-43|id:es7h7wlk",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_436e3efb3893eec11b52ee86ef52db3dee1015c953ff899f78690d1a5f1b8c2d.json",
+        "source_sha256": "b92187573804d6f4328d0441c292a4ea03a581314e7a89c8b8a393be5055b5e2",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "es7h7wlk",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 177,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-f4eb244d68ab9a36737c"
+    },
+    {
+      "query_id": "DRAFT-43",
+      "paper_id": "xv9ga0pv",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-43|id:xv9ga0pv",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_a91ff84e0ed50fcc51d23f10470dc8b4e3a94cda919f2c8859f9fd5eabf097d8.json",
+        "source_sha256": "7e8cbedcb72a608c2b5acdc1d8ac417158b570bdda292d5bc9436c9fab1ff069",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "xv9ga0pv",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 293,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-2577ef80561743c8fa1f"
+    },
+    {
+      "query_id": "DRAFT-44",
+      "paper_id": "hj7vz4kv",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-44|id:hj7vz4kv",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_f1929d88114e0948b0edb1bce874baa7729ef0c23896e31489f7dcbc8b681af4.json",
+        "source_sha256": "f6e4b183889f1119ed841707bac16c49e3e7f204d755fe7e612b722d4b95819d",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "hj7vz4kv",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 199,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-c56db01c65882fff9526"
+    },
+    {
+      "query_id": "DRAFT-44",
+      "paper_id": "1lfm24wz",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-44|pub:f94ae9f103f1259af02b9442",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_1d1189941508d14c6e48693572efaae3839b3251a3d6f5790def8c84fa4a9e78.json",
+        "source_sha256": "ffb1522f7e10ab0616a49d6515b158fc58e561e7e7df37f682b91066412eefbe",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "1lfm24wz",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 241,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-a1cb63fbfc2aa343cac4"
+    },
+    {
+      "query_id": "DRAFT-46",
+      "paper_id": "qov24scu",
+      "grade": 2,
+      "was_existing": false,
+      "target_key": "DRAFT-46|pub:07b664630da569d9921b3643",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_d539c64d691488756f6217a0309838628751f4725b191b5450f69e7f977c31a8.json",
+        "source_sha256": "a365ddf447f694072b3e7751f93c88347f2a5a645405b5220c5b8b95b6968106",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "qov24scu",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 99,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-8f7e0bf9552374a1d41d"
+    },
+    {
+      "query_id": "DRAFT-47",
+      "paper_id": "ahhieeop",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-47|id:ahhieeop",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_ab8512d37253a4ad0c1d9ad289b2a09cef4663c2bcbfd209f296dd16ed74cb5d.json",
+        "source_sha256": "1275d1d9fea73149d1e940b8d437ed2ae9c59bfe5845c818e0507a1519097788",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "ahhieeop",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 178,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-2a0f717309202ea4f0fb"
+    },
+    {
+      "query_id": "DRAFT-48",
+      "paper_id": "jntrjg8u",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-48|id:jntrjg8u",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_4dec843185bd5cc1060fcc073231056be31697aaad9e64c7b2c83457dcb81952.json",
+        "source_sha256": "8c1bbacbe8465fba479c8aafd0f9b89934be019334be8b8cc5794ba15949c20e",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "jntrjg8u",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 282,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-4a50ab211ce1fcc631fd"
+    },
+    {
+      "query_id": "DRAFT-49",
+      "paper_id": "dbt8h1u8",
+      "grade": 0,
+      "was_existing": false,
+      "target_key": "DRAFT-49|pub:4b7c7ef09c1c0a9e9ae3dbbb",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_4b4f295be1d5c74caf17f76b5eca36455e5ee28feb92383b631571073e367972.json",
+        "source_sha256": "079b15715fade2970750a087f4391299eb68ecba96fa91b48768facd31195231",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "dbt8h1u8",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 321,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-25af797a65c9076c9b05"
+    },
+    {
+      "query_id": "DRAFT-50",
+      "paper_id": "1qw1mnkb",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-50|id:1qw1mnkb",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_cffed016720905a5cc38f18686d1df134154a9da84f7144f85e4ee893fe2d9ea.json",
+        "source_sha256": "99e241b8c24064ade07395d954428452d1826b45a6baf2f08c6e4fbf6a932c85",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "1qw1mnkb",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 258,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-828f6cd6b9162cf961c8"
+    },
+    {
+      "query_id": "DRAFT-50",
+      "paper_id": "9lc89qgh",
+      "grade": 1,
+      "was_existing": false,
+      "target_key": "DRAFT-50|id:9lc89qgh",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_742cf1f388b0beea21f967bf79f106ed533a9783bb4c632ca8de03a19e5c334d.json",
+        "source_sha256": "dfe6db02769fd6d430b304e7b3885dff1486f5ff0f4bc658baeaae895b38797e",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "9lc89qgh",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 260,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-aeea62e702239c007acd"
+    },
+    {
+      "query_id": "DRAFT-50",
+      "paper_id": "co5g4gls",
+      "grade": 0,
+      "was_existing": true,
+      "target_key": "DRAFT-50|pub:92807a4406ab931863c3ed66",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_612d44a130847ff203e41b84e1eefc5fe3d78eaae424b2164c46110d078241f7.json",
+        "source_sha256": "9cca996844b62153d7ac3edf747e2e87591bda33e98b0bc21f837f8ecee985ce",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "co5g4gls",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 284,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-305e7a5828a0252959d9"
+    },
+    {
+      "query_id": "DRAFT-50",
+      "paper_id": "znloacap",
+      "grade": 0,
+      "was_existing": true,
+      "target_key": "DRAFT-50|pub:92807a4406ab931863c3ed66",
+      "source": {
+        "source_path": "TREC-COVID/results/publication_dedup_v1/full50_judging_v1/sources/abstract_612d44a130847ff203e41b84e1eefc5fe3d78eaae424b2164c46110d078241f7.json",
+        "source_sha256": "9cca996844b62153d7ac3edf747e2e87591bda33e98b0bc21f837f8ecee985ce",
+        "source_scope": "title_and_abstract",
+        "source_url": null,
+        "source_document_id": "co5g4gls",
+        "identity_verified": true,
+        "version_verified": true,
+        "source_origin": "verified_original_corpus_alias",
+        "completeness": {
+          "abstract_present": true,
+          "abstract_words": 284,
+          "full_text_available": false
+        }
+      },
+      "packet_id": "JG-305e7a5828a0252959d9"
+    }
+  ],
+  "protocol": {
+    "status": "prospective_top10_unknown_only_evidence_extension",
+    "baseline_labels": "TREC-COVID/results/top10_fulltext_followup_v1/ai_relevance_judgments_v3.json",
+    "baseline_labels_sha256": "5521cb86f8febe8dd887716b6086fe94982baa11c7dc0c9acc03a5312da3ac1c",
+    "frozen_guides": "TREC-COVID/results/ai_judging_full_v1/effective_guides.json",
+    "frozen_guides_sha256": "128d6d9cb609d41be93316f398742d6506c8c84b99c2b3d68948a9e630f86148",
+    "publication_groups": "TREC-COVID/results/publication_dedup_v1/grouping_v2/groups.json",
+    "publication_groups_sha256": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+    "eligibility": "Union of raw Haiku top10 and top10 after stable publication collapse of each full100 ranking, for both fixed variants.",
+    "known_label_policy": "An agreeing known alias grade resolves a publication; conflicting known alias grades remain unknown and are excluded from new grading.",
+    "source_policy": "Prefer prior identity/version-verified full text. Otherwise use the most informative original corpus abstract from a verified publication alias. Never grade from title or search snippets alone. Insufficient evidence stays null. A null abstract judgment may be supplemented by verified full text.",
+    "preservation": "Every existing non-null judgment and every non-target row is preserved exactly; all old pairs retained. Old source files, labels and rankings are read-only.",
+    "masked_judging": "One immutable query/publication packet; no ranks, method, corpus IDs, source URL or old labels. AI-only; no human validation.",
+    "no_new_inference_or_paid_API_calls": true
+  },
+  "original_non_null_sha256": "1d202b9a9c8546bf5381144e860db631f060799bb65f60315eb2a918d4976b93",
+  "baseline_labels_sha256": "5521cb86f8febe8dd887716b6086fe94982baa11c7dc0c9acc03a5312da3ac1c",
+  "output_labels_sha256": "9291fea81b3152696c8008034ebb2f42a482fbc5e06e429553839878ea6e59ad",
+  "ranking_inputs_sha256": {
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-01_reference.json": "c6b7c382bb87e2d2977285573029d48becf3f44cb55ee24c2462e1f3f7b4c9db",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-01_deduplicated.json": "c95cbd273c414242a7a7b4fb6841467aae7146b64aa79fb9a8bbac06816ec91b",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-02_reference.json": "501973d659b047cc2f17d7106254c5cfaeebc065fe6f291f2697a30df57d9f1d",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-02_deduplicated.json": "ebe1267323a73ce929e0427254a399d7e4f2bd03e7c0283e8268a3da44b62ba1",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-03_reference.json": "3f1d6cdd78aa92df134993b2403a651d5438b33b3ff1cccbe3aa802c330296ea",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-03_deduplicated.json": "57285046fc8573551a5d4b30b18d3bba528c126bc3bfbec25d2f2821cc06ee08",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-04_reference.json": "cea79671b2048aa3b097e105f345bc69b43c68982a8a25c478f0f60e6624e044",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-04_deduplicated.json": "00fcf0f8e4646211b23c640f8e8fe319ae0c4a4ae964613ce02b267dfe096707",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-05_reference.json": "1c799c470288d87091df6c875fb0a89dc057cfc0a3f32f9b125641bee59e5c7c",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-05_deduplicated.json": "255f7bcc276e29e7da05b89a43c63c7ed371f49f98670269b7cef1ae434df600",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-06_reference.json": "32681b9217669b36f2731af0c2cfe745347361413ce4193fe3afb2606613e5ca",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-06_deduplicated.json": "5c6f1f9ea91fa3532ce36e31138cb5aedb6cca9e672bfafc82155125d61aa233",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-07_reference.json": "b67e3d622344283e80dbb875896951814d7ff9ca547df57de5b1db3675b816b2",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-07_deduplicated.json": "9f342f12caa5e8f5f78583cb367fe0059320f0b3fa3ce860d23aea903d19ec2e",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-08_reference.json": "d0ab30449f6437e4c52fb4697485498befb2704f2498211db444f3b1d866d8b4",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-08_deduplicated.json": "6c97f2a1f988f5f174b0443bc24e2fb2455098daa06d172d251648197a11c0d1",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-09_reference.json": "df023544ce3caa4653117c6e578aafd0c2d34c65a3138069b7527f073f94873f",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-09_deduplicated.json": "80bc71e84e0baa0fd87cf8d52ff1d832e3cc44574a11a2378e980de70a47c49a",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-10_reference.json": "7de068f8a7f2d8ff94e7fbe602eb343e1706e5f9f033a5c8842dc703ee957300",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-10_deduplicated.json": "4db4bb096449abd7425219c2c9606d940c42dcbcb1c569ae0be132b5d167964d",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-11_reference.json": "efd3bbc201146318dbc0e3b43fcc4bc71f093560b6c8117aed3711a135cf52c7",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-11_deduplicated.json": "9082e750e4cf49c54681b5b0d730861cf2fbe6eb3894a22a4ee06ad3f65c1bdb",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-12_reference.json": "e9f958cd0427b4f333e87fe77e33e196ca9c2202cbafc7beea74386b2285ae57",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-12_deduplicated.json": "b2e49d922995f245c29a275f9dda70bfcd447185b09276eeda755a949807e553",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-13_reference.json": "c885386838073ccb0fbbf002a1f7e7ec58474ae897d8ad232dd33ef20a73db69",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-13_deduplicated.json": "f7c662c0686738ac0c82ab6fa48ba98c7078c0aca53b56e2b594558f2f04923f",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-14_reference.json": "d2b3d604283407215d8a9126c6b65bfbc284a5ba07988ad3b0384f0c4b88f52d",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-14_deduplicated.json": "20145b907d9dabe725e5baf73b2229cdddc2aa598246300ec7fe7e9893e667bb",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-15_reference.json": "a91138a1a9e6c2d0bd2b91f16acc35196f94ac432c7375a7e221af70384a6af5",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-15_deduplicated.json": "b55667d80c7ccc61438a5fe3e7b5b2f9143d03759ca2ac78f0f38331bce52a2f",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-16_reference.json": "11cc400c4e2c29510a758d6b77b7b49e354a6405bfba5ec23b4127701bb18c2c",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-16_deduplicated.json": "3cb73fe3974b48a8ee2d21eba5c324be19484dc2567284186927c769ef01596c",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-17_reference.json": "20dd95b682d1cb577c4ff6fb2d3a7f31752e3fe3fad2bf725189681af0b52d6a",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-17_deduplicated.json": "0679d12ec11d82cb7b48fe5bfe2c6b89722c5ebaaffc808c813c887bcebf5a2f",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-18_reference.json": "43d2aec389896e8535f65b7526d2d1f1203d1fe45b935244cbf2e66f6d3774e0",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-18_deduplicated.json": "e5a441674a5218e39b13e51d0a1d31c6506873e7d764b8d103c9130f4adc8124",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-19_reference.json": "cb9818818f0cbb8393f81cc105b95b7380bc972eb4dd5936061caab378bc58e0",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-19_deduplicated.json": "19c163a2ee66929ae13c2d0387c1f745bd13f8687ba8a40be2a8d78dfa61022f",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-20_reference.json": "0c1e93a09fd6bad8bb96e66068bff0279ad5678ff866b8282dddeb8d92ecf77c",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-20_deduplicated.json": "57cfdf095ea8fa0a48401be2ecf07e7afefab352cba378fa8e8887ccf45aa251",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-21_reference.json": "d5ab5f921a9bea00f71ae44e4aea42f8f0fd522e549e5f536e57e8ae995d92bb",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-21_deduplicated.json": "a512f276c8054cc317cb4a0dc9fa2ea2dd7176952a10036528d0028710ba8124",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-22_reference.json": "cbdef8121b57cdbbef2e0a87824ada7c23dc89a1fafaa7eeddb680df38b179bf",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-22_deduplicated.json": "657193d0a6eeff98696ef22328c48a9c56f9ff58691cae78650664f394333c19",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-23_reference.json": "c38b90b638f1b28493d530be39a188feef742ee0d0d88bbda8fab2076bed7bec",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-23_deduplicated.json": "d97e9bbcd60f115fa8204353473222b210ed6b77bb0148b60a4139f8c47d7e4d",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-24_reference.json": "e788d9b377ef28c2a6df6884d92f26bb85cbf9d9e94cb9ec6999127c752b90fc",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-24_deduplicated.json": "67ca8958d44b600d28efb6341be048e120df7c84066503324e40f9314a4cf229",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-25_reference.json": "efb57b23b34d79a236a194142f23b61547330dcfcf958bd4769ed9398a3b6bf5",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-25_deduplicated.json": "61cae8b062c0d3c5287dfd57945df2a7f11fbdfa851c4a1a320233e642ed5508",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-26_reference.json": "878aa2e6fab961de2e5f775369c59d03045273d5375c4dfdceddd2e8c964164d",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-26_deduplicated.json": "7209d5ab9f6aea0621af4c3a5ee39574f0485208c28772570ca2c4a573629db8",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-27_reference.json": "fd1ae5b9f7ac2c691af7ed873e254cde136491a6a586e51799926812493aee00",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-27_deduplicated.json": "9ec845e3d787b0e6b4a52ac4bfcd44cbce4de27e8166e7ca9ed95ae050a689f1",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-28_reference.json": "3f8875d42bb23b44868bf63a5d1c8e7787ef4409ed49608662e7f4cf9996147e",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-28_deduplicated.json": "660c166cd579e0fb3342d09a85e4eac110fcccadbcc25b23eefa6986f1d94c34",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-29_reference.json": "7f7f75c074b04c4dd458367bbbf9e89da1b8443bc0e962ae262822e0becb9ae6",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-29_deduplicated.json": "ebf893c52d97fd01564121a2f119fa00f43d828957b6607bc440073fa42bbc6f",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-30_reference.json": "4e0ebba89e77427fbc010e2f5dbbed278fe2e4620c7fd6664156fda4f957811a",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-30_deduplicated.json": "bbbbe27d930653ca17513b2e64fca6920bf845f44d52fdee96023a64ed896f7f",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-31_reference.json": "40809535e80dccc9c6a29fa4527e3bd6688a064f3bf07601b955a658e9355f83",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-31_deduplicated.json": "035c1c3b0543d788b9c5bb7ab3ef2fd8574547d4f4272339317ca90f35483a16",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-32_reference.json": "bbed1cb2f212b255cef3a375c4f46d41000d1976979ef2d81310b590ea13c26f",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-32_deduplicated.json": "6b13ad8757b00f2f108e6567ed3ed727a6f1564e4e0a4d107732a9c182aed723",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-33_reference.json": "38c8c96b4c9ccba48f103f966fdca3db6d96477bd1e4ee6a582f2d27f9c90953",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-33_deduplicated.json": "bbc375c3cc0f8c4195f75eeb4a2aab22945c72ff8a190611ea29980a53a837e0",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-34_reference.json": "e092805a8cfe15ea95384bc630d0d94f84ade714e8f13f669fbbdc04ca66e45d",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-34_deduplicated.json": "1071e60b034fa0c65399b2344cec7d2a6b43a777686d578755857673be487b8a",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-35_reference.json": "28b2976c1421b8b57949c97eb0706d9f6626309790c64dffda71d93d6e2d0105",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-35_deduplicated.json": "9c4df875160909a01a08523fb17d5e01f766fd40a2d9ce54a2c3ffcbb5325c02",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-36_reference.json": "1492f71b207f09ac75547fa41419126723a237bc67c17b492e858f074bb6b140",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-36_deduplicated.json": "318517a4dab8eddcca8f827275807da761ff07851bc0d88c146a74f261e37e12",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-37_reference.json": "075d39f94e5a102cf2cf619ac03601a6b965abd1a092a85f062b8f2ed1aebf72",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-37_deduplicated.json": "eb7ae56b274904dff5f54ca7f03f830035323672da7d5108b245a70fad039b1a",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-38_reference.json": "de4c40df672bcdbd20e814c6ab7fd167c98f8eeb3255b2217d27f58c4d8e1666",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-38_deduplicated.json": "330db6100cdf9e7f0e6e33853c0bb702e88d6f88b39d79dd72a9bc51bba189bb",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-39_reference.json": "3e334ede4b086bfa384d1dfefad35701afa3062b4bd1c705619e6df4ae0ec501",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-39_deduplicated.json": "30ea275c47f965b8d43d6923415d3275282a9317a336e9380968e258cdc2c4fe",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-40_reference.json": "b0c99b465a78284fa6e8a994ea9a0ac75107b9e3970f9e12cc213f53541a4868",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-40_deduplicated.json": "e6cf0fd08e194ce2c8b6321b82f5a761a8f60ebf0602058ec411d1f3e7523d31",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-41_reference.json": "f4b5ad5c2f83929e014eede0190964a0fcbf024bd9334da2602b965268747377",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-41_deduplicated.json": "e7611f20f678544e1ff933cf7d6107fd10e84fc776b3496a1e337e55e88bd346",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-42_reference.json": "b9a4f7855d983965a70393be7696e4ae3b64048f6c1b4d3d468324cfe71f6490",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-42_deduplicated.json": "f929d07ed50f310e622797e614855f328d1512e270a8455089d92f7e3e12de89",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-43_reference.json": "5ce0e220876783b38fdc99d7eff1e141bb5c3d14a80d802f74694a6ab4e01609",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-43_deduplicated.json": "fdfe3e71d7a11e49702c54a45aad0b19145d7ea97e436c84319874ea64277408",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-44_reference.json": "fddf3456584b45964a8a05fa0a13e8ac64a22871c48ade55a80b99decda3aca7",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-44_deduplicated.json": "f3315a38c92b88f9976eb2fbaa9e8195f9c5b6fa7247c68d3224af01437bee7b",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-45_reference.json": "82a49ccf44d1d295df87e300c09d0a5941fbcd224e7976fc3056aba354dbef47",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-45_deduplicated.json": "60d287d2b29ae4fd5c25e18858071f3d2760e90b494a747438eae55f5974c308",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-46_reference.json": "a5a421efb783740e1e6edd100e2b5904e4a6b9cb015ad0c22c10a59e7a6b456a",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-46_deduplicated.json": "17916b6eef716af0fc84e37496a63483eeb0854ea38b24fbd3a01dcfb05d6486",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-47_reference.json": "ccc2f8ffee37aae72eed89e6992f5d91be8d2563e4bb83578c1954cd61558763",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-47_deduplicated.json": "b7cb4ebc6b112e957f05f4579bcb912fe0bf910a2e1dd68081e01b4212d4eba4",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-48_reference.json": "e8f8efb861b886ad7f5c7a8f9d99a71357eab553886d5b2ea1787207f3e91a29",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-48_deduplicated.json": "4a1f742e28c751297c585b8882473a152f8126895734cc8cce67d578933af1d9",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-49_reference.json": "99a5b954aa3ca18e616ed2c65b549d3d648d7950785b8c19beea56e2e773cf59",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-49_deduplicated.json": "f0d9bdc6ad1412462b04779b17fa9cfbbed453b47ae7951a95fb5806d657331e",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-50_reference.json": "08d1047a3ed1bc998f855640fa8c2dc89f9d8e4e50d3aeb3fe00e70e04e5bda2",
+    "TREC-COVID/results/publication_dedup_v1/full50_v1/queries/DRAFT-50_deduplicated.json": "8a094f93b571d59292b9fd5fde2b10a8a8642c012c83ce56ca5e657b0a9e3788"
+  },
+  "source_index_sha256": "0a7b3d6fa9e5d5c163bbf9ba24827294ca1278dd929ef3f9489d0abc0fa33c26",
+  "private_packet_mapping_sha256": "3f825aeb5861b686adbc0c282abe5e1e8dae4c7f712dad3da0fcdb1e1cffc1fe",
+  "workflow_sha256": "8ee6e20c497f98ea107f399a92cbf3e313dedb76d8e84984c476e16b5467a0c4",
+  "assessor_type": "AI",
+  "human_validated": false,
+  "paid_API_calls": 0
+}

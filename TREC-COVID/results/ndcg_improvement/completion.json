@@ -1,0 +1,17 @@
+{
+  "status": "bounded_experiments_complete",
+  "configurations_evaluated": 10,
+  "target_ndcg": 0.9,
+  "target_reached": false,
+  "best_quality_ndcg": 0.7795767489410621,
+  "fast_candidate_ndcg": 0.743740845641755,
+  "streamlit_promoted": false,
+  "test_status": {
+    "lexical_tests": 2,
+    "neural_tests": 1,
+    "live_requests_verified": 150,
+    "lexical_reload_queries_verified": 50
+  },
+  "preservation_verified": true,
+  "evaluation_status": "exploratory_reused_topics"
+}

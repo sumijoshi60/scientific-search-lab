@@ -1,0 +1,21 @@
+{
+  "queries": 50,
+  "candidates_each": 100,
+  "output_rows": 5000,
+  "weights": {
+    "ettin68": 0.5,
+    "ettin32": 0.25,
+    "bm25": 0.25
+  },
+  "rrf_k": 60,
+  "candidate_identity_and_finite_scores": true,
+  "fusion_scores_checked_with_exact_fractions": true,
+  "library_metrics_agree_with_direct_arithmetic": true,
+  "saved_control_metrics_reproduced": true,
+  "sentinel_rows_omitted": 2,
+  "protected_files_checked": 199,
+  "changed_existing_files": [],
+  "no_model_inference": true,
+  "no_live_version_built": true,
+  "streamlit_unchanged": true
+}

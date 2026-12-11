@@ -1,0 +1,19 @@
+{
+  "status": "comparison_complete",
+  "weights_compared": [
+    50,
+    60,
+    75
+  ],
+  "selected_ettin_percent": 75,
+  "ndcg": 0.8179628989850934,
+  "ndcg_delta_vs_ettin_alone": 0.0028699092498868984,
+  "improvement_interval_vs_ettin_includes_zero": true,
+  "strongest_mrr_ettin_percent": 60,
+  "live_complete_requests_verified": 150,
+  "cached_rankings_verified": 150,
+  "original_files_unchanged": 279,
+  "apps_changed": false,
+  "above_0_90": false,
+  "evaluation": "Exploratory reused50topics"
+}

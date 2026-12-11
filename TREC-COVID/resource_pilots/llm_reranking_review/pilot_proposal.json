@@ -1,0 +1,57 @@
+{
+  "status": "proposed_not_executed",
+  "issue": "ENG-29",
+  "recommended_model": "google/gemma-4-31b-it:free",
+  "alternative_api": "nvidia/nemotron-3.5-super-vl:free",
+  "local_backup": "ggml-org/Qwen3-1.7B-GGUF/Qwen3-1.7B-Q4_K_M.gguf",
+  "local_weight_bytes": 1282439264,
+  "local_runtime_memory_and_speed_measured": false,
+  "query_ids": [
+    "1",
+    "12",
+    "25",
+    "38",
+    "50"
+  ],
+  "selection": "Same five fixed resource-pilot IDs, not selected for best expected gains",
+  "inputs": "Current best68M/BM25 fusion top20 original titles and available abstracts; no relevance labels",
+  "prompt_sizes": {
+    "1": {
+      "paper_text_characters": 22425,
+      "rough_tokens_at4chars_each": 5606,
+      "exact_tokenizer_measurement": false
+    },
+    "12": {
+      "paper_text_characters": 23928,
+      "rough_tokens_at4chars_each": 5982,
+      "exact_tokenizer_measurement": false
+    },
+    "25": {
+      "paper_text_characters": 36022,
+      "rough_tokens_at4chars_each": 9006,
+      "exact_tokenizer_measurement": false
+    },
+    "38": {
+      "paper_text_characters": 28021,
+      "rough_tokens_at4chars_each": 7005,
+      "exact_tokenizer_measurement": false
+    },
+    "50": {
+      "paper_text_characters": 26883,
+      "rough_tokens_at4chars_each": 6721,
+      "exact_tokenizer_measurement": false
+    }
+  },
+  "proposal": "One fixed relevance instruction, request a permutation of20 temporary IDs only; disable thinking where supported; validate no missing, unknown or duplicate IDs; keep ranks21-100 unchanged. No query-specific prompts or external tools.",
+  "stability": "Two predetermined input orders per query to detect position sensitivity; record both, do not select the better output using qrels",
+  "max_initial_requests": 10,
+  "request_policy": "Recheck exact free model pricing and account quota before requests; explicit fixed model, no paid or random-model fallback. Record model/provider/parameters, prompt hash, raw response, usage and latency.",
+  "quality": "Evaluate nDCG@10, Recall@100, MRR@10 only after ranking; reused topics exploratory, five-query sample not proof of overall quality",
+  "timing": "Measure API added-stage latency including observed retries/waits separately from cached candidate preparation. Do not call API-only timing full search latency or sum unrelated sessions as measured total.",
+  "benchmarks": [
+    "Current best75%68M/25%BM25 saved results",
+    "Saved TinyBERT results to address ENG29; input pipeline differs so label system comparison"
+  ],
+  "authorization_boundary": "Research only this turn; no LLM installation, model-weight download, service provisioning or inference calls; implementation/pilot not yet started",
+  "environment_key_present": false
+}

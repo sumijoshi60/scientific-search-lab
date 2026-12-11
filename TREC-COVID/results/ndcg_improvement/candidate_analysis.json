@@ -1,0 +1,32 @@
+{
+  "selected_lexical": "positive_multifield",
+  "base_metrics": {
+    "current_hybrid100": {
+      "nDCG@10": 0.6254947636470951,
+      "Recall@100": 0.09960567862337834,
+      "MRR@10": 0.8640000000000001
+    },
+    "new_lexical100": {
+      "nDCG@10": 0.6951179135533995,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9333333333333332
+    },
+    "new_hybrid100": {
+      "nDCG@10": 0.6913653420005853,
+      "Recall@100": 0.11596657154201669,
+      "MRR@10": 0.8723333333333332
+    },
+    "new_lexical200": {
+      "nDCG@10": 0.6951179135533995,
+      "Recall@100": 0.12302372576460044,
+      "MRR@10": 0.9333333333333332
+    }
+  },
+  "oracle_ndcg_at10": {
+    "current_hybrid100": 0.951880104483172,
+    "new_lexical100": 0.9888064420910558,
+    "new_hybrid100": 0.9826904967427224,
+    "new_lexical200": 0.9926969385973056
+  },
+  "oracle_warning": "Judgment-based candidate ceiling only, not an implemented model score"
+}

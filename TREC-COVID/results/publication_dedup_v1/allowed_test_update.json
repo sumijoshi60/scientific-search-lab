@@ -1,0 +1,6 @@
+{
+  "path": "TREC-COVID/test_usefulness_feedback.py",
+  "original_sha256": "596fdf80e2dde610fa83222ef8aae95152872383b58abfe644e315fae68c8a45",
+  "backup": "previous/test_usefulness_feedback.py",
+  "reason": "Mock the new app engine factory instead of its original parent class; feedback behavior assertions remain unchanged."
+}

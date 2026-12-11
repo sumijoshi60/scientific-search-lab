@@ -1,0 +1,12 @@
+{
+  "status": "pilot_complete_with_secondary_validation_failure",
+  "completed_at_utc": "2026-11-26T16:38:19.070371+00:00",
+  "primary_queries": 5,
+  "valid_primary": 5,
+  "secondary_attempts": 5,
+  "valid_secondary": 4,
+  "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+  "prior_gemma_attempts": 3,
+  "live_version_built": false,
+  "recommendation": "Keep current best; small-sample gains require larger evaluation and reliability handling"
+}

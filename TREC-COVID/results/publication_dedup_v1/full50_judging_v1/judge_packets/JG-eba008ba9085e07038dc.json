@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-eba008ba9085e07038dc",
+  "title": "Low Utility of Repeat Real-Time PCR Testing for SARS-CoV-2 in Clinical Specimens",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 56,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Abstract: In a multicenter cohort of 22,315 patients tested for COVID-19, 1676 (7.5%) had repeat testing via real-time PCR following an initial negative test. Of those retested within seven days of their first negative test, only 2.0% had a positive result. This suggests that repeat testing from the same source is unlikely to provide additional information."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-02",
+      "question": "How soon after exposure is a PCR test likely to pick COVID up?",
+      "guide": {
+        "query_id": "DRAFT-02",
+        "question": "How soon after exposure is a PCR test likely to pick COVID up?",
+        "information_need": "When PCR becomes able to detect infection after exposure.",
+        "grade_2_fully_relevant": "PCR detectability or false-negative rates by time since exposure; an explicit timing model or directly applicable testing-timing guidance also qualifies.",
+        "grade_1_partly_relevant": "Time since symptom onset without a clear exposure link, or PCR accuracy without timing.",
+        "grade_0_not_relevant": "Only incubation symptoms, quarantine duration, or laboratory turnaround speed."
+      }
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "examples": [
+    {
+      "query_id": "9",
+      "query": "how has COVID-19 affected Canada",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.20418848167539266,
+          "nDCG@10": 0.3787833386759354,
+          "RR@10": 0.5
+        },
+        "nemotron_single": {
+          "Recall@100": 0.20418848167539266,
+          "nDCG@10": 0.6029875921795632,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "u8hogdyf",
+          "title": "Has the COVID-19 Pandemic Affected MPs\u2019 Representational Activities?",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 1,
+            "nemotron_single": 8
+          }
+        },
+        {
+          "document_id": "54obt430",
+          "title": "Assessing the burden of COVID-19 in Canada",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "nemotron_single": 1
+          }
+        },
+        {
+          "document_id": "ieobv7q8",
+          "title": "COVID-19 in Canada: Predictions for the future and control lessons from Asia",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 3,
+            "nemotron_single": 2
+          }
+        },
+        {
+          "document_id": "lz0chxab",
+          "title": "The impact of COVID\u201019 on food retail and food service in Canada: Preliminary assessment",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 4,
+            "nemotron_single": 17
+          }
+        },
+        {
+          "document_id": "kgifmjvb",
+          "title": "Tracking the origin of early COVID-19 cases in Canada",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 5,
+            "nemotron_single": 15
+          }
+        },
+        {
+          "document_id": "vwwt70mo",
+          "title": "Canada needs to rapidly escalate public health interventions for its COVID-19 mitigation strategies",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 18,
+            "nemotron_single": 3
+          }
+        },
+        {
+          "document_id": "9hbgn66l",
+          "title": "Temporal estimates of case-fatality rate for COVID-19 outbreaks in Canada and the United States",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 20,
+            "nemotron_single": 4
+          }
+        },
+        {
+          "document_id": "4v3d86h3",
+          "title": "Novel Coronavirus, Old Partisanship: COVID-19 Attitudes and Behaviours in the United States and Canada",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 7,
+            "nemotron_single": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "1",
+      "query": "what is the origin of COVID-19",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.07378335949764521,
+          "nDCG@10": 0.4607020564154558,
+          "RR@10": 0.5
+        },
+        "nemotron_single": {
+          "Recall@100": 0.07378335949764521,
+          "nDCG@10": 0.6636532980006349,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "kgifmjvb",
+          "title": "Tracking the origin of early COVID-19 cases in Canada",
+          "judgment": 0,
+          "ranks": {
+            "current_best": 1,
+            "nemotron_single": 17
+          }
+        },
+        {
+          "document_id": "1mjaycee",
+          "title": "COVID-19 infection: Origin, transmission, and characteristics of human coronaviruses",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "nemotron_single": 6
+          }
+        },
+        {
+          "document_id": "dv9m19yk",
+          "title": "[What is the origin of SARS-CoV-2?]",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 3,
+            "nemotron_single": 1
+          }
+        },
+        {
+          "document_id": "wmfcey6f",
+          "title": "Tracking the origin of early COVID-19 cases in Canada",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 4,
+            "nemotron_single": 18
+          }
+        },
+        {
+          "document_id": "3ll2tlzr",
+          "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19)",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 5,
+            "nemotron_single": 7
+          }
+        },
+        {
+          "document_id": "75773gwg",
+          "title": "Zoonotic origins of human coronavirus 2019 (HCoV-19 / SARS-CoV-2): why is this work important?",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 16,
+            "nemotron_single": 2
+          }
+        },
+        {
+          "document_id": "4dtk1kyh",
+          "title": "Origin of Novel Coronavirus (COVID-19): A Computational Biology Study using Artificial Intelligence",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 9,
+            "nemotron_single": 3
+          }
+        },
+        {
+          "document_id": "utsr0zv7",
+          "title": "The Human Coronavirus Disease COVID-19: Its Origin, Characteristics, and Insights into Potential Drugs and Its Mechanisms",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 7,
+            "nemotron_single": 4
+          }
+        },
+        {
+          "document_id": "1c47w4q5",
+          "title": "Origin, Potential Therapeutic Targets and Treatment for Coronavirus Disease (COVID-19)",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 8,
+            "nemotron_single": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "3",
+      "query": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.05732484076433121,
+          "nDCG@10": 0.9305687780632227,
+          "RR@10": 1.0
+        },
+        "nemotron_single": {
+          "Recall@100": 0.05732484076433121,
+          "nDCG@10": 0.8155721639306736,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "wfftfkam",
+          "title": "COVID\u201019 is milder in children possibly due to cross immunity",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 1,
+            "nemotron_single": 9
+          }
+        },
+        {
+          "document_id": "rs79r7kc",
+          "title": "Protective immunity after COVID-19 has been questioned: What can we do without SARS-CoV-2-IgG detection?",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 2,
+            "nemotron_single": 10
+          }
+        },
+        {
+          "document_id": "rsz7ch2a",
+          "title": "Protective immunity after COVID-19 has been questioned: what can we do without SARS-CoV-2-IgG detection?",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 3,
+            "nemotron_single": 11
+          }
+        },
+        {
+          "document_id": "01q4pu9k",
+          "title": "Cross-immunity between respiratory coronaviruses may limit COVID-19 fatalities",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 4,
+            "nemotron_single": 4
+          }
+        },
+        {
+          "document_id": "buwz6lu3",
+          "title": "Lack of cross-neutralization by SARS patient sera towards SARS-CoV-2",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 5,
+            "nemotron_single": 14
+          }
+        },
+        {
+          "document_id": "t3sjv4hv",
+          "title": "SARS-CoV-2 infection protects against rechallenge in rhesus macaques",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 14,
+            "nemotron_single": 1
+          }
+        },
+        {
+          "document_id": "car394ou",
+          "title": "SARS-CoV-2 infection protects against rechallenge in rhesus macaques",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 13,
+            "nemotron_single": 2
+          }
+        },
+        {
+          "document_id": "7jwhypgs",
+          "title": "Cross-reactive neutralization of SARS-CoV-2 by serum antibodies from recovered SARS patients and immunized animals",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 9,
+            "nemotron_single": 3
+          }
+        },
+        {
+          "document_id": "ygwdldae",
+          "title": "Immunization with the receptor\u2013binding domain of SARS-CoV-2 elicits antibodies cross-neutralizing SARS-CoV-2 and SARS-CoV without antibody-dependent enhancement",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 17,
+            "nemotron_single": 5
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "18",
+      "query": "what are the best masks for preventing infection by Covid-19?",
+      "metrics": {
+        "current_best": {
+          "Recall@100": 0.10987261146496816,
+          "nDCG@10": 0.94497705842548,
+          "RR@10": 1.0
+        },
+        "nemotron_single": {
+          "Recall@100": 0.10987261146496816,
+          "nDCG@10": 0.9305687780632227,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "j0lpy07l",
+          "title": "Masks for Prevention of Respiratory Virus Infections, Including SARS-CoV-2, in Health Care and Community Settings: A Living Rapid Review",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 1,
+            "nemotron_single": 1
+          }
+        },
+        {
+          "document_id": "f4sd7vbi",
+          "title": "Use of N95, Surgical, and Cloth Masks to Prevent COVID-19 in Health Care and Community Settings: Living Practice Points From the American College of Physicians (Version 1)",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 2,
+            "nemotron_single": 3
+          }
+        },
+        {
+          "document_id": "kshjqsdj",
+          "title": "Masks for Prevention of Respiratory Virus Infections, Including SARS-CoV-2, in Health Care and Community Settings: A Living Rapid Review",
+          "judgment": 1,
+          "ranks": {
+            "current_best": 3,
+            "nemotron_single": 2
+          }
+        },
+        {
+          "document_id": "3ttcfhm3",
+          "title": "Comprehensive review of mask utility and challenges during the COVID-19 pandemic.",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 4,
+            "nemotron_single": 8
+          }
+        },
+        {
+          "document_id": "7qj00qi9",
+          "title": "Comprehensive review of mask utility and challenges during the COVID-19 pandemic",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 5,
+            "nemotron_single": 9
+          }
+        },
+        {
+          "document_id": "8khrecrf",
+          "title": "Medical masks vs N95 respirators for preventing COVID-19 in healthcare workers: A systematic review and meta-analysis of randomized trials",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 6,
+            "nemotron_single": 4
+          }
+        },
+        {
+          "document_id": "1aqf98e0",
+          "title": "Medical masks vs N95 respirators for preventing COVID\u201019 in healthcare workers: A systematic review and meta\u2010analysis of randomized trials",
+          "judgment": 2,
+          "ranks": {
+            "current_best": 8,
+            "nemotron_single": 5
+          }
+        }
+      ]
+    }
+  ]
+}

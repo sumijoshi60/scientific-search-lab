@@ -1,0 +1,1785 @@
+{
+  "note": "Post-hoc illustrations, not query-specific tuning or evidence about model reasoning.",
+  "examples": [
+    {
+      "query_id": "15",
+      "query": "how long can the coronavirus live outside the body",
+      "metrics": {
+        "ensemble": {
+          "Recall@100": 0.01182033096926714,
+          "nDCG@10": 0.2863459897524692,
+          "RR@10": 1.0
+        },
+        "ettin68_fusion75": {
+          "Recall@100": 0.01182033096926714,
+          "nDCG@10": 0.21606552939845988,
+          "RR@10": 0.3333333333333333
+        },
+        "ettin32_fusion75": {
+          "Recall@100": 0.01182033096926714,
+          "nDCG@10": 0.28203543874978915,
+          "RR@10": 1.0
+        },
+        "ettin68": {
+          "Recall@100": 0.01182033096926714,
+          "nDCG@10": 0.11004588314904008,
+          "RR@10": 0.3333333333333333
+        }
+      },
+      "papers": [
+        {
+          "document_id": "up5jpq45",
+          "title": "Shell disorder analysis predicts greater resilience of the SARS-CoV-2 (COVID-19) outside the body and in body fluids",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 1,
+            "ettin68_fusion75": 3,
+            "ettin32_fusion75": 1,
+            "ettin68": 11
+          },
+          "input_ranks": {
+            "ettin68": 11,
+            "ettin32": 3,
+            "bm25": 1
+          }
+        },
+        {
+          "document_id": "ti9b1etu",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside-Wuhan patients, China",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 2,
+            "ettin68_fusion75": 1,
+            "ettin32_fusion75": 5,
+            "ettin68": 5
+          },
+          "input_ranks": {
+            "ettin68": 5,
+            "ettin32": 10,
+            "bm25": 11
+          }
+        },
+        {
+          "document_id": "75u57fw1",
+          "title": "Shell disorder analysis predicts greater resilience of the SARS-CoV-2 (COVID-19) outside the body and in body fluids",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 3,
+            "ettin68_fusion75": 4,
+            "ettin32_fusion75": 2,
+            "ettin68": 12
+          },
+          "input_ranks": {
+            "ettin68": 12,
+            "ettin32": 7,
+            "bm25": 2
+          }
+        },
+        {
+          "document_id": "65kw5eof",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside-Wuhan patients, China",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 4,
+            "ettin68_fusion75": 2,
+            "ettin32_fusion75": 7,
+            "ettin68": 7
+          },
+          "input_ranks": {
+            "ettin68": 7,
+            "ettin32": 12,
+            "bm25": 8
+          }
+        },
+        {
+          "document_id": "7reqkx3h",
+          "title": "COVID-19 Epidemic Outside China: 34 Founders and Exponential Growth",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 5,
+            "ettin68_fusion75": 7,
+            "ettin32_fusion75": 3,
+            "ettin68": 4
+          },
+          "input_ranks": {
+            "ettin68": 4,
+            "ettin32": 2,
+            "bm25": 41
+          }
+        },
+        {
+          "document_id": "wfnlp15o",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside\u2010Wuhan patients, China",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 6,
+            "ettin68_fusion75": 6,
+            "ettin32_fusion75": 6,
+            "ettin68": 10
+          },
+          "input_ranks": {
+            "ettin68": 10,
+            "ettin32": 11,
+            "bm25": 9
+          }
+        },
+        {
+          "document_id": "jghzjqb6",
+          "title": "Epidemiological characteristics and incubation period of 7,015 confirmed cases with Coronavirus Disease 2019 outside Hubei Province in China",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 7,
+            "ettin68_fusion75": 8,
+            "ettin32_fusion75": 4,
+            "ettin68": 2
+          },
+          "input_ranks": {
+            "ettin68": 2,
+            "ettin32": 1,
+            "bm25": 67
+          }
+        },
+        {
+          "document_id": "4jg5sxyf",
+          "title": "Epidemiological Characteristics and Incubation Period of 7015 Confirmed Cases With Coronavirus Disease 2019 Outside Hubei Province in China",
+          "judgment": "unjudged",
+          "ranks": {
+            "ensemble": 8,
+            "ettin68_fusion75": 5,
+            "ettin32_fusion75": 10,
+            "ettin68": 1
+          },
+          "input_ranks": {
+            "ettin68": 1,
+            "ettin32": 5,
+            "bm25": 62
+          }
+        },
+        {
+          "document_id": "959w9sln",
+          "title": "Viral survival",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 9,
+            "ettin68_fusion75": 9,
+            "ettin32_fusion75": 11,
+            "ettin68": 3
+          },
+          "input_ranks": {
+            "ettin68": 3,
+            "ettin32": 4,
+            "bm25": 87
+          }
+        },
+        {
+          "document_id": "i1egk513",
+          "title": "Estimates of the risk of large or long-lasting outbreaks of Middle East respiratory syndrome after importations outside the Arabian Peninsula",
+          "judgment": "unjudged",
+          "ranks": {
+            "ensemble": 10,
+            "ettin68_fusion75": 12,
+            "ettin32_fusion75": 8,
+            "ettin68": 19
+          },
+          "input_ranks": {
+            "ettin68": 19,
+            "ettin32": 13,
+            "bm25": 7
+          }
+        },
+        {
+          "document_id": "3eysv9sl",
+          "title": "Watch the coronavirus\u2019 rampage through the body",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 12,
+            "ettin68_fusion75": 10,
+            "ettin32_fusion75": 13,
+            "ettin68": 6
+          },
+          "input_ranks": {
+            "ettin68": 6,
+            "ettin32": 9,
+            "bm25": 66
+          }
+        },
+        {
+          "document_id": "zpek8i5e",
+          "title": "Microbes, Transmission Routes and Survival Outside the Body",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 11,
+            "ettin68_fusion75": 13,
+            "ettin32_fusion75": 9,
+            "ettin68": 23
+          },
+          "input_ranks": {
+            "ettin68": 23,
+            "ettin32": 16,
+            "bm25": 3
+          }
+        },
+        {
+          "document_id": "hgau3922",
+          "title": "Viral survival",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 15,
+            "ettin68_fusion75": 14,
+            "ettin32_fusion75": 14,
+            "ettin68": 8
+          },
+          "input_ranks": {
+            "ettin68": 8,
+            "ettin32": 8,
+            "bm25": 93
+          }
+        },
+        {
+          "document_id": "vkgnwxzc",
+          "title": "Estimate the incubation period of coronavirus 2019 (COVID-19)",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 14,
+            "ettin68_fusion75": 15,
+            "ettin32_fusion75": 12,
+            "ettin68": 9
+          },
+          "input_ranks": {
+            "ettin68": 9,
+            "ettin32": 6,
+            "bm25": 89
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "41",
+      "query": "What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?",
+      "metrics": {
+        "ensemble": {
+          "Recall@100": 0.11254019292604502,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "ettin68_fusion75": {
+          "Recall@100": 0.11254019292604502,
+          "nDCG@10": 0.9305687780632227,
+          "RR@10": 1.0
+        },
+        "ettin32_fusion75": {
+          "Recall@100": 0.11254019292604502,
+          "nDCG@10": 0.9305687780632227,
+          "RR@10": 1.0
+        },
+        "ettin68": {
+          "Recall@100": 0.11254019292604502,
+          "nDCG@10": 0.9363792118010483,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "80w0wu9e",
+          "title": "The impact of COVID-19 on African American communities in the United States",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 1,
+            "ettin68_fusion75": 1,
+            "ettin32_fusion75": 1,
+            "ettin68": 1
+          },
+          "input_ranks": {
+            "ettin68": 1,
+            "ettin32": 1,
+            "bm25": 1
+          }
+        },
+        {
+          "document_id": "7k4reog4",
+          "title": "Coronavirus Disease Health Care Delivery Impact on African Americans",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 2,
+            "ettin68_fusion75": 2,
+            "ettin32_fusion75": 2,
+            "ettin68": 3
+          },
+          "input_ranks": {
+            "ettin68": 3,
+            "ettin32": 3,
+            "bm25": 7
+          }
+        },
+        {
+          "document_id": "wwucpqin",
+          "title": "Why African Americans Are a Potential Target for COVID-19 Infection in the United States",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 3,
+            "ettin68_fusion75": 3,
+            "ettin32_fusion75": 3,
+            "ettin68": 2
+          },
+          "input_ranks": {
+            "ettin68": 2,
+            "ettin32": 2,
+            "bm25": 23
+          }
+        },
+        {
+          "document_id": "1lw5vbu9",
+          "title": "Are Clinicians Contributing to Excess African American COVID-19 Deaths? Unbeknownst to Them, They May Be",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 4,
+            "ettin68_fusion75": 4,
+            "ettin32_fusion75": 4,
+            "ettin68": 5
+          },
+          "input_ranks": {
+            "ettin68": 5,
+            "ettin32": 5,
+            "bm25": 11
+          }
+        },
+        {
+          "document_id": "bgpep5lc",
+          "title": "Racial Disparity of Coronavirus Disease 2019 (COVID-19) in African American Communities",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 5,
+            "ettin68_fusion75": 5,
+            "ettin32_fusion75": 6,
+            "ettin68": 6
+          },
+          "input_ranks": {
+            "ettin68": 6,
+            "ettin32": 8,
+            "bm25": 9
+          }
+        },
+        {
+          "document_id": "yq7enzvm",
+          "title": "Social Equity and COVID\u201019: The Case of African Americans",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 6,
+            "ettin68_fusion75": 6,
+            "ettin32_fusion75": 7,
+            "ettin68": 8
+          },
+          "input_ranks": {
+            "ettin68": 8,
+            "ettin32": 7,
+            "bm25": 15
+          }
+        },
+        {
+          "document_id": "8yvu9xhw",
+          "title": "Disproportionate COVID-19 Related Mortality Amongst African Americans in Four Southern States in the United States",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 7,
+            "ettin68_fusion75": 12,
+            "ettin32_fusion75": 5,
+            "ettin68": 16
+          },
+          "input_ranks": {
+            "ettin68": 16,
+            "ettin32": 9,
+            "bm25": 5
+          }
+        },
+        {
+          "document_id": "3lkahro8",
+          "title": "Disproportionate incidence of COVID-19 in African Americans correlates with dynamic segregation",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 8,
+            "ettin68_fusion75": 7,
+            "ettin32_fusion75": 11,
+            "ettin68": 7
+          },
+          "input_ranks": {
+            "ettin68": 7,
+            "ettin32": 13,
+            "bm25": 20
+          }
+        },
+        {
+          "document_id": "b5lrwe3i",
+          "title": "African American children are at higher risk for COVID\u201019 infection",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 9,
+            "ettin68_fusion75": 10,
+            "ettin32_fusion75": 9,
+            "ettin68": 9
+          },
+          "input_ranks": {
+            "ettin68": 9,
+            "ettin32": 10,
+            "bm25": 21
+          }
+        },
+        {
+          "document_id": "fsid4a39",
+          "title": "This Time Must Be Different: Disparities During the COVID-19 Pandemic",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 10,
+            "ettin68_fusion75": 9,
+            "ettin32_fusion75": 10,
+            "ettin68": 4
+          },
+          "input_ranks": {
+            "ettin68": 4,
+            "ettin32": 6,
+            "bm25": 51
+          }
+        },
+        {
+          "document_id": "423uero3",
+          "title": "Social and psychological consequences of the COVID-19 pandemic in African-American communities: Lessons from Michigan",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 11,
+            "ettin68_fusion75": 8,
+            "ettin32_fusion75": 15,
+            "ettin68": 10
+          },
+          "input_ranks": {
+            "ettin68": 10,
+            "ettin32": 15,
+            "bm25": 16
+          }
+        },
+        {
+          "document_id": "y60yra4r",
+          "title": "Reparations for Black American Descendants of Persons Enslaved in the U.S. and Their Estimated Impact on SARS-CoV-2 Transmission",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 15,
+            "ettin68_fusion75": 17,
+            "ettin32_fusion75": 8,
+            "ettin68": 23
+          },
+          "input_ranks": {
+            "ettin68": 23,
+            "ettin32": 12,
+            "bm25": 6
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "21",
+      "query": "what are the mortality rates overall and in specific populations",
+      "metrics": {
+        "ensemble": {
+          "Recall@100": 0.09206349206349207,
+          "nDCG@10": 0.8521705090845474,
+          "RR@10": 1.0
+        },
+        "ettin68_fusion75": {
+          "Recall@100": 0.09206349206349207,
+          "nDCG@10": 0.7967610662472993,
+          "RR@10": 1.0
+        },
+        "ettin32_fusion75": {
+          "Recall@100": 0.09206349206349207,
+          "nDCG@10": 0.8553475075669357,
+          "RR@10": 1.0
+        },
+        "ettin68": {
+          "Recall@100": 0.09206349206349207,
+          "nDCG@10": 0.9052116356304493,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "f3eogz0n",
+          "title": "Population-level COVID-19 mortality risk for non-elderly individuals overall and for non-elderly individuals without underlying diseases in pandemic epicenters",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 1,
+            "ettin68_fusion75": 1,
+            "ettin32_fusion75": 1,
+            "ettin68": 1
+          },
+          "input_ranks": {
+            "ettin68": 1,
+            "ettin32": 1,
+            "bm25": 1
+          }
+        },
+        {
+          "document_id": "eet3v4cs",
+          "title": "Global, regional, and national under-5 mortality, adult mortality, age-specific mortality, and life expectancy, 1970-2016: a systematic analysis for the Global Burden of Disease Study 2016.",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 2,
+            "ettin68_fusion75": 2,
+            "ettin32_fusion75": 2,
+            "ettin68": 2
+          },
+          "input_ranks": {
+            "ettin68": 2,
+            "ettin32": 2,
+            "bm25": 2
+          }
+        },
+        {
+          "document_id": "lizwiate",
+          "title": "Population-Level Mortality Rates from Novel Coronavirus (COVID-19) in South Korea",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 3,
+            "ettin68_fusion75": 3,
+            "ettin32_fusion75": 3,
+            "ettin68": 6
+          },
+          "input_ranks": {
+            "ettin68": 6,
+            "ettin32": 7,
+            "bm25": 4
+          }
+        },
+        {
+          "document_id": "cysj93kv",
+          "title": "COVID-19 death rates by age and sex and the resulting mortality vulnerability of countries and regions in the world",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 4,
+            "ettin68_fusion75": 5,
+            "ettin32_fusion75": 4,
+            "ettin68": 5
+          },
+          "input_ranks": {
+            "ettin68": 5,
+            "ettin32": 3,
+            "bm25": 28
+          }
+        },
+        {
+          "document_id": "2cwvga0k",
+          "title": "Population-level COVID-19 mortality risk for non-elderly individuals overall and for non-elderly individuals without underlying diseases in pandemic epicenters",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 5,
+            "ettin68_fusion75": 4,
+            "ettin32_fusion75": 10,
+            "ettin68": 3
+          },
+          "input_ranks": {
+            "ettin68": 3,
+            "ettin32": 9,
+            "bm25": 40
+          }
+        },
+        {
+          "document_id": "gz763ki8",
+          "title": "USE OF CLINDAMYCIN IN PALLAS' CATS [OTOCOLOBUS (FELIS) MANUL] TO REDUCE JUVENILE TOXOPLASMOSIS-ASSOCIATED MORTALITY RATES.",
+          "judgment": "unjudged",
+          "ranks": {
+            "ensemble": 6,
+            "ettin68_fusion75": 7,
+            "ettin32_fusion75": 12,
+            "ettin68": 4
+          },
+          "input_ranks": {
+            "ettin68": 4,
+            "ettin32": 13,
+            "bm25": 46
+          }
+        },
+        {
+          "document_id": "0o3wjvpx",
+          "title": "EXCESS MORTALITY FROM COVID-19. WEEKLY EXCESS DEATH RATES BY AGE AND SEX FOR SWEDEN.",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 7,
+            "ettin68_fusion75": 8,
+            "ettin32_fusion75": 14,
+            "ettin68": 11
+          },
+          "input_ranks": {
+            "ettin68": 11,
+            "ettin32": 22,
+            "bm25": 16
+          }
+        },
+        {
+          "document_id": "ou3wj4rz",
+          "title": "Population mortality during the outbreak of Severe Acute Respiratory Syndrome in Toronto",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 8,
+            "ettin68_fusion75": 9,
+            "ettin32_fusion75": 13,
+            "ettin68": 14
+          },
+          "input_ranks": {
+            "ettin68": 14,
+            "ettin32": 23,
+            "bm25": 11
+          }
+        },
+        {
+          "document_id": "0j6a5xqc",
+          "title": "Identification of Vulnerable Populations and Areas at Higher Risk of COVID-19 Related Mortality in the U.S.",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 9,
+            "ettin68_fusion75": 6,
+            "ettin32_fusion75": 24,
+            "ettin68": 7
+          },
+          "input_ranks": {
+            "ettin68": 7,
+            "ettin32": 27,
+            "bm25": 25
+          }
+        },
+        {
+          "document_id": "ekxz577j",
+          "title": "How Large Was the Mortality Increase Directly and Indirectly Caused by the COVID-19 Epidemic? An Analysis on All-Causes Mortality Data in Italy",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 10,
+            "ettin68_fusion75": 13,
+            "ettin32_fusion75": 7,
+            "ettin68": 9
+          },
+          "input_ranks": {
+            "ettin68": 9,
+            "ettin32": 4,
+            "bm25": 58
+          }
+        },
+        {
+          "document_id": "464cqc16",
+          "title": "Trend analysis of mortality rates and causes of death in children under 5 years old in Beijing, China from 1992 to 2015 and forecast of mortality into the future: an entire population-based epidemiological study",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 14,
+            "ettin68_fusion75": 10,
+            "ettin32_fusion75": 31,
+            "ettin68": 17
+          },
+          "input_ranks": {
+            "ettin68": 17,
+            "ettin32": 51,
+            "bm25": 5
+          }
+        },
+        {
+          "document_id": "0ie6tkgm",
+          "title": "Estimating Lower Bounds for COVID-19 Mortality from Northern Italian Towns",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 17,
+            "ettin68_fusion75": 21,
+            "ettin32_fusion75": 5,
+            "ettin68": 25
+          },
+          "input_ranks": {
+            "ettin68": 25,
+            "ettin32": 6,
+            "bm25": 27
+          }
+        },
+        {
+          "document_id": "36fljyl2",
+          "title": "Age-Specific Excess Mortality Patterns During the 1918\u20131920 Influenza Pandemic in Madrid, Spain",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 16,
+            "ettin68_fusion75": 20,
+            "ettin32_fusion75": 6,
+            "ettin68": 30
+          },
+          "input_ranks": {
+            "ettin68": 30,
+            "ettin32": 10,
+            "bm25": 13
+          }
+        },
+        {
+          "document_id": "t9qdiz7n",
+          "title": "How Large Was the Mortality Increase Directly and Indirectly Caused by the COVID-19 Epidemic? An Analysis on All-Causes Mortality Data in Italy",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 11,
+            "ettin68_fusion75": 14,
+            "ettin32_fusion75": 8,
+            "ettin68": 10
+          },
+          "input_ranks": {
+            "ettin68": 10,
+            "ettin32": 5,
+            "bm25": 59
+          }
+        },
+        {
+          "document_id": "al3p52uj",
+          "title": "Mortality of Life\u2010Insured Swedish Cats during 1999\u20132006: Age, Breed, Sex, and Diagnosis",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 26,
+            "ettin68_fusion75": 39,
+            "ettin32_fusion75": 9,
+            "ettin68": 38
+          },
+          "input_ranks": {
+            "ettin68": 38,
+            "ettin32": 8,
+            "bm25": 43
+          }
+        },
+        {
+          "document_id": "k1a2f2d2",
+          "title": "Mortality Attributed to COVID-19 in High-Altitude Populations",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 13,
+            "ettin68_fusion75": 12,
+            "ettin32_fusion75": 25,
+            "ettin68": 8
+          },
+          "input_ranks": {
+            "ettin68": 8,
+            "ettin32": 20,
+            "bm25": 55
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "8",
+      "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+      "metrics": {
+        "ensemble": {
+          "Recall@100": 0.0759493670886076,
+          "nDCG@10": 0.606241562353928,
+          "RR@10": 0.5
+        },
+        "ettin68_fusion75": {
+          "Recall@100": 0.0759493670886076,
+          "nDCG@10": 0.804810999209339,
+          "RR@10": 1.0
+        },
+        "ettin32_fusion75": {
+          "Recall@100": 0.0759493670886076,
+          "nDCG@10": 0.5111707781750245,
+          "RR@10": 0.3333333333333333
+        },
+        "ettin68": {
+          "Recall@100": 0.0759493670886076,
+          "nDCG@10": 0.4362115423097744,
+          "RR@10": 0.2
+        }
+      },
+      "papers": [
+        {
+          "document_id": "17pav1bg",
+          "title": "Covid-19: Lack of testing led to patients being discharged to care homes with virus, say auditors.",
+          "judgment": "unjudged",
+          "ranks": {
+            "ensemble": 1,
+            "ettin68_fusion75": 3,
+            "ettin32_fusion75": 1,
+            "ettin68": 1
+          },
+          "input_ranks": {
+            "ettin68": 1,
+            "ettin32": 1,
+            "bm25": 47
+          }
+        },
+        {
+          "document_id": "kusqyumn",
+          "title": "Underreporting of death by COVID-19 in Brazil's second most populous state",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 2,
+            "ettin68_fusion75": 2,
+            "ettin32_fusion75": 5,
+            "ettin68": 9
+          },
+          "input_ranks": {
+            "ettin68": 9,
+            "ettin32": 13,
+            "bm25": 5
+          }
+        },
+        {
+          "document_id": "42efk4s5",
+          "title": "Covid-19: Lack of testing led to patients being discharged to care homes with virus, say auditors",
+          "judgment": "unjudged",
+          "ranks": {
+            "ensemble": 3,
+            "ettin68_fusion75": 5,
+            "ettin32_fusion75": 2,
+            "ettin68": 2
+          },
+          "input_ranks": {
+            "ettin68": 2,
+            "ettin32": 2,
+            "bm25": 48
+          }
+        },
+        {
+          "document_id": "hnbatlj0",
+          "title": "Evaluating the massive underreporting and undertesting of COVID-19 cases in multiple global epicenters",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 4,
+            "ettin68_fusion75": 1,
+            "ettin32_fusion75": 11,
+            "ettin68": 10
+          },
+          "input_ranks": {
+            "ettin68": 10,
+            "ettin32": 20,
+            "bm25": 1
+          }
+        },
+        {
+          "document_id": "vq7k0gma",
+          "title": "Estimating the true (population) infection rate for COVID-19: A Backcasting Approach with Monte Carlo Methods",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 5,
+            "ettin68_fusion75": 6,
+            "ettin32_fusion75": 3,
+            "ettin68": 12
+          },
+          "input_ranks": {
+            "ettin68": 12,
+            "ettin32": 12,
+            "bm25": 6
+          }
+        },
+        {
+          "document_id": "ckecol7i",
+          "title": "Evaluating the massive underreporting and undertesting of COVID-19 cases in multiple global epicenters",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 6,
+            "ettin68_fusion75": 4,
+            "ettin32_fusion75": 14,
+            "ettin68": 11
+          },
+          "input_ranks": {
+            "ettin68": 11,
+            "ettin32": 21,
+            "bm25": 2
+          }
+        },
+        {
+          "document_id": "79gozr1p",
+          "title": "Changes in testing rates could mask the novel coronavirus disease (COVID-19) growth rate",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 7,
+            "ettin68_fusion75": 9,
+            "ettin32_fusion75": 4,
+            "ettin68": 7
+          },
+          "input_ranks": {
+            "ettin68": 7,
+            "ettin32": 6,
+            "bm25": 30
+          }
+        },
+        {
+          "document_id": "dz1lfwzp",
+          "title": "Changes in testing rates could mask the novel coronavirus disease (COVID-19) growth rate",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 8,
+            "ettin68_fusion75": 7,
+            "ettin32_fusion75": 8,
+            "ettin68": 6
+          },
+          "input_ranks": {
+            "ettin68": 6,
+            "ettin32": 7,
+            "bm25": 32
+          }
+        },
+        {
+          "document_id": "4i0gici7",
+          "title": "Estimating the Early Outbreak Cumulative Incidence of COVID-19 in the United States: Three Complementary Approaches",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 9,
+            "ettin68_fusion75": 8,
+            "ettin32_fusion75": 7,
+            "ettin68": 8
+          },
+          "input_ranks": {
+            "ettin68": 8,
+            "ettin32": 8,
+            "bm25": 24
+          }
+        },
+        {
+          "document_id": "w0sb4qnl",
+          "title": "Covid-19: Lack of capacity led to halting of community testing in March, admits deputy chief medical officer.",
+          "judgment": "unjudged",
+          "ranks": {
+            "ensemble": 10,
+            "ettin68_fusion75": 11,
+            "ettin32_fusion75": 9,
+            "ettin68": 3
+          },
+          "input_ranks": {
+            "ettin68": 3,
+            "ettin32": 3,
+            "bm25": 65
+          }
+        },
+        {
+          "document_id": "ll2pnl81",
+          "title": "Accounting for underreporting in mathematical modelling of transmission and control of COVID-19 in Iran",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 14,
+            "ettin68_fusion75": 10,
+            "ettin32_fusion75": 20,
+            "ettin68": 15
+          },
+          "input_ranks": {
+            "ettin68": 15,
+            "ettin32": 29,
+            "bm25": 3
+          }
+        },
+        {
+          "document_id": "ecxji8x8",
+          "title": "New blood tests for antibodies could show true scale of coronavirus pandemic",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 11,
+            "ettin68_fusion75": 14,
+            "ettin32_fusion75": 6,
+            "ettin68": 13
+          },
+          "input_ranks": {
+            "ettin68": 13,
+            "ettin32": 10,
+            "bm25": 15
+          }
+        },
+        {
+          "document_id": "srpgfh3h",
+          "title": "Covid-19: Lack of capacity led to halting of community testing in March, admits deputy chief medical officer",
+          "judgment": "unjudged",
+          "ranks": {
+            "ensemble": 12,
+            "ettin68_fusion75": 13,
+            "ettin32_fusion75": 10,
+            "ettin68": 4
+          },
+          "input_ranks": {
+            "ettin68": 4,
+            "ettin32": 4,
+            "bm25": 64
+          }
+        },
+        {
+          "document_id": "l7jme343",
+          "title": "Disentangling Increased Testing From Covid-19 Epidemic Spread",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 15,
+            "ettin68_fusion75": 15,
+            "ettin32_fusion75": 13,
+            "ettin68": 5
+          },
+          "input_ranks": {
+            "ettin68": 5,
+            "ettin32": 5,
+            "bm25": 73
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "31",
+      "query": "How does the coronavirus differ from seasonal flu?",
+      "metrics": {
+        "ensemble": {
+          "Recall@100": 0.07365439093484419,
+          "nDCG@10": 0.4562401029189415,
+          "RR@10": 0.5
+        },
+        "ettin68_fusion75": {
+          "Recall@100": 0.07365439093484419,
+          "nDCG@10": 0.5476831447708975,
+          "RR@10": 1.0
+        },
+        "ettin32_fusion75": {
+          "Recall@100": 0.07365439093484419,
+          "nDCG@10": 0.4655115774942886,
+          "RR@10": 0.3333333333333333
+        },
+        "ettin68": {
+          "Recall@100": 0.07365439093484419,
+          "nDCG@10": 0.623903340152931,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "l11puhp4",
+          "title": "Does COVID-19 infection impact on the trend of seasonal influenza infection? 11 countries and regions, from 2014 to 2020",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 1,
+            "ettin68_fusion75": 3,
+            "ettin32_fusion75": 1,
+            "ettin68": 6
+          },
+          "input_ranks": {
+            "ettin68": 6,
+            "ettin32": 3,
+            "bm25": 16
+          }
+        },
+        {
+          "document_id": "wtqwghon",
+          "title": "Relative disease burdens of COVID-19 and seasonal influenza in New York City, February 1 - April 18, 2020.",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 2,
+            "ettin68_fusion75": 1,
+            "ettin32_fusion75": 4,
+            "ettin68": 3
+          },
+          "input_ranks": {
+            "ettin68": 3,
+            "ettin32": 5,
+            "bm25": 25
+          }
+        },
+        {
+          "document_id": "luloic87",
+          "title": "Does COVID-19 infection impact on the trend of seasonal influenza infection? 11 countries and regions, from 2014 to 2020",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 3,
+            "ettin68_fusion75": 4,
+            "ettin32_fusion75": 2,
+            "ettin68": 7
+          },
+          "input_ranks": {
+            "ettin68": 7,
+            "ettin32": 4,
+            "bm25": 18
+          }
+        },
+        {
+          "document_id": "zespmk29",
+          "title": "How diseases rise and fall with the seasons\u2014and what it could mean for coronavirus",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 4,
+            "ettin68_fusion75": 5,
+            "ettin32_fusion75": 3,
+            "ettin68": 2
+          },
+          "input_ranks": {
+            "ettin68": 2,
+            "ettin32": 1,
+            "bm25": 50
+          }
+        },
+        {
+          "document_id": "q4sm3oy9",
+          "title": "Pollen likely seasonal factor in inhibiting flu-like epidemics. A Dutch study into the inverse relation between pollen counts, hay fever and flu-like incidence 2016-2019",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 5,
+            "ettin68_fusion75": 2,
+            "ettin32_fusion75": 10,
+            "ettin68": 10
+          },
+          "input_ranks": {
+            "ettin68": 10,
+            "ettin32": 24,
+            "bm25": 3
+          }
+        },
+        {
+          "document_id": "gc3iq0wp",
+          "title": "Comparative review of respiratory diseases caused by coronaviruses and influenza A viruses during epidemic season",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 6,
+            "ettin68_fusion75": 7,
+            "ettin32_fusion75": 5,
+            "ettin68": 1
+          },
+          "input_ranks": {
+            "ettin68": 1,
+            "ettin32": 2,
+            "bm25": 90
+          }
+        },
+        {
+          "document_id": "ziujiigl",
+          "title": "Modelling the Extremes of Seasonal Viruses and Hospital Congestion: The Example of Flu in a Swiss Hospital",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 7,
+            "ettin68_fusion75": 8,
+            "ettin32_fusion75": 6,
+            "ettin68": 15
+          },
+          "input_ranks": {
+            "ettin68": 15,
+            "ettin32": 18,
+            "bm25": 5
+          }
+        },
+        {
+          "document_id": "qwub35cd",
+          "title": "Pollen likely seasonal factor in inhibiting flu-like epidemics. A Dutch study into the inverse relation between pollen counts, hay fever and flu-like incidence 2016\u20132019",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 8,
+            "ettin68_fusion75": 6,
+            "ettin32_fusion75": 14,
+            "ettin68": 14
+          },
+          "input_ranks": {
+            "ettin68": 14,
+            "ettin32": 26,
+            "bm25": 4
+          }
+        },
+        {
+          "document_id": "euecd8bd",
+          "title": "[Be alert to superposed effect of seasonal influenza while fighting against novel coronavirus pneumonia]",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 9,
+            "ettin68_fusion75": 9,
+            "ettin32_fusion75": 8,
+            "ettin68": 4
+          },
+          "input_ranks": {
+            "ettin68": 4,
+            "ettin32": 6,
+            "bm25": 85
+          }
+        },
+        {
+          "document_id": "eiek6olk",
+          "title": "A close look at the biology of SARS-CoV-2, and the potential influence of weather conditions and seasons on COVID-19 case spread",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 10,
+            "ettin68_fusion75": 11,
+            "ettin32_fusion75": 7,
+            "ettin68": 9
+          },
+          "input_ranks": {
+            "ettin68": 9,
+            "ettin32": 9,
+            "bm25": 44
+          }
+        },
+        {
+          "document_id": "4d979wj4",
+          "title": "[Be alert to superposed effect of seasonal influenza while fighting against novel coronavirus pneumonia].",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 11,
+            "ettin68_fusion75": 10,
+            "ettin32_fusion75": 9,
+            "ettin68": 5
+          },
+          "input_ranks": {
+            "ettin68": 5,
+            "ettin32": 7,
+            "bm25": 84
+          }
+        },
+        {
+          "document_id": "s3s7b3j2",
+          "title": "Are dental schools adequately preparing dental students to face outbreaks of infectious diseases such as COVID-19?",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 13,
+            "ettin68_fusion75": 14,
+            "ettin32_fusion75": 15,
+            "ettin68": 8
+          },
+          "input_ranks": {
+            "ettin68": 8,
+            "ettin32": 12,
+            "bm25": 74
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "37",
+      "query": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+      "metrics": {
+        "ensemble": {
+          "Recall@100": 0.14666666666666667,
+          "nDCG@10": 0.8572048559638628,
+          "RR@10": 1.0
+        },
+        "ettin68_fusion75": {
+          "Recall@100": 0.14666666666666667,
+          "nDCG@10": 0.9305687780632227,
+          "RR@10": 1.0
+        },
+        "ettin32_fusion75": {
+          "Recall@100": 0.14666666666666667,
+          "nDCG@10": 0.7951657524814092,
+          "RR@10": 1.0
+        },
+        "ettin68": {
+          "Recall@100": 0.14666666666666667,
+          "nDCG@10": 0.9574284411791895,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "d5qzzvy3",
+          "title": "Phylogenetic network analysis of SARS-CoV-2 genomes",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 1,
+            "ettin68_fusion75": 1,
+            "ettin32_fusion75": 2,
+            "ettin68": 1
+          },
+          "input_ranks": {
+            "ettin68": 1,
+            "ettin32": 2,
+            "bm25": 10
+          }
+        },
+        {
+          "document_id": "arp07mck",
+          "title": "Phylogenetic analysis of the full\u2010length SARS\u2010CoV sequences: Evidence for phylogenetic discordance in three genomic regions",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 2,
+            "ettin68_fusion75": 2,
+            "ettin32_fusion75": 1,
+            "ettin68": 5
+          },
+          "input_ranks": {
+            "ettin68": 5,
+            "ettin32": 3,
+            "bm25": 1
+          }
+        },
+        {
+          "document_id": "shn7vx3d",
+          "title": "Genome-Wide Identification and Characterization of Point Mutations in the SARS-CoV-2 Genome",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 3,
+            "ettin68_fusion75": 3,
+            "ettin32_fusion75": 3,
+            "ettin68": 4
+          },
+          "input_ranks": {
+            "ettin68": 4,
+            "ettin32": 1,
+            "bm25": 23
+          }
+        },
+        {
+          "document_id": "h8abjsxr",
+          "title": "[Analysis of variation and evolution of SARS-CoV-2 genome].",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 4,
+            "ettin68_fusion75": 4,
+            "ettin32_fusion75": 6,
+            "ettin68": 2
+          },
+          "input_ranks": {
+            "ettin68": 2,
+            "ettin32": 5,
+            "bm25": 39
+          }
+        },
+        {
+          "document_id": "fofy6whl",
+          "title": "[Analysis of variation and evolution of SARS-CoV-2 genome]",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 5,
+            "ettin68_fusion75": 5,
+            "ettin32_fusion75": 5,
+            "ettin68": 3
+          },
+          "input_ranks": {
+            "ettin68": 3,
+            "ettin32": 4,
+            "bm25": 38
+          }
+        },
+        {
+          "document_id": "m3505b5w",
+          "title": "Phylogenetic analysis of SARS-CoV-2 genomes in Turkey",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 6,
+            "ettin68_fusion75": 6,
+            "ettin32_fusion75": 14,
+            "ettin68": 13
+          },
+          "input_ranks": {
+            "ettin68": 13,
+            "ettin32": 23,
+            "bm25": 2
+          }
+        },
+        {
+          "document_id": "agox0lbq",
+          "title": "[Analysis on the SARS-CoV genome of PUMC01 isolate].",
+          "judgment": 0,
+          "ranks": {
+            "ensemble": 7,
+            "ettin68_fusion75": 12,
+            "ettin32_fusion75": 4,
+            "ettin68": 11
+          },
+          "input_ranks": {
+            "ettin68": 11,
+            "ettin32": 7,
+            "bm25": 21
+          }
+        },
+        {
+          "document_id": "o6rr66kc",
+          "title": "Whole genome and phylogenetic analysis of two SARS-CoV-2 strains isolated in Italy in January and February 2020: additional clues on multiple introductions and further circulation in Europe",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 8,
+            "ettin68_fusion75": 7,
+            "ettin32_fusion75": 11,
+            "ettin68": 8
+          },
+          "input_ranks": {
+            "ettin68": 8,
+            "ettin32": 13,
+            "bm25": 26
+          }
+        },
+        {
+          "document_id": "7u97in7o",
+          "title": "Phylogenetic Analysis of SARS-CoV-2 Genomes in Turkey",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 9,
+            "ettin68_fusion75": 8,
+            "ettin32_fusion75": 12,
+            "ettin68": 16
+          },
+          "input_ranks": {
+            "ettin68": 16,
+            "ettin32": 22,
+            "bm25": 3
+          }
+        },
+        {
+          "document_id": "3sxlvoxf",
+          "title": "Early Phylogenetic Diversification of SARS-CoV-2: Determination of Variants and the Effect on Epidemiology, Immunology, and Diagnostics.",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 10,
+            "ettin68_fusion75": 9,
+            "ettin32_fusion75": 7,
+            "ettin68": 6
+          },
+          "input_ranks": {
+            "ettin68": 6,
+            "ettin32": 8,
+            "bm25": 47
+          }
+        },
+        {
+          "document_id": "t5ar9pp0",
+          "title": "GENOMIC CHARACTERISATION AND PHYLOGENETIC ANALYSIS OF SARS-COV-2 IN ITALY",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 12,
+            "ettin68_fusion75": 10,
+            "ettin32_fusion75": 21,
+            "ettin68": 14
+          },
+          "input_ranks": {
+            "ettin68": 14,
+            "ettin32": 25,
+            "bm25": 11
+          }
+        },
+        {
+          "document_id": "48ul34xo",
+          "title": "Whole genome and phylogenetic analysis of two SARS-CoV-2 strains isolated in Italy in January and February 2020: additional clues on multiple introductions and further circulation in Europe",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 11,
+            "ettin68_fusion75": 11,
+            "ettin32_fusion75": 8,
+            "ettin68": 10
+          },
+          "input_ranks": {
+            "ettin68": 10,
+            "ettin32": 12,
+            "bm25": 25
+          }
+        },
+        {
+          "document_id": "oi2cm546",
+          "title": "Full genome sequence of the first SARS-CoV-2 detected in Mexico",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 13,
+            "ettin68_fusion75": 13,
+            "ettin32_fusion75": 9,
+            "ettin68": 17
+          },
+          "input_ranks": {
+            "ettin68": 17,
+            "ettin32": 16,
+            "bm25": 14
+          }
+        },
+        {
+          "document_id": "j1wvajjz",
+          "title": "Detailed phylogenetic analysis of SARS-CoV-2 reveals latent capacity to bind human ACE2 receptor",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 14,
+            "ettin68_fusion75": 14,
+            "ettin32_fusion75": 10,
+            "ettin68": 7
+          },
+          "input_ranks": {
+            "ettin68": 7,
+            "ettin32": 6,
+            "bm25": 76
+          }
+        },
+        {
+          "document_id": "fnj57b0l",
+          "title": "Genome-wide data inferring the evolution and population demography of the novel pneumonia coronavirus (SARS-CoV-2)",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 17,
+            "ettin68_fusion75": 19,
+            "ettin32_fusion75": 18,
+            "ettin68": 9
+          },
+          "input_ranks": {
+            "ettin68": 9,
+            "ettin32": 9,
+            "bm25": 84
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "33",
+      "query": "What vaccine candidates are being tested for Covid-19?",
+      "metrics": {
+        "ensemble": {
+          "Recall@100": 0.14590747330960854,
+          "nDCG@10": 0.8835136957214631,
+          "RR@10": 1.0
+        },
+        "ettin68_fusion75": {
+          "Recall@100": 0.14590747330960854,
+          "nDCG@10": 0.8339131444555136,
+          "RR@10": 1.0
+        },
+        "ettin32_fusion75": {
+          "Recall@100": 0.14590747330960854,
+          "nDCG@10": 1.0,
+          "RR@10": 1.0
+        },
+        "ettin68": {
+          "Recall@100": 0.14590747330960854,
+          "nDCG@10": 0.8509863509388742,
+          "RR@10": 1.0
+        }
+      },
+      "papers": [
+        {
+          "document_id": "l9l6z1o0",
+          "title": "[At least 68 vaccine candidates under development].",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 1,
+            "ettin68_fusion75": 1,
+            "ettin32_fusion75": 1,
+            "ettin68": 1
+          },
+          "input_ranks": {
+            "ettin68": 1,
+            "ettin32": 5,
+            "bm25": 5
+          }
+        },
+        {
+          "document_id": "o8bkorjn",
+          "title": "Vaccines for COVID-19: The current state of play",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 2,
+            "ettin68_fusion75": 2,
+            "ettin32_fusion75": 4,
+            "ettin68": 2
+          },
+          "input_ranks": {
+            "ettin68": 2,
+            "ettin32": 1,
+            "bm25": 39
+          }
+        },
+        {
+          "document_id": "ievuxa6k",
+          "title": "Vaccines for COVID-19: the current state of play",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 3,
+            "ettin68_fusion75": 4,
+            "ettin32_fusion75": 5,
+            "ettin68": 3
+          },
+          "input_ranks": {
+            "ettin68": 3,
+            "ettin32": 2,
+            "bm25": 38
+          }
+        },
+        {
+          "document_id": "p36zubnf",
+          "title": "Vaccines and Drug Therapeutics to Lock Down Novel Coronavirus Disease 2019 (COVID-19): A Systematic Review of Clinical Trials",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 4,
+            "ettin68_fusion75": 6,
+            "ettin32_fusion75": 7,
+            "ettin68": 5
+          },
+          "input_ranks": {
+            "ettin68": 5,
+            "ettin32": 7,
+            "bm25": 32
+          }
+        },
+        {
+          "document_id": "zwf26o63",
+          "title": "Another Set of Coronavirus Vaccine Candidates",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 5,
+            "ettin68_fusion75": 3,
+            "ettin32_fusion75": 20,
+            "ettin68": 4
+          },
+          "input_ranks": {
+            "ettin68": 4,
+            "ettin32": 20,
+            "bm25": 31
+          }
+        },
+        {
+          "document_id": "zwsvlnwe",
+          "title": "A single-dose live-attenuated YF17D-vectored SARS-CoV2 vaccine candidate",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 6,
+            "ettin68_fusion75": 5,
+            "ettin32_fusion75": 19,
+            "ettin68": 10
+          },
+          "input_ranks": {
+            "ettin68": 10,
+            "ettin32": 28,
+            "bm25": 9
+          }
+        },
+        {
+          "document_id": "wxagjqbt",
+          "title": "COVID-19 Vaccine Candidates: Prediction and Validation of 174 SARS-CoV-2 Epitopes",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 7,
+            "ettin68_fusion75": 13,
+            "ettin32_fusion75": 2,
+            "ettin68": 24
+          },
+          "input_ranks": {
+            "ettin68": 24,
+            "ettin32": 3,
+            "bm25": 13
+          }
+        },
+        {
+          "document_id": "3sepefqa",
+          "title": "Current global vaccine and drug efforts against COVID-19: Pros and cons of bypassing animal trials",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 8,
+            "ettin68_fusion75": 7,
+            "ettin32_fusion75": 12,
+            "ettin68": 9
+          },
+          "input_ranks": {
+            "ettin68": 9,
+            "ettin32": 13,
+            "bm25": 35
+          }
+        },
+        {
+          "document_id": "z5q82rmp",
+          "title": "Global efforts on vaccines for COVID-19: Since, sooner or later, we all will catch the coronavirus",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 9,
+            "ettin68_fusion75": 9,
+            "ettin32_fusion75": 10,
+            "ettin68": 6
+          },
+          "input_ranks": {
+            "ettin68": 6,
+            "ettin32": 6,
+            "bm25": 72
+          }
+        },
+        {
+          "document_id": "sdiwnhs0",
+          "title": "Identification of potential vaccine candidates against SARS-CoV-2, A step forward to fight novel coronavirus 2019-nCoV: A Reverse Vaccinology Approach",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 10,
+            "ettin68_fusion75": 8,
+            "ettin32_fusion75": 14,
+            "ettin68": 8
+          },
+          "input_ranks": {
+            "ettin68": 8,
+            "ettin32": 12,
+            "bm25": 47
+          }
+        },
+        {
+          "document_id": "oa8vzf02",
+          "title": "Current global vaccine and drug efforts against COVID-19: Pros and cons of bypassing animal trials.",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 14,
+            "ettin68_fusion75": 10,
+            "ettin32_fusion75": 15,
+            "ettin68": 11
+          },
+          "input_ranks": {
+            "ettin68": 11,
+            "ettin32": 16,
+            "bm25": 36
+          }
+        },
+        {
+          "document_id": "f5xs0tv2",
+          "title": "Immunogenicity of a DNA vaccine candidate for COVID-19",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 11,
+            "ettin68_fusion75": 15,
+            "ettin32_fusion75": 3,
+            "ettin68": 32
+          },
+          "input_ranks": {
+            "ettin68": 32,
+            "ettin32": 9,
+            "bm25": 1
+          }
+        },
+        {
+          "document_id": "ld0vo1rl",
+          "title": "COVID-19 coronavirus vaccine design using reverse vaccinology and machine learning",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 12,
+            "ettin68_fusion75": 12,
+            "ettin32_fusion75": 6,
+            "ettin68": 14
+          },
+          "input_ranks": {
+            "ettin68": 14,
+            "ettin32": 4,
+            "bm25": 41
+          }
+        },
+        {
+          "document_id": "v9ndmjzm",
+          "title": "A Scalable Topical Vectored Vaccine Candidate Against SARS-CoV-2",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 17,
+            "ettin68_fusion75": 26,
+            "ettin32_fusion75": 8,
+            "ettin68": 42
+          },
+          "input_ranks": {
+            "ettin68": 42,
+            "ettin32": 19,
+            "bm25": 4
+          }
+        },
+        {
+          "document_id": "755ym7vl",
+          "title": "A SARS-CoV-2 vaccine candidate would likely match all currently circulating strains",
+          "judgment": 2,
+          "ranks": {
+            "ensemble": 15,
+            "ettin68_fusion75": 14,
+            "ettin32_fusion75": 9,
+            "ettin68": 19
+          },
+          "input_ranks": {
+            "ettin68": 19,
+            "ettin32": 11,
+            "bm25": 29
+          }
+        },
+        {
+          "document_id": "sdtiyrab",
+          "title": "Global efforts on vaccines for COVID-19: Since, sooner or later, we all will catch the coronavirus.",
+          "judgment": 1,
+          "ranks": {
+            "ensemble": 13,
+            "ettin68_fusion75": 11,
+            "ettin32_fusion75": 11,
+            "ettin68": 7
+          },
+          "input_ranks": {
+            "ettin68": 7,
+            "ettin32": 8,
+            "bm25": 71
+          }
+        }
+      ]
+    }
+  ]
+}

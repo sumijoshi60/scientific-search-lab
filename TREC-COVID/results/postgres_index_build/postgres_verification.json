@@ -1,0 +1,1934 @@
+{
+  "bm25": {
+    "preparation": {
+      "method": "bm25",
+      "status": "ready",
+      "load_and_first_pass_seconds": 0.5496666659601033,
+      "extra_warmup_seconds": 0.07249075011350214,
+      "preparation_seconds": 0.8484434590209275,
+      "internal_requests": 2,
+      "practice_results_discarded": true,
+      "index_source": "postgres",
+      "performed": true
+    },
+    "queries": 50,
+    "top_100_order_unchanged": true,
+    "max_absolute_score_delta": 0.0,
+    "metrics": {
+      "nDCG@10": 0.5755442346549012,
+      "Recall@100": 0.09371444233134371,
+      "MRR@10": 0.758
+    },
+    "normal_top10_request_ms": {
+      "median": 64.89406246691942,
+      "p95": 71.5728664305061,
+      "maximum": 210.54758317768574,
+      "over_1500": 0
+    },
+    "sql_lookup_ms": {
+      "median": 1.721895532682538,
+      "maximum": 3.415375016629696
+    },
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 0.06624641711823642,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002976000076159835,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "2",
+        "seconds": 0.06767237489111722,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002897583181038499,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "3",
+        "seconds": 0.04729179199784994,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002081874990835786,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "4",
+        "seconds": 0.047747874865308404,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0018287498969584703,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "5",
+        "seconds": 0.21054758317768574,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.003415375016629696,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "6",
+        "seconds": 0.0749523751437664,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0019767091143876314,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "7",
+        "seconds": 0.05675425007939339,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0018586250953376293,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "8",
+        "seconds": 0.06732549984008074,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0016638750676065683,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "9",
+        "seconds": 0.040205457946285605,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0014299589674919844,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "10",
+        "seconds": 0.069367750082165,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002807833021506667,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "11",
+        "seconds": 0.06288699992001057,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0011699588503688574,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "12",
+        "seconds": 0.062484542140737176,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0017003330867737532,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "13",
+        "seconds": 0.06278391601517797,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0021019589621573687,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "14",
+        "seconds": 0.062104874989017844,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0022757919505238533,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "15",
+        "seconds": 0.060784999979659915,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002150540938600898,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "16",
+        "seconds": 0.04263258306309581,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0018926248885691166,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "17",
+        "seconds": 0.06100958399474621,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0008457498624920845,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "18",
+        "seconds": 0.06650279206223786,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0023972908966243267,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "19",
+        "seconds": 0.06624020799063146,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.001743457978591323,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "20",
+        "seconds": 0.06246770895086229,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002473166910931468,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "21",
+        "seconds": 0.0666145421564579,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0026174578815698624,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "22",
+        "seconds": 0.063433000119403,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0013524580281227827,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "23",
+        "seconds": 0.06755800009705126,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002556249964982271,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "24",
+        "seconds": 0.06686683394946158,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002309040864929557,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "25",
+        "seconds": 0.06477229204028845,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002455582842230797,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "26",
+        "seconds": 0.06442404096014798,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0013432919513434172,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "27",
+        "seconds": 0.06266416609287262,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0016207918524742126,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "28",
+        "seconds": 0.06765054096467793,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0009895418770611286,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "29",
+        "seconds": 0.06072345795109868,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0013005409855395555,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "30",
+        "seconds": 0.06184695893898606,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0011396249756217003,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "31",
+        "seconds": 0.06078566703945398,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.001987332943826914,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "32",
+        "seconds": 0.05922825005836785,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0019049171824008226,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "33",
+        "seconds": 0.06048179208301008,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000803167000412941,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "34",
+        "seconds": 0.06766083301045,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0018902500160038471,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "35",
+        "seconds": 0.0615925001911819,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0010863749776035547,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "36",
+        "seconds": 0.06502854102291167,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.001355667132884264,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "37",
+        "seconds": 0.06539220781996846,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0011761249043047428,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "38",
+        "seconds": 0.06845366605557501,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0011632498353719711,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "39",
+        "seconds": 0.06894579087384045,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0013872080016881227,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "40",
+        "seconds": 0.06682162499055266,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0011356670875102282,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "41",
+        "seconds": 0.07010904187336564,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0023368748370558023,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "42",
+        "seconds": 0.06265083304606378,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.001762583153322339,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "43",
+        "seconds": 0.06789904204197228,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0016562079545110464,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "44",
+        "seconds": 0.06535325013101101,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0007493330631405115,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "45",
+        "seconds": 0.062183208065107465,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0013940839562565088,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "46",
+        "seconds": 0.06494987499900162,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0016569579020142555,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "47",
+        "seconds": 0.0662537079770118,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0011123749427497387,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "48",
+        "seconds": 0.0727705410681665,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0016585409175604582,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "49",
+        "seconds": 0.06675904197618365,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0022591669112443924,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "50",
+        "seconds": 0.06483824993483722,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0014942921698093414,
+          "unique_papers": 10
+        }
+      }
+    ]
+  },
+  "semantic": {
+    "preparation": {
+      "method": "semantic",
+      "status": "ready",
+      "load_and_first_pass_seconds": 8.94076145789586,
+      "extra_warmup_seconds": 0.229235416976735,
+      "preparation_seconds": 9.172820291947573,
+      "internal_requests": 2,
+      "practice_results_discarded": true,
+      "index_source": "postgres",
+      "performed": true
+    },
+    "queries": 50,
+    "top_100_order_unchanged": true,
+    "max_absolute_score_delta": 0.0,
+    "metrics": {
+      "nDCG@10": 0.44543993521542835,
+      "Recall@100": 0.07185719022179182,
+      "MRR@10": 0.6115555555555555
+    },
+    "normal_top10_request_ms": {
+      "median": 206.94583340082318,
+      "p95": 209.22244125977159,
+      "maximum": 213.8844591099769,
+      "over_1500": 0
+    },
+    "sql_lookup_ms": {
+      "median": 1.2864165473729372,
+      "maximum": 2.937332959845662
+    },
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 0.2078689590562135,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0018332921899855137,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "2",
+        "seconds": 0.2138844591099769,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004473330918699503,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "3",
+        "seconds": 0.20867025014013052,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005669998936355114,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "4",
+        "seconds": 0.20602904190309346,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.001698334002867341,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "5",
+        "seconds": 0.20654975017532706,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0014411669690161943,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "6",
+        "seconds": 0.21019612485542893,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0023448748979717493,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "7",
+        "seconds": 0.20599499996751547,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000930416164919734,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "8",
+        "seconds": 0.20664441585540771,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004622919950634241,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "9",
+        "seconds": 0.2068965828511864,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004401660989969969,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "10",
+        "seconds": 0.2084969999268651,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002333708805963397,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "11",
+        "seconds": 0.20737937511876225,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002513958839699626,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "12",
+        "seconds": 0.20727358385920525,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0011869161389768124,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "13",
+        "seconds": 0.20823524985462427,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0014104580041021109,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "14",
+        "seconds": 0.20689283311367035,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004980829544365406,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "15",
+        "seconds": 0.2049008330795914,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004309588111937046,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "16",
+        "seconds": 0.20526970899663866,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004334591794759035,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "17",
+        "seconds": 0.20801004208624363,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0017162091098725796,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "18",
+        "seconds": 0.20730133284814656,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00233429204672575,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "19",
+        "seconds": 0.20723129203543067,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0018970409873872995,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "20",
+        "seconds": 0.20932241599075496,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0016807920765131712,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "21",
+        "seconds": 0.20583404088392854,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0012460830621421337,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "22",
+        "seconds": 0.2066803330089897,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0018732498865574598,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "23",
+        "seconds": 0.20715429191477597,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0021304169204086065,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "24",
+        "seconds": 0.20620354218408465,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002175374887883663,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "25",
+        "seconds": 0.20824537496082485,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002937332959845662,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "26",
+        "seconds": 0.20510562509298325,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0013267500326037407,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "27",
+        "seconds": 0.20910024992190301,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00210770801641047,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "28",
+        "seconds": 0.20823945896700025,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002798542147502303,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "29",
+        "seconds": 0.20699508395045996,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005004999693483114,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "30",
+        "seconds": 0.2082139579579234,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0025441250763833523,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "31",
+        "seconds": 0.2053597078192979,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000452208099886775,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "32",
+        "seconds": 0.20711358403787017,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004543331451714039,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "33",
+        "seconds": 0.20660329214297235,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.001723207999020815,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "34",
+        "seconds": 0.20616287481971085,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00042895786464214325,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "35",
+        "seconds": 0.20597633300349116,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0011365830432623625,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "36",
+        "seconds": 0.20547825004905462,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0008801668882369995,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "37",
+        "seconds": 0.20889812498353422,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000909874914214015,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "38",
+        "seconds": 0.2070105830207467,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0010898748878389597,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "39",
+        "seconds": 0.20670800004154444,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0018889999482780695,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "40",
+        "seconds": 0.20663899998180568,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005096669774502516,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "41",
+        "seconds": 0.2087202500551939,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0023694171104580164,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "42",
+        "seconds": 0.20646329107694328,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.001204292057082057,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "43",
+        "seconds": 0.20663999998942018,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.001879541901871562,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "44",
+        "seconds": 0.20522904116660357,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00043141585774719715,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "45",
+        "seconds": 0.2051623750012368,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0009005411993712187,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "46",
+        "seconds": 0.20892350003123283,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00185804208740592,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "47",
+        "seconds": 0.20473500015214086,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000758458161726594,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "48",
+        "seconds": 0.20870937500149012,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00044470815919339657,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "49",
+        "seconds": 0.20899779186584055,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0028836249839514494,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "50",
+        "seconds": 0.20502604078501463,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00046087498776614666,
+          "unique_papers": 10
+        }
+      }
+    ]
+  },
+  "hybrid": {
+    "preparation": {
+      "method": "hybrid",
+      "status": "ready",
+      "load_and_first_pass_seconds": 0.2831601658836007,
+      "extra_warmup_seconds": 0.2912389999255538,
+      "preparation_seconds": 0.5772570830304176,
+      "internal_requests": 2,
+      "practice_results_discarded": true,
+      "index_source": "postgres",
+      "performed": true
+    },
+    "queries": 50,
+    "top_100_order_unchanged": true,
+    "max_absolute_score_delta": 0.0,
+    "metrics": {
+      "nDCG@10": 0.6254947636470951,
+      "Recall@100": 0.09960567862337834,
+      "MRR@10": 0.8640000000000001
+    },
+    "normal_top10_request_ms": {
+      "median": 282.8444379847497,
+      "p95": 312.00929218903184,
+      "maximum": 322.2968748304993,
+      "over_1500": 0
+    },
+    "sql_lookup_ms": {
+      "median": 0.5493538919836283,
+      "maximum": 0.9621670469641685
+    },
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 0.29204495903104544,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004814588464796543,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "2",
+        "seconds": 0.28718766709789634,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005105000454932451,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "3",
+        "seconds": 0.2667301669716835,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0009621670469641685,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "4",
+        "seconds": 0.2631616669241339,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004691248759627342,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "5",
+        "seconds": 0.31379504199139774,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004815829452127218,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "6",
+        "seconds": 0.28319675009697676,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005055409856140614,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "7",
+        "seconds": 0.3088869999628514,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0006041659507900476,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "8",
+        "seconds": 0.29162708413787186,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005901670083403587,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "9",
+        "seconds": 0.25514483405277133,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005132090300321579,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "10",
+        "seconds": 0.28824666584841907,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005802919622510672,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "11",
+        "seconds": 0.2814962500706315,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005613749381154776,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "12",
+        "seconds": 0.2772474579978734,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005834170151501894,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "13",
+        "seconds": 0.2806043750606477,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004825000651180744,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "14",
+        "seconds": 0.28194358409382403,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005449592135846615,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "15",
+        "seconds": 0.277719666948542,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005589998327195644,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "16",
+        "seconds": 0.254500542068854,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005282079800963402,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "17",
+        "seconds": 0.27800204209052026,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005476251244544983,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "18",
+        "seconds": 0.30214070808142424,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005561669822782278,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "19",
+        "seconds": 0.2867850831244141,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005972499493509531,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "20",
+        "seconds": 0.280630209017545,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005322499200701714,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "21",
+        "seconds": 0.2866826660465449,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0006121250335127115,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "22",
+        "seconds": 0.2788484999909997,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005500828847289085,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "23",
+        "seconds": 0.28178629209287465,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005163340829312801,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "24",
+        "seconds": 0.28257254185155034,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005654159467667341,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "25",
+        "seconds": 0.28365104203112423,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005727498792111874,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "26",
+        "seconds": 0.2801434160210192,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000548624899238348,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "27",
+        "seconds": 0.2807380410376936,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005236668512225151,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "28",
+        "seconds": 0.28634975012391806,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000841416884213686,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "29",
+        "seconds": 0.29030250012874603,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005824998952448368,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "30",
+        "seconds": 0.2807045001536608,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005361661314964294,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "31",
+        "seconds": 0.27286029211245477,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0004832497797906399,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "32",
+        "seconds": 0.27801079116761684,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000582000007852912,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "33",
+        "seconds": 0.2758081660140306,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005256251897662878,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "34",
+        "seconds": 0.2889854998793453,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005193750839680433,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "35",
+        "seconds": 0.283116334117949,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005885001737624407,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "36",
+        "seconds": 0.2804529999848455,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005850421730428934,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "37",
+        "seconds": 0.2806536250282079,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005876249633729458,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "38",
+        "seconds": 0.2897172498051077,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005271669942885637,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "39",
+        "seconds": 0.28325041593052447,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005276249721646309,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "40",
+        "seconds": 0.32207841612398624,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0009321249090135098,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "41",
+        "seconds": 0.3222968748304993,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005704590585082769,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "42",
+        "seconds": 0.3098267090972513,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0008329169359058142,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "43",
+        "seconds": 0.2915153328794986,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005639579612761736,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "44",
+        "seconds": 0.2819278340321034,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000524250091984868,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "45",
+        "seconds": 0.28043916705064476,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0008685840293765068,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "46",
+        "seconds": 0.2904176670126617,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005762090440839529,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "47",
+        "seconds": 0.28679379099048674,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005171671509742737,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "48",
+        "seconds": 0.29083620803430676,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.000536707928404212,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "49",
+        "seconds": 0.28622475010342896,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0005484169814735651,
+          "unique_papers": 10
+        }
+      },
+      {
+        "query_id": "50",
+        "seconds": 0.28103804192505777,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00048079201951622963,
+          "unique_papers": 10
+        }
+      }
+    ]
+  },
+  "tinybert": {
+    "preparation": {
+      "method": "tinybert",
+      "status": "ready",
+      "load_and_first_pass_seconds": 0.8591812921222299,
+      "extra_warmup_seconds": 0.6511704579461366,
+      "preparation_seconds": 1.5166252090130001,
+      "internal_requests": 2,
+      "practice_results_discarded": true,
+      "index_source": "postgres",
+      "performed": true
+    },
+    "queries": 50,
+    "top_100_order_unchanged": true,
+    "max_absolute_score_delta": 0.0,
+    "metrics": {
+      "nDCG@10": 0.6841245902043354,
+      "Recall@100": 0.09960567862337834,
+      "MRR@10": 0.9566666666666666
+    },
+    "normal_top10_request_ms": {
+      "median": 686.9327705353498,
+      "p95": 780.6898704147898,
+      "maximum": 1042.857666965574,
+      "over_1500": 0
+    },
+    "sql_lookup_ms": {
+      "median": 2.4385624565184116,
+      "maximum": 5.463500041514635
+    },
+    "timings": [
+      {
+        "query_id": "1",
+        "seconds": 0.5227575828321278,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002164792036637664,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "2",
+        "seconds": 0.6395841659978032,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002258541062474251,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "3",
+        "seconds": 0.6960073749069124,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00239762500859797,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "4",
+        "seconds": 0.6172618749551475,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002192583167925477,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "5",
+        "seconds": 0.7140154999215156,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002497375011444092,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "6",
+        "seconds": 0.6394833750091493,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002435749862343073,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "7",
+        "seconds": 0.6954081249423325,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0024880000855773687,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "8",
+        "seconds": 0.7132016657851636,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0023532500490546227,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "9",
+        "seconds": 0.5254412919748574,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00225108303129673,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "10",
+        "seconds": 0.6870657918043435,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002436958020552993,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "11",
+        "seconds": 0.6385902918409556,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0024702500086277723,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "12",
+        "seconds": 0.7326474590227008,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.004789792001247406,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "13",
+        "seconds": 0.6216197081375867,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0022844579070806503,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "14",
+        "seconds": 0.62057387502864,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002309582894667983,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "15",
+        "seconds": 0.6267432919703424,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002258292166516185,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "16",
+        "seconds": 0.6014549999963492,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00231758295558393,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "17",
+        "seconds": 0.6937355000991374,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002377165947109461,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "18",
+        "seconds": 0.6868473330978304,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0024351668544113636,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "19",
+        "seconds": 0.6183349159546196,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00226762518286705,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "20",
+        "seconds": 0.7187031249050051,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0024172079283744097,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "21",
+        "seconds": 0.7777103749103844,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0028748749755322933,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "22",
+        "seconds": 0.7163874581456184,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0026145000010728836,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "23",
+        "seconds": 0.6867949159350246,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00241733412258327,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "24",
+        "seconds": 0.6844905831385404,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0024401668924838305,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "25",
+        "seconds": 0.7262615419458598,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00264224992133677,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "26",
+        "seconds": 0.6487345830537379,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002317167120054364,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "27",
+        "seconds": 0.687183375004679,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0024339158553630114,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "28",
+        "seconds": 0.7240259170066565,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002409749897196889,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "29",
+        "seconds": 1.042857666965574,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.003673417028039694,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "30",
+        "seconds": 0.8160174158401787,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0028783748857676983,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "31",
+        "seconds": 0.6787880840711296,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.005463500041514635,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "32",
+        "seconds": 0.7246257499791682,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.003599209012463689,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "33",
+        "seconds": 0.6359661249443889,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002900166902691126,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "34",
+        "seconds": 0.6727485829032958,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0025509160477668047,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "35",
+        "seconds": 0.7254001251421869,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0024718749336898327,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "36",
+        "seconds": 0.772114499937743,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0026373330038040876,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "37",
+        "seconds": 0.7340893750078976,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0027282920200377703,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "38",
+        "seconds": 0.6709268328268081,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002560500055551529,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "39",
+        "seconds": 0.6906282498966902,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002611250150948763,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "40",
+        "seconds": 0.7799029578454792,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0026821668725460768,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "41",
+        "seconds": 0.6870182079728693,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002449417021125555,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "42",
+        "seconds": 0.6375897501129657,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0025130829308182,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "43",
+        "seconds": 0.5407873750664294,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002325375098735094,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "44",
+        "seconds": 0.6735501249786466,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0024982921313494444,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "45",
+        "seconds": 0.5719162500463426,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.002182458993047476,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "46",
+        "seconds": 0.7195534999482334,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0025500000920146704,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "47",
+        "seconds": 0.630275416886434,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0023127091117203236,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "48",
+        "seconds": 0.6612227910663933,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.00237724999897182,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "49",
+        "seconds": 0.7813337079714984,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0027299581561237574,
+          "unique_papers": 100
+        }
+      },
+      {
+        "query_id": "50",
+        "seconds": 0.6909825408365577,
+        "record_lookup": {
+          "sql_calls": 1,
+          "sql_seconds": 0.0023205408360809088,
+          "unique_papers": 100
+        }
+      }
+    ]
+  }
+}

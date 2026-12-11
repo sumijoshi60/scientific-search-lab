@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Search scientific titles and abstracts in the TREC-COVID research collection.">
+  <title>Scientific Search · TREC-COVID</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<div id="custom-journal-search">
+  <div class="cp-app" aria-label="Scientific Search">
+    <header class="cp-header">
+      <button class="cp-brand" type="button" aria-label="Scientific Search home"><i data-icon="book-open" aria-hidden="true"></i><span>Scientific Search</span></button>
+      <div class="cp-collection"><span>TREC-COVID</span><span>171,332 papers</span></div>
+    </header>
+
+    <main class="cp-main">
+      <section class="cp-intro" aria-labelledby="cp-intro-title">
+        <h1 id="cp-intro-title">Find the research<br> behind your question.</h1>
+        <p>Search scientific paper titles and abstracts<br class="cp-desktop-break"> in the TREC-COVID collection.</p>
+      </section>
+
+      <div class="cp-query-area">
+        <form class="cp-form" novalidate>
+          <label for="cp-query">Your research question</label>
+          <div class="cp-search-row">
+            <div class="cp-input-wrap"><i data-icon="search" aria-hidden="true"></i><input id="cp-query" type="text" placeholder="What would you like to find out?" autocomplete="off" maxlength="8000" aria-describedby="cp-query-error cp-privacy"></div>
+            <button class="cp-search" type="submit">Search <i data-icon="arrow-right" aria-hidden="true"></i></button>
+          </div>
+          <p id="cp-query-error" class="cp-error" role="alert" hidden></p>
+          <p class="cp-privacy" id="cp-privacy">Uncached searches may send your question and candidate abstracts to Anthropic for ranking.</p>
+          <p class="cp-opening" role="status" hidden>Preparing the collection…</p>
+        </form>
+      </div>
+
+      <section class="cp-example" aria-label="Example question">
+        <p><span class="cp-example-caption-mobile">Start with a question from the collection</span><span class="cp-example-caption-desktop">Try a question from the collection</span></p>
+        <div class="cp-example-list">
+          <button type="button" class="cp-example-button" data-example-query="what evidence is there for dexamethasone as a treatment for COVID-19?"><span>What evidence is there for dexamethasone as a treatment for COVID-19?</span><i data-icon="arrow-up-right" aria-hidden="true"></i></button>
+          <button type="button" class="cp-example-button cp-desktop-example" data-example-query="are cardiac complications likely in patients with COVID-19?"><span>Are cardiac complications likely in patients with COVID-19?</span><i data-icon="arrow-up-right" aria-hidden="true"></i></button>
+          <button type="button" class="cp-example-button cp-desktop-example" data-example-query="what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?"><span>What are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?</span><i data-icon="arrow-up-right" aria-hidden="true"></i></button>
+        </div>
+      </section>
+
+      <section class="cp-results" aria-labelledby="cp-results-title" hidden>
+        <div class="cp-results-heading"><h1 id="cp-results-title">Papers for your question</h1><p class="cp-count"></p></div>
+        <p class="cp-result-summary"></p><p class="cp-cache-note" hidden></p><p class="cp-fallback-note" hidden></p><p class="cp-last-query" hidden></p>
+        <p class="cp-highlight-note">Matching query words are highlighted.</p>
+        <div class="cp-results-grid">
+          <div class="cp-list-area"><ol class="cp-list"></ol><button class="cp-more" type="button">Show 5 more papers <i data-icon="arrow-down" aria-hidden="true"></i></button><p class="cp-end" hidden>All available papers are shown.</p></div>
+          <aside id="cp-reader" class="cp-reader" aria-label="Paper abstract" hidden></aside>
+        </div>
+      </section>
+
+      <details class="cp-search-details" hidden><summary>Search details</summary><div class="cp-search-details-body"></div></details>
+      <footer class="cp-footer"><span>TREC-COVID research collection</span><span>A fixed archive of scientific literature.</span></footer>
+    </main>
+    <p class="cp-sr-only" id="cp-announcement" aria-live="polite"></p>
+  </div>
+</div>
+<noscript>Enable JavaScript to search and read papers.</noscript>
+</body>
+</html>

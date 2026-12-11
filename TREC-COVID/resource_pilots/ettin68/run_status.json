@@ -1,0 +1,58 @@
+[
+  {
+    "model": "ettin68",
+    "device": "cpu",
+    "batch": 1,
+    "returncode": 0,
+    "wall_seconds": 112.23299708310515
+  },
+  {
+    "model": "ettin68",
+    "device": "cpu",
+    "batch": 4,
+    "returncode": 0,
+    "wall_seconds": 109.40269016707316
+  },
+  {
+    "model": "ettin68",
+    "device": "cpu",
+    "batch": 8,
+    "returncode": 0,
+    "wall_seconds": 120.63345175003633
+  },
+  {
+    "model": "ettin68",
+    "device": "mps",
+    "batch": 1,
+    "returncode": 0,
+    "wall_seconds": 89.56816191598773
+  },
+  {
+    "model": "ettin68",
+    "device": "mps",
+    "batch": 4,
+    "returncode": 0,
+    "wall_seconds": 82.40433945809491
+  },
+  {
+    "model": "ettin68",
+    "device": "mps",
+    "batch": 8,
+    "returncode": 0,
+    "wall_seconds": 82.23237891704775
+  },
+  {
+    "model": "ettin32_control",
+    "device": "cpu",
+    "batch": 4,
+    "returncode": 0,
+    "wall_seconds": 45.003222124883905
+  },
+  {
+    "model": "ettin32_control",
+    "device": "mps",
+    "batch": 8,
+    "returncode": 0,
+    "wall_seconds": 41.48586787492968
+  }
+]

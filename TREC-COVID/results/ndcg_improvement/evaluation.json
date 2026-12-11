@@ -1,0 +1,313 @@
+{
+  "reference_metrics": {
+    "nDCG@10": 0.6841245902043354,
+    "Recall@100": 0.09960567862337834,
+    "MRR@10": 0.9566666666666666
+  },
+  "methods": {
+    "positive_flat_default": {
+      "metrics": {
+        "nDCG@10": 0.6626795854753269,
+        "Recall@100": 0.12677931287377134,
+        "MRR@10": 0.9183333333333333
+      },
+      "delta_ndcg_vs_current": -0.021445004729008454,
+      "paired_exploratory": {
+        "mean_delta": -0.021445004729008392,
+        "query_paired_percentile_95": [
+          -0.06965699718049745,
+          0.025514467537204082
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 21,
+        "ties": 1,
+        "regressions": 28,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 51.21220846194774,
+        "p95": 61.19721675058826,
+        "maximum": 72.55562511272728
+      },
+      "timing_scope": "Lexical scoring/top-1000 selection only",
+      "peak_rss_bytes": 791789568
+    },
+    "positive_flat_shortnorm": {
+      "metrics": {
+        "nDCG@10": 0.6490342789857683,
+        "Recall@100": 0.12522430430349718,
+        "MRR@10": 0.8966666666666667
+      },
+      "delta_ndcg_vs_current": -0.035090311218567094,
+      "paired_exploratory": {
+        "mean_delta": -0.03509031121856718,
+        "query_paired_percentile_95": [
+          -0.08509432636067474,
+          0.013867708102484009
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 21,
+        "ties": 0,
+        "regressions": 29,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 51.157333073206246,
+        "p95": 60.56035246001556,
+        "maximum": 71.6773341409862
+      },
+      "timing_scope": "Lexical scoring/top-1000 selection only",
+      "peak_rss_bytes": 820445184
+    },
+    "positive_multifield": {
+      "metrics": {
+        "nDCG@10": 0.6951179135533995,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9333333333333332
+      },
+      "delta_ndcg_vs_current": 0.01099332334906411,
+      "paired_exploratory": {
+        "mean_delta": 0.010993323349064237,
+        "query_paired_percentile_95": [
+          -0.04419765632138365,
+          0.06418417910394841
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 30,
+        "ties": 2,
+        "regressions": 18,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 51.58568744082004,
+        "p95": 61.620778869837515,
+        "maximum": 72.59883405640721
+      },
+      "timing_scope": "Lexical scoring/top-1000 selection only",
+      "peak_rss_bytes": 848527360
+    },
+    "positive_titleboost": {
+      "metrics": {
+        "nDCG@10": 0.6794406949882152,
+        "Recall@100": 0.11439391671742882,
+        "MRR@10": 0.9366666666666668
+      },
+      "delta_ndcg_vs_current": -0.004683895216120115,
+      "paired_exploratory": {
+        "mean_delta": -0.004683895216120235,
+        "query_paired_percentile_95": [
+          -0.05948044407289297,
+          0.049229208417869284
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 26,
+        "ties": 3,
+        "regressions": 21,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 52.0704579539597,
+        "p95": 61.434656195342534,
+        "maximum": 73.37991683743894
+      },
+      "timing_scope": "Lexical scoring/top-1000 selection only",
+      "peak_rss_bytes": 940097536
+    },
+    "minilm_current_hybrid100_mps": {
+      "metrics": {
+        "nDCG@10": 0.7060704136821265,
+        "Recall@100": 0.09960567862337834,
+        "MRR@10": 0.8896666666666667
+      },
+      "delta_ndcg_vs_current": 0.02194582347779117,
+      "paired_exploratory": {
+        "mean_delta": 0.02194582347779095,
+        "query_paired_percentile_95": [
+          -0.019894315930796293,
+          0.06333440167620134
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 29,
+        "ties": 2,
+        "regressions": 19,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 1504.3133540311828,
+        "p95": 2058.033189107664,
+        "maximum": 2146.972624817863
+      },
+      "timing_scope": "Reranking stage (fusion cost additional if present)",
+      "peak_rss_bytes": 431620096
+    },
+    "minilm_new_hybrid100_mps": {
+      "metrics": {
+        "nDCG@10": 0.7685115644281515,
+        "Recall@100": 0.11596657154201669,
+        "MRR@10": 0.8756666666666668
+      },
+      "delta_ndcg_vs_current": 0.08438697422381614,
+      "paired_exploratory": {
+        "mean_delta": 0.0843869742238162,
+        "query_paired_percentile_95": [
+          0.03739404698800252,
+          0.13346336886813634
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 33,
+        "ties": 2,
+        "regressions": 15,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 1820.43999992311,
+        "p95": 2610.4192562517705,
+        "maximum": 3459.1993330977857
+      },
+      "timing_scope": "Reranking stage (fusion cost additional if present)",
+      "peak_rss_bytes": 431620096
+    },
+    "minilm_new_lexical100_mps": {
+      "metrics": {
+        "nDCG@10": 0.7592823005785373,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.8723333333333333
+      },
+      "delta_ndcg_vs_current": 0.07515771037420194,
+      "paired_exploratory": {
+        "mean_delta": 0.07515771037420205,
+        "query_paired_percentile_95": [
+          0.0216261485961291,
+          0.1312849385396456
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 31,
+        "ties": 2,
+        "regressions": 17,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 2190.112145501189,
+        "p95": 3034.6309840213503,
+        "maximum": 3178.1161250546575
+      },
+      "timing_scope": "Reranking stage (fusion cost additional if present)",
+      "peak_rss_bytes": 431620096
+    },
+    "fusion_new_lexical_minilm": {
+      "metrics": {
+        "nDCG@10": 0.7795767489410621,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9566666666666667
+      },
+      "delta_ndcg_vs_current": 0.09545215873672674,
+      "paired_exploratory": {
+        "mean_delta": 0.09545215873672656,
+        "query_paired_percentile_95": [
+          0.04823892120622139,
+          0.14424330092799528
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 35,
+        "ties": 2,
+        "regressions": 13,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 2190.112145501189,
+        "p95": 3034.6309840213503,
+        "maximum": 3178.1161250546575
+      },
+      "timing_scope": "Reranking stage (fusion cost additional if present)",
+      "peak_rss_bytes": 431620096
+    },
+    "fusion_threeway": {
+      "metrics": {
+        "nDCG@10": 0.7770978713823905,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9283333333333335
+      },
+      "delta_ndcg_vs_current": 0.09297328117805514,
+      "paired_exploratory": {
+        "mean_delta": 0.09297328117805521,
+        "query_paired_percentile_95": [
+          0.0497823013319494,
+          0.13878703754926344
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 35,
+        "ties": 2,
+        "regressions": 13,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 2666.248228517361,
+        "p95": 3506.347046641167,
+        "maximum": 3588.281209114939
+      },
+      "timing_scope": "Indicative sum of separately measured reranker stages, NOT an end-to-end measurement; memory not jointly measured",
+      "peak_rss_bytes": null
+    },
+    "tinybert_new_lexical100_cpu": {
+      "metrics": {
+        "nDCG@10": 0.743740845641755,
+        "Recall@100": 0.12302372576460044,
+        "MRR@10": 0.9416666666666665
+      },
+      "delta_ndcg_vs_current": 0.05961625543741966,
+      "paired_exploratory": {
+        "mean_delta": 0.05961625543741958,
+        "query_paired_percentile_95": [
+          0.024029887346005824,
+          0.09875001314002146
+        ],
+        "shared_paper_cluster_percentile_95": null,
+        "clusters": 1,
+        "cluster_note": "Not estimable: fewer than two connected groups",
+        "wins": 27,
+        "ties": 6,
+        "regressions": 17,
+        "draws": 5000,
+        "seed": 20261116
+      },
+      "latency_ms": {
+        "median": 460.61516704503447,
+        "p95": 483.2948873518035,
+        "maximum": 520.7861249800771
+      },
+      "timing_scope": "Reranking stage (fusion cost additional if present)",
+      "peak_rss_bytes": 521371648
+    }
+  },
+  "selected": "fusion_new_lexical_minilm",
+  "target": 0.9,
+  "target_reached": false,
+  "warning": "All comparisons and global winner selection reuse the same 50 topics. Exploratory; not independent confirmation. Timing scopes differ and are explicit."
+}

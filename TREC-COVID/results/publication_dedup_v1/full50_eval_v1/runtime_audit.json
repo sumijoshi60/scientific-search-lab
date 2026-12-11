@@ -1,0 +1,136 @@
+{
+  "status": "passed",
+  "audit_type": "independent_offline_runtime_artifact_audit",
+  "queries": 50,
+  "searches": 100,
+  "paid_generations": 100,
+  "unique_attempt_tokens": 100,
+  "batch_generation_counts": {
+    "0": 40,
+    "1": 40,
+    "2": 20
+  },
+  "one_shared_worker": true,
+  "all100_candidate_hashes_and_payload_evidence_verified": true,
+  "all100_fixed_prompt_and_request_settings_verified": true,
+  "actual_precision_context_settings_evidence": "Frozen worker/config code plus prospective protocol; model preparation records MPS,batch8. No independent per-tensor precision telemetry claimed.",
+  "group_map_sha256": "4363369e2f121556628551ab96f72a71a5a806e878625ce6b3fd8fe66c9e8033",
+  "protected_old_files": 2865,
+  "protected_old_files_changed": [],
+  "frozen_inputs": 76,
+  "frozen_inputs_changed": [],
+  "known_generation_usage_cost_USD": "0.1240987",
+  "largest_sequential_known_cost_plus_inflight_reservation_USD": "0.1284447",
+  "cumulative_issued_reservations_USD": "0.5512000",
+  "unresolved_reservations_USD": "0",
+  "variants": {
+    "reference": {
+      "duplicate_top10_slots": 111,
+      "queries_with_top10_duplicates": 43,
+      "duplicate_top100_slots": 831,
+      "retry_count": 0,
+      "fallback_count": 0,
+      "cost_USD": "0.0619487",
+      "unique_publications_top100_mean": 83.38
+    },
+    "deduplicated": {
+      "duplicate_top10_slots": 0,
+      "queries_with_top10_duplicates": 0,
+      "duplicate_top100_slots": 0,
+      "retry_count": 0,
+      "fallback_count": 0,
+      "cost_USD": "0.0621500",
+      "unique_publications_top100_mean": 100
+    }
+  },
+  "errors": [],
+  "network_calls": 0,
+  "model_inference_calls": 0,
+  "credential_files_accessed": false,
+  "protected_files_written": false,
+  "scope_note": "No quality metrics computed; publication identity follows the fixed conservative map, not title-similarity guesses.",
+  "judging_preassembly_audit": {
+    "status": "passed",
+    "current_packets": 63,
+    "current_judgments_validated": 63,
+    "grade_counts": {
+      "1": 29,
+      "2": 11,
+      "0": 23
+    },
+    "source_scope_counts": {
+      "verified_full_text": 1,
+      "title_and_abstract": 62
+    },
+    "original_abstract_records_stream_verified": 62,
+    "all_located_quotes_and_source_hashes_verified": true,
+    "unchanged_guides_verified": true,
+    "masked_packet_field_schema_verified": true,
+    "old_non_null_dictionaries": 2104,
+    "old_non_null_sha256": "1d202b9a9c8546bf5381144e860db631f060799bb65f60315eb2a918d4976b93",
+    "old_v3_labels_sha256": "5521cb86f8febe8dd887716b6086fe94982baa11c7dc0c9acc03a5312da3ac1c",
+    "source_and_inventory_phase": "pre-finalization; later sources must be audited again",
+    "errors": [],
+    "network_calls": 0,
+    "model_inference_calls": 0,
+    "new_grading_performed": false,
+    "quality_metrics_computed": false
+  },
+  "response_mapping_audit": {
+    "status": "passed",
+    "candidates_and_final_stages_checked": 100,
+    "opaque_ID_seeding_and_response_mapping_checked": 100,
+    "candidate_checkpoint_file_mtime_before_generation_start": true,
+    "errors": []
+  },
+  "ICS_source_audit": {
+    "status": "passed",
+    "source_SHA": "b25afdeeb313c363825ebb04939fdc7d73bf44a086538d39a78187e5f324e0f8",
+    "source_kind": "primary_publisher_PDF_cached_web_extracted_text",
+    "identity_verified_against_frozen_snapshot": true,
+    "primary_preproof_body_and_written_legend_text_fidelity_checked": true,
+    "full_original_PDF_or_2020_binary_identity_claimed": false,
+    "figure_graphic_verified": false,
+    "source_document_id": "pkkgpl17",
+    "publication_group": "id:pkkgpl17",
+    "notes": [
+      "Rawprimarypreproof cover records2020 acceptance history and originalCOVID-19 title; repository2024downloadfooterisnotpublicationrevision.",
+      "Available writtenbody andfigurelegend only; visual figuregeometry/relationships and completePDFpagelayout remain unverified.",
+      "WHO identifier/PMID match is corroborative; exactoriginal title, authortrio, journal andDOI cover/repository match establishidentity without treating everyWHO identifier asaPMID."
+    ],
+    "errors": [],
+    "network_calls": 0,
+    "new_grades": 0,
+    "row_digest_serialization": "Existing sourcehelper json_bytes: UTF-8,ensure_ascii=False,indent2,terminalnewline."
+  },
+  "final_merge_and_metric_audit": {
+    "status": "passed",
+    "independent_arithmetic": "Brute-force ternary completion of union-top10 unknowns and all0/all2 outside-top denominator extremes; direct linear DCG/idealDCG and firstpositive reciprocal rank, without importing production metric helpers.",
+    "independent_query_stage_view_phase_cases": 600,
+    "independent_macro_and_per_query_checks": 9814,
+    "before_after_nested_intervals_checked": 1800,
+    "original_pairs": 2479,
+    "v4_pairs": 2541,
+    "old_known_dictionaries_preserved": 2104,
+    "new_known_pairs": 62,
+    "old_null_pairs_resolved": 3,
+    "current_publication_judgments": 64,
+    "current_grade_counts": {
+      "1": 29,
+      "2": 12,
+      "0": 23
+    },
+    "current_source_scopes": {
+      "verified_full_text": 2,
+      "title_and_abstract": 62
+    },
+    "qrels_known_only_verified": true,
+    "v4_sha256": "9291fea81b3152696c8008034ebb2f42a482fbc5e06e429553839878ea6e59ad",
+    "protected_prior_files_verified": 2865,
+    "errors": [],
+    "network_calls": 0,
+    "model_inference_calls": 0,
+    "new_grades": 0,
+    "original_files_written": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "group": "nhs_waiting",
+  "target_paper_ids": [
+    "72fu0keb",
+    "p0f5lrpb"
+  ],
+  "status": "complete_primary_text_recovered_via_web_open_raw_PDF_unavailable",
+  "usable_full_text_for_parent_review": true,
+  "primary_url": "https://www.bmj.com/content/bmj/370/bmj.m2639.full.pdf",
+  "identity_verified": true,
+  "identity_basis": "Exact DOI/title/Gareth Iacobucci/01July2020 in one-page primary PDF text and concordant frozen2020UID records",
+  "version_verified_to_recorded_publication": true,
+  "version_byte_identical_to2020snapshot": false,
+  "parsed_source_path": "sources/nhs_waiting/parsed_source.json",
+  "parsed_source_sha256": "b552ec04dee9864edfb5f6648da7d9dc57cd56a1b3d9dbeb6760fa6dafa3c8ba",
+  "raw_web_text_path": "sources/nhs_waiting/primary_pdf_web_text.txt",
+  "raw_web_text_sha256": "f459558a100e705aa67117be23360da777d51fbd882961976b49945b4a1cfef7",
+  "raw_pdf_path": null,
+  "source_provenance": {
+    "route": "primary_publisher_PDF_complete_web_open_extraction",
+    "source_url": "https://www.bmj.com/content/bmj/370/bmj.m2639.full.pdf",
+    "web_reference": "turn3view0",
+    "web_tool": "mcp__codex_apps__search_service_web_run",
+    "reported_content_type": "application/pdf",
+    "reported_number_of_pages": 1,
+    "reported_total_lines": 46,
+    "raw_web_text_path": "sources/nhs_waiting/primary_pdf_web_text.txt",
+    "raw_web_text_sha256": "f459558a100e705aa67117be23360da777d51fbd882961976b49945b4a1cfef7",
+    "raw_pdf_sha256": null,
+    "exact_primary_DOI_author_title_and_publication_date_in_preserved_text": true,
+    "download_footer_date": "17 January 2025",
+    "download_footer_is_not_a_revision_claim": true,
+    "no_explicit_revision_notice_in_returned_text": true,
+    "screenshot_followup": "HTTP403; no bypass attempted",
+    "direct_download": "Non-PDF response; no usable PDF bytes saved",
+    "search_snippet_used_as_body": false,
+    "references_rapid_responses_sidebars_used_as_body": false
+  },
+  "grading_performed": false,
+  "metrics_read": false,
+  "paid_API_calls": 0,
+  "no_access_control_bypass": true
+}

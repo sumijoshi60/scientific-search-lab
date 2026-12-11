@@ -1,0 +1,1507 @@
+[
+  {
+    "query_id": "36",
+    "query": "What is the protein structure of the SARS-CoV-2 spike?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004218101501464844,
+    "rank_changes": [
+      {
+        "document_id": "nhq0oq8y",
+        "fp32_rank": 14,
+        "fp16_rank": 15
+      },
+      {
+        "document_id": "n9rwixr4",
+        "fp32_rank": 15,
+        "fp16_rank": 14
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.15384615384615385,
+      "nDCG@10": 0.94497705842548,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.15384615384615385,
+      "nDCG@10": 0.94497705842548,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "48",
+    "query": "what are the benefits and risks of re-opening schools in the midst of the COVID-19 pandemic?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0057773590087890625,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.12162162162162163,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.12162162162162163,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "15",
+    "query": "how long can the coronavirus live outside the body",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0070209503173828125,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.01182033096926714,
+      "nDCG@10": 0.11004588314904008,
+      "RR@10": 0.3333333333333333
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.01182033096926714,
+      "nDCG@10": 0.11004588314904008,
+      "RR@10": 0.3333333333333333
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "47",
+    "query": "what are the health outcomes for children who contract COVID-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0066585540771484375,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.10238095238095238,
+      "nDCG@10": 0.510235289451865,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.10238095238095238,
+      "nDCG@10": 0.510235289451865,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "8",
+    "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004814445972442627,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.0759493670886076,
+      "nDCG@10": 0.5092138805664769,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.0759493670886076,
+      "nDCG@10": 0.5092138805664769,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "50",
+    "query": "what is known about an mRNA vaccine for the SARS-CoV-2 virus?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005666971206665039,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.16058394160583941,
+      "nDCG@10": 0.5956477953759407,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.16058394160583941,
+      "nDCG@10": 0.5956477953759407,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "34",
+    "query": "What are the longer-term complications of those who recover from COVID-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005024909973144531,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.09302325581395349,
+      "nDCG@10": 0.42566281055137817,
+      "RR@10": 0.5
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.09302325581395349,
+      "nDCG@10": 0.42566281055137817,
+      "RR@10": 0.5
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "18",
+    "query": "what are the best masks for preventing infection by Covid-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0058994293212890625,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.10987261146496816,
+      "nDCG@10": 0.9159238567655447,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.10987261146496816,
+      "nDCG@10": 0.9159238567655447,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "21",
+    "query": "what are the mortality rates overall and in specific populations",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005555868148803711,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.09206349206349207,
+      "nDCG@10": 0.6028078051365983,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.09206349206349207,
+      "nDCG@10": 0.6028078051365983,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "12",
+    "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.006412029266357422,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.05194805194805195,
+      "nDCG@10": 0.20679114512713856,
+      "RR@10": 0.25
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.05194805194805195,
+      "nDCG@10": 0.20679114512713856,
+      "RR@10": 0.25
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "10",
+    "query": "has social distancing had an impact on slowing the spread of COVID-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005738735198974609,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.15368421052631578,
+      "nDCG@10": 0.8318631784784161,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.15368421052631578,
+      "nDCG@10": 0.8318631784784161,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "32",
+    "query": "Does SARS-CoV-2 have any subtypes, and if so what are they?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0042896270751953125,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.06481481481481481,
+      "nDCG@10": 0.7523023213785022,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.06481481481481481,
+      "nDCG@10": 0.7523023213785022,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "2",
+    "query": "how does the coronavirus respond to changes in the weather",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.007370471954345703,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.12420382165605096,
+      "nDCG@10": 0.9207954237157489,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.12420382165605096,
+      "nDCG@10": 0.9207954237157489,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "35",
+    "query": "What new public datasets are available related to COVID-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004329681396484375,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.22018348623853212,
+      "nDCG@10": 0.9305687780632227,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.22018348623853212,
+      "nDCG@10": 0.9305687780632227,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "30",
+    "query": "is remdesivir an effective treatment for COVID-19",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005106925964355469,
+    "rank_changes": [
+      {
+        "document_id": "np6nfvf2",
+        "fp32_rank": 16,
+        "fp16_rank": 17
+      },
+      {
+        "document_id": "j8n06hzx",
+        "fp32_rank": 17,
+        "fp16_rank": 16
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.25135135135135134,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.25135135135135134,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "28",
+    "query": "what evidence is there for the value of hydroxychloroquine in treating Covid-19?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0038127899169921875,
+    "rank_changes": [
+      {
+        "document_id": "t1vom8f3",
+        "fp32_rank": 18,
+        "fp16_rank": 19
+      },
+      {
+        "document_id": "75vvix5o",
+        "fp32_rank": 19,
+        "fp16_rank": 18
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.15789473684210525,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.15789473684210525,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "31",
+    "query": "How does the coronavirus differ from seasonal flu?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005551338195800781,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.07365439093484419,
+      "nDCG@10": 0.3913499985119835,
+      "RR@10": 0.3333333333333333
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.07365439093484419,
+      "nDCG@10": 0.3913499985119835,
+      "RR@10": 0.3333333333333333
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "24",
+    "query": "what kinds of complications related to COVID-19 are associated with diabetes",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 16,
+    "top10_identical_order": false,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0051631927490234375,
+    "rank_changes": [
+      {
+        "document_id": "e5mf6qdo",
+        "fp32_rank": 4,
+        "fp16_rank": 5
+      },
+      {
+        "document_id": "9uymi395",
+        "fp32_rank": 5,
+        "fp16_rank": 4
+      },
+      {
+        "document_id": "l9hfmmbc",
+        "fp32_rank": 17,
+        "fp16_rank": 18
+      },
+      {
+        "document_id": "97j1gt5k",
+        "fp32_rank": 18,
+        "fp16_rank": 17
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.1905940594059406,
+      "nDCG@10": 0.7042095631539148,
+      "RR@10": 0.5
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.1905940594059406,
+      "nDCG@10": 0.6993869397899498,
+      "RR@10": 0.5
+    },
+    "ndcg_delta": -0.004822623363964995,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "43",
+    "query": "How has the COVID-19 pandemic impacted violence in society, including violent crimes?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005316257476806641,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.24110671936758893,
+      "nDCG@10": 0.8136152663221259,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.24110671936758893,
+      "nDCG@10": 0.8136152663221259,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "45",
+    "query": "How has the COVID-19 pandemic impacted mental health?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 16,
+    "top10_identical_order": false,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.006134510040283203,
+    "rank_changes": [
+      {
+        "document_id": "880lwnde",
+        "fp32_rank": 1,
+        "fp16_rank": 2
+      },
+      {
+        "document_id": "4q1j6g44",
+        "fp32_rank": 2,
+        "fp16_rank": 1
+      },
+      {
+        "document_id": "by4js46v",
+        "fp32_rank": 18,
+        "fp16_rank": 19
+      },
+      {
+        "document_id": "5uhen4qe",
+        "fp32_rank": 19,
+        "fp16_rank": 18
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.11786600496277916,
+      "nDCG@10": 0.7883346499746094,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.11786600496277916,
+      "nDCG@10": 0.8289493111868723,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.04061466121226287,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "42",
+    "query": "Does Vitamin D impact COVID-19 prevention and treatment?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004731178283691406,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.2716049382716049,
+      "nDCG@10": 0.8899541168509599,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.2716049382716049,
+      "nDCG@10": 0.8899541168509599,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "13",
+    "query": "what are the transmission routes of coronavirus?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004820823669433594,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.06343713956170703,
+      "nDCG@10": 0.8552385058825712,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.06343713956170703,
+      "nDCG@10": 0.8552385058825712,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "37",
+    "query": "What is the result of phylogenetic analysis of SARS-CoV-2 genome sequence?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004160881042480469,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.14666666666666667,
+      "nDCG@10": 0.9668728882728055,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.14666666666666667,
+      "nDCG@10": 0.9668728882728055,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "3",
+    "query": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005722999572753906,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.05732484076433121,
+      "nDCG@10": 0.8704960246620607,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.05732484076433121,
+      "nDCG@10": 0.8704960246620607,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "39",
+    "query": "What is the mechanism of cytokine storm syndrome on the COVID-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0041332244873046875,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.11395348837209303,
+      "nDCG@10": 0.9102614474570914,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.11395348837209303,
+      "nDCG@10": 0.9102614474570914,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "40",
+    "query": "What are the observed mutations in the SARS-CoV-2 genome and how often do the mutations occur?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0038819313049316406,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.17805755395683454,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.17805755395683454,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "29",
+    "query": "which SARS-CoV-2 proteins-human proteins interactions indicate potential for drug targets. Are there approved drugs that can be repurposed based on this information?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005410194396972656,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.09271523178807947,
+      "nDCG@10": 0.8889850296162729,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.09271523178807947,
+      "nDCG@10": 0.8889850296162729,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "33",
+    "query": "What vaccine candidates are being tested for Covid-19?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": false,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0067899227142333984,
+    "rank_changes": [
+      {
+        "document_id": "o8bkorjn",
+        "fp32_rank": 4,
+        "fp16_rank": 5
+      },
+      {
+        "document_id": "ievuxa6k",
+        "fp32_rank": 5,
+        "fp16_rank": 4
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.14590747330960854,
+      "nDCG@10": 0.933745776545611,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.14590747330960854,
+      "nDCG@10": 0.933745776545611,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "19",
+    "query": "what type of hand sanitizer is needed to destroy Covid-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.00742340087890625,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.1891891891891892,
+      "nDCG@10": 0.3957543579996276,
+      "RR@10": 0.3333333333333333
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.1891891891891892,
+      "nDCG@10": 0.3957543579996276,
+      "RR@10": 0.3333333333333333
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "27",
+    "query": "what is known about those infected with Covid-19 but are asymptomatic?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005324840545654297,
+    "rank_changes": [
+      {
+        "document_id": "7q9jady4",
+        "fp32_rank": 19,
+        "fp16_rank": 20
+      },
+      {
+        "document_id": "8u7d4czd",
+        "fp32_rank": 20,
+        "fp16_rank": 19
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.10482921083627797,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.10482921083627797,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "26",
+    "query": "what are the initial symptoms of Covid-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004189491271972656,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.06298200514138817,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.06298200514138817,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "5",
+    "query": "what drugs have been active against SARS-CoV or SARS-CoV-2 in animal studies?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": false,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.007288455963134766,
+    "rank_changes": [
+      {
+        "document_id": "2gvpn4zr",
+        "fp32_rank": 5,
+        "fp16_rank": 6
+      },
+      {
+        "document_id": "w3ido97l",
+        "fp32_rank": 6,
+        "fp16_rank": 5
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.08143322475570032,
+      "nDCG@10": 0.569757219494661,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.08143322475570032,
+      "nDCG@10": 0.5630123708317152,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": -0.006744848662945779,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "17",
+    "query": "are there any clinical trials available for the coronavirus",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0056111812591552734,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.08982035928143713,
+      "nDCG@10": 0.9321572773044168,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.08982035928143713,
+      "nDCG@10": 0.9321572773044168,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "25",
+    "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": false,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004420757293701172,
+    "rank_changes": [
+      {
+        "document_id": "og92zxnf",
+        "fp32_rank": 10,
+        "fp16_rank": 11
+      },
+      {
+        "document_id": "vogum3ir",
+        "fp32_rank": 11,
+        "fp16_rank": 10
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.05671077504725898,
+      "nDCG@10": 0.830266028814591,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.05671077504725898,
+      "nDCG@10": 0.830266028814591,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "46",
+    "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 16,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005396366119384766,
+    "rank_changes": [
+      {
+        "document_id": "qvsoinfy",
+        "fp32_rank": 17,
+        "fp16_rank": 18
+      },
+      {
+        "document_id": "ocguwlam",
+        "fp32_rank": 18,
+        "fp16_rank": 17
+      },
+      {
+        "document_id": "txvx5fy5",
+        "fp32_rank": 19,
+        "fp16_rank": 20
+      },
+      {
+        "document_id": "tncrk07y",
+        "fp32_rank": 20,
+        "fp16_rank": 19
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.17032967032967034,
+      "nDCG@10": 0.30920225641185084,
+      "RR@10": 0.3333333333333333
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.17032967032967034,
+      "nDCG@10": 0.30920225641185084,
+      "RR@10": 0.3333333333333333
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "16",
+    "query": "how long does coronavirus remain stable  on surfaces?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.007247447967529297,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.06459948320413436,
+      "nDCG@10": 0.749513366325369,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.06459948320413436,
+      "nDCG@10": 0.749513366325369,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "7",
+    "query": "are there serological tests that detect antibodies to coronavirus?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004939556121826172,
+    "rank_changes": [
+      {
+        "document_id": "yfyd2ysn",
+        "fp32_rank": 11,
+        "fp16_rank": 12
+      },
+      {
+        "document_id": "6se4faio",
+        "fp32_rank": 12,
+        "fp16_rank": 11
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.13097713097713098,
+      "nDCG@10": 0.7257345305446319,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.13097713097713098,
+      "nDCG@10": 0.7257345305446319,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "14",
+    "query": "what evidence is there related to COVID-19 super spreaders",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 16,
+    "top10_identical_order": false,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005939483642578125,
+    "rank_changes": [
+      {
+        "document_id": "qw05apnf",
+        "fp32_rank": 7,
+        "fp16_rank": 8
+      },
+      {
+        "document_id": "tcfert9a",
+        "fp32_rank": 8,
+        "fp16_rank": 7
+      },
+      {
+        "document_id": "v0vjkwy9",
+        "fp32_rank": 12,
+        "fp16_rank": 13
+      },
+      {
+        "document_id": "s9dy7iyf",
+        "fp32_rank": 13,
+        "fp16_rank": 12
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.2235294117647059,
+      "nDCG@10": 0.7034066032439746,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.2235294117647059,
+      "nDCG@10": 0.6994739030813919,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": -0.003932700162582736,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "1",
+    "query": "what is the origin of COVID-19",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005458831787109375,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.07378335949764521,
+      "nDCG@10": 0.6572128768711382,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.07378335949764521,
+      "nDCG@10": 0.6572128768711382,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "44",
+    "query": "How much impact do masks have on preventing the spread of the COVID-19?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.00395655632019043,
+    "rank_changes": [
+      {
+        "document_id": "ugkxxaeb",
+        "fp32_rank": 12,
+        "fp16_rank": 13
+      },
+      {
+        "document_id": "r66eulqj",
+        "fp32_rank": 13,
+        "fp16_rank": 12
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.13250517598343686,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.13250517598343686,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "11",
+    "query": "what are the guidelines for triaging patients infected with coronavirus?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.006260871887207031,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.10361445783132531,
+      "nDCG@10": 0.449789489200287,
+      "RR@10": 0.3333333333333333
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.10361445783132531,
+      "nDCG@10": 0.449789489200287,
+      "RR@10": 0.3333333333333333
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "41",
+    "query": "What are the impacts of COVID-19 among African-Americans that differ from the rest of the U.S. population?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.00582122802734375,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.11254019292604502,
+      "nDCG@10": 0.9363792118010483,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.11254019292604502,
+      "nDCG@10": 0.9363792118010483,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "6",
+    "query": "what types of rapid testing for Covid-19 have been developed?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005816459655761719,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.06777893639207508,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.06777893639207508,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "20",
+    "query": "are patients taking Angiotensin-converting enzyme inhibitors (ACE) at increased risk for COVID-19?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": false,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.0063741207122802734,
+    "rank_changes": [
+      {
+        "document_id": "jyfcpsu6",
+        "fp32_rank": 6,
+        "fp16_rank": 7
+      },
+      {
+        "document_id": "d9wfmvp8",
+        "fp32_rank": 7,
+        "fp16_rank": 6
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.10826210826210826,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.10826210826210826,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "23",
+    "query": "what kinds of complications related to COVID-19 are associated with hypertension?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.00622868537902832,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.1940700808625337,
+      "nDCG@10": 0.677349900037948,
+      "RR@10": 0.5
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.1940700808625337,
+      "nDCG@10": 0.677349900037948,
+      "RR@10": 0.5
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "22",
+    "query": "are cardiac complications likely in patients with COVID-19?",
+    "top20_identical_order": false,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 18,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.004117488861083984,
+    "rank_changes": [
+      {
+        "document_id": "bsqpkjcj",
+        "fp32_rank": 19,
+        "fp16_rank": 20
+      },
+      {
+        "document_id": "3tna1y5o",
+        "fp32_rank": 20,
+        "fp16_rank": 19
+      }
+    ],
+    "fp32_metrics": {
+      "Recall@100": 0.12087912087912088,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.12087912087912088,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "4",
+    "query": "what causes death from Covid-19?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.005146980285644531,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.07183364839319471,
+      "nDCG@10": 0.9194787060880302,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.07183364839319471,
+      "nDCG@10": 0.9194787060880302,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "38",
+    "query": "What is the mechanism of inflammatory response and pathogenesis of COVID-19 cases?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.006335258483886719,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.05608214849921011,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.05608214849921011,
+      "nDCG@10": 1.0,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "9",
+    "query": "how has COVID-19 affected Canada",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": true,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.010080337524414062,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.20418848167539266,
+      "nDCG@10": 0.15457433957839825,
+      "RR@10": 0.2
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.20418848167539266,
+      "nDCG@10": 0.15457433957839825,
+      "RR@10": 0.2
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  },
+  {
+    "query_id": "49",
+    "query": "do individuals who recover from COVID-19 show sufficient immune response, including antibody levels and T-cell mediated immunity, to prevent re-infection?",
+    "top20_identical_order": true,
+    "top20_common_papers": 20,
+    "top20_matching_positions": 20,
+    "top10_identical_order": true,
+    "all100_identical_order": false,
+    "entered_top20": [],
+    "left_top20": [],
+    "max_absolute_score_difference": 0.00656890869140625,
+    "rank_changes": [],
+    "fp32_metrics": {
+      "Recall@100": 0.0931174089068826,
+      "nDCG@10": 0.6836403717755394,
+      "RR@10": 1.0
+    },
+    "fp16_metrics": {
+      "Recall@100": 0.0931174089068826,
+      "nDCG@10": 0.6836403717755394,
+      "RR@10": 1.0
+    },
+    "ndcg_delta": 0.0,
+    "entered_top20_judgments": {},
+    "left_top20_judgments": {}
+  }
+]

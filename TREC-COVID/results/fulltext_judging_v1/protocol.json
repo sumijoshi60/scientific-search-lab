@@ -1,0 +1,23 @@
+{
+  "status": "prospective_null_only_fulltext_extension",
+  "created_utc": "2026-12-01T06:38:32.354411+00:00",
+  "eligible_pairs": 578,
+  "corpus_paper_ids": 424,
+  "baseline_labels": "TREC-COVID/results/ai_judging_full_v1/ai_relevance_judgments.json",
+  "baseline_labels_sha256": "e5a922283aa47e32c938a87e005bfcfb6d6c554c5a236f4a734921600ee2d296",
+  "baseline_rankings_sha256": "1339fc868ff542cd51611db8a14c38f9d425e68bddcba3ee5a453337cbcb707c",
+  "evidence_policy_amendment": "The existing title/abstract-only restriction is extended to verified primary full text for baseline-null records only. A missing abstract no longer mandates null when verified full text is adequate. All question texts, per-question relevance guides, known grades and search settings stay frozen.",
+  "sources": "Official primary publisher/PMC/EuropePMC full-text services. No paid APIs, broad corpus download, search snippets or abstract-only substitutes.",
+  "identity_policy": "Prefer original exact PMCID/PMID/DOI plus concordant title. Missing-ID corpus aliases require a specific normalized title and consistent identifiers; generic/ambiguous matches remain unresolved. Record source metadata/date/version. Never substitute a different preprint, later publication or known revised findings silently.",
+  "version_limit": "Current retrieved copies can be checked against indexed identifiers/title/publication history, but are not claimed to be byte-identical to the2020 corpus snapshot. Suspected mismatched/later versions remain ungraded.",
+  "completeness_policy": "Require substantive original body text, retaining sections and tables. References/citing studies/snippets do not establish this paper's findings. If required tables/figures/supplements are missing or relevance remains unresolved, retain null.",
+  "judging_policy": "Source/rank/score masked AI judging with unchanged0/1/2 guides. Exact short evidence excerpt and section/paragraph/table locator required for new grades. No inferred facts. Unavailable/ambiguous/unclear remain null. No human validation claimed.",
+  "source_reuse": "Retrieve/cache once per verified source; distinct corpus paper IDs and query-paper pairs remain separate. Equivalent source aliases can share source evidence, never merged qrels identities.",
+  "scope": "Attempt every eligible paper, record failures. Save a new judgment version and recompute bounds from saved rankings only; no new searches, LLM reranking or API spending.",
+  "source_routes": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/",
+    "https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/"
+  ],
+  "old_artifacts_preserved": true,
+  "paid_API_calls": 0
+}

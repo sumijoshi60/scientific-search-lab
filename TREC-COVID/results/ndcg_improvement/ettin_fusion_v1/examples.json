@@ -1,0 +1,1901 @@
+{
+  "note": "Post-hoc illustrations only; all weights global and fixed before comparison. Unjudged is distinct from grade0.",
+  "examples": [
+    {
+      "query_id": "26",
+      "query": "what are the initial symptoms of Covid-19?",
+      "ndcg": {
+        "ettin_alone": 0.7799082337019199,
+        "best_minilm_fusion": 0.9305687780632227,
+        "ettin_50": 0.800693766409882,
+        "ettin_60": 0.9305687780632227,
+        "ettin_75": 0.9305687780632227
+      },
+      "papers": [
+        {
+          "document_id": "dgos3ugw",
+          "title": "Sympt\u00f4mes du Covid-19 chez la personne \u00e2g\u00e9e : revue syst\u00e9matique de la litt\u00e9rature biom\u00e9dicale internationale./ Symptoms of COVID-19 among older adults: systematic review of biomedical literature",
+          "judgment": "unjudged",
+          "bm25_rank": 57,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 8,
+            "best_minilm_fusion": 37
+          }
+        },
+        {
+          "document_id": "1aqtqaod",
+          "title": "A case of COVID-19 patient with the diarrhea as initial symptom and literature review",
+          "judgment": 2,
+          "bm25_rank": 3,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 2
+          }
+        },
+        {
+          "document_id": "0ylislv9",
+          "title": "A case of COVID-19 patient with the diarrhea as initial symptom and literature review",
+          "judgment": 2,
+          "bm25_rank": 2,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 3
+          }
+        },
+        {
+          "document_id": "i34j6mzv",
+          "title": "2019 Novel Coronavirus (COVID-19) Pneumonia with Hemoptysis as the Initial Symptom: CT and Clinical Features",
+          "judgment": 2,
+          "bm25_rank": 4,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 5
+          }
+        },
+        {
+          "document_id": "0fzwwluc",
+          "title": "Clinical Characteristics of COVID-19 Patients With Gastrointestinal Symptoms: An Analysis of Seven Patients in China",
+          "judgment": 2,
+          "bm25_rank": 5,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 4
+          }
+        },
+        {
+          "document_id": "zv45usvu",
+          "title": "Olfactory and Oral Manifestations of COVID-19: Sex-Related Symptoms\u2014A Potential Pathway to Early Diagnosis",
+          "judgment": 2,
+          "bm25_rank": 11,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 6
+          }
+        },
+        {
+          "document_id": "epk4uksu",
+          "title": "Olfactory and Oral Manifestations of COVID-19: Sex-Related Symptoms-A Potential Pathway to Early Diagnosis",
+          "judgment": 2,
+          "bm25_rank": 10,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 7,
+            "best_minilm_fusion": 7
+          }
+        },
+        {
+          "document_id": "6gv6vy4v",
+          "title": "Acute encephalopathy with elevated CSF inflammatory markers as the initial presentation of COVID-19.",
+          "judgment": 2,
+          "bm25_rank": 45,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 19
+          }
+        },
+        {
+          "document_id": "qjd8dm1b",
+          "title": "Self-reported symptoms of covid-19 including symptoms most predictive of SARS-CoV-2 infection, are heritable",
+          "judgment": 2,
+          "bm25_rank": 50,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 11,
+            "best_minilm_fusion": 66
+          }
+        },
+        {
+          "document_id": "p0egmumg",
+          "title": "Acute encephalopathy with elevated CSF inflammatory markers as the initial presentation of COVID-19",
+          "judgment": 2,
+          "bm25_rank": 46,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 11,
+            "ettin_fusion60": 10,
+            "best_minilm_fusion": 31
+          }
+        },
+        {
+          "document_id": "z5u32l0w",
+          "title": "Hypogeusia as the initial presenting symptom of COVID-19",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "ettin_alone": 12,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 5,
+            "best_minilm_fusion": 1
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "34",
+      "query": "What are the longer-term complications of those who recover from COVID-19?",
+      "ndcg": {
+        "ettin_alone": 0.5115486290151218,
+        "best_minilm_fusion": 0.6121406125978022,
+        "ettin_50": 0.6095071773423648,
+        "ettin_60": 0.6498500569411522,
+        "ettin_75": 0.6498500569411522
+      },
+      "papers": [
+        {
+          "document_id": "yudrouue",
+          "title": "Long term complications and rehabilitation of COVID-19 patients",
+          "judgment": 1,
+          "bm25_rank": 2,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 2
+          }
+        },
+        {
+          "document_id": "7s04ygm2",
+          "title": "Long term complications and rehabilitation of COVID-19 patients.",
+          "judgment": 0,
+          "bm25_rank": 1,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 1
+          }
+        },
+        {
+          "document_id": "b999y89f",
+          "title": "The impact of nutrition on COVID-19 susceptibility and long-term consequences",
+          "judgment": 2,
+          "bm25_rank": 6,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 7
+          }
+        },
+        {
+          "document_id": "0999t5x0",
+          "title": "The impact of nutrition on COVID-19 susceptibility and long-term consequences",
+          "judgment": 2,
+          "bm25_rank": 7,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 6
+          }
+        },
+        {
+          "document_id": "bsqpkjcj",
+          "title": "COVID-19 Cardiac Injury: Implications for Long-Term Surveillance and Outcomes in Survivors",
+          "judgment": 2,
+          "bm25_rank": 10,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 5,
+            "best_minilm_fusion": 5
+          }
+        },
+        {
+          "document_id": "3tna1y5o",
+          "title": "COVID-19 Cardiac Injury: Implications for Long-Term Surveillance and Outcomes in Survivors",
+          "judgment": 2,
+          "bm25_rank": 9,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 4
+          }
+        },
+        {
+          "document_id": "ppod1igx",
+          "title": "COVID-19 in Refractory Myasthenia Gravis- A Case Report of Successful Outcome",
+          "judgment": "unjudged",
+          "bm25_rank": 69,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 13,
+            "ettin_fusion60": 18,
+            "best_minilm_fusion": 17
+          }
+        },
+        {
+          "document_id": "svgknqud",
+          "title": "COVID-19 in Refractory Myasthenia Gravis- A Case Report of Successful Outcome.",
+          "judgment": 0,
+          "bm25_rank": 70,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 14,
+            "ettin_fusion60": 19,
+            "best_minilm_fusion": 19
+          }
+        },
+        {
+          "document_id": "hcla915y",
+          "title": "Possible long-term endocrine-metabolic complications in COVID-19: lesson from the SARS model",
+          "judgment": 1,
+          "bm25_rank": 35,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 13,
+            "best_minilm_fusion": 15
+          }
+        },
+        {
+          "document_id": "o56km9qw",
+          "title": "On Leadership: Responding to COVID-19: Short- and long-term challenges",
+          "judgment": "unjudged",
+          "bm25_rank": 41,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 11,
+            "ettin_fusion60": 14,
+            "best_minilm_fusion": 41
+          }
+        },
+        {
+          "document_id": "rhoo2k3r",
+          "title": "A Case of COVID-19 Infection With Delayed Thromboembolic Complication on Warfarin",
+          "judgment": 2,
+          "bm25_rank": 3,
+          "ranks": {
+            "ettin_alone": 14,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 7,
+            "best_minilm_fusion": 3
+          }
+        },
+        {
+          "document_id": "8p9d1c9k",
+          "title": "Follow-up studies in COVID-19 recovered patients - is it mandatory?",
+          "judgment": 0,
+          "bm25_rank": 15,
+          "ranks": {
+            "ettin_alone": 12,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 8,
+            "best_minilm_fusion": 14
+          }
+        },
+        {
+          "document_id": "uqhaxqqh",
+          "title": "Follow-up studies in COVID-19 recovered patients - is it mandatory?",
+          "judgment": 2,
+          "bm25_rank": 14,
+          "ranks": {
+            "ettin_alone": 13,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 16
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "4",
+      "query": "what causes death from Covid-19?",
+      "ndcg": {
+        "ettin_alone": 0.5789275223126068,
+        "best_minilm_fusion": 0.8293373546161275,
+        "ettin_50": 0.660757533604466,
+        "ettin_60": 0.6980350814841767,
+        "ettin_75": 0.6999222675321632
+      },
+      "papers": [
+        {
+          "document_id": "zl2url8z",
+          "title": "Is death from Covid-19 a multistep process?",
+          "judgment": 1,
+          "bm25_rank": 14,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 6
+          }
+        },
+        {
+          "document_id": "9yb9a9vz",
+          "title": "Causes of Death and Comorbidities in Patients with COVID-19",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 1
+          }
+        },
+        {
+          "document_id": "pn516wom",
+          "title": "Deaths from Covid-19: Who are the forgotten victims?",
+          "judgment": 0,
+          "bm25_rank": 4,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 10
+          }
+        },
+        {
+          "document_id": "o72xreym",
+          "title": "[Covid-19 - deaths and analysis].",
+          "judgment": 0,
+          "bm25_rank": 76,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 16,
+            "best_minilm_fusion": 75
+          }
+        },
+        {
+          "document_id": "joigb8qm",
+          "title": "From causes of aging to death from COVID-19",
+          "judgment": 1,
+          "bm25_rank": 29,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 8,
+            "best_minilm_fusion": 8
+          }
+        },
+        {
+          "document_id": "378cfb23",
+          "title": "Sudden cardiac death in COVID-19 patients, a report of three cases",
+          "judgment": 2,
+          "bm25_rank": 30,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 5
+          }
+        },
+        {
+          "document_id": "u9omhsgu",
+          "title": "Sudden cardiac death in COVID-19 patients, a report of three cases",
+          "judgment": 2,
+          "bm25_rank": 31,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 10,
+            "best_minilm_fusion": 7
+          }
+        },
+        {
+          "document_id": "yml9wuer",
+          "title": "COVID-19 pandemic: do we need systematic screening of patients with cardiovascular risk factors in Low and Middle-Income Countries (LMICs) for preventing death?",
+          "judgment": 2,
+          "bm25_rank": 94,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 17,
+            "ettin_fusion60": 29,
+            "best_minilm_fusion": 24
+          }
+        },
+        {
+          "document_id": "dtlwjndn",
+          "title": "The clinical characteristics and mortal causes analysis of COVID-19 death patients",
+          "judgment": 2,
+          "bm25_rank": 2,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 13
+          }
+        },
+        {
+          "document_id": "ic3tp5d0",
+          "title": "COVID-19 Deaths: Are We Sure It Is Pneumonia? Please, Autopsy, Autopsy, Autopsy!",
+          "judgment": "unjudged",
+          "bm25_rank": 60,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 14,
+            "ettin_fusion60": 21,
+            "best_minilm_fusion": 42
+          }
+        },
+        {
+          "document_id": "6t3jrmr7",
+          "title": "COVID\u201019: what if the brain had a role in causing the deaths?",
+          "judgment": 2,
+          "bm25_rank": 12,
+          "ranks": {
+            "ettin_alone": 12,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 5,
+            "best_minilm_fusion": 4
+          }
+        },
+        {
+          "document_id": "bmvdwa68",
+          "title": "COVID-19 Pandemic: Is Chronic Inflammation a Major Cause of Death?",
+          "judgment": 2,
+          "bm25_rank": 7,
+          "ranks": {
+            "ettin_alone": 16,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 3
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "1",
+      "query": "what is the origin of COVID-19",
+      "ndcg": {
+        "ettin_alone": 0.6908071960608927,
+        "best_minilm_fusion": 0.5439870855437355,
+        "ettin_50": 0.4960672998374171,
+        "ettin_60": 0.5491238913306458,
+        "ettin_75": 0.5046891419591915
+      },
+      "papers": [
+        {
+          "document_id": "jwxt4ygt",
+          "title": "[Editorial] Possibility of transmission through dogs being a contributing factor to the extreme Covid\u00ad19 outbreak in North Italy",
+          "judgment": 2,
+          "bm25_rank": 93,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 11,
+            "ettin_fusion60": 15,
+            "best_minilm_fusion": 56
+          }
+        },
+        {
+          "document_id": "3ll2tlzr",
+          "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19)",
+          "judgment": 1,
+          "bm25_rank": 12,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 7
+          }
+        },
+        {
+          "document_id": "k9lcpjyo",
+          "title": "Possibility of transmission through dogs being a contributing factor to the extreme Covid-19 outbreak in North Italy",
+          "judgment": 2,
+          "bm25_rank": 88,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 14,
+            "ettin_fusion60": 17,
+            "best_minilm_fusion": 20
+          }
+        },
+        {
+          "document_id": "e6h1qvdk",
+          "title": "Origin, transmission, diagnosis and management of coronavirus disease 2019 (COVID-19).",
+          "judgment": 1,
+          "bm25_rank": 13,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 5,
+            "best_minilm_fusion": 8
+          }
+        },
+        {
+          "document_id": "1c47w4q5",
+          "title": "Origin, Potential Therapeutic Targets and Treatment for Coronavirus Disease (COVID-19)",
+          "judgment": 1,
+          "bm25_rank": 15,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 7,
+            "best_minilm_fusion": 10
+          }
+        },
+        {
+          "document_id": "ec8lpgl3",
+          "title": "Scientists \u2018strongly condemn\u2019 rumors and conspiracy theories about origin of coronavirus outbreak ;Science ;AAAS",
+          "judgment": 0,
+          "bm25_rank": 28,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 12,
+            "best_minilm_fusion": 15
+          }
+        },
+        {
+          "document_id": "dv9m19yk",
+          "title": "[What is the origin of SARS-CoV-2?]",
+          "judgment": 1,
+          "bm25_rank": 14,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 9
+          }
+        },
+        {
+          "document_id": "utsr0zv7",
+          "title": "The Human Coronavirus Disease COVID-19: Its Origin, Characteristics, and Insights into Potential Drugs and Its Mechanisms",
+          "judgment": 1,
+          "bm25_rank": 5,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 3
+          }
+        },
+        {
+          "document_id": "4dtk1kyh",
+          "title": "Origin of Novel Coronavirus (COVID-19): A Computational Biology Study using Artificial Intelligence",
+          "judgment": 2,
+          "bm25_rank": 3,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 1
+          }
+        },
+        {
+          "document_id": "1mjaycee",
+          "title": "COVID-19 infection: Origin, transmission, and characteristics of human coronaviruses",
+          "judgment": 2,
+          "bm25_rank": 8,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 8,
+            "best_minilm_fusion": 5
+          }
+        },
+        {
+          "document_id": "kgifmjvb",
+          "title": "Tracking the origin of early COVID-19 cases in Canada",
+          "judgment": 0,
+          "bm25_rank": 1,
+          "ranks": {
+            "ettin_alone": 11,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 2
+          }
+        },
+        {
+          "document_id": "wmfcey6f",
+          "title": "Tracking the origin of early COVID-19 cases in Canada",
+          "judgment": 1,
+          "bm25_rank": 2,
+          "ranks": {
+            "ettin_alone": 12,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 4
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "47",
+      "query": "what are the health outcomes for children who contract COVID-19?",
+      "ndcg": {
+        "ettin_alone": 1.0,
+        "best_minilm_fusion": 0.5176489472617973,
+        "ettin_50": 0.7730006051098631,
+        "ettin_60": 0.826813366651774,
+        "ettin_75": 0.8603818544462509
+      },
+      "papers": [
+        {
+          "document_id": "n0r2imd4",
+          "title": "Clinical characteristics of children with COVID-19: a rapid review and meta-analysis.",
+          "judgment": 2,
+          "bm25_rank": 64,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 7,
+            "best_minilm_fusion": 31
+          }
+        },
+        {
+          "document_id": "t4tg0o8o",
+          "title": "Coronavirus disease 2019 in children: Characteristics, antimicrobial treatment, and outcomes",
+          "judgment": 2,
+          "bm25_rank": 19,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 16
+          }
+        },
+        {
+          "document_id": "jsjxdmi2",
+          "title": "Clinical Characteristics of Children with COVID-19: A Rapid Review and Meta-Analysis",
+          "judgment": 2,
+          "bm25_rank": 63,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 8,
+            "best_minilm_fusion": 35
+          }
+        },
+        {
+          "document_id": "r3cqvf0c",
+          "title": "Clinical Manifestations of Children with COVID-19: a Systematic Review",
+          "judgment": 2,
+          "bm25_rank": 37,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 5,
+            "best_minilm_fusion": 13
+          }
+        },
+        {
+          "document_id": "fg0lcl64",
+          "title": "Clinical Characteristics of Children with COVID-19",
+          "judgment": 2,
+          "bm25_rank": 94,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 15,
+            "best_minilm_fusion": 56
+          }
+        },
+        {
+          "document_id": "15zj660u",
+          "title": "Coronavirus (COVID-19) infection in children at a specialist centre: outcome and implications of underlying high-risk comorbidities in a paediatric population",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 12
+          }
+        },
+        {
+          "document_id": "18q23z8l",
+          "title": "Coronavirus Disease 2019 (COVID-19) in Children - What We Know So Far and What We Do Not",
+          "judgment": 2,
+          "bm25_rank": 81,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 16,
+            "best_minilm_fusion": 39
+          }
+        },
+        {
+          "document_id": "11es4w0u",
+          "title": "Coronavirus Disease 2019 in Children: Characteristics, Antimicrobial Treatment, and Outcomes",
+          "judgment": 2,
+          "bm25_rank": 21,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 18
+          }
+        },
+        {
+          "document_id": "zi23n8b4",
+          "title": "Severe and fatal forms of COVID-19 in children",
+          "judgment": 2,
+          "bm25_rank": 90,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 11,
+            "ettin_fusion60": 25,
+            "best_minilm_fusion": 75
+          }
+        },
+        {
+          "document_id": "z1wihwga",
+          "title": "Severe and fatal forms of COVID-19 in children",
+          "judgment": 2,
+          "bm25_rank": 91,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 14,
+            "ettin_fusion60": 27,
+            "best_minilm_fusion": 73
+          }
+        },
+        {
+          "document_id": "5xbyqkpt",
+          "title": "Shifting from survival to supporting resilience in children and families in the COVID-19 pandemic: Lessons for informing U.S. mental health priorities",
+          "judgment": 0,
+          "bm25_rank": 12,
+          "ranks": {
+            "ettin_alone": 14,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 9
+          }
+        },
+        {
+          "document_id": "77fx5tty",
+          "title": "Shifting from survival to supporting resilience in children and families in the COVID-19 pandemic: Lessons for informing U.S. mental health priorities.",
+          "judgment": 0,
+          "bm25_rank": 13,
+          "ranks": {
+            "ettin_alone": 18,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 8
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "31",
+      "query": "How does the coronavirus differ from seasonal flu?",
+      "ndcg": {
+        "ettin_alone": 0.5878211460478565,
+        "best_minilm_fusion": 0.525159252494434,
+        "ettin_50": 0.43324262635488353,
+        "ettin_60": 0.44852171515880757,
+        "ettin_75": 0.4655115774942886
+      },
+      "papers": [
+        {
+          "document_id": "zespmk29",
+          "title": "How diseases rise and fall with the seasons\u2014and what it could mean for coronavirus",
+          "judgment": 2,
+          "bm25_rank": 50,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 9
+          }
+        },
+        {
+          "document_id": "gc3iq0wp",
+          "title": "Comparative review of respiratory diseases caused by coronaviruses and influenza A viruses during epidemic season",
+          "judgment": 2,
+          "bm25_rank": 90,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 10,
+            "best_minilm_fusion": 38
+          }
+        },
+        {
+          "document_id": "l11puhp4",
+          "title": "Does COVID-19 infection impact on the trend of seasonal influenza infection? 11 countries and regions, from 2014 to 2020",
+          "judgment": 0,
+          "bm25_rank": 16,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 2
+          }
+        },
+        {
+          "document_id": "luloic87",
+          "title": "Does COVID-19 infection impact on the trend of seasonal influenza infection? 11 countries and regions, from 2014 to 2020",
+          "judgment": 0,
+          "bm25_rank": 18,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 3
+          }
+        },
+        {
+          "document_id": "wtqwghon",
+          "title": "Relative disease burdens of COVID-19 and seasonal influenza in New York City, February 1 - April 18, 2020.",
+          "judgment": 2,
+          "bm25_rank": 25,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 39
+          }
+        },
+        {
+          "document_id": "euecd8bd",
+          "title": "[Be alert to superposed effect of seasonal influenza while fighting against novel coronavirus pneumonia]",
+          "judgment": 1,
+          "bm25_rank": 85,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 14,
+            "best_minilm_fusion": 28
+          }
+        },
+        {
+          "document_id": "4d979wj4",
+          "title": "[Be alert to superposed effect of seasonal influenza while fighting against novel coronavirus pneumonia].",
+          "judgment": 1,
+          "bm25_rank": 84,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 16,
+            "best_minilm_fusion": 22
+          }
+        },
+        {
+          "document_id": "4ch7eq3i",
+          "title": "Potential Immunotherapeutic Targets For Hypoxia Due to COVI-FLU.",
+          "judgment": 1,
+          "bm25_rank": 93,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 13,
+            "ettin_fusion60": 18,
+            "best_minilm_fusion": 64
+          }
+        },
+        {
+          "document_id": "eiek6olk",
+          "title": "A close look at the biology of SARS-CoV-2, and the potential influence of weather conditions and seasons on COVID-19 case spread",
+          "judgment": 1,
+          "bm25_rank": 44,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 21
+          }
+        },
+        {
+          "document_id": "hmvo5b0q",
+          "title": "Understanding Coronavirus",
+          "judgment": 0,
+          "bm25_rank": 65,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 12,
+            "ettin_fusion60": 15,
+            "best_minilm_fusion": 63
+          }
+        },
+        {
+          "document_id": "ziujiigl",
+          "title": "Modelling the Extremes of Seasonal Viruses and Hospital Congestion: The Example of Flu in a Swiss Hospital",
+          "judgment": 1,
+          "bm25_rank": 5,
+          "ranks": {
+            "ettin_alone": 18,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 1
+          }
+        },
+        {
+          "document_id": "q4sm3oy9",
+          "title": "Pollen likely seasonal factor in inhibiting flu-like epidemics. A Dutch study into the inverse relation between pollen counts, hay fever and flu-like incidence 2016-2019",
+          "judgment": 1,
+          "bm25_rank": 3,
+          "ranks": {
+            "ettin_alone": 24,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 5,
+            "best_minilm_fusion": 17
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "8",
+      "query": "how has lack of testing availability led to underreporting of true incidence of Covid-19?",
+      "ndcg": {
+        "ettin_alone": 0.40308443058257987,
+        "best_minilm_fusion": 0.7605591431973849,
+        "ettin_50": 0.8781749213086989,
+        "ettin_60": 0.7885497208855957,
+        "ettin_75": 0.5111707781750245
+      },
+      "papers": [
+        {
+          "document_id": "17pav1bg",
+          "title": "Covid-19: Lack of testing led to patients being discharged to care homes with virus, say auditors.",
+          "judgment": "unjudged",
+          "bm25_rank": 47,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 8,
+            "best_minilm_fusion": 9
+          }
+        },
+        {
+          "document_id": "42efk4s5",
+          "title": "Covid-19: Lack of testing led to patients being discharged to care homes with virus, say auditors",
+          "judgment": "unjudged",
+          "bm25_rank": 48,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 10,
+            "best_minilm_fusion": 11
+          }
+        },
+        {
+          "document_id": "w0sb4qnl",
+          "title": "Covid-19: Lack of capacity led to halting of community testing in March, admits deputy chief medical officer.",
+          "judgment": "unjudged",
+          "bm25_rank": 65,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 14,
+            "best_minilm_fusion": 18
+          }
+        },
+        {
+          "document_id": "srpgfh3h",
+          "title": "Covid-19: Lack of capacity led to halting of community testing in March, admits deputy chief medical officer",
+          "judgment": "unjudged",
+          "bm25_rank": 64,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 16,
+            "best_minilm_fusion": 19
+          }
+        },
+        {
+          "document_id": "l7jme343",
+          "title": "Disentangling Increased Testing From Covid-19 Epidemic Spread",
+          "judgment": 2,
+          "bm25_rank": 73,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 13,
+            "ettin_fusion60": 19,
+            "best_minilm_fusion": 24
+          }
+        },
+        {
+          "document_id": "79gozr1p",
+          "title": "Changes in testing rates could mask the novel coronavirus disease (COVID-19) growth rate",
+          "judgment": 2,
+          "bm25_rank": 30,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 21
+          }
+        },
+        {
+          "document_id": "dz1lfwzp",
+          "title": "Changes in testing rates could mask the novel coronavirus disease (COVID-19) growth rate",
+          "judgment": 2,
+          "bm25_rank": 32,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 12,
+            "best_minilm_fusion": 29
+          }
+        },
+        {
+          "document_id": "4i0gici7",
+          "title": "Estimating the Early Outbreak Cumulative Incidence of COVID-19 in the United States: Three Complementary Approaches",
+          "judgment": 2,
+          "bm25_rank": 24,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 7,
+            "best_minilm_fusion": 5
+          }
+        },
+        {
+          "document_id": "2v4lrlcl",
+          "title": "Number of International Arrivals Predicts Severity of the first Global Wave of the COVID-19 Pandemic",
+          "judgment": 1,
+          "bm25_rank": 60,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 15,
+            "ettin_fusion60": 21,
+            "best_minilm_fusion": 15
+          }
+        },
+        {
+          "document_id": "ecxji8x8",
+          "title": "New blood tests for antibodies could show true scale of coronavirus pandemic",
+          "judgment": 2,
+          "bm25_rank": 15,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 20
+          }
+        },
+        {
+          "document_id": "vq7k0gma",
+          "title": "Estimating the true (population) infection rate for COVID-19: A Backcasting Approach with Monte Carlo Methods",
+          "judgment": 2,
+          "bm25_rank": 6,
+          "ranks": {
+            "ettin_alone": 12,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 17
+          }
+        },
+        {
+          "document_id": "kusqyumn",
+          "title": "Underreporting of death by COVID-19 in Brazil's second most populous state",
+          "judgment": 2,
+          "bm25_rank": 5,
+          "ranks": {
+            "ettin_alone": 13,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 3
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "15",
+      "query": "how long can the coronavirus live outside the body",
+      "ndcg": {
+        "ettin_alone": 0.22317522804343087,
+        "best_minilm_fusion": 0.2210608535327672,
+        "ettin_50": 0.30393126859711467,
+        "ettin_60": 0.29630250920737,
+        "ettin_75": 0.28203543874978915
+      },
+      "papers": [
+        {
+          "document_id": "jghzjqb6",
+          "title": "Epidemiological characteristics and incubation period of 7,015 confirmed cases with Coronavirus Disease 2019 outside Hubei Province in China",
+          "judgment": 0,
+          "bm25_rank": 67,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 16
+          }
+        },
+        {
+          "document_id": "7reqkx3h",
+          "title": "COVID-19 Epidemic Outside China: 34 Founders and Exponential Growth",
+          "judgment": 0,
+          "bm25_rank": 41,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 8,
+            "best_minilm_fusion": 15
+          }
+        },
+        {
+          "document_id": "up5jpq45",
+          "title": "Shell disorder analysis predicts greater resilience of the SARS-CoV-2 (COVID-19) outside the body and in body fluids",
+          "judgment": 1,
+          "bm25_rank": 1,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 4
+          }
+        },
+        {
+          "document_id": "959w9sln",
+          "title": "Viral survival",
+          "judgment": 2,
+          "bm25_rank": 87,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 11,
+            "ettin_fusion60": 13,
+            "best_minilm_fusion": 10
+          }
+        },
+        {
+          "document_id": "4jg5sxyf",
+          "title": "Epidemiological Characteristics and Incubation Period of 7015 Confirmed Cases With Coronavirus Disease 2019 Outside Hubei Province in China",
+          "judgment": "unjudged",
+          "bm25_rank": 62,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 10,
+            "best_minilm_fusion": 12
+          }
+        },
+        {
+          "document_id": "vkgnwxzc",
+          "title": "Estimate the incubation period of coronavirus 2019 (COVID-19)",
+          "judgment": 0,
+          "bm25_rank": 89,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 12,
+            "ettin_fusion60": 17,
+            "best_minilm_fusion": 29
+          }
+        },
+        {
+          "document_id": "75u57fw1",
+          "title": "Shell disorder analysis predicts greater resilience of the SARS-CoV-2 (COVID-19) outside the body and in body fluids",
+          "judgment": 2,
+          "bm25_rank": 2,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 3
+          }
+        },
+        {
+          "document_id": "hgau3922",
+          "title": "Viral survival",
+          "judgment": 0,
+          "bm25_rank": 93,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 14,
+            "ettin_fusion60": 18,
+            "best_minilm_fusion": 8
+          }
+        },
+        {
+          "document_id": "3eysv9sl",
+          "title": "Watch the coronavirus\u2019 rampage through the body",
+          "judgment": 0,
+          "bm25_rank": 66,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 13,
+            "ettin_fusion60": 16,
+            "best_minilm_fusion": 47
+          }
+        },
+        {
+          "document_id": "ti9b1etu",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside-Wuhan patients, China",
+          "judgment": 0,
+          "bm25_rank": 11,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 5
+          }
+        },
+        {
+          "document_id": "wfnlp15o",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside\u2010Wuhan patients, China",
+          "judgment": 0,
+          "bm25_rank": 9,
+          "ranks": {
+            "ettin_alone": 11,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 2
+          }
+        },
+        {
+          "document_id": "65kw5eof",
+          "title": "Transmission and clinical characteristics of coronavirus disease 2019 in 104 outside-Wuhan patients, China",
+          "judgment": 0,
+          "bm25_rank": 8,
+          "ranks": {
+            "ettin_alone": 12,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 5,
+            "best_minilm_fusion": 1
+          }
+        },
+        {
+          "document_id": "i1egk513",
+          "title": "Estimates of the risk of large or long-lasting outbreaks of Middle East respiratory syndrome after importations outside the Arabian Peninsula",
+          "judgment": "unjudged",
+          "bm25_rank": 7,
+          "ranks": {
+            "ettin_alone": 13,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 7,
+            "best_minilm_fusion": 31
+          }
+        },
+        {
+          "document_id": "zpek8i5e",
+          "title": "Microbes, Transmission Routes and Survival Outside the Body",
+          "judgment": 1,
+          "bm25_rank": 3,
+          "ranks": {
+            "ettin_alone": 16,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 17
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "46",
+      "query": "what evidence is there for dexamethasone as a treatment for COVID-19?",
+      "ndcg": {
+        "ettin_alone": 1.0,
+        "best_minilm_fusion": 0.7789391464672328,
+        "ettin_50": 0.9241189044609822,
+        "ettin_60": 0.9241189044609822,
+        "ettin_75": 0.9321572773044168
+      },
+      "papers": [
+        {
+          "document_id": "6q0y3ewu",
+          "title": "Dexamethasone for COVID-19? Not so fast",
+          "judgment": 2,
+          "bm25_rank": 2,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 7
+          }
+        },
+        {
+          "document_id": "br3ahtf7",
+          "title": "Dexamethasone for COVID-19? Not so fast.",
+          "judgment": 2,
+          "bm25_rank": 3,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 9
+          }
+        },
+        {
+          "document_id": "ocguwlam",
+          "title": "Effect of Dexamethasone in Hospitalized Patients with COVID-19: Preliminary Report",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 5
+          }
+        },
+        {
+          "document_id": "fqh77aaa",
+          "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients",
+          "judgment": 2,
+          "bm25_rank": 9,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 2
+          }
+        },
+        {
+          "document_id": "m2b836k8",
+          "title": "A critical evaluation of glucocorticoids in the treatment of severe COVID-19",
+          "judgment": 2,
+          "bm25_rank": 18,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 10,
+            "best_minilm_fusion": 6
+          }
+        },
+        {
+          "document_id": "bhkmax7s",
+          "title": "A critical evaluation of glucocorticoids in the management of severe COVID-19",
+          "judgment": 2,
+          "bm25_rank": 58,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 11,
+            "ettin_fusion60": 14,
+            "best_minilm_fusion": 38
+          }
+        },
+        {
+          "document_id": "ztd7awzv",
+          "title": "Short-Term Dexamethasone in Sars-CoV-2 Patients.",
+          "judgment": 2,
+          "bm25_rank": 10,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 5,
+            "best_minilm_fusion": 1
+          }
+        },
+        {
+          "document_id": "pec5ezyy",
+          "title": "Routine antiemetic prophylaxis with dexamethasone during COVID-19: Should oncologists reconsider?",
+          "judgment": 2,
+          "bm25_rank": 11,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 33
+          }
+        },
+        {
+          "document_id": "hswuwtod",
+          "title": "Role of corticosteroid in the management of COVID-19: A systemic review and a Clinician's perspective",
+          "judgment": 2,
+          "bm25_rank": 62,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 15,
+            "ettin_fusion60": 22,
+            "best_minilm_fusion": 27
+          }
+        },
+        {
+          "document_id": "zi86r481",
+          "title": "Role of corticosteroid in the management of COVID-19: A systemic review and a Clinician\u2019s perspective",
+          "judgment": 2,
+          "bm25_rank": 63,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 16,
+            "ettin_fusion60": 23,
+            "best_minilm_fusion": 26
+          }
+        },
+        {
+          "document_id": "gd6dd4qm",
+          "title": "Reducing dexamethasone antiemetic prophylaxis during the COVID-19 pandemic: recommendations from Ontario, Canada",
+          "judgment": 1,
+          "bm25_rank": 6,
+          "ranks": {
+            "ettin_alone": 11,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 15
+          }
+        },
+        {
+          "document_id": "b8p4l0yp",
+          "title": "Reducing dexamethasone antiemetic prophylaxis during the COVID-19 pandemic: recommendations from Ontario, Canada",
+          "judgment": 1,
+          "bm25_rank": 5,
+          "ranks": {
+            "ettin_alone": 12,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 7,
+            "best_minilm_fusion": 13
+          }
+        },
+        {
+          "document_id": "dgy7qbl5",
+          "title": "COVID-19-associated ARDS treated with DEXamethasone (CoDEX): Study design and rationale for a randomized trial.",
+          "judgment": 2,
+          "bm25_rank": 4,
+          "ranks": {
+            "ettin_alone": 13,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 8,
+            "best_minilm_fusion": 24
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "25",
+      "query": "which biomarkers predict the severe clinical course of 2019-nCOV infection?",
+      "ndcg": {
+        "ettin_alone": 1.0,
+        "best_minilm_fusion": 0.6640912069388573,
+        "ettin_50": 0.5637884576902256,
+        "ettin_60": 0.7670273914429264,
+        "ettin_75": 1.0
+      },
+      "papers": [
+        {
+          "document_id": "2bjn0fmr",
+          "title": "Prediction of the severity of Corona Virus Disease 2019 and its adverse clinical outcomes",
+          "judgment": 2,
+          "bm25_rank": 90,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 28
+          }
+        },
+        {
+          "document_id": "dmbc8kb4",
+          "title": "Prediction of the severity of Corona Virus Disease 2019 and its adverse clinical outcomes.",
+          "judgment": 2,
+          "bm25_rank": 91,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 11,
+            "best_minilm_fusion": 25
+          }
+        },
+        {
+          "document_id": "pd70i3d8",
+          "title": "Neutrophil-to-Lymphocyte Ratio Predicts Severe Illness Patients with 2019 Novel Coronavirus in the Early Stage",
+          "judgment": 2,
+          "bm25_rank": 7,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 3
+          }
+        },
+        {
+          "document_id": "9k8r18x7",
+          "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 1
+          }
+        },
+        {
+          "document_id": "t996fbad",
+          "title": "Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury",
+          "judgment": 2,
+          "bm25_rank": 2,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 2
+          }
+        },
+        {
+          "document_id": "7dy95eta",
+          "title": "Using IL\u20102R/lymphocytes for predicting the clinical progression of patients with COVID\u201019",
+          "judgment": 2,
+          "bm25_rank": 84,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 15,
+            "best_minilm_fusion": 13
+          }
+        },
+        {
+          "document_id": "wesk2dhi",
+          "title": "Using IL-2R/lymphocytes for predicting the clinical progression of patients with COVID-19",
+          "judgment": 2,
+          "bm25_rank": 85,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 18,
+            "best_minilm_fusion": 11
+          }
+        },
+        {
+          "document_id": "r8mn4lzv",
+          "title": "The role of biomarkers in diagnosis of COVID-19 \u2013 A systematic review",
+          "judgment": 2,
+          "bm25_rank": 78,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 11,
+            "ettin_fusion60": 17,
+            "best_minilm_fusion": 93
+          }
+        },
+        {
+          "document_id": "aph6yf7n",
+          "title": "The role of biomarkers in diagnosis of COVID-19 - A systematic review",
+          "judgment": 2,
+          "bm25_rank": 77,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 14,
+            "ettin_fusion60": 19,
+            "best_minilm_fusion": 94
+          }
+        },
+        {
+          "document_id": "apgh3j3r",
+          "title": "Hematologic, biochemical and immune biomarker abnormalities associated with severe illness and mortality in coronavirus disease 2019 (COVID-19): a meta-analysis",
+          "judgment": 2,
+          "bm25_rank": 41,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 7,
+            "best_minilm_fusion": 12
+          }
+        },
+        {
+          "document_id": "eiofivki",
+          "title": "Detectable 2019-nCoV viral RNA in blood is a strong indicator for the further clinical severity",
+          "judgment": 2,
+          "bm25_rank": 12,
+          "ranks": {
+            "ettin_alone": 14,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 4
+          }
+        },
+        {
+          "document_id": "fg69m7o0",
+          "title": "Hematologic, biochemical and immune biomarker abnormalities associated with severe illness and mortality in coronavirus disease 2019 (COVID-19): a meta-analysis.",
+          "judgment": 2,
+          "bm25_rank": 42,
+          "ranks": {
+            "ettin_alone": 11,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 10,
+            "best_minilm_fusion": 10
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "3",
+      "query": "will SARS-CoV2 infected people develop immunity? Is cross protection possible?",
+      "ndcg": {
+        "ettin_alone": 0.8967920338824555,
+        "best_minilm_fusion": 0.7520399922377704,
+        "ettin_50": 0.49734161665566595,
+        "ettin_60": 0.72678193064813,
+        "ettin_75": 0.924301329451995
+      },
+      "papers": [
+        {
+          "document_id": "wfftfkam",
+          "title": "COVID\u201019 is milder in children possibly due to cross immunity",
+          "judgment": 2,
+          "bm25_rank": 1,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 1
+          }
+        },
+        {
+          "document_id": "01q4pu9k",
+          "title": "Cross-immunity between respiratory coronaviruses may limit COVID-19 fatalities",
+          "judgment": 2,
+          "bm25_rank": 48,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 3
+          }
+        },
+        {
+          "document_id": "yigj0u3n",
+          "title": "Serologic cross-reactivity of SARS-CoV-2 with endemic and seasonal Betacoronaviruses",
+          "judgment": 2,
+          "bm25_rank": 57,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 6
+          }
+        },
+        {
+          "document_id": "8i1u1a9t",
+          "title": "Lack of cross-neutralization by SARS patient sera towards SARS-CoV-2",
+          "judgment": 2,
+          "bm25_rank": 74,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 11,
+            "best_minilm_fusion": 13
+          }
+        },
+        {
+          "document_id": "buwz6lu3",
+          "title": "Lack of cross-neutralization by SARS patient sera towards SARS-CoV-2",
+          "judgment": 2,
+          "bm25_rank": 75,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 15,
+            "best_minilm_fusion": 19
+          }
+        },
+        {
+          "document_id": "rsz7ch2a",
+          "title": "Protective immunity after COVID-19 has been questioned: what can we do without SARS-CoV-2-IgG detection?",
+          "judgment": 2,
+          "bm25_rank": 31,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 4
+          }
+        },
+        {
+          "document_id": "rs79r7kc",
+          "title": "Protective immunity after COVID-19 has been questioned: What can we do without SARS-CoV-2-IgG detection?",
+          "judgment": 1,
+          "bm25_rank": 30,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 8
+          }
+        },
+        {
+          "document_id": "t3sjv4hv",
+          "title": "SARS-CoV-2 infection protects against rechallenge in rhesus macaques",
+          "judgment": 1,
+          "bm25_rank": 64,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 17,
+            "best_minilm_fusion": 20
+          }
+        },
+        {
+          "document_id": "car394ou",
+          "title": "SARS-CoV-2 infection protects against rechallenge in rhesus macaques",
+          "judgment": 2,
+          "bm25_rank": 65,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 11,
+            "ettin_fusion60": 20,
+            "best_minilm_fusion": 24
+          }
+        },
+        {
+          "document_id": "wh9vvgv2",
+          "title": "T-cell immunity of SARS-CoV: Implications for vaccine development against MERS-CoV",
+          "judgment": 1,
+          "bm25_rank": 62,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 12,
+            "ettin_fusion60": 21,
+            "best_minilm_fusion": 40
+          }
+        },
+        {
+          "document_id": "7k24r3p5",
+          "title": "Antibody Dependent Enhancement Due to Original Antigenic Sin and the Development of SARS",
+          "judgment": 2,
+          "bm25_rank": 35,
+          "ranks": {
+            "ettin_alone": 11,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 7,
+            "best_minilm_fusion": 14
+          }
+        },
+        {
+          "document_id": "nacxjt2f",
+          "title": "Antibody Dependent Enhancement Due to Original Antigenic Sin and the Development of SARS",
+          "judgment": 2,
+          "bm25_rank": 36,
+          "ranks": {
+            "ettin_alone": 12,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 18
+          }
+        }
+      ]
+    },
+    {
+      "query_id": "12",
+      "query": "what are best practices in hospitals and at home in maintaining quarantine?",
+      "ndcg": {
+        "ettin_alone": 0.4433498081872044,
+        "best_minilm_fusion": 0.2984805828040118,
+        "ettin_50": 0.42528759765932866,
+        "ettin_60": 0.3819646875937647,
+        "ettin_75": 0.3855195369162501
+      },
+      "papers": [
+        {
+          "document_id": "e4sshkgk",
+          "title": "Best Practices for Healthcare Facility and Regional Stockpile Maintenance and Sustainment: A Literature Review.",
+          "judgment": "unjudged",
+          "bm25_rank": 11,
+          "ranks": {
+            "ettin_alone": 1,
+            "ettin_fusion75": 1,
+            "ettin_fusion60": 1,
+            "best_minilm_fusion": 3
+          }
+        },
+        {
+          "document_id": "tg02icy0",
+          "title": "Home-based exercise note in Covid-19 quarantine situation for office workers: A commentary.",
+          "judgment": 2,
+          "bm25_rank": 52,
+          "ranks": {
+            "ettin_alone": 2,
+            "ettin_fusion75": 7,
+            "ettin_fusion60": 8,
+            "best_minilm_fusion": 19
+          }
+        },
+        {
+          "document_id": "sj4ohk38",
+          "title": "Home-based exercise note in Covid-19 quarantine situation for office workers: A commentary",
+          "judgment": 2,
+          "bm25_rank": 51,
+          "ranks": {
+            "ettin_alone": 3,
+            "ettin_fusion75": 8,
+            "ettin_fusion60": 9,
+            "best_minilm_fusion": 27
+          }
+        },
+        {
+          "document_id": "hdbbgee2",
+          "title": "Addressing the Gaps in Preparation for Quarantine",
+          "judgment": 2,
+          "bm25_rank": 25,
+          "ranks": {
+            "ettin_alone": 4,
+            "ettin_fusion75": 5,
+            "ettin_fusion60": 5,
+            "best_minilm_fusion": 7
+          }
+        },
+        {
+          "document_id": "bmnq9b41",
+          "title": "Hospital affiliated long term care facility COVID-19 containment strategy by using prevalence testing and infection control best practices",
+          "judgment": 0,
+          "bm25_rank": 23,
+          "ranks": {
+            "ettin_alone": 5,
+            "ettin_fusion75": 6,
+            "ettin_fusion60": 6,
+            "best_minilm_fusion": 9
+          }
+        },
+        {
+          "document_id": "csd3p35k",
+          "title": "Philippine Teachers\u2019 Practices to Deal with Anxiety amid COVID-19",
+          "judgment": 0,
+          "bm25_rank": 70,
+          "ranks": {
+            "ettin_alone": 6,
+            "ettin_fusion75": 10,
+            "ettin_fusion60": 12,
+            "best_minilm_fusion": 15
+          }
+        },
+        {
+          "document_id": "q49c71l1",
+          "title": "COVID-19 and quarantine orders: A practical approach",
+          "judgment": 0,
+          "bm25_rank": 12,
+          "ranks": {
+            "ettin_alone": 7,
+            "ettin_fusion75": 4,
+            "ettin_fusion60": 4,
+            "best_minilm_fusion": 10
+          }
+        },
+        {
+          "document_id": "nlfr3lth",
+          "title": "Response to the COVID-19 Pandemic: Practical Guide to Rapidly Deploying Home Workstations to Guarantee Radiology Services During Quarantine, Social Distancing, and Stay Home Orders.",
+          "judgment": 1,
+          "bm25_rank": 3,
+          "ranks": {
+            "ettin_alone": 8,
+            "ettin_fusion75": 2,
+            "ettin_fusion60": 2,
+            "best_minilm_fusion": 24
+          }
+        },
+        {
+          "document_id": "0vkuxggb",
+          "title": "Response to the COVID-19 Pandemic: Practical Guide to Rapidly Deploying Home Workstations to Guarantee Radiology Services During Quarantine, Social Distancing, and Stay Home Orders",
+          "judgment": 1,
+          "bm25_rank": 2,
+          "ranks": {
+            "ettin_alone": 9,
+            "ettin_fusion75": 3,
+            "ettin_fusion60": 3,
+            "best_minilm_fusion": 20
+          }
+        },
+        {
+          "document_id": "nyan7jnt",
+          "title": "The psychological impact of quarantine and how to reduce it: rapid review of the evidence",
+          "judgment": 1,
+          "bm25_rank": 36,
+          "ranks": {
+            "ettin_alone": 10,
+            "ettin_fusion75": 9,
+            "ettin_fusion60": 11,
+            "best_minilm_fusion": 13
+          }
+        }
+      ]
+    }
+  ]
+}

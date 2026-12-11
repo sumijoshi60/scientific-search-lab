@@ -1,0 +1,30 @@
+{
+  "url": "http://127.0.0.1:8503",
+  "selected_version": "Ettin-32M + BM25 fusion (75% / 25%)",
+  "mode": "Compare versions",
+  "query_id_for_observed_example": "26",
+  "candidate_count": 100,
+  "display_count": 5,
+  "ready_preparation_seconds_observed": 9.6,
+  "current_request_ms_observed": 2260.6,
+  "shared_scoring_pass_caption_visible": true,
+  "top5_ids_observed_match_saved": {
+    "ettin": [
+      "dgos3ugw",
+      "1aqtqaod",
+      "0ylislv9",
+      "i34j6mzv",
+      "0fzwwluc"
+    ],
+    "ettin_fusion75": [
+      "1aqtqaod",
+      "0ylislv9",
+      "i34j6mzv",
+      "0fzwwluc",
+      "zv45usvu"
+    ]
+  },
+  "both_result_columns_rendered": true,
+  "screenshot": "TREC-COVID/results/ettin_streamlit/live-app.jpg",
+  "tab_kept_open": true
+}

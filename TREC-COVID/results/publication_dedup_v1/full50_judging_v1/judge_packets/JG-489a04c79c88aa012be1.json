@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-489a04c79c88aa012be1",
+  "title": "Nursing care for patients with COVID-19 on extracorporeal membrane oxygenation (ECMO) support",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 188,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "In Japan, four medical facilities including our own - the National Center for Global health and Medicine (NCGM) - have been designated for the treatment of specified infectious diseases by the Minister of Health, Labour, and Welfare Here, we report our nursing care for patients with severe COVID-19 on extracorporeal membrane oxygenation (ECMO) support In addition to infection control measures in the form of an N95 mask, a water-repellent isolation gown, a cap, a shielded mask on top of the N95, and double-layered gloves, nurses were required to wear one-piece suits (DuPont™ Tyvek®) and use powered air-purifying respirators (PAPRs) While closed system catheters are normally changed once a day to limit aerosol exposure, they are now changed once every 4 days Nursing care included equipment checks, monitoring of hemodynamics and respiratory status, management of anticoagulants, observation of the patient’s general condition, management of sedatives and analgesics, prevention of medical device-related pressure ulcers and bedsores, and maintenance of hygiene Fundamentally sound nursing remains the best practice for patient treatment and management During nursing care for patients with COVID-19 on ECMO, infection control measures should be faithfully and properly followed"
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-18",
+      "question": "How do hospitals safely move a COVID patient on ECMO to another hospital?",
+      "guide": {
+        "query_id": "DRAFT-18",
+        "question": "How do hospitals safely move a COVID patient on ECMO to another hospital?",
+        "information_need": "How to transfer a patient already receiving ECMO between hospitals during COVID.",
+        "grade_2_fully_relevant": "Transport planning, equipment, team procedures, monitoring, feasibility or adverse events for such transfers.",
+        "grade_1_partly_relevant": "General ECMO retrieval/transport evidence without COVID, or COVID ECMO discussion with limited transport information.",
+        "grade_0_not_relevant": "Only ECMO allocation, indications or efficacy without anything useful about transfer."
+      }
+    }
+  ]
+}

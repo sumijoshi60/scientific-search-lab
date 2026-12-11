@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "queries": 50,
+  "API_payload_bytes_identical": true,
+  "recorded_paper_orders_identical": true,
+  "per_query_and_macro_metrics_identical": true,
+  "metrics": {
+    "nDCG@10": 0.873032222143791,
+    "Recall@100": 0.12302372576460044,
+    "RR@10": 1.0
+  },
+  "paid_calls": 0
+}

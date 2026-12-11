@@ -1,0 +1,35 @@
+{
+  "packet_id": "JG-bc4b88bfe93eefc02ab9",
+  "title": "Comparison of nasopharyngeal and oropharyngeal swabs for SARS-CoV-2 detection in 353 patients received tests with both specimens simultaneously",
+  "evidence_scope": "title_and_abstract",
+  "completeness": {
+    "abstract_present": true,
+    "abstract_words": 208,
+    "full_text_available": false
+  },
+  "publication_history": [],
+  "blocks": [
+    {
+      "locator": "/abstract",
+      "kind": "abstract",
+      "section_path": [
+        "Abstract"
+      ],
+      "text": "Abstract Background Since the outbreak of coronavirus disease (COVID-19) in Wuhan in December 2019, by March 10, 2020, a total of 80,932 confirmed cases have been reported in China. Two consecutively negative RT-PCR test results in respiratory tract specimens is required for the evaluation of discharge from hospital, and oropharyngeal swabs were the most common sample. However, false negative results occurred in the late stage of hospitalization, and avoiding false negative result is critical essential. Methods We reviewed the medical record of 353 patients who received tests with both specimens simultaneously, and compared the performance between nasopharyngeal and oropharyngeal swabs. Results Of the 353 patients (outpatients, 192; inpatients, 161) studied, the median age was 54 years, and 177 (50.1%) were women. Higher positive rate (positive tests/total tests) was observed in nasopharyngeal swabs than oropharyngeal swabs, especially in inpatients. Nasopharyngeal swabs from inpatients showed higher positive rate than outpatients. Nasopharyngeal swabs from male showed higher positive rate than female, especially in outpatients. Detection with both specimens slightly increased the positive rate than nasopharyngeal swab only. Moreover, the consistency between from nasopharyngeal and oropharyngeal swabs were poor (Kappa=0.308). Conclusion In conclusion, our study suggests that nasopharyngeal swabs may be more suitable than oropharyngeal swab at this stage of COVID-19 outbreak."
+    }
+  ],
+  "questions": [
+    {
+      "query_id": "DRAFT-01",
+      "question": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+      "guide": {
+        "query_id": "DRAFT-01",
+        "question": "My COVID swab came back negative. How often does that happen even when someone is infected?",
+        "information_need": "How often a swab-based COVID diagnostic test misses an infected person.",
+        "grade_2_fully_relevant": "False-negative frequency or sensitivity in infected people, including repeat-swab studies that establish missed infections. Swab-based tests qualify; PCR need not be the only assay.",
+        "grade_1_partly_relevant": "Relevant explanations of sampling/timing errors without estimating missed infections, or related non-swab accuracy evidence.",
+        "grade_0_not_relevant": "Only faster test development, antibody-test availability, or population undercounting without test false-negative evidence."
+      }
+    }
+  ]
+}

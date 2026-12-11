@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "first_request_seconds": 5.088243207894266,
+  "first_pipeline_seconds": 5.088243207894266,
+  "same_engine_cached_seconds": [
+    0.1303179159294814,
+    0.04628874990157783,
+    0.04622045811265707
+  ],
+  "reopened_engine_cached_seconds": 0.2607338330708444,
+  "rankings_titles_abstracts_scores_identical": true,
+  "pipeline_forbidden_on_hits": true,
+  "no_LLM_calls_on_hits": true,
+  "persists_across_engine_restart": true,
+  "real_PostgreSQL_MiniLM_and_Haiku_on_fill": true,
+  "prepare": {
+    "method": "minilm_haiku",
+    "status": "ready",
+    "preparation_seconds": 13.760733665898442,
+    "extra_warmup_seconds": 2.0788087910041213,
+    "load_and_first_pass_seconds": 11.681924874894321,
+    "internal_requests": 2,
+    "index_source": "postgres",
+    "performed": true
+  },
+  "paid_calls": 1,
+  "cost_usd": "0.0009552",
+  "retries": false,
+  "existing_settings_models_and_evaluations_preserved": true
+}
